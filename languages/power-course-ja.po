@@ -4609,11 +4609,11 @@ msgid "%d of your access passes is expiring soon. Renew it to keep watching."
 msgid_plural "%d of your access passes are expiring soon. Renew them to keep watching."
 msgstr[0] "%d 件のアクセスパスがまもなく期限切れになります。継続してご視聴いただくには更新してください。"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:201
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:216
 msgid ": By default, the course access duration will be tied to the subscription product in this bundle. Please make sure the access duration is already saved"
 msgstr "：デフォルトでは、コースのアクセス期間はこのバンドル内のサブスクリプション商品に紐付けられます。アクセス期間がすでに保存されていることを確認してください"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:194
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:209
 msgid ": You may leave this course unlinked. If this course is not linked, course access will not be granted automatically, and it can be used as an add-on product"
 msgstr "：このコースはリンクしないままにすることもできます。リンクされていない場合、コースアクセスは自動的に付与されず、追加商品として使用できます"
 
@@ -4830,7 +4830,7 @@ msgstr "コメントを追加"
 msgid "Add course"
 msgstr "コースを追加"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:477
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:510
 #. %s: 課程名稱
 msgid "Add current course %s"
 msgstr "現在のコース %s を追加"
@@ -5060,15 +5060,15 @@ msgstr "受講許可された受講生"
 msgid "Auto fill"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:501
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:534
 msgid "Auto offline time"
 msgstr "自動非公開時刻"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:494
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:527
 msgid "Auto online time"
 msgstr "自動公開時刻"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:488
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:521
 msgid "Auto online/offline schedule"
 msgstr "自動公開・非公開スケジュール"
 
@@ -5211,16 +5211,16 @@ msgstr "メールを一括削除 (%d)"
 msgid "Bundle"
 msgstr "バンドル"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:193
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:208
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/utils/index.tsx:11
 msgid "Bundle deal"
 msgstr "バンドル取引"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:288
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:318
 msgid "Bundle Description"
 msgstr "バンドル説明"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:276
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:306
 msgid "Bundle Name"
 msgstr "バンドル名"
 
@@ -5232,7 +5232,7 @@ msgstr "バンドル元の通常価格"
 msgid "Bundle Original Sale Price"
 msgstr "バンドル元のセール価格"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:262
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:292
 msgid "Bundle Product Type"
 msgstr "バンドル商品タイプ"
 
@@ -5244,11 +5244,11 @@ msgstr "バンドル通常価格"
 msgid "Bundle Sale Price"
 msgstr "バンドルセール価格"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:254
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:284
 msgid "Bundle Type"
 msgstr "バンドルタイプ"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:269
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:299
 msgid "Bundle Type Display Text"
 msgstr "バンドルタイプ表示テキスト"
 
@@ -5257,11 +5257,11 @@ msgstr "バンドルタイプ表示テキスト"
 msgid "Bundles"
 msgstr "バンドル"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:207
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:222
 msgid "Bundles are products themselves. You can go to"
 msgstr "バンドルはそれ自体が商品です。次の場所へ移動できます"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:160
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:175
 msgid "Bundles are saved separately. Remember to save after editing"
 msgstr "バンドルは別途保存されます。編集後は保存することを忘れないでください"
 
@@ -5543,7 +5543,7 @@ msgstr "クーポン数"
 msgid "Course access binding"
 msgstr "コースアクセスバインド"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:213
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:228
 msgid "Course Access Binding"
 msgstr "コースアクセスバインド"
 
@@ -5684,7 +5684,7 @@ msgstr "現在のカート"
 msgid "Current cart contains:"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:394
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:426
 msgid "Current Course"
 msgstr "現在のコース"
 
@@ -5846,7 +5846,7 @@ msgstr "ダウンロード可能"
 
 #: js/src/components/chapters/Edit.tsx:91
 #: js/src/pages/admin/Courses/Edit/index.tsx:309
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:169
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:184
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:126
 #: js/src/utils/constants.ts:20
 #: js/src/utils/functions/post.tsx:12
@@ -5921,7 +5921,7 @@ msgstr ""
 msgid "Edit user"
 msgstr "ユーザーを編集"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:143
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:157
 #. %s: 銷售方案名稱
 msgid "Edit: %s"
 msgstr "編集： %s"
@@ -6022,7 +6022,7 @@ msgstr "0を入力するとウォーターマークを無効化します。推�
 msgid "Enter keyword and press ENTER to search, maximum 20 records per search"
 msgstr "キーワードを入力してEnterで検索、検索ごとに最大20件まで"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:313
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:343
 msgid "Enter keywords and press ENTER to search. Up to 20 results per query"
 msgstr "キーワードを入力してEnterで検索。クエリごとに最大20件の結果"
 
@@ -6380,7 +6380,7 @@ msgstr "無期限"
 msgid "Free trial"
 msgstr "無料トライアル"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:297
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:327
 msgid "Freely customize your bundle by selecting products to include"
 msgstr "含める商品を選択して、バンドルを自由にカスタマイズ"
 
@@ -7118,7 +7118,7 @@ msgstr "コースサイトを公開する準備ができていませんか？マ
 msgid "Not virtual product"
 msgstr "バーチャル商品ではない"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:189
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:204
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/index.tsx:25
 msgid "Notes"
 msgstr "メモ"
@@ -7328,7 +7328,7 @@ msgstr ""
 msgid "Phone"
 msgstr "電話番号"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:123
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:137
 msgid "Please check if any fields are incomplete"
 msgstr "未入力の項目がないかご確認ください"
 
@@ -7382,7 +7382,7 @@ msgstr "指定時刻を入力してください"
 msgid "Please enter the assignment title"
 msgstr "課題タイトルを入力してください"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:280
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:310
 msgid "Please enter the bundle name"
 msgstr "バンドル名を入力してください"
 
@@ -7419,7 +7419,7 @@ msgstr "カテゴリーまたはタグを少なくとも1つ選択してくだ�
 msgid "Please select at least one course"
 msgstr "コースを少なくとも1つ選択してください"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:71
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:85
 msgid "Please select at least one product"
 msgstr "少なくとも1つの商品を選択してください"
 
@@ -7584,7 +7584,7 @@ msgid "Publish Time"
 msgstr "公開時刻"
 
 #: js/src/pages/admin/Courses/Edit/index.tsx:308
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:168
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:183
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:119
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:125
 #: js/src/utils/constants.ts:18
@@ -7848,7 +7848,7 @@ msgstr "保存"
 msgid "Save as draft"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:151
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:165
 msgid "Save bundle"
 msgstr "バンドルを保存"
 
@@ -7894,7 +7894,7 @@ msgstr "スケジュール済みアクション"
 msgid "Scheduled time"
 msgstr "予約時刻"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:507
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:540
 msgid "Scheduling is based on the site timezone"
 msgstr "スケジュールはサイトのタイムゾーンを基準とします"
 
@@ -8374,7 +8374,7 @@ msgid "Submitted at"
 msgstr "提出日時"
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:237
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:200
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:215
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/utils/index.tsx:25
 msgid "Subscription"
 msgstr "サブスクリプション"
@@ -8449,7 +8449,7 @@ msgstr "送信用の HTML が変更されたため、送信メールに CSS が�
 msgid "The original content will be backed up first, and only the editor content will be updated."
 msgstr "元の内容を先にバックアップし、編集内容のみを更新します。"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:270
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:300
 msgid "The red small text above the bundle name"
 msgstr "バンドル名の上に表示される赤色の小さなテキスト"
 
@@ -8544,7 +8544,7 @@ msgstr ""
 msgid "Time interval"
 msgstr "時間間隔"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:215
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:230
 msgid "to further adjust course access and viewing duration"
 msgstr "コースのアクセス権と視聴期間をさらに調整するには"
 
@@ -8806,7 +8806,7 @@ msgstr "Vimeo 埋め込み"
 msgid "Virtual product"
 msgstr "バーチャル商品"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:511
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:544
 msgid "Virtual Product"
 msgstr "バーチャル商品"
 
@@ -8986,7 +8986,7 @@ msgstr "ここには JWP 動画、prestoplayer／WordPress ショートコード
 msgid "You have finished this chapter."
 msgstr "このチャプターを完了しました。"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:306
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:336
 msgid "You may also skip adding any product and simply create a subscription bundle for the course"
 msgstr "商品を追加せず、コース用のサブスクリプションバンドルを作成するだけでも構いません"
 

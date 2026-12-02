@@ -4609,11 +4609,11 @@ msgid "%d of your access passes is expiring soon. Renew it to keep watching."
 msgid_plural "%d of your access passes are expiring soon. Renew them to keep watching."
 msgstr[0] "您有 %d 張通行證即將到期，續購後才能繼續觀看。"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:201
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:216
 msgid ": By default, the course access duration will be tied to the subscription product in this bundle. Please make sure the access duration is already saved"
 msgstr "：預設情況下，課程的存取期間將會跟隨此銷售方案中的訂閱商品。請確認存取期間已儲存"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:194
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:209
 msgid ": You may leave this course unlinked. If this course is not linked, course access will not be granted automatically, and it can be used as an add-on product"
 msgstr "：您可以選擇不連結此課程。若此課程未連結，將不會自動授予課程存取權，可作為附加商品使用"
 
@@ -4830,7 +4830,7 @@ msgstr "新增留言"
 msgid "Add course"
 msgstr "新增課程"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:477
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:510
 #. %s: 課程名稱
 msgid "Add current course %s"
 msgstr "新增目前課程 %s"
@@ -5060,15 +5060,15 @@ msgstr "已授權學員"
 msgid "Auto fill"
 msgstr "自動填入"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:501
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:534
 msgid "Auto offline time"
 msgstr "自動下線時間"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:494
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:527
 msgid "Auto online time"
 msgstr "自動上線時間"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:488
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:521
 msgid "Auto online/offline schedule"
 msgstr "自動上下線排程"
 
@@ -5211,16 +5211,16 @@ msgstr "批次刪除信件 (%d)"
 msgid "Bundle"
 msgstr "銷售方案"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:193
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:208
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/utils/index.tsx:11
 msgid "Bundle deal"
 msgstr "銷售方案優惠"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:288
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:318
 msgid "Bundle Description"
 msgstr "銷售方案描述"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:276
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:306
 msgid "Bundle Name"
 msgstr "銷售方案名稱"
 
@@ -5232,7 +5232,7 @@ msgstr "銷售方案原始原價"
 msgid "Bundle Original Sale Price"
 msgstr "銷售方案原始特價"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:262
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:292
 msgid "Bundle Product Type"
 msgstr "銷售方案商品類型"
 
@@ -5244,11 +5244,11 @@ msgstr "銷售方案原價"
 msgid "Bundle Sale Price"
 msgstr "銷售方案特價"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:254
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:284
 msgid "Bundle Type"
 msgstr "銷售方案類型"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:269
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:299
 msgid "Bundle Type Display Text"
 msgstr "銷售方案類型顯示文字"
 
@@ -5257,11 +5257,11 @@ msgstr "銷售方案類型顯示文字"
 msgid "Bundles"
 msgstr "銷售方案"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:207
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:222
 msgid "Bundles are products themselves. You can go to"
 msgstr "銷售方案本身就是商品。您可以前往"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:160
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:175
 msgid "Bundles are saved separately. Remember to save after editing"
 msgstr "銷售方案是分開儲存的，編輯後請記得儲存"
 
@@ -5543,7 +5543,7 @@ msgstr "優惠券數量"
 msgid "Course access binding"
 msgstr "課程存取綁定"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:213
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:228
 msgid "Course Access Binding"
 msgstr "課程存取綁定"
 
@@ -5684,7 +5684,7 @@ msgstr "當前購物車"
 msgid "Current cart contains:"
 msgstr "用戶當前購物車包含："
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:394
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:426
 msgid "Current Course"
 msgstr "目前課程"
 
@@ -5846,7 +5846,7 @@ msgstr "可下載"
 
 #: js/src/components/chapters/Edit.tsx:91
 #: js/src/pages/admin/Courses/Edit/index.tsx:309
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:169
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:184
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:126
 #: js/src/utils/constants.ts:20
 #: js/src/utils/functions/post.tsx:12
@@ -5921,7 +5921,7 @@ msgstr "編輯學員"
 msgid "Edit user"
 msgstr "編輯用戶"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:143
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:157
 #. %s: 銷售方案名稱
 msgid "Edit: %s"
 msgstr "編輯：%s"
@@ -6022,7 +6022,7 @@ msgstr "輸入 0 可停用浮水印。建議數量為 3-10，過多會影響觀�
 msgid "Enter keyword and press ENTER to search, maximum 20 records per search"
 msgstr "輸入關鍵字並按 ENTER 搜尋，每次搜尋最多 20 筆紀錄"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:313
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:343
 msgid "Enter keywords and press ENTER to search. Up to 20 results per query"
 msgstr "輸入關鍵字並按 ENTER 搜尋，每次查詢最多 20 筆結果"
 
@@ -6380,7 +6380,7 @@ msgstr "永久"
 msgid "Free trial"
 msgstr "免費試用"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:297
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:327
 msgid "Freely customize your bundle by selecting products to include"
 msgstr "自由選擇要組合的商品，打造您的銷售方案"
 
@@ -7118,7 +7118,7 @@ msgstr "尚未準備好發布您的課程站？您可以在「我的帳戶」中
 msgid "Not virtual product"
 msgstr "非虛擬商品"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:189
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:204
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/index.tsx:25
 msgid "Notes"
 msgstr "備註"
@@ -7328,7 +7328,7 @@ msgstr "確定要永久刪除這則公告嗎？"
 msgid "Phone"
 msgstr "手機"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:123
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:137
 msgid "Please check if any fields are incomplete"
 msgstr "請檢查是否有欄位未填寫完整"
 
@@ -7382,7 +7382,7 @@ msgstr "請輸入指定時間"
 msgid "Please enter the assignment title"
 msgstr "請輸入作業標題"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:280
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:310
 msgid "Please enter the bundle name"
 msgstr "請輸入銷售方案名稱"
 
@@ -7419,7 +7419,7 @@ msgstr "請至少選擇一個分類或標籤"
 msgid "Please select at least one course"
 msgstr "請至少選擇一門課程"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:71
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:85
 msgid "Please select at least one product"
 msgstr "請至少選擇一項商品"
 
@@ -7584,7 +7584,7 @@ msgid "Publish Time"
 msgstr "發布時間"
 
 #: js/src/pages/admin/Courses/Edit/index.tsx:308
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:168
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:183
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:119
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:125
 #: js/src/utils/constants.ts:18
@@ -7848,7 +7848,7 @@ msgstr "儲存"
 msgid "Save as draft"
 msgstr "儲存為草稿"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:151
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:165
 msgid "Save bundle"
 msgstr "儲存銷售方案"
 
@@ -7894,7 +7894,7 @@ msgstr "排程作業"
 msgid "Scheduled time"
 msgstr "排程時間"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:507
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:540
 msgid "Scheduling is based on the site timezone"
 msgstr "排程時間以站台時區為準"
 
@@ -8374,7 +8374,7 @@ msgid "Submitted at"
 msgstr "繳交時間"
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:237
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:200
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:215
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/utils/index.tsx:25
 msgid "Subscription"
 msgstr "訂閱"
@@ -8449,7 +8449,7 @@ msgstr "寄送用的 HTML 已被更動，寄出的信可能會出現 CSS 文字�
 msgid "The original content will be backed up first, and only the editor content will be updated."
 msgstr "會先備份原始內容，並且只更新編輯內容。"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:270
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:300
 msgid "The red small text above the bundle name"
 msgstr "銷售方案名稱上方的紅色小字"
 
@@ -8544,7 +8544,7 @@ msgstr "此 Token 專為 Power Course MCP 設計，不需使用 WordPress 應用
 msgid "Time interval"
 msgstr "時間間隔"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:215
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:230
 msgid "to further adjust course access and viewing duration"
 msgstr "進一步調整課程觀看權限與觀看時長"
 
@@ -8806,7 +8806,7 @@ msgstr "Vimeo 內嵌"
 msgid "Virtual product"
 msgstr "虛擬商品"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:511
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:544
 msgid "Virtual Product"
 msgstr "虛擬商品"
 
@@ -8986,7 +8986,7 @@ msgstr "你可以在此放置任何 HTML、iframe 或 JavaScript 內嵌程式碼
 msgid "You have finished this chapter."
 msgstr "您已完成本章節。"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:306
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:336
 msgid "You may also skip adding any product and simply create a subscription bundle for the course"
 msgstr "你也可以不新增任何商品，直接為課程建立訂閱銷售方案"
 
