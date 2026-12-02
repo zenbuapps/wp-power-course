@@ -274,6 +274,9 @@ test.describe('Issue #309 切換銷售方案後商品清單不殘留', () => {
 		browser,
 	}) => {
 		await openCourseBundlesTab(page, 'A')
+		// 比照 issue 回報的操作：先看過同課程其他方案，再停在組合方案
+		await selectBundle(page, def('A_single'))
+		await expectProductArea(page, def('A_single'))
 		await selectBundle(page, def('A_combo1'))
 		await expectProductArea(page, def('A_combo1'))
 
@@ -281,7 +284,12 @@ test.describe('Issue #309 切換銷售方案後商品清單不殘留', () => {
 		await page.evaluate(() => {
 			window.location.hash = '#/courses'
 		})
-		await page.waitForURL(/#\/courses/)
+		// 必須等課程列表真的渲染（課程編輯頁卸載），否則只是同一個 Edit 路由換參數，
+		// 不會走到 issue 回報的「回列表再進另一門課」路徑
+		await page.waitForURL((url) => /^#\/courses(\?.*)?$/.test(url.hash))
+		await expect(page.locator('.ant-table-row').first()).toBeVisible({
+			timeout: 60_000,
+		})
 		await page.evaluate((id) => {
 			window.location.hash = `#/courses/edit/${id}`
 		}, courseIds.B)
