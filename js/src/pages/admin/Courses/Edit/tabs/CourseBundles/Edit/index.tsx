@@ -5,7 +5,8 @@ import { __, sprintf } from '@wordpress/i18n'
 import { Form, Switch, Alert, message } from 'antd'
 import { toFormData, formatDateRangeData } from 'antd-toolkit'
 import { Dayjs } from 'dayjs'
-import { useAtom, useSetAtom, useAtomValue } from 'jotai'
+import { Provider, useAtom, useSetAtom, useAtomValue } from 'jotai'
+import { useHydrateAtoms } from 'jotai/utils'
 import { memo, useEffect } from 'react'
 
 import { TBundleProductRecord } from '@/components/product/ProductTable/types'
@@ -16,6 +17,7 @@ import {
 	courseAtom,
 	bundleProductAtom,
 	productQuantitiesAtom,
+	isProductsInitializedAtom,
 } from './atom'
 import BundleForm from './BundleForm'
 
@@ -26,6 +28,12 @@ const EditBundleComponent = ({
 	record: TBundleProductRecord
 	course: TCourseRecord
 }) => {
+	// Issue #309: 首次 render 就以當前方案 / 課程初始化 store，避免第一次 render 讀到空值或舊值
+	useHydrateAtoms([
+		[courseAtom, course],
+		[bundleProductAtom, record],
+	] as const)
+
 	const Link = useLink()
 	const { id, name } = record
 
@@ -33,6 +41,7 @@ const EditBundleComponent = ({
 	const [theCourse, setTheCourse] = useAtom(courseAtom)
 	const setBundleProduct = useSetAtom(bundleProductAtom)
 	const quantities = useAtomValue(productQuantitiesAtom)
+	const isProductsInitialized = useAtomValue(isProductsInitializedAtom)
 
 	// 初始化資料
 	const { formProps, form, saveButtonProps, mutation, onFinish } =
@@ -62,6 +71,11 @@ const EditBundleComponent = ({
 
 	// 將 [] 轉為 '[]'，例如，清除原本分類時，如果空的，前端會是 undefined，轉成 formData 時會遺失
 	const handleOnFinish = () => {
+		// Issue #309: 商品清單尚未依當前方案初始化完成時不允許儲存，
+		// 否則會把未就緒的 pbp_product_ids / bind_course_ids 寫回方案
+		if (!isProductsInitialized) {
+			return
+		}
 		const values = form.getFieldsValue() as Partial<TBundleProductRecord> & {
 			bundle_type: 'bundle'
 			sale_date_range: [Dayjs | number, Dayjs | number]
@@ -151,6 +165,7 @@ const EditBundleComponent = ({
 				children: __('Save bundle', 'power-course'),
 				icon: null,
 				loading: mutation?.isLoading,
+				disabled: !isProductsInitialized,
 				onClick: handleOnFinish,
 			}}
 			footerButtons={({ defaultButtons }) => (
@@ -229,4 +244,15 @@ const EditBundleComponent = ({
 	)
 }
 
-export const EditBundle = memo(EditBundleComponent)
+const EditBundleWithStore = (props: {
+	record: TBundleProductRecord
+	course: TCourseRecord
+}) => (
+	// Issue #309: 每個方案編輯器各自一個 jotai store（呼叫端以方案 id 作為 key remount），
+	// 切換方案或課程時整組狀態隨之丟棄，不會殘留上一筆方案的商品清單與數量
+	<Provider>
+		<EditBundleComponent {...props} />
+	</Provider>
+)
+
+export const EditBundle = memo(EditBundleWithStore)

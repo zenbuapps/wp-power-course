@@ -177,7 +177,12 @@ const CourseBundlesComponent = () => {
 						/>
 					)}
 					{selectedProduct && course && (
-						<EditBundle record={selectedProduct} course={course} />
+						// Issue #309: 以方案 id 作為 key，切換方案時整個編輯器（含表單與 jotai store）重新 mount
+						<EditBundle
+							key={selectedProduct.id}
+							record={selectedProduct}
+							course={course}
+						/>
 					)}
 				</div>
 			</div>

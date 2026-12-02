@@ -8,7 +8,7 @@ import { __, sprintf } from '@wordpress/i18n'
 import { Form, Input, InputNumber, Tag, List, Select, Switch } from 'antd'
 import { renderHTML } from 'antd-toolkit'
 import { useAtomValue, useAtom } from 'jotai'
-import { useState, memo, useEffect } from 'react'
+import { useState, memo, useEffect, useRef } from 'react'
 
 import defaultImage from '@/assets/images/defaultImage.jpg'
 import { DatePicker } from '@/components/formItem'
@@ -22,6 +22,7 @@ import {
 	selectedProductsAtom,
 	bundleProductAtom,
 	productQuantitiesAtom,
+	isProductsInitializedAtom,
 } from './atom'
 import Gallery from './Gallery'
 import ProductPriceFields from './ProductPriceFields'
@@ -41,6 +42,7 @@ const BundleForm = () => {
 	const record = useAtomValue(bundleProductAtom)
 	const [selectedProducts, setSelectedProducts] = useAtom(selectedProductsAtom)
 	const [quantities, setQuantities] = useAtom(productQuantitiesAtom)
+	const [isInitialized, setIsInitialized] = useAtom(isProductsInitializedAtom)
 
 	const { id: courseId, name: courseName } = course as TCourseRecord
 
@@ -121,60 +123,88 @@ const BundleForm = () => {
 		(id) => id !== courseId
 	)
 
-	const { data: initProductsData, isFetching: initIsFetching } =
-		useList<TBundleProductRecord>({
-			dataProviderName: 'power-course',
-			resource: 'products',
-			filters: [
-				{
-					field: 'include',
-					operator: 'eq',
-					value: initPIdsExcludedCourseId,
-				},
-			],
-			queryOptions: {
-				// 剛進來的時候才需要 fetch
-				enabled: !!initPIdsExcludedCourseId?.length,
+	const needFetchInitProducts = initPIdsExcludedCourseId.length > 0
+
+	const {
+		data: initProductsData,
+		isFetching: initIsFetching,
+		isSuccess: initIsSuccess,
+	} = useList<TBundleProductRecord>({
+		dataProviderName: 'power-course',
+		resource: 'products',
+		filters: [
+			{
+				field: 'include',
+				operator: 'eq',
+				value: initPIdsExcludedCourseId,
 			},
-		})
+		],
+		queryOptions: {
+			// 剛進來的時候才需要 fetch
+			enabled: needFetchInitProducts,
+		},
+	})
 
 	const includedProducts = initProductsData?.data || []
 
+	// Issue #309: 「資料就緒」= 已拿到當前方案與課程，且（不需查詢其他商品，或查詢已成功完成）
+	// 不能只看 isFetching：只含當前課程的方案不會發查詢、命中快取時也不會 refetch，isFetching 都不會變
+	const isInitDataReady =
+		!!record &&
+		!!course &&
+		(!needFetchInitProducts || (initIsSuccess && !initIsFetching))
+
+	// 記錄已初始化過的方案 id：同一方案只初始化一次，之後 refetch 不會覆寫使用者的編輯
+	const initializedRecordIdRef = useRef<string | null>(null)
+
 	useEffect(() => {
-		if (!initIsFetching) {
-			// Issue #249: 以後端回傳的 pbp_product_ids 為唯一真相來源，依其順序還原 selectedProducts。
-			// 不再無條件補入當前課程——課程是否在方案中，完全由 pbp_product_ids 決定，
-			// 尊重使用者「移除課程」的狀態（移除後 pbp_product_ids 不含 courseId，就不會再被帶回）。
-			const productMap = new Map(
-				includedProducts.map((product) => [String(product.id), product])
-			)
-			const initProducts = initProductIds.reduce<TBundleProductRecord[]>(
-				(acc, id) => {
-					if (String(id) === String(courseId)) {
-						// 當前課程的商品物件不在 includedProducts（查詢已排除 courseId），改用 course
-						if (course) {
-							acc.push(course as unknown as TBundleProductRecord)
-						}
-						return acc
-					}
-					const product = productMap.get(String(id))
-					if (product) {
-						acc.push(product)
+		if (!isInitDataReady || !record) {
+			return
+		}
+		const recordId = String(record.id)
+		if (initializedRecordIdRef.current === recordId) {
+			return
+		}
+
+		// Issue #249: 以後端回傳的 pbp_product_ids 為唯一真相來源，依其順序還原 selectedProducts。
+		// 不再無條件補入當前課程——課程是否在方案中，完全由 pbp_product_ids 決定，
+		// 尊重使用者「移除課程」的狀態（移除後 pbp_product_ids 不含 courseId，就不會再被帶回）。
+		const productMap = new Map(
+			includedProducts.map((product) => [String(product.id), product])
+		)
+		const initProducts = initProductIds.reduce<TBundleProductRecord[]>(
+			(acc, id) => {
+				if (String(id) === String(courseId)) {
+					// 當前課程的商品物件不在 includedProducts（查詢已排除 courseId），改用 course
+					if (course) {
+						acc.push(course as unknown as TBundleProductRecord)
 					}
 					return acc
-				},
-				[]
-			)
+				}
+				const product = productMap.get(String(id))
+				if (product) {
+					acc.push(product)
+				}
+				return acc
+			},
+			[]
+		)
 
-			setSelectedProducts(initProducts)
+		setSelectedProducts(initProducts)
 
-			// 初始化 quantities
-			const initQuantities = record?.pbp_product_quantities ?? {}
-			setQuantities(initQuantities)
-		}
-	}, [initIsFetching])
+		// 初始化 quantities
+		const initQuantities = record?.pbp_product_quantities ?? {}
+		setQuantities(initQuantities)
+
+		initializedRecordIdRef.current = recordId
+		setIsInitialized(true)
+	}, [isInitDataReady, record?.id, courseId, initProductsData])
 
 	useEffect(() => {
+		// Issue #309: 尚未依當前方案初始化前不同步，避免把空清單 / 未就緒的值寫進表單
+		if (!isInitialized) {
+			return
+		}
 		// 選擇商品改變時，同步更新到表單上
 		const courseInSelected = selectedProducts.some(
 			({ id }) => String(id) === String(courseId)
@@ -215,7 +245,7 @@ const BundleForm = () => {
 				courseId: courseInSelected ? String(courseId) : undefined,
 			})
 		)
-	}, [selectedProducts.length, quantities])
+	}, [isInitialized, selectedProducts.length, quantities])
 
 	const courseInSelected = selectedProducts.some(
 		({ id }) => String(id) === String(courseId)
@@ -226,7 +256,7 @@ const BundleForm = () => {
 
 	const bundlePrices = {
 		regular_price: getPrice({
-			isFetching: initIsFetching,
+			isFetching: !isInitialized,
 			type: 'regular_price',
 			products: otherProducts,
 			course: courseInSelected ? course : undefined,
@@ -235,7 +265,7 @@ const BundleForm = () => {
 			courseId: courseInSelected ? String(courseId) : undefined,
 		}),
 		sale_price: getPrice({
-			isFetching: initIsFetching,
+			isFetching: !isInitialized,
 			type: 'sale_price',
 			products: otherProducts,
 			course: courseInSelected ? course : undefined,
@@ -368,7 +398,7 @@ const BundleForm = () => {
 				</div>
 
 				{/* 已選商品列表（含當前課程） */}
-				{!initIsFetching &&
+				{isInitialized &&
 					selectedProducts?.map(({ id, images, name, price_html, type }) => {
 						const tag = productTypes.find(
 							(productType) => productType.value === type
@@ -378,6 +408,8 @@ const BundleForm = () => {
 						return (
 							<div
 								key={id}
+								data-testid="bundle-product-item"
+								data-product-id={id}
 								className="flex items-center justify-between gap-4 border border-solid border-gray-200 p-2 rounded-md mb-2"
 							>
 								<div className="rounded aspect-video w-16 overflow-hidden">
@@ -437,11 +469,12 @@ const BundleForm = () => {
 						)
 					})}
 
-				{/* Loading */}
-				{initIsFetching &&
-					initProductIds.map((id) => (
+				{/* Loading：Issue #309 未依當前方案初始化完成前一律顯示骨架（含不需查詢的單一方案首個 render） */}
+				{!isInitialized &&
+					(initProductIds.length ? initProductIds : [courseId]).map((id) => (
 						<div
 							key={id}
+							data-testid="bundle-products-loading"
 							className="flex items-center justify-between gap-4 border border-solid border-gray-200 p-2 rounded-md mb-2 animate-pulse"
 						>
 							<div className="bg-slate-300 aspect-video w-16 rounded shrink-0" />
@@ -456,7 +489,7 @@ const BundleForm = () => {
 					))}
 
 				{/* 提示新增當前課程按鈕（若當前課程不在列表中） */}
-				{!initIsFetching && !courseInSelected && course && (
+				{isInitialized && !courseInSelected && course && (
 					<div
 						className="flex items-center gap-2 text-blue-500 cursor-pointer hover:bg-blue-50 p-2 rounded-md border border-dashed border-blue-300 mb-2"
 						onClick={() => {
