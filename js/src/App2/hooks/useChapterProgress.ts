@@ -16,6 +16,12 @@ interface UseChapterProgressOptions {
 	 * 不 POST 新進度（保留 DB 原值讓使用者後續回到「繼續觀看」時仍有參考點）。
 	 */
 	isFinished?: boolean
+	/**
+	 * 後端是否允許此播放器追蹤進度（對應模板的 data-track_progress）。
+	 * 只有教室的章節影片、且使用者有權寫入進度時才是 true；
+	 * 銷售頁的特色影片 / 試看影片一律 false（它們的 chapter_id 其實是商品 ID）。
+	 */
+	trackProgress?: boolean
 }
 
 interface UseChapterProgressResult {
@@ -45,6 +51,7 @@ export function useChapterProgress({
 	courseId: _courseId,
 	videoType,
 	isFinished = false,
+	trackProgress = false,
 }: UseChapterProgressOptions): UseChapterProgressResult {
 	const [initialPosition, setInitialPosition] = useState<number>(0)
 	const [isLoadingPosition, setIsLoadingPosition] = useState<boolean>(false)
@@ -58,6 +65,7 @@ export function useChapterProgress({
 	 * (B) 重看過程的 time_update / pause / ended 覆蓋掉 DB 值。
 	 */
 	const shouldTrack = Boolean(
+		trackProgress &&
 		chapterId &&
 		videoType &&
 		TRACKED_VIDEO_TYPES.includes(videoType) &&
@@ -69,6 +77,13 @@ export function useChapterProgress({
 
 	/** 當前播放位置（供 beforeunload 等非同步事件使用） */
 	const currentPositionRef = useRef<number>(0)
+
+	/**
+	 * 最後一次送出的播放位置（秒）。
+	 * 位置沒變（例如暫停時已送過、或從未播放）就不再送，
+	 * 避免每次切換分頁 / 離開頁面都多打一次 API。
+	 */
+	const lastSentPositionRef = useRef<number>(0)
 
 	/** pending throttle timer */
 	const throttleTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null)
@@ -92,6 +107,8 @@ export function useChapterProgress({
 	const postProgress = useCallback(
 		async (currentTime: number): Promise<void> => {
 			if (!shouldTrack || !chapterId) return
+			if (currentTime === lastSentPositionRef.current) return
+			lastSentPositionRef.current = currentTime
 
 			try {
 				await fetch(`${getApiBase()}/chapters/${chapterId}/progress`, {
@@ -116,6 +133,8 @@ export function useChapterProgress({
 	const beaconProgress = useCallback(
 		(currentTime: number): void => {
 			if (!shouldTrack || !chapterId) return
+			if (currentTime === lastSentPositionRef.current) return
+			lastSentPositionRef.current = currentTime
 
 			const nonce = getNonce()
 			const url = `${getApiBase()}/chapters/${chapterId}/progress?_wpnonce=${encodeURIComponent(nonce)}`

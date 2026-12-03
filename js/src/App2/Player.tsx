@@ -49,6 +49,8 @@ export type TPlayerProps = {
 	course_id?: string
 	is_finished?: string
 	video_type?: string
+	/** 後端判定此播放器是否追蹤續播進度（'true' / 'false'），見 components/video/vidstack 模板 */
+	track_progress?: string
 }
 
 const Player = ({
@@ -65,6 +67,7 @@ const Player = ({
 	course_id,
 	is_finished,
 	video_type,
+	track_progress,
 }: TPlayerProps) => {
 	const [isPlaying, setIsPlaying] = useState(false)
 	const [isEnded, setIsEnded] = useState(false)
@@ -102,6 +105,7 @@ const Player = ({
 			courseId: course_id,
 			videoType: video_type,
 			isFinished: isFinishedFlag,
+			trackProgress: track_progress === 'true',
 		})
 
 	/**
