@@ -7,6 +7,8 @@ namespace J7\PowerCourse\Resources\ChapterProgress\Service;
 use J7\PowerCourse\Resources\ChapterProgress\Model\ChapterProgress;
 use J7\PowerCourse\Resources\Course\MetaCRUD as AVLCourseMeta;
 use J7\PowerCourse\Resources\Chapter\Utils\Utils as ChapterUtils;
+use J7\PowerCourse\Resources\Chapter\Core\CPT as ChapterCPT;
+use J7\PowerCourse\Utils\Course as CourseUtils;
 
 /**
  * 章節續播進度業務服務層
@@ -19,6 +21,53 @@ final class Service {
 
 	/** 允許記錄的影片類型白名單 */
 	const ALLOWED_VIDEO_TYPES = [ 'bunny', 'bunny-stream-api', 'youtube', 'vimeo' ];
+
+	/**
+	 * 前台播放器是否應該追蹤此章節的續播進度
+	 *
+	 * 播放器模板（components/video/vidstack）以此決定是否輸出 data-track_progress="true"，
+	 * 前端 useChapterProgress 只在旗標為 true 時才 GET / POST progress。
+	 * 條件與 POST /chapters/{id}/progress 的寫入檢查一致，避免前端送出注定被拒絕的請求：
+	 *   1. 必須是真正的章節（pc_chapter），且屬於某個課程
+	 *      —— 銷售頁的特色影片 / 試看影片把商品 ID 當 chapter_id 傳入（用來讀字幕），不能被當成章節追蹤
+	 *   2. 章節影片類型在白名單內
+	 *   3. 已登入，且有課程觀看權且未到期；或為管理員預覽
+	 *
+	 * @param int $user_id    用戶 ID
+	 * @param int $chapter_id 章節 ID
+	 * @return bool
+	 */
+	public static function can_track( int $user_id, int $chapter_id ): bool {
+		if ( ! $user_id || ! $chapter_id ) {
+			return false;
+		}
+
+		if ( ChapterCPT::POST_TYPE !== \get_post_type( $chapter_id ) ) {
+			return false;
+		}
+
+		$course_id = (int) ( ChapterUtils::get_course_id( $chapter_id ) ?? 0 );
+		if ( ! $course_id ) {
+			return false;
+		}
+
+		$chapter_video = \get_post_meta( $chapter_id, 'chapter_video', true );
+		$video_type    = is_array( $chapter_video ) ? ( $chapter_video['type'] ?? 'none' ) : 'none';
+		if ( ! in_array( $video_type, self::ALLOWED_VIDEO_TYPES, true ) ) {
+			return false;
+		}
+
+		if ( CourseUtils::is_admin_preview( $course_id ) ) {
+			return true;
+		}
+
+		if ( ! CourseUtils::is_avl( $course_id, $user_id ) ) {
+			return false;
+		}
+
+		$the_product = \wc_get_product( $course_id );
+		return ! ( $the_product && CourseUtils::is_expired( $the_product, $user_id ) );
+	}
 
 	/**
 	 * 取得指定用戶在指定章節的播放進度

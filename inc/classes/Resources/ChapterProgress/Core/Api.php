@@ -9,6 +9,7 @@ use J7\WpUtils\Classes\WP;
 use J7\PowerCourse\Utils\Course as CourseUtils;
 use J7\PowerCourse\Resources\ChapterProgress\Service\Service as ChapterProgressService;
 use J7\PowerCourse\Resources\Chapter\Utils\Utils as ChapterUtils;
+use J7\PowerCourse\Resources\Chapter\Core\CPT as ChapterCPT;
 
 /**
  * 章節續播進度 REST API
@@ -42,6 +43,20 @@ final class Api extends ApiBase {
 	];
 
 	/**
+	 * 是否為隸屬某課程的章節
+	 *
+	 * @param mixed $chapter get_post() 的回傳值
+	 * @return bool
+	 * @phpstan-assert-if-true \WP_Post $chapter
+	 */
+	private static function is_course_chapter( mixed $chapter ): bool {
+		if ( ! ( $chapter instanceof \WP_Post ) || ChapterCPT::POST_TYPE !== $chapter->post_type ) {
+			return false;
+		}
+		return (bool) ChapterUtils::get_course_id( (int) $chapter->ID );
+	}
+
+	/**
 	 * GET /chapters/{id}/progress
 	 * 取得指定章節的播放進度
 	 *
@@ -49,12 +64,14 @@ final class Api extends ApiBase {
 	 * @return \WP_REST_Response|\WP_Error
 	 */
 	public function get_chapters_with_id_progress_callback( $request ): \WP_REST_Response|\WP_Error {
+		\nocache_headers();
 		$chapter_id = (int) $request['id'];
 		$user_id    = \get_current_user_id();
 
-		// 驗證章節存在
+		// 驗證章節存在，且必須是屬於某課程的章節（pc_chapter）
+		// 商品 ID 等非章節 ID 一律視為找不到，避免 course_id = 0 讓管理員預覽判斷誤放行
 		$chapter = \get_post( $chapter_id );
-		if ( ! $chapter ) {
+		if ( ! self::is_course_chapter( $chapter ) ) {
 			return new \WP_Error( 'not_found', 'Chapter not found.', [ 'status' => 404 ] );
 		}
 
@@ -83,12 +100,14 @@ final class Api extends ApiBase {
 	 * @return \WP_REST_Response|\WP_Error
 	 */
 	public function post_chapters_with_id_progress_callback( $request ): \WP_REST_Response|\WP_Error {
+		\nocache_headers();
 		$chapter_id = (int) $request['id'];
 		$user_id    = \get_current_user_id();
 
-		// 驗證章節存在
+		// 驗證章節存在，且必須是屬於某課程的章節（pc_chapter）
+		// 商品 ID 等非章節 ID 一律視為找不到，避免 course_id = 0 讓管理員預覽判斷誤放行
 		$chapter = \get_post( $chapter_id );
-		if ( ! $chapter ) {
+		if ( ! self::is_course_chapter( $chapter ) ) {
 			return new \WP_Error( 'not_found', 'Chapter not found.', [ 'status' => 404 ] );
 		}
 

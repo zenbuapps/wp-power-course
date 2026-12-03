@@ -12,6 +12,7 @@ use J7\PowerCourse\Plugin;
 use J7\PowerCourse\Resources\Chapter\Utils\Utils as ChapterUtils;
 use J7\Powerhouse\Settings\Model\Settings as PowerhouseSettings;
 use J7\PowerCourse\Resources\Settings\Model\Settings;
+use J7\PowerCourse\Resources\ChapterProgress\Service\Service as ChapterProgressService;
 
 $default_args = [
 	'class'          => 'rounded-xl',
@@ -122,6 +123,10 @@ if ($chapter_id > 0) {
 /** @var bool $is_finished */
 $is_finished_attr = $is_finished ? 'true' : 'false';
 
+// 只有教室的章節影片（video_slot = chapter_video）且目前使用者可寫入進度時，前端才追蹤續播進度。
+// 銷售頁的特色影片 / 試看影片會把商品 ID 當 chapter_id 傳入（用來讀字幕），不可被當成章節追蹤。
+$track_progress_attr = ( 'chapter_video' === $video_slot && ChapterProgressService::can_track( \get_current_user_id(), (int) $chapter_id ) ) ? 'true' : 'false';
+
 // 播放器由 React（App2）渲染，確定要輸出播放器才載入 bundle，前台其他頁面不載入
 Bootstrap::frontend_enqueue_script();
 
@@ -141,6 +146,7 @@ printf(
 	data-course_id="%12$s"
 	data-is_finished="%13$s"
 	data-video_type="%14$s"
+	data-track_progress="%16$s"
 	%10$s
 >
 	<div class="z-10 animate-pulse aspect-video bg-gray-200 text-gray-400 tracking-widest flex items-center justify-center %1$s">%15$s</div>
@@ -161,4 +167,5 @@ printf(
 	$is_finished_attr,
 	$video_info['type'],
 	esc_html__('Loading video...', 'power-course'),
+	$track_progress_attr,
 );
