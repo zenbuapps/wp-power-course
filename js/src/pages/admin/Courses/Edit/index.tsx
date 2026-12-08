@@ -158,6 +158,16 @@ export const CoursesEdit = () => {
 		} = normalized
 		const [mainImage, ...galleryImages] = images as TImage[]
 
+		// Issue #319：後端改為「沒帶 teacher_ids = 不變更講師」。multipart 會丟掉空陣列，
+		// 所以表單上講師清空時必須明確送 '[]'（後端 General::parse 轉回 []）才會清除。
+		// 表單沒有這個欄位時（key 不存在）維持不送，代表不變更。
+		if (
+			'teacher_ids' in rest &&
+			(!Array.isArray(rest.teacher_ids) || !rest.teacher_ids.length)
+		) {
+			rest.teacher_ids = '[]'
+		}
+
 		onFinish({
 			...rest,
 			image_id: mainImage ? mainImage.id : '0',

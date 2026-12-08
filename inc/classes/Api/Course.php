@@ -885,24 +885,32 @@ final class Course extends ApiBase {
 			}
 		}
 
-		// 將 teacher_ids 分離出來，因為要單獨處理，不是直接存 serialized array 進 db
+		// 將 teacher_ids 分離出來，因為要單獨處理，不是直接存 serialized array 進 db（一個值一筆 meta）
+		//
+		// Issue #319：部分更新語意——請求「沒帶這個 key」代表不變更，必須保留既有 meta。
+		// 舊寫法把缺漏的 key 預設成 []，導致課程列表的顯示 / 隱藏按鈕（只送 catalog_visibility）
+		// 每按一次就把講師全部清掉。要清空請明確送空陣列：multipart 會丟掉空陣列，所以送字串 '[]'
+		// （separator() 經 General::parse 轉成 []）；直接呼叫本方法時送 [] 即可。
 		$array_keys = [ 'teacher_ids' ];
 		foreach ( $array_keys as $meta_key ) {
-
-			$array_value = [];
-			if ( isset( $meta_data[ $meta_key ] ) ) {
-				$array_value = $meta_data[ $meta_key ];
-				unset( $meta_data[ $meta_key ] );
+			if ( ! \array_key_exists( $meta_key, $meta_data ) ) {
+				continue;
 			}
 
-			if ( \is_array( $array_value ) ) {
-				// 先刪除現有的 teacher_ids
-				$product->delete_meta_data( $meta_key );
+			$array_value = $meta_data[ $meta_key ];
+			unset( $meta_data[ $meta_key ] );
 
-				/** @var array<string, array<mixed>|string> $array_value */
-				foreach ( $array_value as $meta_value ) {
-					$product->add_meta_data( $meta_key, $meta_value );
-				}
+			// 非陣列值（例如純字串、空字串）維持舊行為：不變更既有 meta
+			if ( ! \is_array( $array_value ) ) {
+				continue;
+			}
+
+			// 先刪除現有的值，再逐筆寫入新清單
+			$product->delete_meta_data( $meta_key );
+
+			/** @var array<string, array<mixed>|string> $array_value */
+			foreach ( $array_value as $meta_value ) {
+				$product->add_meta_data( $meta_key, $meta_value );
 			}
 		}
 
