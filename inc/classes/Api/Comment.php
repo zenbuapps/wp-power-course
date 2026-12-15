@@ -219,19 +219,24 @@ final class Comment {
 	 */
 	public function format_comment_details( \WP_Comment $comment, int $depth = 0, array $args = [] ): array {
 
-		$comment_id        = (int) $comment->comment_ID;
-		$user_id           = (int) $comment->user_id;
-		$user_avatar_url   = \get_user_meta($user_id, 'user_avatar_url', true);
-		$user_avatar_url   = (bool) $user_avatar_url ? $user_avatar_url : \get_avatar_url( $user_id  );
+		$comment_id      = (int) $comment->comment_ID;
+		$user_id         = (int) $comment->user_id;
+		$user_avatar_url = \get_user_meta($user_id, 'user_avatar_url', true);
+		// 頭像在後端算好 URL；訪客（user_id = 0）改用 comment 物件，由 WP 以留言 email 在伺服器端產生 Gravatar，email 本身不外流
+		$user_avatar_url = (bool) $user_avatar_url ? $user_avatar_url : \get_avatar_url( $user_id > 0 ? $user_id : $comment );
+
+		// 這是公開端點（訪客也能查），留言者 email / IP 屬個資，只給能管理留言的人；
+		// 其他人保留鍵但回空字串，前台 TS 型別與既有呼叫端不會因缺欄位壞掉
+		$can_view_private  = self::can_view_private_fields();
 		$user              = [
 			'id'         => (string) $user_id,
 			'name'       => \get_the_author_meta('display_name', $user_id) ?: __( 'Guest', 'power-course' ),
 			'avatar_url' => $user_avatar_url,
-			'email'      => $comment->comment_author_email,
+			'email'      => $can_view_private ? $comment->comment_author_email : '',
 		];
 		$rating            = \get_comment_meta($comment_id, 'rating', true);
 		$comment_approved  = $comment->comment_approved; // '0', '1', 'spam', 'trash'
-		$comment_author_IP = $comment->comment_author_IP; //phpcs:ignore
+		$comment_author_IP = $can_view_private ? $comment->comment_author_IP : ''; //phpcs:ignore
 		$comment_content   = \wpautop($comment->comment_content);
 		$comment_date      = $comment->comment_date;
 
@@ -256,6 +261,17 @@ final class Comment {
 		];
 
 		return $base_array;
+	}
+
+	/**
+	 * 目前使用者能否看到留言者的隱私欄位（email、IP）
+	 *
+	 * 與 `Comment\Service\Query::list()` 判斷「管理者」的條件一致。
+	 *
+	 * @return bool
+	 */
+	public static function can_view_private_fields(): bool {
+		return \current_user_can( 'manage_woocommerce' ) || \current_user_can( 'moderate_comments' );
 	}
 
 	/**

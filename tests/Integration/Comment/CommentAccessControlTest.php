@@ -456,6 +456,107 @@ class CommentAccessControlTest extends TestCase {
 		$this->assertSame( 1, $result['total'] );
 	}
 
+	// ========== 隱私欄位（email / IP） ==========
+
+	/**
+	 * @test
+	 * @group smoke
+	 * 訪客與一般學員經由 REST 讀留言，拿不到留言者 email 與 IP（含子留言）
+	 */
+	public function test_非管理者讀不到留言者email與IP(): void {
+		$this->seed_private_comment_thread();
+
+		$student_id = $this->factory()->user->create( [ 'role' => 'customer' ] );
+
+		foreach ( [ 'guest' => 0, 'student' => $student_id ] as $label => $user_id ) {
+			\wp_set_current_user( $user_id );
+			$comments = $this->rest_get_comments();
+
+			$this->assertCount( 1, $comments, "{$label} 應看到 1 則頂層留言" );
+			$json = (string) \wp_json_encode( $comments );
+			$this->assertStringNotContainsString( 'secret-parent@example.com', $json, "{$label} 不應拿到 email" );
+			$this->assertStringNotContainsString( 'secret-child@example.com', $json, "{$label} 不應拿到子留言 email" );
+			$this->assertStringNotContainsString( '203.0.113.7', $json, "{$label} 不應拿到 IP" );
+			$this->assertStringNotContainsString( '203.0.113.8', $json, "{$label} 不應拿到子留言 IP" );
+			$this->assertStringNotContainsString( 'SecretAgent', $json, "{$label} 不應拿到 user agent" );
+
+			// 鍵保留、值為空字串，前台既有型別不會壞
+			$this->assertSame( '', $comments[0]['user']['email'] );
+			$this->assertSame( '', $comments[0]['comment_author_IP'] );
+			$this->assertSame( '', $comments[0]['children'][0]['user']['email'] );
+			$this->assertSame( '', $comments[0]['children'][0]['comment_author_IP'] );
+			// 頭像仍由後端算好
+			$this->assertNotEmpty( $comments[0]['user']['avatar_url'] );
+		}
+	}
+
+	/**
+	 * @test
+	 * 管理員經由 REST 讀留言，仍拿得到留言者 email 與 IP
+	 */
+	public function test_管理員讀得到留言者email與IP(): void {
+		$this->seed_private_comment_thread();
+		\wp_set_current_user( $this->factory()->user->create( [ 'role' => 'administrator' ] ) );
+
+		$comments = $this->rest_get_comments();
+
+		$this->assertSame( 'secret-parent@example.com', $comments[0]['user']['email'] );
+		$this->assertSame( '203.0.113.7', $comments[0]['comment_author_IP'] );
+		$this->assertSame( 'secret-child@example.com', $comments[0]['children'][0]['user']['email'] );
+		$this->assertSame( '203.0.113.8', $comments[0]['children'][0]['comment_author_IP'] );
+	}
+
+	/**
+	 * 建立一則訪客留言 + 一則子留言，皆帶 email / IP / user agent
+	 */
+	private function seed_private_comment_thread(): void {
+		$parent_id = $this->factory()->comment->create(
+			[
+				'comment_post_ID'      => $this->course_id,
+				'comment_approved'     => '1',
+				'comment_type'         => 'comment',
+				'comment_author'       => 'Parent Guest',
+				'comment_author_email' => 'secret-parent@example.com',
+				'comment_author_IP'    => '203.0.113.7',
+				'comment_agent'        => 'SecretAgent/1.0',
+			]
+		);
+		$this->factory()->comment->create(
+			[
+				'comment_post_ID'      => $this->course_id,
+				'comment_parent'       => $parent_id,
+				'comment_approved'     => '1',
+				'comment_type'         => 'comment',
+				'comment_author'       => 'Child Guest',
+				'comment_author_email' => 'secret-child@example.com',
+				'comment_author_IP'    => '203.0.113.8',
+				'comment_agent'        => 'SecretAgent/1.0',
+			]
+		);
+	}
+
+	/**
+	 * 經由真實 REST 路由讀取留言
+	 *
+	 * @return array<int, array<string, mixed>>
+	 */
+	private function rest_get_comments(): array {
+		\do_action( 'rest_api_init' );
+		$request = new \WP_REST_Request( 'GET', '/power-course/comments' );
+		$request->set_query_params(
+			[
+				'post_id' => (string) $this->course_id,
+				'type'    => 'comment',
+			]
+		);
+		$response = \rest_do_request( $request );
+		$this->assertSame( 200, $response->get_status() );
+
+		/** @var array<int, array<string, mixed>> $data */
+		$data = $response->get_data();
+		return $data;
+	}
+
 	// ========== helpers ==========
 
 	/**
