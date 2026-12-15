@@ -17,33 +17,34 @@ msgstr ""
 "X-Domain: power-course\n"
 ""
 
-#: plugin.php
+#: plugin.php:4
 #. Plugin Name of the plugin
 msgid "Power Course | WordPress 最好用的課程外掛"
 msgstr "Power Course | WordPress 最好用的課程外掛"
 
-#: plugin.php
+#: plugin.php:5
 #. Plugin URI of the plugin
 msgid "https://github.com/zenbuapps/wp-power-course"
 msgstr "https://github.com/zenbuapps/wp-power-course"
 
-#: plugin.php
+#: plugin.php:6
 #. Description of the plugin
 msgid "WordPress 最好用的課程外掛"
 msgstr "WordPress 最好用的課程外掛"
 
-#: plugin.php
+#: plugin.php:10
 #. Author of the plugin
 msgid "J7"
 msgstr "J7"
 
-#: plugin.php
+#: plugin.php:11
 #. Author URI of the plugin
 msgid "https://github.com/j7-dev"
 msgstr "https://github.com/j7-dev"
 
 #: inc/classes/Admin/Entry.php:62
 #. translators: %s: 站台名稱
+#, php-format
 msgid "Course Admin | %s"
 msgstr "課程管理 | %s"
 
@@ -81,7 +82,7 @@ msgstr "留言已在垃圾桶中"
 msgid "Comment deleted successfully"
 msgstr "留言刪除成功"
 
-#: inc/classes/Api/Comment.php:228
+#: inc/classes/Api/Comment.php:233
 #: inc/templates/components/review/item.php:32
 msgid "Guest"
 msgstr "訪客"
@@ -123,6 +124,7 @@ msgstr "trial_videos 必須是陣列"
 #: js/src/components/formItem/TrialVideosList/index.tsx:101
 #. translators: %d: 試看影片數量上限
 #. %d: 試看影片數量上限
+#, php-format
 msgid "At most %d trial videos can be added"
 msgstr "最多可新增 %d 部"
 
@@ -188,6 +190,7 @@ msgstr "學員移除成功"
 
 #: inc/classes/Api/Mcp/AbstractTool.php:218
 #. translators: 1: tool 名稱, 2: 所需 capability
+#, php-format
 msgid "Permission denied for MCP tool \"%1$s\". Required capability: %2$s"
 msgstr "MCP 工具「%1$s」權限不足。所需權限：%2$s"
 
@@ -203,6 +206,7 @@ msgstr "允許修改"
 
 #: inc/classes/Api/Mcp/AbstractTool.php:233
 #. translators: 1: tool 名稱, 2: 操作類型 (update/delete), 3: 設定開關名稱 (Allow update / Allow delete)
+#, php-format
 msgid "Operation \"%2$s\" is disabled for MCP tool \"%1$s\". Please enable \"%3$s\" in WordPress Admin → Power Course → Settings → AI."
 msgstr "MCP tool「%1$s」的「%2$s」操作未啟用。請至 WordPress 後台 → Power Course → 設定 → AI 開啟「%3$s」。"
 
@@ -608,6 +612,7 @@ msgstr "product_ids 為必填陣列。"
 
 #: inc/classes/Api/Mcp/Tools/Bundle/BundleSetProductsTool.php:160
 #. translators: 1: product id, 2: qty
+#, php-format
 msgid "商品 %1$d 的數量 %2$d 超出範圍（1~999）。"
 msgstr "商品 %1$d 的數量 %2$d 超出範圍（1~999）。"
 
@@ -701,6 +706,7 @@ msgstr "章節詳細資料，找不到時為 null。"
 
 #: inc/classes/Api/Mcp/Tools/Chapter/ChapterGetTool.php:115
 #. translators: %d: chapter id
+#, php-format
 msgid "找不到章節 ID %d。"
 msgstr "找不到章節 ID %d。"
 
@@ -1220,6 +1226,7 @@ msgstr "新建立的郵件模板 ID。"
 #: inc/classes/Api/Mcp/Tools/Email/EmailCreateTool.php:131
 #: inc/classes/Api/Mcp/Tools/Email/EmailUpdateTool.php:210
 #. translators: 1: 傳入的觸發時機點, 2: 允許的觸發時機點清單
+#, php-format
 msgid "Invalid trigger_at \"%1$s\". Allowed values: %2$s"
 msgstr "無效的 trigger_at「%1$s」。允許的值：%2$s"
 
@@ -1384,12 +1391,14 @@ msgstr "user_ids 為必填，且至少需包含一個有效的使用者 ID。"
 #: inc/classes/Api/Mcp/Tools/Email/EmailSendNowTool.php:217
 #: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:246
 #. translators: %d: Email 模板 ID
+#, php-format
 msgid "Email template #%d was not found."
 msgstr "找不到郵件模板 #%d。"
 
 #: inc/classes/Api/Mcp/Tools/Email/EmailSendNowTool.php:232
 #: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:261
 #. translators: %d: 使用者 ID
+#, php-format
 msgid "User #%d was not found."
 msgstr "找不到使用者 #%d。"
 
@@ -1502,6 +1511,7 @@ msgstr "找不到指定的訂單。"
 
 #: inc/classes/Api/Mcp/Tools/Order/OrderGrantCoursesTool.php:137
 #. translators: 1: 訂單目前狀態, 2: 允許授權的狀態清單
+#, php-format
 msgid "訂單狀態為 %1$s，非授權狀態（%2$s），已中止以避免對已取消／已退款訂單授課。"
 msgstr ""
 
@@ -1511,6 +1521,7 @@ msgstr "訂單內沒有課程商品可授權。"
 
 #: inc/classes/Api/Mcp/Tools/Order/OrderGrantCoursesTool.php:210
 #. translators: %d: granted course count
+#, php-format
 msgid "已重跑訂單授權流程，處理課程 item 數：%d。"
 msgstr "已重跑訂單授權流程，處理課程 item 數：%d。"
 
@@ -1693,6 +1704,7 @@ msgstr "date_to 不得早於 date_from。"
 #: inc/classes/Api/Mcp/Tools/Report/ReportRevenueStatsTool.php:222
 #: inc/classes/Api/Mcp/Tools/Report/ReportStudentCountTool.php:225
 #. translators: %d: max days
+#, php-format
 msgid "日期區間不得超過 %d 天。"
 msgstr "日期區間不得超過 %d 天。"
 
@@ -1916,6 +1928,7 @@ msgstr "user_id 與 meta_key 為必填欄位。"
 
 #: inc/classes/Api/Mcp/Tools/Student/StudentUpdateMetaTool.php:187
 #. translators: %s: 嘗試寫入的 meta key
+#, php-format
 msgid "meta_key \"%s\" 不在允許清單中，禁止寫入（防權限提升）。"
 msgstr "meta_key \"%s\" 不在允許清單中，禁止寫入（防權限提升）。"
 
@@ -1961,6 +1974,7 @@ msgstr "已套用的篩選條件。"
 #: inc/classes/Api/Mcp/Tools/StudentLog/StudentLogCountTool.php:148
 #: inc/classes/Api/Mcp/Tools/StudentLog/StudentLogListTool.php:216
 #. translators: %s: 使用者傳入的非法 log_type 值
+#, php-format
 msgid "Invalid log_type \"%s\". Please use one of the allowed log types."
 msgstr "無效的 log_type「%s」。請使用允許的日誌類型之一。"
 
@@ -2129,6 +2143,7 @@ msgstr "content 為必填欄位且不可為空。"
 
 #: inc/classes/Api/Mcp/Tools/Subtitle/SubtitleUploadTool.php:171
 #. translators: 1: 傳入的語言代碼, 2: 支援的語言代碼清單
+#, php-format
 msgid "Unsupported language code \"%1$s\". Supported codes: %2$s"
 msgstr "不支援的語言代碼「%1$s」。支援的代碼：%2$s"
 
@@ -2268,6 +2283,7 @@ msgstr "修改失敗，找不到商品"
 
 #: inc/classes/Api/Product.php:1077
 #. translators: 1: 商品 ID, 2: 目前數量
+#, php-format
 msgid "Product %1$s quantity must be a positive integer (>= 1), current value is %2$d"
 msgstr "商品 %1$s 數量必須為正整數（>= 1），目前數值為 %2$d"
 
@@ -2333,11 +2349,13 @@ msgstr "找不到使用者"
 
 #: inc/classes/Api/User.php:310
 #. translators: %s: 距今多久（例如 3 天）
+#, php-format
 msgid "%s ago"
 msgstr "%s 前"
 
 #: inc/classes/Api/User.php:485
 #. translators: %d: 商品 ID
+#, php-format
 msgid "Product #%d (deleted)"
 msgstr "商品 #%d（已刪除）"
 
@@ -2408,11 +2426,13 @@ msgstr "上傳學員失敗"
 #: inc/classes/Api/User.php:1351
 #: inc/classes/Api/User.php:1406
 #. translators: %s: 錯誤訊息
+#, php-format
 msgid "Failed to upload students: %s"
 msgstr "上傳學員失敗：%s"
 
 #: inc/classes/Api/User.php:1364
 #. translators: %d: 每批次筆數
+#, php-format
 msgid ""
 "CSV student import started, %d records per batch \n"
 "\n"
@@ -2430,16 +2450,19 @@ msgstr "學員上傳已成功排程，結果將以 email 通知"
 
 #: inc/classes/Api/User.php:1459
 #. translators: 1: 錯誤訊息, 2: 用戶名稱, 3: 用戶信箱
+#, php-format
 msgid "Failed to create user: %1$s, username: %2$s, email: %3$s"
 msgstr "建立使用者失敗：%1$s，帳號：%2$s，email：%3$s"
 
 #: inc/classes/Api/User.php:1476
 #. translators: 1: 錯誤訊息, 2: 用戶名稱, 3: 用戶信箱
+#, php-format
 msgid "Failed to send password reset email: %1$s, username: %2$s, email: %3$s"
 msgstr "寄送密碼重設信失敗：%1$s，帳號：%2$s，email：%3$s"
 
 #: inc/classes/Api/User.php:1503
 #. translators: 1: 用戶 ID, 2: 課程 ID, 3: 到期日
+#, php-format
 msgid ""
 "User #%1$d granted access to course #%2$d, expire date %3$s \n"
 "\n"
@@ -2450,22 +2473,24 @@ msgstr ""
 ""
 
 #: inc/classes/Api/User.php:1518
-#. translators: 1: 附件 ID, 2: 附件 URL
+#, php-format
 msgid "Attachment #%1$d %2$s CSV import is on the last batch, sending email and ending"
 msgstr "附件 #%1$d %2$s CSV 匯入已是最後一批，寄送 email 並結束"
 
 #: inc/classes/Api/User.php:1520
-#. translators: 1: 附件 ID, 2: 附件 URL
+#, php-format
 msgid "Attachment #%1$d %2$s CSV import is not on the last batch, continuing"
 msgstr "附件 #%1$d %2$s CSV 匯入尚非最後一批，繼續執行"
 
 #: inc/classes/Api/User.php:1553
 #. translators: 1: 附件 ID, 2: 附件 URL, 3: 下次排程 action ID
+#, php-format
 msgid "Attachment #%1$d %2$s CSV import next scheduled as %3$d"
 msgstr "附件 #%1$d %2$s CSV 匯入下一次排程於 %3$d"
 
 #: inc/classes/Api/User.php:1580
 #. translators: 1: 總筆數, 2: 批次數, 3: 每批筆數
+#, php-format
 msgid "CSV student import result: %1$d records total, %2$d batches, %3$d per batch"
 msgstr "CSV 學員匯入結果：共 %1$d 筆、%2$d 批、每批 %3$d 筆"
 
@@ -2475,11 +2500,13 @@ msgstr "下載學員課程授權明細"
 
 #: inc/classes/BundleProduct/Service/Schedule.php:224
 #. translators: 1: 方案 ID, 2: 錯誤訊息
+#, php-format
 msgid "Failed to auto switch bundle #%1$d status, %2$s"
 msgstr "自動切換方案 #%1$d 狀態失敗，%2$s"
 
 #: inc/classes/Compatibility/Chapter.php:92
 #. translators: %s: 章節 ID
+#, php-format
 msgid "Failed to update post ID: %s"
 msgstr "更新貼文 ID 失敗：%s"
 
@@ -2493,11 +2520,13 @@ msgstr "資料遷移失敗"
 
 #: inc/classes/Compatibility/Compatibility.php:107
 #. translators: %s: 外掛版本號
+#, php-format
 msgid "%s compatibility setup completed"
 msgstr "%s 相容性設定已完成"
 
 #: inc/classes/Compatibility/Compatibility.php:204
 #. translators: %s: 資料表名稱
+#, php-format
 msgid "Table %s does not exist, cannot add identifier column"
 msgstr "資料表 %s 不存在，無法新增 identifier 欄位"
 
@@ -2507,6 +2536,7 @@ msgstr "新增 identifier 欄位失敗"
 
 #: inc/classes/Compatibility/Compatibility.php:249
 #. translators: %s: 資料表名稱
+#, php-format
 msgid "Identifier column added to table %s successfully"
 msgstr "已成功為資料表 %s 新增 identifier 欄位"
 
@@ -2528,12 +2558,14 @@ msgstr "此銷售方案已無法購買。"
 
 #: inc/classes/FrontEnd/Purchasable.php:143
 #. translators: %s: 銷售方案名稱
+#, php-format
 msgid "\"%s\" is no longer available for purchase and has been removed from your cart."
 msgstr "「%s」已停止販售，已從您的購物車移除。"
 
 #: inc/classes/FrontEnd/Purchasable.php:188
 #: inc/classes/FrontEnd/Purchasable.php:226
 #. translators: %s: 銷售方案名稱
+#, php-format
 msgid "\"%s\" is no longer available for purchase. Please remove it from your cart and try again."
 msgstr "「%s」已停止販售，請從購物車移除後再試一次。"
 
@@ -2547,6 +2579,7 @@ msgstr ""
 
 #: inc/classes/PowerEmail/Resources/Email/Api.php:367
 #. translators: 1: 傳入的觸發時機點, 2: 允許的觸發時機點清單
+#, php-format
 msgid "Invalid trigger timing \"%1$s\". Allowed values: %2$s"
 msgstr ""
 
@@ -2565,6 +2598,7 @@ msgstr "排程成功"
 
 #: inc/classes/PowerEmail/Resources/Email/Api.php:538
 #. translators: %s: 電子郵件 ID
+#, php-format
 msgid "Failed to delete email data #%s"
 msgstr "刪除郵件資料 #%s 失敗"
 
@@ -2688,6 +2722,7 @@ msgstr "使用者帳號"
 
 #: inc/classes/PowerEmail/Resources/Email/Trigger/At.php:640
 #. translators: %s: 觸發條件 slug
+#, php-format
 msgid "%s already scheduled or sent, skip duplicate schedule"
 msgstr "%s 已排程或已寄送，略過重複排程"
 
@@ -3007,6 +3042,7 @@ msgstr "無權存取此附件"
 
 #: inc/classes/Resources/Assignment/Service/Attachment.php:243
 #. translators: %s: 檔案的 MIME 類型
+#, php-format
 msgid "Unsupported file type: %s"
 msgstr "不支援的檔案類型：%s"
 
@@ -3081,6 +3117,7 @@ msgstr "批改失敗，請稍後再試"
 
 #: inc/classes/Resources/Assignment/Service/CsvImport.php:236
 #. translators: %s: CSV 中的狀態原值（空值時為「空白」）
+#, php-format
 msgid "Unrecognized status (%s), must be pending/pass/fail"
 msgstr "狀態無法辨識（%s），需為 pending/pass/fail"
 
@@ -3142,6 +3179,7 @@ msgstr "文字內容不可超過 50000 字"
 
 #: inc/classes/Resources/Assignment/Service/Submission.php:242
 #. translators: %d: 附件數量上限
+#, php-format
 msgid "Too many attachments (maximum %d file)"
 msgid_plural "Too many attachments (maximum %d files)"
 msgstr[0] "附件數量超過上限（最多 %d 個）"
@@ -3181,6 +3219,7 @@ msgstr "CSV 沒有任何資料列"
 
 #: inc/classes/Resources/Assignment/Utils/CsvParser.php:69
 #. translators: 1: 單批匯入的資料列上限, 2: 這份 CSV 的資料列數
+#, php-format
 msgid "Import is limited to %1$d rows per batch. Please split the file and try again (current: %2$d rows)"
 msgstr "單批匯入上限 %1$d 筆，請拆分後重試（目前 %2$d 筆）"
 
@@ -3206,21 +3245,25 @@ msgstr "找不到課程"
 
 #: inc/classes/Resources/Chapter/Core/Api.php:385
 #. translators: %s: 單元名稱
+#, php-format
 msgid "Lesson \"%s\" marked as finished"
 msgstr "小節「%s」已標記為完成"
 
 #: inc/classes/Resources/Chapter/Core/Api.php:390
 #. translators: %s: 單元名稱
+#, php-format
 msgid "Failed to mark lesson \"%s\" as finished"
 msgstr "將小節「%s」標記為完成失敗"
 
 #: inc/classes/Resources/Chapter/Core/Api.php:397
 #. translators: %s: 單元名稱
+#, php-format
 msgid "Lesson \"%s\" marked as unfinished"
 msgstr "小節「%s」已標記為未完成"
 
 #: inc/classes/Resources/Chapter/Core/Api.php:402
 #. translators: %s: 單元名稱
+#, php-format
 msgid "Failed to mark lesson \"%s\" as unfinished"
 msgstr "將小節「%s」標記為未完成失敗"
 
@@ -3352,16 +3395,19 @@ msgstr "章節已更新"
 
 #: inc/classes/Resources/Chapter/Core/LifeCycle.php:108
 #. translators: 1: 章節名稱, 2: 章節 ID
+#, php-format
 msgid "First entered chapter “%1$s” #%2$d"
 msgstr "首次進入章節「%1$s」#%2$d"
 
 #: inc/classes/Resources/Chapter/Core/LifeCycle.php:152
 #. translators: 1: 章節名稱, 2: 章節 ID
+#, php-format
 msgid "Completed chapter “%1$s” #%2$d"
 msgstr "完成章節「%1$s」#%2$d"
 
 #: inc/classes/Resources/Chapter/Core/LifeCycle.php:184
 #. translators: 1: 章節名稱, 2: 章節 ID
+#, php-format
 msgid "Chapter “%1$s” #%2$d marked as unfinished"
 msgstr "章節「%1$s」#%2$d 已標記為未完成"
 
@@ -3438,11 +3484,13 @@ msgstr "點擊觀看"
 
 #: inc/classes/Resources/Chapter/Utils/Utils.php:798
 #. translators: %s: 首次觀看時間
+#, php-format
 msgid "Started watching at %s"
 msgstr "於 %s 開始觀看"
 
 #: inc/classes/Resources/Chapter/Utils/Utils.php:806
 #. translators: %s: 完成時間
+#, php-format
 msgid "Completed chapter at %s"
 msgstr "於 %s 完成章節"
 
@@ -3473,6 +3521,7 @@ msgstr "您的留言正在等待審核"
 
 #: inc/classes/Resources/Course/ExpireDate.php:72
 #. translators: %d: 訂閱 ID
+#, php-format
 msgid "Follow subscription #%d"
 msgstr "跟隨訂閱 #%d"
 
@@ -3493,26 +3542,31 @@ msgstr "無法取得時間"
 
 #: inc/classes/Resources/Course/LifeCycle.php:107
 #. translators: 1: 課程 ID, 2: 訂單 ID
+#, php-format
 msgid "Purchased product including course #%1$d access via order #%2$d"
 msgstr "透過訂單 #%2$d 購買的商品已包含課程 #%1$d 權限"
 
 #: inc/classes/Resources/Course/LifeCycle.php:147
 #. translators: 1: 課程 ID, 2: 用戶 ID, 3: 到期日
+#, php-format
 msgid "Failed to update course expire date course_id: %1$d user_id: %2$d expire_date: %3$s"
 msgstr "更新課程到期日失敗 course_id：%1$d user_id：%2$d expire_date：%3$s"
 
 #: inc/classes/Resources/Course/LifeCycle.php:160
 #. translators: 1: 課程 ID, 2: 用戶 ID, 3: meta key
+#, php-format
 msgid "Failed to update course grant time course_id: %1$d user_id: %2$d meta_key: %3$s"
 msgstr "更新課程授權時間失敗 course_id：%1$d user_id：%2$d meta_key：%3$s"
 
 #: inc/classes/Resources/Course/LifeCycle.php:177
 #. translators: %s: 錯誤訊息
+#, php-format
 msgid "Failed to add student: %s"
 msgstr "新增學員失敗：%s"
 
 #: inc/classes/Resources/Course/LifeCycle.php:200
 #. translators: %d: 訂單 ID
+#, php-format
 msgid "via order #%d"
 msgstr "透過訂單 #%d"
 
@@ -3522,21 +3576,25 @@ msgstr "透過管理員手動授權"
 
 #: inc/classes/Resources/Course/LifeCycle.php:210
 #. translators: 1: 授權來源, 2: 課程 ID, 3: 到期日
+#, php-format
 msgid "%1$s granted course #%2$d access, expire date %3$s"
 msgstr "%1$s 已授權課程 #%2$d 權限，到期日 %3$s"
 
 #: inc/classes/Resources/Course/LifeCycle.php:237
 #. translators: %d: 課程 ID
+#, php-format
 msgid "Course #%d started"
 msgstr "課程 #%d 已開課"
 
 #: inc/classes/Resources/Course/LifeCycle.php:480
 #. translators: %d: 課程 ID
+#, php-format
 msgid "Admin manually revoked course #%d access successfully"
 msgstr "管理員已成功手動撤銷課程 #%d 權限"
 
 #: inc/classes/Resources/Course/LifeCycle.php:485
 #. translators: %d: 課程 ID
+#, php-format
 msgid "Admin manually revoked course #%d access failed"
 msgstr "管理員手動撤銷課程 #%d 權限失敗"
 
@@ -3547,11 +3605,13 @@ msgstr "移除學員失敗"
 
 #: inc/classes/Resources/Course/LifeCycle.php:592
 #. translators: 1: 課程 ID, 2: 到期日
+#, php-format
 msgid "Admin manually updated course #%1$d expire date to %2$s successfully"
 msgstr "管理員已成功手動將課程 #%1$d 到期日更新為 %2$s"
 
 #: inc/classes/Resources/Course/LifeCycle.php:598
 #. translators: 1: 課程 ID, 2: 到期日
+#, php-format
 msgid "Admin manually updated course #%1$d expire date to %2$s failed"
 msgstr "管理員手動將課程 #%1$d 到期日更新為 %2$s 失敗"
 
@@ -3561,16 +3621,19 @@ msgstr "更新學員課程到期日失敗"
 
 #: inc/classes/Resources/Course/LifeCycle.php:630
 #. translators: %d: 課程 ID
+#, php-format
 msgid "Course #%d completed"
 msgstr "課程 #%d 已完成"
 
 #: inc/classes/Resources/Course/LifeCycle.php:635
 #. translators: %d: 課程 ID
+#, php-format
 msgid "Course #%d failed to complete"
 msgstr "課程 #%d 完成失敗"
 
 #: inc/classes/Resources/Course/Limit.php:87
 #. translators: %d: 訂單 ID
+#, php-format
 msgid "Failed to calculate expire_date for order %d because WC_Subscription is not available"
 msgstr "計算訂單 %d 的到期日失敗，因為 WC_Subscription 不可用"
 
@@ -3592,16 +3655,19 @@ msgstr "跟隨訂閱"
 
 #: inc/classes/Resources/Course/Limit.php:131
 #. translators: %d: 月數
+#, php-format
 msgid "%d months"
 msgstr "%d 個月"
 
 #: inc/classes/Resources/Course/Limit.php:136
 #. translators: %d: 年數
+#, php-format
 msgid "%d years"
 msgstr "%d 年"
 
 #: inc/classes/Resources/Course/Limit.php:142
 #. translators: %d: 天數
+#, php-format
 msgid "%d days"
 msgstr "%d 天"
 
@@ -3672,6 +3738,7 @@ msgstr "匯出成功"
 #: inc/classes/Resources/Student/Core/Api.php:168
 #: inc/classes/Resources/Student/Service/ExportAllCSV.php:212
 #. translators: %s: 錯誤訊息
+#, php-format
 msgid "Failed to export all students CSV, %s"
 msgstr "匯出全部學員 CSV 失敗，%s"
 
@@ -3681,6 +3748,7 @@ msgstr "匯出失敗"
 
 #: inc/classes/Resources/Student/Core/Api.php:206
 #. translators: %s: 錯誤訊息
+#, php-format
 msgid "Failed to get export count of all students, %s"
 msgstr "取得全部學員的匯出筆數失敗，%s"
 
@@ -3885,11 +3953,13 @@ msgstr "否"
 #: inc/templates/pages/course-product/body.php:124
 #. translators: %s: 課程名稱
 #. translators: %s: 學員人數
+#, php-format
 msgid "%s students"
 msgstr "%s 位學員"
 
 #: inc/classes/Resources/Student/Service/ExportCSV.php:169
 #. translators: 1: 課程 ID, 2: 錯誤訊息
+#, php-format
 msgid "Failed to export students CSV for course #%1$d, %2$s"
 msgstr "匯出課程 #%1$d 的學員 CSV 失敗，%2$s"
 
@@ -3970,16 +4040,19 @@ msgstr "立即報名"
 
 #: inc/classes/Utils/Course.php:659
 #. translators: %s: 訂閱編號
+#, php-format
 msgid "Subscription #%s has expired"
 msgstr "訂閱 #%s 已過期"
 
 #: inc/classes/Utils/Course.php:664
 #. translators: %s: 訂閱編號
+#, php-format
 msgid "Follows subscription #%s"
 msgstr "跟隨訂閱 #%s"
 
 #: inc/classes/Utils/Course.php:672
 #. translators: %s: 到期時間
+#, php-format
 msgid "Your course access expired on %s"
 msgstr "您的課程存取權已於 %s 過期"
 
@@ -3991,6 +4064,7 @@ msgstr "永不過期"
 #: js/src/components/product/ProductBoundCourses/index.tsx:45
 #. translators: %s: 到期時間
 #. %s: 到期時間（YYYY/MM/DD HH:mm）
+#, php-format
 msgid "Until %s"
 msgstr "至 %s"
 
@@ -4035,6 +4109,7 @@ msgstr "請先完成前面的章節才能查看此章節"
 
 #: inc/classes/Utils/LinearViewing.php:149
 #. translators: %s: 前一章節名稱
+#, php-format
 msgid "Please complete \"%s\" first to view this chapter"
 msgstr "請先完成「%s」才能查看此章節"
 
@@ -4050,6 +4125,7 @@ msgstr "您尚未購買此課程，請購買後開始學習"
 #: js/src/components/chapters/Assignments/AssignmentList.tsx:198
 #. translators: %s: 截止時間
 #. %s: 截止時間
+#, php-format
 msgid "Due: %s"
 msgstr "截止：%s"
 
@@ -4057,6 +4133,7 @@ msgstr "截止：%s"
 #: js/src/components/chapters/Assignments/AssignmentList.tsx:84
 #. translators: %s: 附件數量上限
 #. %s: 附件數量上限
+#, php-format
 msgid "Max %s files"
 msgstr "上限 %s 份"
 
@@ -4113,6 +4190,7 @@ msgstr "加入購物車"
 
 #: inc/templates/components/button/add-to-cart.php:49
 #. translators: %s: 商品名稱
+#, php-format
 msgid "Add to cart: \"%s\""
 msgstr "加入購物車：「%s」"
 
@@ -4135,6 +4213,7 @@ msgstr "訂閱已失效"
 
 #: inc/templates/components/card/access-pass.php:68
 #. translators: %s: 下次扣款日期（Y-m-d）
+#, php-format
 msgid "Follows subscription, next payment on %s"
 msgstr "跟隨訂閱・下次扣款 %s"
 
@@ -4147,10 +4226,12 @@ msgstr "跟隨訂閱"
 #: js/src/components/general/WatchStatusTag/index.tsx:49
 #. translators: %s: 到期日期（Y-m-d）
 #. %s: 日期時間（YYYY/MM/DD HH:mm）
+#, php-format
 msgid "Expired on %s"
 msgstr "已於 %s 到期"
 
 #: inc/templates/components/card/access-pass.php:87
+#, php-format
 msgid "%1$d day left (expires on %2$s)"
 msgid_plural "%1$d days left (expires on %2$s)"
 msgstr[0] "剩 %1$d 天（%2$s 到期）"
@@ -4161,6 +4242,7 @@ msgstr "全站所有課程"
 
 #: inc/templates/components/card/access-pass.php:108
 #. translators: %s: 分類 / 標籤名稱清單，以頓號分隔
+#, php-format
 msgid "Categories: %s"
 msgstr "分類：%s"
 
@@ -4170,12 +4252,14 @@ msgstr "指定分類"
 
 #: inc/templates/components/card/access-pass.php:117
 #. translators: %d: 指定的課程數量
+#, php-format
 msgid "%d selected course"
 msgid_plural "%d selected courses"
 msgstr[0] "指定 %d 門課程"
 
 #: inc/templates/components/card/access-pass.php:149
 #. translators: %d: 未列出的課程數量
+#, php-format
 msgid "and %d more course"
 msgid_plural "and %d more courses"
 msgstr[0] "還有 %d 門課程"
@@ -4192,6 +4276,7 @@ msgstr "觀看期限"
 
 #: inc/templates/components/card/access-pass.php:195
 #. translators: %d: 通行證涵蓋的課程數量
+#, php-format
 msgid "Covers %d course"
 msgid_plural "Covers %d courses"
 msgstr[0] "涵蓋 %d 門課程"
@@ -4202,23 +4287,27 @@ msgstr "這張通行證目前尚未涵蓋任何課程。"
 
 #: inc/templates/components/card/access-pass.php:209
 #. translators: %s: 取得日期（Y-m-d）
+#, php-format
 msgid "Granted on %s"
 msgstr "%s 取得"
 
 #: inc/templates/components/card/available.php:50
 #: inc/templates/components/card/pricing.php:47
 #. translators: %s: 講師名稱列表（可多位，中間以 & 連接）
+#, php-format
 msgid "by %s"
 msgstr "由 %s"
 
 #: inc/templates/components/card/bundle-product.php:189
 #: inc/templates/components/card/subscription-product.php:80
 #. translators: %s: 優惠結束日期時間
+#, php-format
 msgid "Limited-time offer until %s"
 msgstr "限時優惠至 %s"
 
 #: inc/templates/components/card/pricing.php:75
 #. translators: 1: 小時數, 2: 分鐘數
+#, php-format
 msgid "%1$d hr %2$d min"
 msgstr "%1$d 小時 %2$d 分"
 
@@ -4267,6 +4356,7 @@ msgstr "秒"
 
 #: inc/templates/components/countdown/sales.php:41
 #. translators: %s: 折扣數字
+#, php-format
 msgid "%s off"
 msgstr "%s 折"
 
@@ -4280,6 +4370,7 @@ msgstr "剩餘"
 
 #: inc/templates/components/customer_amount/index.php:48
 #. translators: %d: 學員人數
+#, php-format
 msgid "%d students have purchased this bundle"
 msgstr "%d 位學員已購買此銷售方案"
 
@@ -4312,11 +4403,13 @@ msgstr "$product_comment 不是 WP_Comment 實例"
 
 #: inc/templates/components/stock/index.php:60
 #. translators: %s: 庫存數量
+#, php-format
 msgid "%s left in stock"
 msgstr "庫存剩餘 %s"
 
 #: inc/templates/components/stock/total_sales.php:37
 #. translators: %s: 已售出數量
+#, php-format
 msgid "%s sold"
 msgstr "已售 %s"
 
@@ -4418,6 +4511,7 @@ msgstr "您尚未購買此課程，無法存取"
 
 #: inc/templates/pages/404/not-ready.php:30
 #. translators: 1: 課程開始時間
+#, php-format
 msgid "Course has not started yet. It will begin on %1$s"
 msgstr "課程尚未開始，將於 %1$s 開始"
 
@@ -4431,6 +4525,7 @@ msgstr "管理員預覽模式"
 
 #: inc/templates/pages/classroom/body.php:164
 #. translators: 1: 最後修改時間
+#, php-format
 msgid "Last modified: %1$s"
 msgstr "最後修改：%1$s"
 
@@ -4440,11 +4535,13 @@ msgstr "課程章節"
 
 #: inc/templates/pages/classroom/chapters.php:61
 #. translators: 1: 章節數量
+#, php-format
 msgid "%1$d chapters"
 msgstr "%1$d 個章節"
 
 #: inc/templates/pages/classroom/chapters.php:69
 #. translators: 1: 課程總分鐘數
+#, php-format
 msgid ", %1$d minutes"
 msgstr "，%1$d 分鐘"
 
@@ -4510,6 +4607,7 @@ msgstr "課程時長"
 
 #: inc/templates/pages/course-product/body.php:97
 #. translators: 1: 課程小時數, 2: 課程分鐘數
+#, php-format
 msgid "%1$s hours %2$s minutes"
 msgstr "%1$s 小時 %2$s 分鐘"
 
@@ -4519,6 +4617,7 @@ msgstr "章節數"
 
 #: inc/templates/pages/course-product/body.php:108
 #. translators: %s: 章節數量
+#, php-format
 msgid "%s chapters"
 msgstr "%s 個章節"
 
@@ -4605,6 +4704,7 @@ msgid "Browse courses"
 msgstr "瀏覽課程"
 
 #: inc/templates/pages/my-passes/index.php:45
+#, php-format
 msgid "%d of your access passes is expiring soon. Renew it to keep watching."
 msgid_plural "%d of your access passes are expiring soon. Renew them to keep watching."
 msgstr[0] "您有 %d 張通行證即將到期，續購後才能繼續觀看。"
@@ -9129,18 +9229,21 @@ msgstr "重新繳交"
 
 #: inc/templates/components/assignment/overview.php:60
 #. translators: %s: 作業總數
+#, php-format
 msgctxt "assignment overview"
 msgid "Total assignments: %s"
 msgstr "作業總數：%s"
 
 #: inc/templates/components/assignment/overview.php:70
 #. translators: %s: 已通過的作業份數
+#, php-format
 msgctxt "assignment overview"
 msgid "Passed: %s"
 msgstr "已通過：%s"
 
 #: inc/templates/components/assignment/overview.php:80
 #. translators: %s: 通過率（含百分比符號）
+#, php-format
 msgctxt "assignment overview"
 msgid "Pass rate: %s"
 msgstr "通過率：%s"
