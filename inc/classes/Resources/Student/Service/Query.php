@@ -168,6 +168,21 @@ final class Query {
 		// 加入 progress 篩選 WHERE 片段
 		$where .= $progress_where;
 
+		// 「包含特定使用者」篩選（Issue #273）：與課程 / 搜尋 / 進度條件取交集，
+		// 列表與 get_pagination() 的 count query 共用同一段 WHERE
+		$include_ids = self::parse_include_ids( $args['include'] ?? null );
+		if ( null !== $include_ids ) {
+			if ( [] === $include_ids ) {
+				// 有帶 include 但沒有任何合法 ID：回空結果，不可退回「全部使用者」
+				$this->short_circuited     = true;
+				$this->user_ids            = [];
+				$this->short_circuit_total = 0;
+				$this->where               = $where . ' AND 0 = 1';
+				return;
+			}
+			$where .= ' AND u.ID IN (' . \implode( ',', $include_ids ) . ')';
+		}
+
 		// 若已短路（0 章節 + progress filter 已判定），直接使用先前算好的 user_ids
 		if ( $this->short_circuited ) {
 			$this->where = $where;
@@ -273,6 +288,42 @@ final class Query {
 			$operator,
 			$int_value
 		);
+	}
+
+	/**
+	 * 解析 include 參數
+	 *
+	 * - 沒帶、空字串、空陣列 → null（不套用 include 篩選，維持既有行為）
+	 * - 有帶值 → 只保留正整數 ID（去重）；全部不合法時回空陣列，由呼叫端回空結果
+	 * - 接受陣列（include[]=1&include[]=2）或逗號分隔字串（include=1,2）
+	 *
+	 * @param mixed $raw 原始 include 參數
+	 * @return array<int, int>|null
+	 */
+	private static function parse_include_ids( mixed $raw ): ?array {
+		if ( \is_string( $raw ) || \is_int( $raw ) ) {
+			$raw = '' === \trim( (string) $raw ) ? [] : \explode( ',', (string) $raw );
+		}
+		if ( ! \is_array( $raw ) || [] === $raw ) {
+			return null;
+		}
+
+		$ids = [];
+		foreach ( $raw as $value ) {
+			if ( ! \is_int( $value ) && ! \is_string( $value ) ) {
+				continue;
+			}
+			$value = \trim( (string) $value );
+			if ( 1 !== \preg_match( '/^\d+$/', $value ) ) {
+				continue;
+			}
+			$id = (int) $value;
+			if ( $id > 0 ) {
+				$ids[ $id ] = $id;
+			}
+		}
+
+		return \array_values( $ids );
 	}
 
 	/**
