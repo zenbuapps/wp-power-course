@@ -13,7 +13,7 @@ namespace J7\PowerCourse\Api\Mcp\Tools\Email;
 use J7\PowerCourse\Api\Mcp\AbstractTool;
 use J7\PowerCourse\Api\Mcp\ActivityLogger;
 use J7\PowerCourse\PowerEmail\Resources\Email\CPT as EmailCPT;
-use J7\PowerCourse\PowerEmail\Resources\Email\Trigger\At;
+use J7\PowerCourse\PowerEmail\Resources\Email\Trigger\SendUsersQueue;
 
 /**
  * Class EmailSendNowTool
@@ -84,6 +84,11 @@ final class EmailSendNowTool extends AbstractTool {
 					'type'        => 'integer',
 					'description' => \__( 'The Action Scheduler action ID for the queued send.', 'power-course' ),
 				],
+				'action_ids' => [
+					'type'        => 'array',
+					'description' => \__( 'All Action Scheduler action IDs. Large recipient lists are split into batches, one action per batch.', 'power-course' ),
+					'items'       => [ 'type' => 'integer' ],
+				],
 				'email_ids' => [
 					'type'        => 'array',
 					'description' => \__( 'The queued email template IDs.', 'power-course' ),
@@ -117,7 +122,7 @@ final class EmailSendNowTool extends AbstractTool {
 	 *
 	 * @param array<string, mixed> $args 輸入參數
 	 *
-	 * @return array{action_id: int, email_ids: array<int, int>, user_ids: array<int, int>}|\WP_Error
+	 * @return array{action_id: int, action_ids: array<int, int>, email_ids: array<int, int>, user_ids: array<int, int>}|\WP_Error
 	 */
 	protected function execute( array $args ): array|\WP_Error {
 		$validated = $this->validate_recipients_and_emails( $args );
@@ -127,15 +132,8 @@ final class EmailSendNowTool extends AbstractTool {
 		[ 'email_ids' => $email_ids, 'user_ids' => $user_ids ] = $validated;
 
 		try {
-			// 與 REST send-now 完全相同的後端機制：非同步派工，由 At::SEND_USERS_HOOK 處理寄送
-			$action_id = \as_enqueue_async_action(
-				At::SEND_USERS_HOOK,
-				[
-					'email_ids' => $email_ids,
-					'user_ids'  => $user_ids,
-				],
-				At::AS_GROUP
-			);
+			// 與 REST send-now 相同：依收件者分批建立任務，任一批失敗會整批取消並丟例外（Issue #272）
+			$action_ids = SendUsersQueue::enqueue( $email_ids, $user_ids );
 		} catch ( \Throwable $th ) {
 			( new ActivityLogger() )->log(
 				$this->get_name(),
@@ -152,7 +150,8 @@ final class EmailSendNowTool extends AbstractTool {
 		}
 
 		$result = [
-			'action_id' => (int) $action_id,
+			'action_id'  => $action_ids[0] ?? 0,
+			'action_ids' => $action_ids,
 			'email_ids' => $email_ids,
 			'user_ids'  => $user_ids,
 		];

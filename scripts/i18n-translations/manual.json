@@ -12181,5 +12181,29 @@
 		"msgstr_zh_TW": "移除學員失敗，user_ids 與 course_ids 必須是非空的正整數陣列",
 		"context": "inc/classes/Api/Course/UserTrait.php",
 		"msgstr_ja": "受講生の削除に失敗しました。user_ids と course_ids は空でない正の整数の配列で指定してください"
+	},
+	{
+		"msgid": "email_ids and user_ids must both contain at least one valid ID",
+		"msgstr_zh_TW": "email_ids 與 user_ids 都必須至少包含一個有效 ID",
+		"context": "Issue #272 email send batches",
+		"msgstr_ja": "email_ids と user_ids には、それぞれ有効な ID を 1 つ以上指定してください"
+	},
+	{
+		"msgid": "Failed to queue the email sending task. No email was sent.",
+		"msgstr_zh_TW": "建立寄信任務失敗，未寄出任何信件。",
+		"context": "Issue #272 email send batches",
+		"msgstr_ja": "メール送信タスクの登録に失敗しました。メールは送信されていません。"
+	},
+	{
+		"msgid": "email_ids and user_ids must both be arrays",
+		"msgstr_zh_TW": "email_ids 與 user_ids 都必須是陣列",
+		"context": "Issue #272 email send batches",
+		"msgstr_ja": "email_ids と user_ids は配列で指定してください"
+	},
+	{
+		"msgid": "All Action Scheduler action IDs. Large recipient lists are split into batches, one action per batch.",
+		"msgstr_zh_TW": "所有 Action Scheduler 任務 ID。收件者較多時會拆成多批，每批一個任務。",
+		"context": "Issue #272 email send batches",
+		"msgstr_ja": "すべての Action Scheduler アクション ID。受信者が多い場合はバッチに分割され、バッチごとに 1 つのアクションが作成されます。"
 	}
 ]

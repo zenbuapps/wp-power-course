@@ -1,5 +1,5 @@
 {
-	"translation-revision-date": "2026-12-16T03:47:15.072Z",
+	"translation-revision-date": "2026-12-16T07:02:08.091Z",
 	"generator": "power-course/i18n-make-json",
 	"domain": "messages",
 	"locale_data": {
@@ -915,6 +915,9 @@
 			"The Action Scheduler action ID for the queued send.": [
 				"排入佇列寄送的 Action Scheduler action ID。"
 			],
+			"All Action Scheduler action IDs. Large recipient lists are split into batches, one action per batch.": [
+				"所有 Action Scheduler 任務 ID。收件者較多時會拆成多批，每批一個任務。"
+			],
 			"The queued email template IDs.": [
 				"已排入佇列的郵件模板 ID。"
 			],
@@ -1722,6 +1725,12 @@
 			"Scheduled successfully": [
 				"排程成功"
 			],
+			"email_ids and user_ids must both be arrays": [
+				"email_ids 與 user_ids 都必須是陣列"
+			],
+			"Failed to queue the email sending task. No email was sent.": [
+				"建立寄信任務失敗，未寄出任何信件。"
+			],
 			"Failed to delete email data #%s": [
 				"刪除郵件資料 #%s 失敗"
 			],
@@ -1847,6 +1856,9 @@
 			],
 			"Invalid trigger timing": [
 				"無效的觸發時機"
+			],
+			"email_ids and user_ids must both contain at least one valid ID": [
+				"email_ids 與 user_ids 都必須至少包含一個有效 ID"
 			],
 			"Access pass created": [
 				"已建立課程通行證"

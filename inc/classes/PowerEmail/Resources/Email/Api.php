@@ -15,6 +15,7 @@ use J7\PowerCourse\PowerEmail\Resources\Email\CPT as EmailCPT;
 use J7\PowerCourse\PowerEmail\Resources\Email\Email as EmailResource;
 use J7\PowerCourse\PowerEmail\Resources\Email\Trigger\At;
 use J7\PowerCourse\PowerEmail\Resources\Email\Trigger\AtHelper;
+use J7\PowerCourse\PowerEmail\Resources\Email\Trigger\SendUsersQueue;
 use J7\PowerCourse\PowerEmail\Resources\Email\Replace;
 use J7\PowerCourse\PowerEmail\Resources\Email\JsonRepair;
 use J7\PowerCourse\PowerEmail\Resources\Email\HtmlSanitizer;
@@ -442,31 +443,25 @@ final class Api extends ApiBase {
 	 *
 	 * @param \WP_REST_Request $request Request.
 	 * @return \WP_REST_Response|\WP_Error
-	 * @phpstan-ignore-next-line
 	 */
 	public function post_emails_send_now_callback( $request ): \WP_REST_Response|\WP_Error {
 		$body_params = $request->get_json_params();
 
 		WP::include_required_params( $body_params, [ 'email_ids', 'user_ids' ] );
 
-		$email_ids = $body_params['email_ids'];
-		$user_ids  = $body_params['user_ids'];
-
-		$action_id = \as_enqueue_async_action(
-			At::SEND_USERS_HOOK,
-			[
-				'email_ids' => $email_ids,
-				'user_ids'  => $user_ids,
-			],
-			At::AS_GROUP
-			);
+		$action_ids = self::queue_send_users( $body_params['email_ids'], $body_params['user_ids'], null );
+		if ( \is_wp_error( $action_ids ) ) {
+			return $action_ids;
+		}
 
 		return new \WP_REST_Response(
 			[
 				'code'    => 'send_success',
 				'message' => __( 'Sent successfully', 'power-course' ),
 				'data'    => [
-					'action_id' => $action_id,
+					// action_id 保留第一批的 ID 以相容既有呼叫端；action_ids 為全部批次
+					'action_id'  => $action_ids[0],
+					'action_ids' => $action_ids,
 				],
 			]
 			);
@@ -480,36 +475,62 @@ final class Api extends ApiBase {
 	 *
 	 * @param \WP_REST_Request $request Request.
 	 * @return \WP_REST_Response|\WP_Error
-	 * @phpstan-ignore-next-line
 	 */
 	public function post_emails_send_schedule_callback( $request ): \WP_REST_Response|\WP_Error {
 		$body_params = $request->get_json_params();
 
 		WP::include_required_params( $body_params, [ 'email_ids', 'user_ids', 'timestamp' ] );
 
-		$email_ids = $body_params['email_ids'];
-		$user_ids  = $body_params['user_ids'];
-		$timestamp = (int) $body_params['timestamp'];
-
-		$action_id = \as_schedule_single_action(
-			$timestamp,
-			At::SEND_USERS_HOOK,
-			[
-				'email_ids' => $email_ids,
-				'user_ids'  => $user_ids,
-			],
-			At::AS_GROUP
-			);
+		$action_ids = self::queue_send_users( $body_params['email_ids'], $body_params['user_ids'], (int) $body_params['timestamp'] );
+		if ( \is_wp_error( $action_ids ) ) {
+			return $action_ids;
+		}
 
 		return new \WP_REST_Response(
 			[
 				'code'    => 'schedule_success',
 				'message' => __( 'Scheduled successfully', 'power-course' ),
 				'data'    => [
-					'action_id' => $action_id,
+					// action_id 保留第一批的 ID 以相容既有呼叫端；action_ids 為全部批次
+					'action_id'  => $action_ids[0],
+					'action_ids' => $action_ids,
 				],
 			]
 			);
+	}
+
+	/**
+	 * 分批建立寄送任務（Issue #272），失敗時轉成 WP_Error
+	 *
+	 * @param mixed    $email_ids Email 模板 ID
+	 * @param mixed    $user_ids  收件者 user ID
+	 * @param int|null $timestamp 排程時間；null = 立即
+	 * @return non-empty-array<int, int>|\WP_Error
+	 */
+	private static function queue_send_users( mixed $email_ids, mixed $user_ids, ?int $timestamp ): array|\WP_Error {
+		if ( ! \is_array( $email_ids ) || ! \is_array( $user_ids ) ) {
+			return new \WP_Error(
+				'send_invalid_params',
+				__( 'email_ids and user_ids must both be arrays', 'power-course' ),
+				[ 'status' => 400 ]
+			);
+		}
+
+		try {
+			/** @var array<int|string> $email_ids */
+			/** @var array<int|string> $user_ids */
+			$action_ids = SendUsersQueue::enqueue( $email_ids, $user_ids, $timestamp );
+		} catch ( \InvalidArgumentException $e ) {
+			return new \WP_Error( 'send_invalid_params', $e->getMessage(), [ 'status' => 400 ] );
+		} catch ( \Throwable $th ) {
+			return new \WP_Error( 'send_failed', $th->getMessage(), [ 'status' => 500 ] );
+		}
+
+		if ( [] === $action_ids ) {
+			return new \WP_Error( 'send_failed', __( 'Failed to queue the email sending task. No email was sent.', 'power-course' ), [ 'status' => 500 ] );
+		}
+
+		return $action_ids;
 	}
 
 	/**
