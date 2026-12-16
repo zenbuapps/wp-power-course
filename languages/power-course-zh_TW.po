@@ -138,7 +138,7 @@ msgstr "每部試看影片必須包含 type 欄位"
 
 #: inc/classes/Api/Course.php:1198
 #: inc/classes/Api/Product.php:358
-#: inc/classes/PowerEmail/Resources/Email/Api.php:392
+#: inc/classes/PowerEmail/Resources/Email/Api.php:393
 #: inc/classes/Resources/Chapter/Core/Api.php:267
 msgid "Updated successfully"
 msgstr "更新成功"
@@ -150,8 +150,8 @@ msgstr "刪除課程資料失敗"
 #: inc/classes/Api/Course.php:1237
 #: inc/classes/Api/Course.php:1269
 #: inc/classes/Api/Product.php:1032
-#: inc/classes/PowerEmail/Resources/Email/Api.php:548
-#: inc/classes/PowerEmail/Resources/Email/Api.php:571
+#: inc/classes/PowerEmail/Resources/Email/Api.php:569
+#: inc/classes/PowerEmail/Resources/Email/Api.php:592
 #: inc/classes/Resources/Chapter/Core/Api.php:292
 #: inc/classes/Resources/Chapter/Core/Api.php:470
 msgid "Deleted successfully"
@@ -1235,19 +1235,19 @@ msgid "Invalid trigger_at \"%1$s\". Allowed values: %2$s"
 msgstr "無效的 trigger_at「%1$s」。允許的值：%2$s"
 
 #: inc/classes/Api/Mcp/Tools/Email/EmailCreateTool.php:146
-#: inc/classes/PowerEmail/Resources/Email/Api.php:279
+#: inc/classes/PowerEmail/Resources/Email/Api.php:280
 msgid "New Email"
 msgstr "新郵件"
 
 #: inc/classes/Api/Mcp/Tools/Email/EmailCreateTool.php:152
 #: inc/classes/Api/Mcp/Tools/Email/EmailUpdateTool.php:167
-#: inc/classes/PowerEmail/Resources/Email/Api.php:340
+#: inc/classes/PowerEmail/Resources/Email/Api.php:341
 msgid "The email HTML could not be processed. Save aborted to prevent data loss."
 msgstr "無法處理信件 HTML，已中止儲存以避免資料遺失。"
 
 #: inc/classes/Api/Mcp/Tools/Email/EmailCreateTool.php:178
 #: inc/classes/Api/Mcp/Tools/Email/EmailUpdateTool.php:180
-#: inc/classes/PowerEmail/Resources/Email/Api.php:325
+#: inc/classes/PowerEmail/Resources/Email/Api.php:326
 #: inc/classes/Utils/JsonString.php:70
 msgid "Content is not valid JSON. Save aborted to prevent data loss."
 msgstr "內容不是合法的 JSON，已中止儲存以避免資料遺失。"
@@ -1369,38 +1369,43 @@ msgid "The Action Scheduler action ID for the queued send."
 msgstr "排入佇列寄送的 Action Scheduler action ID。"
 
 #: inc/classes/Api/Mcp/Tools/Email/EmailSendNowTool.php:89
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:94
+msgid "All Action Scheduler action IDs. Large recipient lists are split into batches, one action per batch."
+msgstr "所有 Action Scheduler 任務 ID。收件者較多時會拆成多批，每批一個任務。"
+
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendNowTool.php:94
 msgid "The queued email template IDs."
 msgstr "已排入佇列的郵件模板 ID。"
 
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendNowTool.php:94
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:103
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendNowTool.php:99
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:108
 msgid "The recipient user IDs."
 msgstr "收件使用者 ID。"
 
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendNowTool.php:185
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:214
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendNowTool.php:184
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:212
 msgid "email_ids and user_ids must both be arrays."
 msgstr "email_ids 與 user_ids 兩者都必須是陣列。"
 
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendNowTool.php:196
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:225
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendNowTool.php:195
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:223
 msgid "email_ids is required and must contain at least one valid template ID."
 msgstr "email_ids 為必填，且至少需包含一個有效的模板 ID。"
 
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendNowTool.php:204
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:233
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendNowTool.php:203
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:231
 msgid "user_ids is required and must contain at least one valid user ID."
 msgstr "user_ids 為必填，且至少需包含一個有效的使用者 ID。"
 
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendNowTool.php:217
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:246
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendNowTool.php:216
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:244
 #. translators: %d: Email 模板 ID
 #, php-format
 msgid "Email template #%d was not found."
 msgstr "找不到郵件模板 #%d。"
 
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendNowTool.php:232
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:261
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendNowTool.php:231
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:259
 #. translators: %d: 使用者 ID
 #, php-format
 msgid "User #%d was not found."
@@ -1422,19 +1427,19 @@ msgstr "未來寄送時間，以秒為單位的 Unix 時間戳記（UTC）。必
 msgid "The Action Scheduler action ID for the scheduled send."
 msgstr "排程寄送的 Action Scheduler action ID。"
 
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:94
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:99
 msgid "The scheduled send time (Unix timestamp, seconds)."
 msgstr "排程的寄送時間（Unix 時間戳記，秒）。"
 
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:98
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:103
 msgid "The scheduled email template IDs."
 msgstr "已排程的郵件模板 ID。"
 
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:137
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:142
 msgid "timestamp is required and must be a positive Unix timestamp in seconds."
 msgstr "timestamp 為必填，且必須是以秒為單位的正 Unix 時間戳記。"
 
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:145
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:150
 msgid "timestamp must be a future time. Use email_send_now to send immediately."
 msgstr "timestamp 必須是未來時間。若要立即寄送，請使用 email_send_now。"
 
@@ -2332,8 +2337,8 @@ msgstr "檔案上傳成功"
 
 #: inc/classes/Api/User.php:115
 #: inc/classes/Api/User.php:143
-#: inc/classes/Resources/AccessPass/Core/Api.php:511
-#: inc/classes/Resources/AccessPass/Core/Api.php:535
+#: inc/classes/Resources/AccessPass/Core/Api.php:529
+#: inc/classes/Resources/AccessPass/Core/Api.php:553
 #: inc/classes/Resources/Assignment/Core/MyApi.php:161
 #: inc/classes/Resources/Student/Core/Api.php:79
 msgid "You are not currently logged in."
@@ -2341,7 +2346,7 @@ msgstr "您尚未登入"
 
 #: inc/classes/Api/User.php:123
 #: inc/classes/Api/User.php:151
-#: inc/classes/Resources/AccessPass/Core/Api.php:554
+#: inc/classes/Resources/AccessPass/Core/Api.php:572
 #: inc/classes/Resources/Student/Core/Api.php:87
 msgid "Sorry, you are not allowed to do that."
 msgstr "抱歉，您沒有執行此操作的權限"
@@ -2573,34 +2578,43 @@ msgstr "「%s」已停止販售，已從您的購物車移除。"
 msgid "\"%s\" is no longer available for purchase. Please remove it from your cart and try again."
 msgstr "「%s」已停止販售，請從購物車移除後再試一次。"
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:296
+#: inc/classes/PowerEmail/Resources/Email/Api.php:297
 msgid "Created successfully"
 msgstr "建立成功"
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:354
+#: inc/classes/PowerEmail/Resources/Email/Api.php:355
 msgid "Trigger timing is required. Saving an empty value would silently prevent this email from ever being sent."
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:367
+#: inc/classes/PowerEmail/Resources/Email/Api.php:368
 #. translators: 1: 傳入的觸發時機點, 2: 允許的觸發時機點清單
 #, php-format
 msgid "Invalid trigger timing \"%1$s\". Allowed values: %2$s"
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:431
+#: inc/classes/PowerEmail/Resources/Email/Api.php:432
 #: js/src/pages/admin/Emails/List/JsonHealth/hooks/index.ts:105
 msgid "Email content repaired"
 msgstr "信件內容已修復"
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:467
+#: inc/classes/PowerEmail/Resources/Email/Api.php:460
 msgid "Sent successfully"
 msgstr "寄送成功"
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:507
+#: inc/classes/PowerEmail/Resources/Email/Api.php:492
 msgid "Scheduled successfully"
 msgstr "排程成功"
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:538
+#: inc/classes/PowerEmail/Resources/Email/Api.php:514
+msgid "email_ids and user_ids must both be arrays"
+msgstr "email_ids 與 user_ids 都必須是陣列"
+
+#: inc/classes/PowerEmail/Resources/Email/Api.php:530
+#: inc/classes/PowerEmail/Resources/Email/Trigger/SendUsersQueue.php:122
+msgid "Failed to queue the email sending task. No email was sent."
+msgstr "建立寄信任務失敗，未寄出任何信件。"
+
+#: inc/classes/PowerEmail/Resources/Email/Api.php:559
 #. translators: %s: 電子郵件 ID
 #, php-format
 msgid "Failed to delete email data #%s"
@@ -2784,37 +2798,41 @@ msgstr "作業截止前"
 msgid "Invalid trigger timing"
 msgstr "無效的觸發時機"
 
-#: inc/classes/Resources/AccessPass/Core/Api.php:133
+#: inc/classes/PowerEmail/Resources/Email/Trigger/SendUsersQueue.php:38
+msgid "email_ids and user_ids must both contain at least one valid ID"
+msgstr "email_ids 與 user_ids 都必須至少包含一個有效 ID"
+
+#: inc/classes/Resources/AccessPass/Core/Api.php:139
 msgid "Access pass created"
 msgstr "已建立課程通行證"
 
-#: inc/classes/Resources/AccessPass/Core/Api.php:168
+#: inc/classes/Resources/AccessPass/Core/Api.php:174
 msgid "ids cannot be empty"
 msgstr "ids 不可為空"
 
-#: inc/classes/Resources/AccessPass/Core/Api.php:174
+#: inc/classes/Resources/AccessPass/Core/Api.php:180
 msgid "confirm must be true"
 msgstr "confirm 必須為 true"
 
-#: inc/classes/Resources/AccessPass/Core/Api.php:216
-#: js/src/pages/admin/AccessPasses/Edit/index.tsx:89
+#: inc/classes/Resources/AccessPass/Core/Api.php:222
+#: js/src/pages/admin/AccessPasses/Edit/index.tsx:93
 msgid "Access pass not found"
 msgstr "找不到課程通行證"
 
-#: inc/classes/Resources/AccessPass/Core/Api.php:243
+#: inc/classes/Resources/AccessPass/Core/Api.php:249
 msgid "Access pass updated"
 msgstr "已更新課程通行證"
 
-#: inc/classes/Resources/AccessPass/Core/Api.php:269
+#: inc/classes/Resources/AccessPass/Core/Api.php:287
 msgid "Access pass disabled"
 msgstr "已停用課程通行證"
 
-#: inc/classes/Resources/AccessPass/Core/Api.php:385
+#: inc/classes/Resources/AccessPass/Core/Api.php:403
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:117
 msgid "Access pass granted"
 msgstr "通行證已發放"
 
-#: inc/classes/Resources/AccessPass/Core/Api.php:434
+#: inc/classes/Resources/AccessPass/Core/Api.php:452
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:146
 msgid "Access pass revoked"
 msgstr "通行證已撤銷"
@@ -2843,7 +2861,7 @@ msgid "Add new access pass"
 msgstr "新增課程通行證"
 
 #: inc/classes/Resources/AccessPass/Core/CPT.php:49
-#: js/src/pages/admin/AccessPasses/Edit/index.tsx:107
+#: js/src/pages/admin/AccessPasses/Edit/index.tsx:111
 msgid "Edit access pass"
 msgstr "編輯課程通行證"
 
@@ -3623,13 +3641,13 @@ msgstr "管理員手動將課程 #%1$d 到期日更新為 %2$s 失敗"
 msgid "Failed to update student course expire date"
 msgstr "更新學員課程到期日失敗"
 
-#: inc/classes/Resources/Course/LifeCycle.php:630
+#: inc/classes/Resources/Course/LifeCycle.php:632
 #. translators: %d: 課程 ID
 #, php-format
 msgid "Course #%d completed"
 msgstr "課程 #%d 已完成"
 
-#: inc/classes/Resources/Course/LifeCycle.php:635
+#: inc/classes/Resources/Course/LifeCycle.php:637
 #. translators: %d: 課程 ID
 #, php-format
 msgid "Course #%d failed to complete"
@@ -3711,14 +3729,14 @@ msgstr "course_id 為必填且需為正整數"
 
 #: inc/classes/Resources/Course/Service/RemoveStudent.php:42
 #: inc/classes/Resources/Student/Service/Progress.php:52
-#: inc/classes/Resources/Student/Service/Query.php:369
+#: inc/classes/Resources/Student/Service/Query.php:420
 #: inc/classes/Resources/Teacher/Service/Query.php:91
 msgid "user_id 為必填且需為正整數"
 msgstr "user_id 為必填且需為正整數"
 
 #: inc/classes/Resources/Course/Service/RemoveStudent.php:51
 #: inc/classes/Resources/Student/Service/Progress.php:61
-#: inc/classes/Resources/Student/Service/Query.php:378
+#: inc/classes/Resources/Student/Service/Query.php:429
 msgid "找不到指定的學員"
 msgstr "找不到指定的學員"
 
@@ -3766,13 +3784,13 @@ msgid "Both progress_operator and progress_value must be provided"
 msgstr "progress_operator 與 progress_value 必須同時提供"
 
 #: inc/classes/Resources/Student/Core/Api.php:377
-#: inc/classes/Resources/Student/Service/Query.php:223
+#: inc/classes/Resources/Student/Service/Query.php:238
 msgid "progress_operator must be one of =, !=, <, <=, >, >="
 msgstr "progress_operator 只能是 =、!=、<、<=、>、>="
 
 #: inc/classes/Resources/Student/Core/Api.php:390
 #: inc/classes/Resources/Student/Core/Api.php:403
-#: inc/classes/Resources/Student/Service/Query.php:227
+#: inc/classes/Resources/Student/Service/Query.php:242
 msgid "progress_value must be an integer between 0 and 100"
 msgstr "progress_value 必須是 0 到 100 之間的整數"
 
@@ -4576,11 +4594,11 @@ msgstr "已完成"
 msgid "Incomplete"
 msgstr "未完成"
 
-#: inc/templates/pages/classroom/sider.php:63
+#: inc/templates/pages/classroom/sider.php:95
 msgid "Back to My Courses"
 msgstr "返回我的課程"
 
-#: inc/templates/pages/classroom/sider.php:64
+#: inc/templates/pages/classroom/sider.php:96
 msgid "Close sidebar"
 msgstr "關閉側邊欄"
 
@@ -7369,7 +7387,7 @@ msgstr "灌水學員數"
 msgid "Parent chapter"
 msgstr "所屬章節"
 
-#: js/src/pages/admin/AccessPasses/Edit/index.tsx:140
+#: js/src/pages/admin/AccessPasses/Edit/index.tsx:144
 msgid "Pass holders"
 msgstr "持有學員"
 
@@ -7940,7 +7958,7 @@ msgstr "銷售量（前 80%）"
 #: js/src/components/chapters/Assignments/AssignmentFormModal.tsx:131
 #: js/src/components/user/StudentEditModal/index.tsx:219
 #: js/src/hooks/useUserFormDrawer.tsx:171
-#: js/src/pages/admin/AccessPasses/Edit/index.tsx:119
+#: js/src/pages/admin/AccessPasses/Edit/index.tsx:123
 #: js/src/pages/admin/Courses/Edit/index.tsx:296
 #: js/src/pages/admin/Settings/Ai/index.tsx:110
 #: js/src/pages/admin/Settings/index.tsx:87
@@ -8149,7 +8167,7 @@ msgstr "設為封面"
 msgid "Set the site-wide default purchase button text shown on course sales pages. Individual courses can override this on their edit page. Leave empty to display the default \"Enroll now\"."
 msgstr "設定全站預設的購買按鈕文字，顯示於課程銷售頁。個別課程可於課程編輯頁覆蓋此設定。留空則顯示預設的「立即報名」。"
 
-#: js/src/pages/admin/AccessPasses/Edit/index.tsx:131
+#: js/src/pages/admin/AccessPasses/Edit/index.tsx:135
 #: js/src/resources/index.tsx:89
 msgid "Settings"
 msgstr "設定"

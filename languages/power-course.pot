@@ -8,7 +8,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"POT-Creation-Date: 2026-12-16T03:47:13.683Z\n"
+"POT-Creation-Date: 2026-12-16T07:02:06.636Z\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: J7 <j7.dev.gg@gmail.com>\n"
 "Language-Team: J7 <j7.dev.gg@gmail.com>\n"
@@ -139,7 +139,7 @@ msgstr ""
 
 #: inc/classes/Api/Course.php:1198
 #: inc/classes/Api/Product.php:358
-#: inc/classes/PowerEmail/Resources/Email/Api.php:392
+#: inc/classes/PowerEmail/Resources/Email/Api.php:393
 #: inc/classes/Resources/Chapter/Core/Api.php:267
 msgid "Updated successfully"
 msgstr ""
@@ -151,8 +151,8 @@ msgstr ""
 #: inc/classes/Api/Course.php:1237
 #: inc/classes/Api/Course.php:1269
 #: inc/classes/Api/Product.php:1032
-#: inc/classes/PowerEmail/Resources/Email/Api.php:548
-#: inc/classes/PowerEmail/Resources/Email/Api.php:571
+#: inc/classes/PowerEmail/Resources/Email/Api.php:569
+#: inc/classes/PowerEmail/Resources/Email/Api.php:592
 #: inc/classes/Resources/Chapter/Core/Api.php:292
 #: inc/classes/Resources/Chapter/Core/Api.php:470
 msgid "Deleted successfully"
@@ -1276,19 +1276,19 @@ msgid "Invalid trigger_at \"%1$s\". Allowed values: %2$s"
 msgstr ""
 
 #: inc/classes/Api/Mcp/Tools/Email/EmailCreateTool.php:146
-#: inc/classes/PowerEmail/Resources/Email/Api.php:279
+#: inc/classes/PowerEmail/Resources/Email/Api.php:280
 msgid "New Email"
 msgstr ""
 
 #: inc/classes/Api/Mcp/Tools/Email/EmailCreateTool.php:152
 #: inc/classes/Api/Mcp/Tools/Email/EmailUpdateTool.php:167
-#: inc/classes/PowerEmail/Resources/Email/Api.php:340
+#: inc/classes/PowerEmail/Resources/Email/Api.php:341
 msgid "The email HTML could not be processed. Save aborted to prevent data loss."
 msgstr ""
 
 #: inc/classes/Api/Mcp/Tools/Email/EmailCreateTool.php:178
 #: inc/classes/Api/Mcp/Tools/Email/EmailUpdateTool.php:180
-#: inc/classes/PowerEmail/Resources/Email/Api.php:325
+#: inc/classes/PowerEmail/Resources/Email/Api.php:326
 #: inc/classes/Utils/JsonString.php:70
 msgid "Content is not valid JSON. Save aborted to prevent data loss."
 msgstr ""
@@ -1421,38 +1421,45 @@ msgid "The Action Scheduler action ID for the queued send."
 msgstr ""
 
 #: inc/classes/Api/Mcp/Tools/Email/EmailSendNowTool.php:89
-msgid "The queued email template IDs."
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:94
+msgid ""
+"All Action Scheduler action IDs. Large recipient lists are split into "
+"batches, one action per batch."
 msgstr ""
 
 #: inc/classes/Api/Mcp/Tools/Email/EmailSendNowTool.php:94
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:103
+msgid "The queued email template IDs."
+msgstr ""
+
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendNowTool.php:99
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:108
 msgid "The recipient user IDs."
 msgstr ""
 
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendNowTool.php:185
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:214
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendNowTool.php:184
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:212
 msgid "email_ids and user_ids must both be arrays."
 msgstr ""
 
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendNowTool.php:196
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:225
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendNowTool.php:195
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:223
 msgid "email_ids is required and must contain at least one valid template ID."
 msgstr ""
 
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendNowTool.php:204
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:233
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendNowTool.php:203
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:231
 msgid "user_ids is required and must contain at least one valid user ID."
 msgstr ""
 
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendNowTool.php:217
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:246
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendNowTool.php:216
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:244
 #. translators: %d: Email 模板 ID
 #, php-format
 msgid "Email template #%d was not found."
 msgstr ""
 
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendNowTool.php:232
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:261
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendNowTool.php:231
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:259
 #. translators: %d: 使用者 ID
 #, php-format
 msgid "User #%d was not found."
@@ -1478,19 +1485,19 @@ msgstr ""
 msgid "The Action Scheduler action ID for the scheduled send."
 msgstr ""
 
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:94
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:99
 msgid "The scheduled send time (Unix timestamp, seconds)."
 msgstr ""
 
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:98
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:103
 msgid "The scheduled email template IDs."
 msgstr ""
 
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:137
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:142
 msgid "timestamp is required and must be a positive Unix timestamp in seconds."
 msgstr ""
 
-#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:145
+#: inc/classes/Api/Mcp/Tools/Email/EmailSendScheduleTool.php:150
 msgid "timestamp must be a future time. Use email_send_now to send immediately."
 msgstr ""
 
@@ -2443,8 +2450,8 @@ msgstr ""
 
 #: inc/classes/Api/User.php:115
 #: inc/classes/Api/User.php:143
-#: inc/classes/Resources/AccessPass/Core/Api.php:511
-#: inc/classes/Resources/AccessPass/Core/Api.php:535
+#: inc/classes/Resources/AccessPass/Core/Api.php:529
+#: inc/classes/Resources/AccessPass/Core/Api.php:553
 #: inc/classes/Resources/Assignment/Core/MyApi.php:161
 #: inc/classes/Resources/Student/Core/Api.php:79
 msgid "You are not currently logged in."
@@ -2452,7 +2459,7 @@ msgstr ""
 
 #: inc/classes/Api/User.php:123
 #: inc/classes/Api/User.php:151
-#: inc/classes/Resources/AccessPass/Core/Api.php:554
+#: inc/classes/Resources/AccessPass/Core/Api.php:572
 #: inc/classes/Resources/Student/Core/Api.php:87
 msgid "Sorry, you are not allowed to do that."
 msgstr ""
@@ -2681,36 +2688,45 @@ msgid ""
 "and try again."
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:296
+#: inc/classes/PowerEmail/Resources/Email/Api.php:297
 msgid "Created successfully"
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:354
+#: inc/classes/PowerEmail/Resources/Email/Api.php:355
 msgid ""
 "Trigger timing is required. Saving an empty value would silently prevent "
 "this email from ever being sent."
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:367
+#: inc/classes/PowerEmail/Resources/Email/Api.php:368
 #. translators: 1: 傳入的觸發時機點, 2: 允許的觸發時機點清單
 #, php-format
 msgid "Invalid trigger timing \"%1$s\". Allowed values: %2$s"
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:431
+#: inc/classes/PowerEmail/Resources/Email/Api.php:432
 #: js/src/pages/admin/Emails/List/JsonHealth/hooks/index.ts:105
 msgid "Email content repaired"
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:467
+#: inc/classes/PowerEmail/Resources/Email/Api.php:460
 msgid "Sent successfully"
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:507
+#: inc/classes/PowerEmail/Resources/Email/Api.php:492
 msgid "Scheduled successfully"
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:538
+#: inc/classes/PowerEmail/Resources/Email/Api.php:514
+msgid "email_ids and user_ids must both be arrays"
+msgstr ""
+
+#: inc/classes/PowerEmail/Resources/Email/Api.php:530
+#: inc/classes/PowerEmail/Resources/Email/Trigger/SendUsersQueue.php:122
+msgid "Failed to queue the email sending task. No email was sent."
+msgstr ""
+
+#: inc/classes/PowerEmail/Resources/Email/Api.php:559
 #. translators: %s: 電子郵件 ID
 #, php-format
 msgid "Failed to delete email data #%s"
@@ -2894,37 +2910,41 @@ msgstr ""
 msgid "Invalid trigger timing"
 msgstr ""
 
-#: inc/classes/Resources/AccessPass/Core/Api.php:133
+#: inc/classes/PowerEmail/Resources/Email/Trigger/SendUsersQueue.php:38
+msgid "email_ids and user_ids must both contain at least one valid ID"
+msgstr ""
+
+#: inc/classes/Resources/AccessPass/Core/Api.php:139
 msgid "Access pass created"
 msgstr ""
 
-#: inc/classes/Resources/AccessPass/Core/Api.php:168
+#: inc/classes/Resources/AccessPass/Core/Api.php:174
 msgid "ids cannot be empty"
 msgstr ""
 
-#: inc/classes/Resources/AccessPass/Core/Api.php:174
+#: inc/classes/Resources/AccessPass/Core/Api.php:180
 msgid "confirm must be true"
 msgstr ""
 
-#: inc/classes/Resources/AccessPass/Core/Api.php:216
-#: js/src/pages/admin/AccessPasses/Edit/index.tsx:89
+#: inc/classes/Resources/AccessPass/Core/Api.php:222
+#: js/src/pages/admin/AccessPasses/Edit/index.tsx:93
 msgid "Access pass not found"
 msgstr ""
 
-#: inc/classes/Resources/AccessPass/Core/Api.php:243
+#: inc/classes/Resources/AccessPass/Core/Api.php:249
 msgid "Access pass updated"
 msgstr ""
 
-#: inc/classes/Resources/AccessPass/Core/Api.php:269
+#: inc/classes/Resources/AccessPass/Core/Api.php:287
 msgid "Access pass disabled"
 msgstr ""
 
-#: inc/classes/Resources/AccessPass/Core/Api.php:385
+#: inc/classes/Resources/AccessPass/Core/Api.php:403
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:117
 msgid "Access pass granted"
 msgstr ""
 
-#: inc/classes/Resources/AccessPass/Core/Api.php:434
+#: inc/classes/Resources/AccessPass/Core/Api.php:452
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:146
 msgid "Access pass revoked"
 msgstr ""
@@ -2953,7 +2973,7 @@ msgid "Add new access pass"
 msgstr ""
 
 #: inc/classes/Resources/AccessPass/Core/CPT.php:49
-#: js/src/pages/admin/AccessPasses/Edit/index.tsx:107
+#: js/src/pages/admin/AccessPasses/Edit/index.tsx:111
 msgid "Edit access pass"
 msgstr ""
 
@@ -3744,13 +3764,13 @@ msgstr ""
 msgid "Failed to update student course expire date"
 msgstr ""
 
-#: inc/classes/Resources/Course/LifeCycle.php:630
+#: inc/classes/Resources/Course/LifeCycle.php:632
 #. translators: %d: 課程 ID
 #, php-format
 msgid "Course #%d completed"
 msgstr ""
 
-#: inc/classes/Resources/Course/LifeCycle.php:635
+#: inc/classes/Resources/Course/LifeCycle.php:637
 #. translators: %d: 課程 ID
 #, php-format
 msgid "Course #%d failed to complete"
@@ -3834,14 +3854,14 @@ msgstr ""
 
 #: inc/classes/Resources/Course/Service/RemoveStudent.php:42
 #: inc/classes/Resources/Student/Service/Progress.php:52
-#: inc/classes/Resources/Student/Service/Query.php:369
+#: inc/classes/Resources/Student/Service/Query.php:420
 #: inc/classes/Resources/Teacher/Service/Query.php:91
 msgid "user_id 為必填且需為正整數"
 msgstr ""
 
 #: inc/classes/Resources/Course/Service/RemoveStudent.php:51
 #: inc/classes/Resources/Student/Service/Progress.php:61
-#: inc/classes/Resources/Student/Service/Query.php:378
+#: inc/classes/Resources/Student/Service/Query.php:429
 msgid "找不到指定的學員"
 msgstr ""
 
@@ -3889,13 +3909,13 @@ msgid "Both progress_operator and progress_value must be provided"
 msgstr ""
 
 #: inc/classes/Resources/Student/Core/Api.php:377
-#: inc/classes/Resources/Student/Service/Query.php:223
+#: inc/classes/Resources/Student/Service/Query.php:238
 msgid "progress_operator must be one of =, !=, <, <=, >, >="
 msgstr ""
 
 #: inc/classes/Resources/Student/Core/Api.php:390
 #: inc/classes/Resources/Student/Core/Api.php:403
-#: inc/classes/Resources/Student/Service/Query.php:227
+#: inc/classes/Resources/Student/Service/Query.php:242
 msgid "progress_value must be an integer between 0 and 100"
 msgstr ""
 
@@ -4711,11 +4731,11 @@ msgstr ""
 msgid "Incomplete"
 msgstr ""
 
-#: inc/templates/pages/classroom/sider.php:63
+#: inc/templates/pages/classroom/sider.php:95
 msgid "Back to My Courses"
 msgstr ""
 
-#: inc/templates/pages/classroom/sider.php:64
+#: inc/templates/pages/classroom/sider.php:96
 msgid "Close sidebar"
 msgstr ""
 
@@ -7585,7 +7605,7 @@ msgstr ""
 msgid "Parent chapter"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/index.tsx:140
+#: js/src/pages/admin/AccessPasses/Edit/index.tsx:144
 msgid "Pass holders"
 msgstr ""
 
@@ -8160,7 +8180,7 @@ msgstr ""
 #: js/src/components/chapters/Assignments/AssignmentFormModal.tsx:131
 #: js/src/components/user/StudentEditModal/index.tsx:219
 #: js/src/hooks/useUserFormDrawer.tsx:171
-#: js/src/pages/admin/AccessPasses/Edit/index.tsx:119
+#: js/src/pages/admin/AccessPasses/Edit/index.tsx:123
 #: js/src/pages/admin/Courses/Edit/index.tsx:296
 #: js/src/pages/admin/Settings/Ai/index.tsx:110
 #: js/src/pages/admin/Settings/index.tsx:87
@@ -8372,7 +8392,7 @@ msgid ""
 "display the default \"Enroll now\"."
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/index.tsx:131
+#: js/src/pages/admin/AccessPasses/Edit/index.tsx:135
 #: js/src/resources/index.tsx:89
 msgid "Settings"
 msgstr ""

@@ -1,5 +1,5 @@
 {
-	"translation-revision-date": "2026-12-16T03:47:15.040Z",
+	"translation-revision-date": "2026-12-16T07:02:08.055Z",
 	"generator": "power-course/i18n-make-json",
 	"domain": "messages",
 	"locale_data": {
@@ -852,6 +852,9 @@
 			"The Action Scheduler action ID for the queued send.": [
 				"キューに入れた送信のAction Scheduler アクションID。"
 			],
+			"All Action Scheduler action IDs. Large recipient lists are split into batches, one action per batch.": [
+				"すべての Action Scheduler アクション ID。受信者が多い場合はバッチに分割され、バッチごとに 1 つのアクションが作成されます。"
+			],
 			"The queued email template IDs.": [
 				"キューに入れたメールテンプレートID。"
 			],
@@ -1626,6 +1629,12 @@
 			"Scheduled successfully": [
 				"スケジュール登録に成功しました"
 			],
+			"email_ids and user_ids must both be arrays": [
+				"email_ids と user_ids は配列で指定してください"
+			],
+			"Failed to queue the email sending task. No email was sent.": [
+				"メール送信タスクの登録に失敗しました。メールは送信されていません。"
+			],
 			"Failed to delete email data #%s": [
 				"メールデータ #%s の削除に失敗しました"
 			],
@@ -1751,6 +1760,9 @@
 			],
 			"Invalid trigger timing": [
 				"無効なトリガータイミング"
+			],
+			"email_ids and user_ids must both contain at least one valid ID": [
+				"email_ids と user_ids には、それぞれ有効な ID を 1 つ以上指定してください"
 			],
 			"Access pass created": [
 				"アクセスパスを作成しました"
