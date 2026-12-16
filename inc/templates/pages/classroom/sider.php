@@ -26,7 +26,7 @@ if ( ! ( $product instanceof \WC_Product ) ) {
 }
 
 // 側欄高度與「返回我的課程」列（Issue #306）
-// - 側欄高度改用 100dvh（不支援的瀏覽器退回 100vh）：手機瀏覽器工具列展開時 100vh 會比可視區高，
+// - 側欄高度改用 100dvh 並以 max-height 封頂（不支援的瀏覽器退回 100vh / 100%）：手機瀏覽器工具列展開時 100vh 會比可視區高，
 // 舊版以 absolute bottom-0 定位的返回列會落到可視區外而被裁切
 // - 返回列改為 flex 版面的最後一列（不再 absolute），章節清單 min-height:0 才能在剩餘空間內獨立捲動
 // - 返回列底部保留 safe-area，避免被 iOS 底部手勢列蓋住
@@ -37,6 +37,8 @@ if ( ! ( $product instanceof \WC_Product ) ) {
 		top: 0;
 		height: 100vh;
 		height: 100dvh;
+		max-height: 100%;
+		max-height: 100dvh;
 	}
 	#pc-sider__main > #pc-sider__main-chapters {
 		min-height: 0;
