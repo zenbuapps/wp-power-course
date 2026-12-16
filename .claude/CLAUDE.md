@@ -4,7 +4,7 @@
 
 Power Course 是 WordPress 線上課程外掛（LMS），讓站長透過 WooCommerce 銷售與管理線上課程。前後端分離架構：後端 PHP (WordPress + WooCommerce + Powerhouse)，前端 React SPA (Refine.dev + Ant Design) 嵌入 WordPress Admin。前後端透過 REST API (`power-course/v2`) 溝通。
 
-PHP >= 8.0 | Node: pnpm 10.x | TypeScript 5.5
+PHP >= 8.0 | Node >= 22（.nvmrc）, pnpm 10.x | TypeScript 5.5
 
 ## 技術棧總覽
 
