@@ -2,13 +2,13 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Power Course 1.8.23\n"
+"Project-Id-Version: Power Course 1.8.24\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugins/power-course\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"POT-Creation-Date: 2026-12-15T10:32:22.703Z\n"
+"POT-Creation-Date: 2026-12-16T03:47:13.683Z\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: J7 <j7.dev.gg@gmail.com>\n"
 "Language-Team: J7 <j7.dev.gg@gmail.com>\n"
@@ -184,7 +184,13 @@ msgstr ""
 msgid "Watch duration batch updated successfully"
 msgstr ""
 
-#: inc/classes/Api/Course/UserTrait.php:216
+#: inc/classes/Api/Course/UserTrait.php:218
+msgid ""
+"Failed to remove students, user_ids and course_ids must be non-empty arrays "
+"of positive integers"
+msgstr ""
+
+#: inc/classes/Api/Course/UserTrait.php:238
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:104
 msgid "Students removed successfully"
 msgstr ""
