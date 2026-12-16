@@ -12175,5 +12175,11 @@
 		"msgstr_zh_TW": "看圖",
 		"msgstr_ja": "スクリーンショットを見る",
 		"context": "js/src/components/emails/SendCondition/index.tsx"
+	},
+	{
+		"msgid": "Failed to remove students, user_ids and course_ids must be non-empty arrays of positive integers",
+		"msgstr_zh_TW": "移除學員失敗，user_ids 與 course_ids 必須是非空的正整數陣列",
+		"context": "inc/classes/Api/Course/UserTrait.php",
+		"msgstr_ja": "受講生の削除に失敗しました。user_ids と course_ids は空でない正の整数の配列で指定してください"
 	}
 ]

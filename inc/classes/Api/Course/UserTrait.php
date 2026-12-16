@@ -190,18 +190,40 @@ trait UserTrait {
 	/**
 	 * 移除學員
 	 *
+	 * 接受 form / multipart（既有後台）與 application/json 兩種 body。
+	 * user_ids、course_ids 必須都是非空的正整數陣列，否則回 400 且不觸發任何移除動作（Issue #274）；
+	 * 以前空集合會讓迴圈執行 0 次卻仍回 remove_students_success。
+	 *
 	 * @param \WP_REST_Request<array{'id': string}> $request Request.
 	 *
 	 * @return \WP_REST_Response
 	 */
 	public function post_courses_remove_students_callback( \WP_REST_Request $request ):\WP_REST_Response { // phpcs:ignore
 		$body_params = $request->get_body_params();
+		if ( empty( $body_params ) ) {
+			// application/json 的內容不會出現在 get_body_params()
+			// 沒有 JSON body 時 get_json_params() 實際回傳 null，(array) 轉成空陣列
+			$body_params = (array) $request->get_json_params();
+		}
 		/** @var array<string, mixed> $body_params */
 		$body_params = WP::sanitize_text_field_deep( $body_params, false );
-		/** @var array<int|string> $user_ids */
-		$user_ids    = isset($body_params['user_ids']) && is_array($body_params['user_ids']) ? $body_params['user_ids'] : [];
-		/** @var array<int|string> $course_ids */
-		$course_ids  = isset($body_params['course_ids']) && is_array($body_params['course_ids']) ? $body_params['course_ids'] : [];
+
+		$user_ids   = self::parse_positive_int_ids( $body_params['user_ids'] ?? null );
+		$course_ids = self::parse_positive_int_ids( $body_params['course_ids'] ?? null );
+
+		if ( null === $user_ids || null === $course_ids ) {
+			return new \WP_REST_Response(
+				[
+					'code'    => 'remove_students_failed',
+					'message' => __( 'Failed to remove students, user_ids and course_ids must be non-empty arrays of positive integers', 'power-course' ),
+					'data'    => [
+						'user_ids'   => \is_array( $user_ids ) ? \implode( ',', $user_ids ) : '',
+						'course_ids' => \is_array( $course_ids ) ? \implode( ',', $course_ids ) : '',
+					],
+				],
+				400
+			);
+		}
 
 		try {
 			foreach ($course_ids as $course_id) {
@@ -234,5 +256,37 @@ trait UserTrait {
 				400
 			);
 		}
+	}
+
+	/**
+	 * 把 ID 清單解析為正整數陣列（去重、保留順序）
+	 *
+	 * 不是陣列、空陣列、或任一元素不是正整數（含 0、負數、小數、非數字字串）都回 null，
+	 * 讓呼叫端整批拒絕，而不是默默略過部分 ID。
+	 *
+	 * @param mixed $raw 原始值
+	 * @return array<int, int>|null
+	 */
+	final protected static function parse_positive_int_ids( mixed $raw ): ?array {
+		if ( ! \is_array( $raw ) || [] === $raw ) {
+			return null;
+		}
+
+		$ids = [];
+		foreach ( $raw as $value ) {
+			if ( \is_int( $value ) ) {
+				$id = $value;
+			} elseif ( \is_string( $value ) && 1 === \preg_match( '/^\d+$/', $value ) ) {
+				$id = (int) $value;
+			} else {
+				return null;
+			}
+			if ( $id <= 0 ) {
+				return null;
+			}
+			$ids[ $id ] = $id;
+		}
+
+		return \array_values( $ids );
 	}
 }

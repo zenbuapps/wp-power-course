@@ -183,7 +183,11 @@ msgstr "受講生を追加しました"
 msgid "Watch duration batch updated successfully"
 msgstr "視聴時間を一括更新しました"
 
-#: inc/classes/Api/Course/UserTrait.php:216
+#: inc/classes/Api/Course/UserTrait.php:218
+msgid "Failed to remove students, user_ids and course_ids must be non-empty arrays of positive integers"
+msgstr "受講生の削除に失敗しました。user_ids と course_ids は空でない正の整数の配列で指定してください"
+
+#: inc/classes/Api/Course/UserTrait.php:238
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:104
 msgid "Students removed successfully"
 msgstr "受講生を削除しました"

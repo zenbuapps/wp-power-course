@@ -183,7 +183,11 @@ msgstr "學員新增成功"
 msgid "Watch duration batch updated successfully"
 msgstr "觀看時數批次更新成功"
 
-#: inc/classes/Api/Course/UserTrait.php:216
+#: inc/classes/Api/Course/UserTrait.php:218
+msgid "Failed to remove students, user_ids and course_ids must be non-empty arrays of positive integers"
+msgstr "移除學員失敗，user_ids 與 course_ids 必須是非空的正整數陣列"
+
+#: inc/classes/Api/Course/UserTrait.php:238
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:104
 msgid "Students removed successfully"
 msgstr "學員移除成功"
