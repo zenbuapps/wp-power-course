@@ -56,6 +56,12 @@ final class Api extends ApiBase {
 			'endpoint' => 'access-passes/(?P<id>\d+)',
 			'method'   => 'put',
 		],
+		// 相容層（Issue #322）：1.8.24 以前的編輯頁以 POST 送出更新，瀏覽器快取的舊版 bundle
+		// 仍可能這樣送。與 PUT 共用同一個 handler、權限與參數處理。
+		[
+			'endpoint' => 'access-passes/(?P<id>\d+)',
+			'method'   => 'post',
+		],
 		[
 			'endpoint' => 'access-passes/(?P<id>\d+)/disable',
 			'method'   => 'post',
@@ -244,6 +250,18 @@ final class Api extends ApiBase {
 				'data'    => [ 'id' => $updated_id ],
 			]
 		);
+	}
+
+	/**
+	 * 更新權限包（POST 相容層，Issue #322）
+	 *
+	 * 正式的更新方法是 PUT；這裡只是讓舊版編輯頁送出的 POST 不會撞到 rest_no_route。
+	 *
+	 * @param \WP_REST_Request $request 請求物件
+	 * @return \WP_REST_Response|\WP_Error
+	 */
+	public function post_access_passes_with_id_callback( $request ) { // phpcs:ignore
+		return $this->put_access_passes_with_id_callback( $request );
 	}
 
 	/**

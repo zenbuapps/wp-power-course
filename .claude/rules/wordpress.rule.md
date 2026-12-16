@@ -132,7 +132,7 @@ Resources/AccessPass/
 
 後台（權限：`manage_options || manage_woocommerce`）
 - `GET/POST/DELETE /access-passes`
-- `PUT /access-passes/{id}`
+- `PUT /access-passes/{id}`（`POST /access-passes/{id}` 為舊版編輯頁的相容層，共用同一 handler，Issue #322；新程式一律送 PUT）
 - `POST /access-passes/{id}/disable`
 - `POST /access-passes/{id}/attach`（掛載 `access_pass_id` 到商品）
 - `GET /access-passes/{id}/users`（持有學員名單，回 `{items,total,total_pages}`）

@@ -43,6 +43,10 @@ const AccessPassesEdit = () => {
 		dataProviderName: 'power-course',
 		id,
 		redirect: 'list',
+		// 更新路由是 PUT /access-passes/{id}（Issue #322）。
+		// dataProvider 的 update 預設送 POST，必須明確指定；只放在 mutationMeta，
+		// 取資料（getOne）維持 GET。
+		mutationMeta: { method: 'put' },
 	})
 
 	const record = query?.data?.data
