@@ -617,7 +617,9 @@ final class LifeCycle {
 	 * @return void
 	 */
 	public static function save_finished_time( int $course_id, int $user_id ): void {
-		$success = AVLCourseMeta::update( (int) $course_id, (int) $user_id, 'finished_at', \wp_date('Y-m-d H:i:s') );
+		// 同 save_meta_update_student()（Issue #292 / #271）：$wpdb->update() 寫入與現值相同時回傳 0，
+		// 只有 false 才是資料庫錯誤。同一秒內重複觸發完成時 finished_at 不變，不可記成「完成失敗」。
+		$success = false !== AVLCourseMeta::update( (int) $course_id, (int) $user_id, 'finished_at', \wp_date('Y-m-d H:i:s') );
 
 		$crud = StudentLogCRUD::instance();
 		$crud->add(
