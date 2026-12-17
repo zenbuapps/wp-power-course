@@ -15,6 +15,7 @@ use J7\PowerCourse\Utils\Course as CourseUtils;
 use J7\PowerCourse\Resources\Course\LifeCycle as CourseLifeCycle;
 use J7\PowerCourse\Resources\Chapter\Utils\MetaCRUD;
 use J7\Powerhouse\Domains\Post\Utils as PostUtils;
+use J7\PowerCourse\Utils\ElementorMeta;
 
 /**
  * Class LifeCycle
@@ -47,6 +48,8 @@ final class LifeCycle {
 		// 每次儲存前
 		\add_action('save_post_' . CPT::POST_TYPE, [ __CLASS__, 'delete_transient' ], 10, 3);
 		\add_action('save_post_' . CPT::POST_TYPE, [ __CLASS__, 'delete_elementor_data' ], 10, 3);
+		// Issue #334：Elementor 章節的 `_elementor_edit_mode` 被清成空字串時補回 builder（在 delete_elementor_data 之後）
+		\add_action('save_post_' . CPT::POST_TYPE, [ __CLASS__, 'restore_elementor_edit_mode' ], 20, 1);
 	}
 
 	/**
@@ -243,5 +246,19 @@ final class LifeCycle {
 				}
 			}
 		}
+	}
+
+	/**
+	 * Issue #334：Elementor 章節的 `_elementor_edit_mode` 被清成空字串時補回 builder
+	 *
+	 * 只處理「editor = elementor、有 `_elementor_data`、edit mode 是空字串」的章節，正常資料不動。
+	 *
+	 * @param int $post_id Post ID
+	 */
+	public static function restore_elementor_edit_mode( $post_id ): void {
+		if (defined('DOING_AUTOSAVE') && DOING_AUTOSAVE) {
+			return;
+		}
+		ElementorMeta::restore_cleared_edit_mode( (int) $post_id );
 	}
 }

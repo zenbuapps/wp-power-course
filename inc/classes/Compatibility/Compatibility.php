@@ -9,6 +9,7 @@ use J7\PowerCourse\AbstractTable;
 use J7\PowerCourse\Resources\Settings\Model\Settings;
 use J7\Powerhouse\Settings\Model\Settings as PowerhouseSettings;
 use J7\WpUtils\Classes\General;
+use J7\PowerCourse\Utils\ElementorMeta;
 
 
 /** Class Compatibility 不同版本間的相容性設定  */
@@ -77,6 +78,12 @@ final class Compatibility {
 		Course::set_editor_meta_to_course();
 
 		BundleProduct::set_catalog_visibility_to_hidden();
+
+		// Issue #334：修復被後台存檔清成空字串的 `_elementor_edit_mode`（只修 editor = elementor 且有版面資料者，可重複執行）
+		$restored_elementor_ids = ElementorMeta::restore_all_cleared_edit_mode();
+		if ( $restored_elementor_ids ) {
+			\J7\WpUtils\Classes\WC::log( $restored_elementor_ids, 'Compatibility: restore _elementor_edit_mode (#334)' );
+		}
 
 		$previous_version = (string) \get_option('pc_compatibility_action_scheduled', '0.0.1');
 		// 0.9.0 之前版本
