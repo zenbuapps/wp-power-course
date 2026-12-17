@@ -15,6 +15,7 @@ use J7\PowerCourse\Utils\LinearViewing;
 use J7\PowerCourse\Resources\Chapter\Service\Query as ChapterQuery;
 use J7\PowerCourse\Resources\Chapter\Service\Crud as ChapterCrud;
 use J7\PowerCourse\Resources\Chapter\Service\Progress as ChapterProgress;
+use J7\PowerCourse\Utils\ElementorMeta;
 
 
 
@@ -121,6 +122,10 @@ final class Api extends ApiBase {
 		$body_params = General::parse( $body_params );
 
 		$separated_data = WP::separator( $body_params, 'post', $file_params['files'] ?? [] );
+
+		// Issue #334：不接受從 REST 寫入 `_elementor_*` meta。後台切換章節後表單的 hidden 欄位
+		// `_elementor_edit_mode` 會是空值，寫回去前台就不套 Elementor 版面；Elementor 的狀態交給 Elementor 管理。
+		$separated_data['meta_data'] = ElementorMeta::strip( $separated_data['meta_data'] );
 
 		return $separated_data;
 	}
