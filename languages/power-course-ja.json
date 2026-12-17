@@ -1,5 +1,5 @@
 {
-	"translation-revision-date": "2026-12-16T17:06:50.817Z",
+	"translation-revision-date": "2026-12-17T17:11:17.749Z",
 	"generator": "power-course/i18n-make-json",
 	"domain": "messages",
 	"locale_data": {
@@ -2949,6 +2949,9 @@
 			"Actions": [
 				"操作"
 			],
+			"Actual sales + ": [
+				"実際の販売数 + "
+			],
 			"Actual student count + ": [
 				"実際の受講生数 + "
 			],
@@ -3882,8 +3885,14 @@
 			"Freely customize your bundle by selecting products to include": [
 				"含める商品を選択して、バンドルを自由にカスタマイズ"
 			],
+			"Frontend displayed \"OO students have purchased this bundle\" = actual sales + padded sales count. Reports and bestseller rankings still use actual sales.": [
+				"フロントエンドに表示される「OO人の受講生がこのプランを購入済み」= 実際の販売数 + 水増し販売数。レポートと売上ランキングは引き続き実際の販売数を使用します。"
+			],
 			"Frontend displayed review count = actual review count + padded review count": [
 				"フロントエンド表示レビュー数 = 実際のレビュー数 + 水増しレビュー数"
+			],
+			"Frontend displayed sales = actual sales + padded sales count. Applies to \"Sold OO units\" on the course page and \"OO students have purchased\" on the single course card. Reports and bestseller rankings still use actual sales.": [
+				"フロントエンド表示販売数 = 実際の販売数 + 水増し販売数。コースページの「OO個販売」と単体コースカードの「OO人の受講生が購入済み」に適用されます。レポートと売上ランキングは引き続き実際の販売数を使用します。"
 			],
 			"Frontend displayed student count = actual student count + padded student count": [
 				"フロントエンド表示受講生数 = 実際の受講生数 + 水増し受講生数"
@@ -4385,6 +4394,9 @@
 			],
 			"Padded review count": [
 				"レビュー数の水増し"
+			],
+			"Padded sales count": [
+				"販売数の水増し"
 			],
 			"Padded student count": [
 				"受講生数の水増し"

@@ -15,6 +15,7 @@ use J7\PowerCourse\Resources\Course\Limit;
 use J7\PowerCourse\Resources\Course\BindCoursesData;
 use J7\Powerhouse\Domains\Product\Utils\CRUD;
 use J7\PowerCourse\Utils\Subscription as SubscriptionUtils;
+use J7\PowerCourse\Utils\SalesCount;
 // 別名避免與上方 Powerhouse 的 CRUD（PHP 類別名大小寫不敏感）衝突（Issue #252）
 use J7\PowerCourse\Resources\AccessPass\Service\Crud as AccessPassCrud;
 
@@ -619,6 +620,8 @@ final class Product {
 			'date_on_sale_from'                  => $sale_date_range[0],
 			'date_on_sale_to'                    => $sale_date_range[1],
 			'total_sales'                        => $product->get_total_sales(),
+			// 前台顯示用額外銷量（Issue #269）；total_sales 維持真實銷量
+			SalesCount::EXTRA_META_KEY           => SalesCount::get_extra( $product ),
 
 			// Get Product Stock
 			'stock'                              => $product->get_stock_quantity(),
@@ -1047,6 +1050,9 @@ final class Product {
 	 * @return array<string, mixed>|\WP_Error 發生驗證錯誤時回傳 WP_Error
 	 */
 	public static function handle_special_fields( array $meta_data, \WC_Product $product ) {
+		// 額外銷量正規化為非負整數（Issue #269）
+		$meta_data = SalesCount::sanitize_meta( $meta_data );
+
 		// 處理銷售方案自動上下線排程（Issue #247）。會正規化、儲存、必要時立即執行，並從 $meta_data 移除排程鍵。
 		$meta_data = self::handle_schedule_fields( $meta_data, $product );
 

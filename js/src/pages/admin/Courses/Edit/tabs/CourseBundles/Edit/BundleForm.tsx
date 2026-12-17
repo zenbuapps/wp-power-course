@@ -319,6 +319,23 @@ const BundleForm = () => {
 			>
 				<Input.TextArea rows={8} />
 			</Item>
+			{/* 額外銷量（Issue #269）：方案卡「OO 位學員已購買」顯示 = 真實銷量 + 此值 */}
+			<Item
+				name={['extra_sales_count']}
+				label={__('Padded sales count', 'power-course')}
+				tooltip={__(
+					'Frontend displayed "OO students have purchased this bundle" = actual sales + padded sales count. Reports and bestseller rankings still use actual sales.',
+					'power-course'
+				)}
+				initialValue={0}
+			>
+				<InputNumber
+					addonBefore={__('Actual sales + ', 'power-course')}
+					className="w-full"
+					min={0}
+					precision={0}
+				/>
+			</Item>
 
 			<Item name={[INCLUDED_PRODUCT_IDS_FIELD_NAME]} initialValue={[]} hidden />
 			<Item name={[PRODUCT_QUANTITIES_FIELD_NAME]} initialValue={{}} hidden />

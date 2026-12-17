@@ -18,6 +18,7 @@ use J7\PowerCourse\Resources\Course\Limit;
 use J7\PowerCourse\BundleProduct\Helper;
 use J7\Powerhouse\Domains\Product\Utils\CRUD;
 use J7\PowerCourse\Utils\Subscription as SubscriptionUtils;
+use J7\PowerCourse\Utils\SalesCount;
 
 /** Course API */
 final class Course extends ApiBase {
@@ -327,6 +328,8 @@ final class Course extends ApiBase {
 			'show_total_sales'              => (string) $product->get_meta( 'show_total_sales' ) ?: 'no',
 			'show_rest_stock'               => (string) $product->get_meta( 'show_rest_stock' ) ?: 'no',
 			'extra_student_count'           => (int) $product->get_meta( 'extra_student_count' ),
+			// 前台顯示用額外銷量（Issue #269），前台顯示 = 真實銷量 + 此值
+			SalesCount::EXTRA_META_KEY      => SalesCount::get_extra( $product ),
 			'feature_video'                 => $product->get_meta( 'feature_video' ) ?: [
 				'type' => 'none',
 				'id'   => '',
@@ -875,6 +878,7 @@ final class Course extends ApiBase {
 		}
 
 		unset( $meta_data['images'] ); // 圖片只做顯示用，不用存
+		$meta_data = SalesCount::sanitize_meta( $meta_data ); // 額外銷量正規化為非負整數（Issue #269）
 
 		// Issue #10: 處理 trial_videos（多影片試看）—— 驗證、過濾、JSON 編碼後寫入，並清除舊的單一 trial_video meta
 		if ( array_key_exists( 'trial_videos', $meta_data ) ) {

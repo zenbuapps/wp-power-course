@@ -98,6 +98,8 @@ export type TCourseRecord = TCourseBaseRecord &
 		enable_comment: 'yes' | 'no' | ''
 		hide_single_course: 'yes' | 'no' | ''
 		extra_student_count: number
+		/** 前台顯示用額外銷量（Issue #269），前台顯示 = total_sales + 此值 */
+		extra_sales_count: number
 		feature_video: TVideo
 		/** @deprecated Issue #10：改用 trial_videos 陣列；保留供向下相容讀取 */
 		trial_video: TVideo

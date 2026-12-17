@@ -4,6 +4,7 @@
  */
 
 use J7\PowerCourse\BundleProduct\Helper;
+use J7\PowerCourse\Utils\SalesCount;
 
 $default_args = [
 	'product' => $GLOBALS['course'] ?? null,
@@ -19,7 +20,8 @@ $args = wp_parse_args( $args, $default_args );
 	'product' => $product,
 ] = $args;
 
-$total_sales = $product->get_total_sales();
+// 前台顯示用銷量 = 真實銷量 + 額外銷量（Issue #269），與「已售出」共用同一個數字
+$total_sales = SalesCount::get_display_total( $product );
 
 $helper = Helper::instance( $product );
 if ($helper?->is_bundle_product ) {
