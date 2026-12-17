@@ -6,6 +6,8 @@ import { memo } from 'react'
 import { PiMicrosoftExcelLogoFill } from 'react-icons/pi'
 
 import courseIdImg from '@/assets/images/course-id-in-list.jpg'
+import csvColumnsImg from '@/assets/images/csv-columns-in-spreadsheet.jpg'
+import subscriptionIdImg from '@/assets/images/subscription-id-in-list.jpg'
 import { FileUpload } from '@/components/general'
 import { useEnv } from '@/hooks'
 
@@ -59,7 +61,15 @@ const CsvUpload = () => {
 										</li>
 										<li>
 											<Tag>expire_date</Tag>
-											{__('Expiry date:', 'power-course')}
+											{__('Expiry date:', 'power-course')}{' '}
+											{/* 用試算表開啟 sample.csv 的欄位對照截圖（Issue #298） */}
+											<a
+												href={csvColumnsImg}
+												target="_blank"
+												rel="noopener noreferrer"
+											>
+												{__('See screenshot', 'power-course')}
+											</a>
 										</li>
 									</ul>
 									<table className="my-2 table table-xs table-border-y text-xs [&_td]:text-left">
@@ -93,6 +103,14 @@ const CsvUpload = () => {
 														'Follows subscription #123; stops when it ends',
 														'power-course'
 													)}
+													{/* 訂閱列表的「#編號」截圖（Issue #298） */}{' '}
+													<a
+														href={subscriptionIdImg}
+														target="_blank"
+														rel="noopener noreferrer"
+													>
+														{__('See screenshot', 'power-course')}
+													</a>
 												</td>
 											</tr>
 										</tbody>
