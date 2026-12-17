@@ -299,7 +299,14 @@ const SortableChaptersComponent = () => {
 					/>
 				)}
 
-				{selectedChapter && <ChapterEdit record={selectedChapter} />}
+				{/*
+				  Issue #334：以章節 id 當 key，換章節時整個編輯表單重新 mount。
+				  不加 key 時元件會沿用，Refine useForm 在 id 改變時 resetFields，
+				  hidden 欄位（如 _elementor_edit_mode）殘留空值被送出。
+				*/}
+				{selectedChapter && (
+					<ChapterEdit key={selectedChapter.id} record={selectedChapter} />
+				)}
 			</div>
 		</>
 	)

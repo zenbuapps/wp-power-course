@@ -19,6 +19,7 @@ use J7\PowerCourse\Bootstrap;
 use J7\PowerCourse\BundleProduct\Helper;
 use J7\PowerCourse\Resources\StudentLog\CRUD as StudentLogCRUD;
 use J7\PowerCourse\Resources\ChapterProgress\Service\Service as ChapterProgressService;
+use J7\PowerCourse\Utils\ElementorMeta;
 /**
  * Class LifeCycle
  */
@@ -63,6 +64,8 @@ final class LifeCycle {
 		\add_action(self::BEFORE_UPDATE_PRODUCT_META_ACTION, [ __CLASS__, 'delete_elementor_data' ], 10, 2);
 		// 使用 power-editor 時刪除 elementor 資料 (Post API觸發)
 		\add_action('save_post_product', [ ChapterLifeCycle::class, 'delete_elementor_data' ], 10, 3);
+		// Issue #334：課程的 `_elementor_edit_mode` 被清成空字串時補回 builder（REST 輸入已在 Api\Course 剔除 `_elementor_*`，這裡修舊資料）
+		\add_action(self::BEFORE_UPDATE_PRODUCT_META_ACTION, [ __CLASS__, 'restore_elementor_edit_mode' ], 20, 2);
 
 		// 註冊課程開課 hook，透過定時任務去看課程開課時機
 		\add_action( Bootstrap::SCHEDULE_ACTION, [ __CLASS__, 'register_course_launch' ], 10, 1 );
@@ -447,6 +450,22 @@ final class LifeCycle {
 				}
 			}
 		}
+	}
+
+	/**
+	 * Issue #334：課程的 `_elementor_edit_mode` 被清成空字串時補回 builder
+	 *
+	 * 掛在 delete_elementor_data 之後：切換成 power-editor 時 `_elementor_data` 已被刪除，這裡不會補回。
+	 * 只處理「editor = elementor、有 `_elementor_data`、edit mode 是空字串」的課程，正常資料不動。
+	 *
+	 * @param \WC_Product          $product 課程
+	 * @param array<string, mixed> $meta_data 更新資料（本次請求切到 power-editor 時不補）
+	 */
+	public static function restore_elementor_edit_mode( \WC_Product $product, array $meta_data ): void {
+		if ( 'power-editor' === ( $meta_data['editor'] ?? null ) ) {
+			return;
+		}
+		ElementorMeta::restore_cleared_edit_mode( $product->get_id() );
 	}
 
 	/**

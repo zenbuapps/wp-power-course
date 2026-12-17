@@ -18,6 +18,7 @@ use J7\PowerCourse\Resources\Course\Limit;
 use J7\PowerCourse\BundleProduct\Helper;
 use J7\Powerhouse\Domains\Product\Utils\CRUD;
 use J7\PowerCourse\Utils\Subscription as SubscriptionUtils;
+use J7\PowerCourse\Utils\ElementorMeta;
 use J7\PowerCourse\Utils\SalesCount;
 
 /** Course API */
@@ -879,6 +880,10 @@ final class Course extends ApiBase {
 
 		unset( $meta_data['images'] ); // 圖片只做顯示用，不用存
 		$meta_data = SalesCount::sanitize_meta( $meta_data ); // 額外銷量正規化為非負整數（Issue #269）
+
+		// Issue #334：不接受從 REST 寫入 `_elementor_*` meta。表單 hidden 欄位殘留的空值會把
+		// `_elementor_edit_mode` 清成空字串，前台就不套 Elementor 版面；Elementor 的狀態交給 Elementor 管理。
+		$meta_data = ElementorMeta::strip( $meta_data );
 
 		// Issue #10: 處理 trial_videos（多影片試看）—— 驗證、過濾、JSON 編碼後寫入，並清除舊的單一 trial_video meta
 		if ( array_key_exists( 'trial_videos', $meta_data ) ) {
