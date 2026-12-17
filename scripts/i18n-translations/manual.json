@@ -12205,5 +12205,29 @@
 		"msgstr_zh_TW": "所有 Action Scheduler 任務 ID。收件者較多時會拆成多批，每批一個任務。",
 		"context": "Issue #272 email send batches",
 		"msgstr_ja": "すべての Action Scheduler アクション ID。受信者が多い場合はバッチに分割され、バッチごとに 1 つのアクションが作成されます。"
+	},
+	{
+		"msgid": "Padded sales count",
+		"msgstr_zh_TW": "灌水銷量",
+		"msgstr_ja": "販売数の水増し",
+		"context": "Issue #269 extra sales count"
+	},
+	{
+		"msgid": "Actual sales + ",
+		"msgstr_zh_TW": "實際銷量 + ",
+		"msgstr_ja": "実際の販売数 + ",
+		"context": "Issue #269 extra sales count"
+	},
+	{
+		"msgid": "Frontend displayed sales = actual sales + padded sales count. Applies to \"Sold OO units\" on the course page and \"OO students have purchased\" on the single course card. Reports and bestseller rankings still use actual sales.",
+		"msgstr_zh_TW": "前台顯示銷量 = 實際銷量 + 灌水銷量。套用於課程頁的「已售出 OO 個」與單堂課方案卡的「OO 位學員已購買」。報表與暢銷排行仍使用實際銷量。",
+		"msgstr_ja": "フロントエンド表示販売数 = 実際の販売数 + 水増し販売数。コースページの「OO個販売」と単体コースカードの「OO人の受講生が購入済み」に適用されます。レポートと売上ランキングは引き続き実際の販売数を使用します。",
+		"context": "Issue #269 extra sales count"
+	},
+	{
+		"msgid": "Frontend displayed \"OO students have purchased this bundle\" = actual sales + padded sales count. Reports and bestseller rankings still use actual sales.",
+		"msgstr_zh_TW": "前台顯示的「OO 位學員已購買此方案」= 實際銷量 + 灌水銷量。報表與暢銷排行仍使用實際銷量。",
+		"msgstr_ja": "フロントエンドに表示される「OO人の受講生がこのプランを購入済み」= 実際の販売数 + 水増し販売数。レポートと売上ランキングは引き続き実際の販売数を使用します。",
+		"context": "Issue #269 extra sales count"
 	}
 ]

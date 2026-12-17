@@ -19,6 +19,7 @@ use J7\PowerCourse\BundleProduct\Helper;
 use J7\Powerhouse\Domains\Product\Utils\CRUD;
 use J7\PowerCourse\Utils\Subscription as SubscriptionUtils;
 use J7\PowerCourse\Utils\ElementorMeta;
+use J7\PowerCourse\Utils\SalesCount;
 
 /** Course API */
 final class Course extends ApiBase {
@@ -328,6 +329,8 @@ final class Course extends ApiBase {
 			'show_total_sales'              => (string) $product->get_meta( 'show_total_sales' ) ?: 'no',
 			'show_rest_stock'               => (string) $product->get_meta( 'show_rest_stock' ) ?: 'no',
 			'extra_student_count'           => (int) $product->get_meta( 'extra_student_count' ),
+			// 前台顯示用額外銷量（Issue #269），前台顯示 = 真實銷量 + 此值
+			SalesCount::EXTRA_META_KEY      => SalesCount::get_extra( $product ),
 			'feature_video'                 => $product->get_meta( 'feature_video' ) ?: [
 				'type' => 'none',
 				'id'   => '',
@@ -876,6 +879,7 @@ final class Course extends ApiBase {
 		}
 
 		unset( $meta_data['images'] ); // 圖片只做顯示用，不用存
+		$meta_data = SalesCount::sanitize_meta( $meta_data ); // 額外銷量正規化為非負整數（Issue #269）
 
 		// Issue #334：不接受從 REST 寫入 `_elementor_*` meta。表單 hidden 欄位殘留的空值會把
 		// `_elementor_edit_mode` 清成空字串，前台就不套 Elementor 版面；Elementor 的狀態交給 Elementor 管理。

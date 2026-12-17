@@ -62,6 +62,23 @@ const CourseOtherComponent = ({ formProps }: { formProps: FormProps }) => {
 						),
 					}}
 				/>
+				{/* 額外銷量（Issue #269）：課程頁「已售出」與單堂課卡「OO 位學員已購買」共用 */}
+				<Item
+					label={__('Padded sales count', 'power-course')}
+					name={['extra_sales_count']}
+					tooltip={__(
+						'Frontend displayed sales = actual sales + padded sales count. Applies to "Sold OO units" on the course page and "OO students have purchased" on the single course card. Reports and bestseller rankings still use actual sales.',
+						'power-course'
+					)}
+					initialValue={0}
+				>
+					<InputNumber
+						addonBefore={__('Actual sales + ', 'power-course')}
+						className="w-full"
+						min={0}
+						precision={0}
+					/>
+				</Item>
 				<FiSwitch
 					formItemProps={{
 						name: ['show_rest_stock'],

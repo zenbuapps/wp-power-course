@@ -82,6 +82,8 @@ export type TProductRecord = {
 	sale_price: string
 	on_sale: boolean
 	total_sales: number
+	/** 前台顯示用額外銷量（Issue #269），前台顯示 = total_sales + 此值 */
+	extra_sales_count?: number
 	stock: number | null
 	stock_status: TStockStatus
 	manage_stock: boolean

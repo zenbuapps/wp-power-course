@@ -2,13 +2,13 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Power Course 1.8.24\n"
+"Project-Id-Version: Power Course 1.8.25\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugins/power-course\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"POT-Creation-Date: 2026-12-16T17:06:50.391Z\n"
+"POT-Creation-Date: 2026-12-17T17:11:15.936Z\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: J7 <j7.dev.gg@gmail.com>\n"
 "Language-Team: J7 <j7.dev.gg@gmail.com>\n"
@@ -88,40 +88,40 @@ msgstr ""
 msgid "Guest"
 msgstr ""
 
-#: inc/classes/Api/Course.php:574
-#: inc/classes/Api/Product.php:802
+#: inc/classes/Api/Course.php:577
+#: inc/classes/Api/Product.php:805
 msgid "Added successfully"
 msgstr ""
 
-#: inc/classes/Api/Course.php:684
+#: inc/classes/Api/Course.php:687
 msgid "Switch target type only supports simple or external."
 msgstr ""
 
-#: inc/classes/Api/Course.php:825
-#: inc/classes/Api/Course.php:996
+#: inc/classes/Api/Course.php:828
+#: inc/classes/Api/Course.php:1000
 msgid "product_url is required for external courses"
 msgstr ""
 
-#: inc/classes/Api/Course.php:840
+#: inc/classes/Api/Course.php:843
 #: inc/templates/components/card/single-product-external.php:29
 #: inc/templates/pages/course-product/body.php:195
 msgid "Visit course"
 msgstr ""
 
-#: inc/classes/Api/Course.php:1005
+#: inc/classes/Api/Course.php:1009
 msgid "product_url must start with http:// or https://"
 msgstr ""
 
-#: inc/classes/Api/Course.php:1014
+#: inc/classes/Api/Course.php:1018
 msgid "product_url format is invalid, please provide a complete URL"
 msgstr ""
 
-#: inc/classes/Api/Course.php:1097
-#: inc/classes/Api/Course.php:1107
+#: inc/classes/Api/Course.php:1101
+#: inc/classes/Api/Course.php:1111
 msgid "trial_videos must be an array"
 msgstr ""
 
-#: inc/classes/Api/Course.php:1117
+#: inc/classes/Api/Course.php:1121
 #: js/src/components/formItem/TrialVideosList/index.tsx:101
 #. translators: %d: 試看影片數量上限
 #. %d: 試看影片數量上限
@@ -129,28 +129,28 @@ msgstr ""
 msgid "At most %d trial videos can be added"
 msgstr ""
 
-#: inc/classes/Api/Course.php:1129
+#: inc/classes/Api/Course.php:1133
 msgid "Each trial video must be an object"
 msgstr ""
 
-#: inc/classes/Api/Course.php:1136
+#: inc/classes/Api/Course.php:1140
 msgid "Each trial video must contain \"type\" field"
 msgstr ""
 
-#: inc/classes/Api/Course.php:1198
-#: inc/classes/Api/Product.php:358
+#: inc/classes/Api/Course.php:1202
+#: inc/classes/Api/Product.php:359
 #: inc/classes/PowerEmail/Resources/Email/Api.php:393
 #: inc/classes/Resources/Chapter/Core/Api.php:267
 msgid "Updated successfully"
 msgstr ""
 
-#: inc/classes/Api/Course.php:1230
+#: inc/classes/Api/Course.php:1234
 msgid "Failed to delete course data"
 msgstr ""
 
-#: inc/classes/Api/Course.php:1237
-#: inc/classes/Api/Course.php:1269
-#: inc/classes/Api/Product.php:1032
+#: inc/classes/Api/Course.php:1241
+#: inc/classes/Api/Course.php:1273
+#: inc/classes/Api/Product.php:1035
 #: inc/classes/PowerEmail/Resources/Email/Api.php:569
 #: inc/classes/PowerEmail/Resources/Email/Api.php:592
 #: inc/classes/Resources/Chapter/Core/Api.php:292
@@ -158,8 +158,8 @@ msgstr ""
 msgid "Deleted successfully"
 msgstr ""
 
-#: inc/classes/Api/Course.php:1257
-#: inc/classes/Api/Product.php:1020
+#: inc/classes/Api/Course.php:1261
+#: inc/classes/Api/Product.php:1023
 msgid "Failed to delete, please provide ID"
 msgstr ""
 
@@ -2360,42 +2360,42 @@ msgstr ""
 msgid "Duplicated successfully"
 msgstr ""
 
-#: inc/classes/Api/Product.php:288
+#: inc/classes/Api/Product.php:289
 msgid "Modification failed, unknown action"
 msgstr ""
 
-#: inc/classes/Api/Product.php:323
+#: inc/classes/Api/Product.php:324
 #: inc/classes/Shortcodes/General.php:406
 #: inc/classes/Shortcodes/General.php:441
 msgid "Product not found"
 msgstr ""
 
-#: inc/classes/Api/Product.php:414
+#: inc/classes/Api/Product.php:415
 msgid "Bound successfully"
 msgstr ""
 
-#: inc/classes/Api/Product.php:461
-#: inc/classes/Api/Product.php:982
+#: inc/classes/Api/Product.php:462
+#: inc/classes/Api/Product.php:985
 #: inc/classes/Api/User.php:215
 #: inc/classes/Api/User.php:831
 #: js/src/components/user/StudentEditModal/index.tsx:163
 msgid "Modified successfully"
 msgstr ""
 
-#: inc/classes/Api/Product.php:517
+#: inc/classes/Api/Product.php:518
 #: js/src/components/product/UnbindCourses/index.tsx:41
 msgid "Unbound successfully"
 msgstr ""
 
-#: inc/classes/Api/Product.php:852
+#: inc/classes/Api/Product.php:855
 msgid "Sorted successfully"
 msgstr ""
 
-#: inc/classes/Api/Product.php:882
+#: inc/classes/Api/Product.php:885
 msgid "Modification failed, product not found"
 msgstr ""
 
-#: inc/classes/Api/Product.php:1077
+#: inc/classes/Api/Product.php:1083
 #. translators: 1: 商品 ID, 2: 目前數量
 #, php-format
 msgid ""
@@ -2403,19 +2403,19 @@ msgid ""
 "%2$d"
 msgstr ""
 
-#: inc/classes/Api/Product.php:1360
+#: inc/classes/Api/Product.php:1366
 msgid ""
 "The scheduled time has already passed, so the bundle has been taken offline "
 "immediately."
 msgstr ""
 
-#: inc/classes/Api/Product.php:1361
+#: inc/classes/Api/Product.php:1367
 msgid ""
 "The scheduled time has already passed, so the bundle has been published "
 "immediately."
 msgstr ""
 
-#: inc/classes/Api/Product.php:1369
+#: inc/classes/Api/Product.php:1375
 msgid ""
 "The bundle has been set to draft and will be published automatically at the "
 "scheduled online time."
@@ -4521,7 +4521,7 @@ msgstr ""
 msgid "Remaining"
 msgstr ""
 
-#: inc/templates/components/customer_amount/index.php:48
+#: inc/templates/components/customer_amount/index.php:50
 #. translators: %d: 學員人數
 #, php-format
 msgid "%d students have purchased this bundle"
@@ -4560,7 +4560,7 @@ msgstr ""
 msgid "%s left in stock"
 msgstr ""
 
-#: inc/templates/components/stock/total_sales.php:37
+#: inc/templates/components/stock/total_sales.php:38
 #. translators: %s: 已售出數量
 #, php-format
 msgid "%s sold"
@@ -5064,7 +5064,12 @@ msgstr ""
 msgid "Active"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:272
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:333
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:76
+msgid "Actual sales + "
+msgstr ""
+
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:289
 msgid "Actual student count + "
 msgstr ""
 
@@ -5104,7 +5109,7 @@ msgstr ""
 msgid "Add course"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:510
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:527
 #. %s: 課程名稱
 msgid "Add current course %s"
 msgstr ""
@@ -5203,11 +5208,11 @@ msgstr ""
 msgid "Allow file submission"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:329
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:346
 msgid "Allow purchased users to review course"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:334
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:351
 msgid ""
 "Allow purchased users to review the course. You can also design it to only "
 "collect user reviews without displaying them."
@@ -5342,15 +5347,15 @@ msgstr ""
 msgid "Auto fill"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:534
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:551
 msgid "Auto offline time"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:527
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:544
 msgid "Auto online time"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:521
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:538
 msgid "Auto online/offline schedule"
 msgstr ""
 
@@ -5538,7 +5543,7 @@ msgid "Bundle Type Display Text"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/index.tsx:204
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:371
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:388
 msgid "Bundles"
 msgstr ""
 
@@ -5660,7 +5665,7 @@ msgstr ""
 msgid "City"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:352
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:369
 msgid "Classroom Settings"
 msgstr ""
 
@@ -5865,7 +5870,7 @@ msgstr ""
 msgid "Course Description"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:282
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:299
 msgid "Course Details"
 msgstr ""
 
@@ -5873,7 +5878,7 @@ msgstr ""
 msgid "Course Free Preview Videos"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:211
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:228
 msgid "Course Information"
 msgstr ""
 
@@ -5985,7 +5990,7 @@ msgstr ""
 msgid "Current cart contains:"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:426
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:443
 msgid "Current Course"
 msgstr ""
 
@@ -6002,7 +6007,7 @@ msgstr ""
 msgid "Custom code"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:178
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:195
 msgid "Custom course rating"
 msgstr ""
 
@@ -6298,7 +6303,7 @@ msgstr ""
 msgid "Enable"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:357
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:374
 msgid "Enable sequential learning mode"
 msgstr ""
 
@@ -6332,7 +6337,7 @@ msgstr ""
 msgid "Enter keyword and press ENTER to search, maximum 20 records per search"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:343
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:360
 msgid "Enter keywords and press ENTER to search. Up to 20 results per query"
 msgstr ""
 
@@ -6606,7 +6611,7 @@ msgstr ""
 msgid "Failed to upload subtitle"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:127
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:144
 msgid "Featured Course"
 msgstr ""
 
@@ -6648,7 +6653,7 @@ msgstr ""
 msgid "Finished lessons count"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:411
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:428
 msgid "Fix mobile CTA at bottom (< 810px)"
 msgstr ""
 
@@ -6698,15 +6703,30 @@ msgstr ""
 msgid "Free trial"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:327
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:344
 msgid "Freely customize your bundle by selecting products to include"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:199
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:326
+msgid ""
+"Frontend displayed \"OO students have purchased this bundle\" = actual "
+"sales + padded sales count. Reports and bestseller rankings still use "
+"actual sales."
+msgstr ""
+
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:216
 msgid "Frontend displayed review count = actual review count + padded review count"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:265
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:69
+msgid ""
+"Frontend displayed sales = actual sales + padded sales count. Applies to "
+"\"Sold OO units\" on the course page and \"OO students have purchased\" on "
+"the single course card. Reports and bestseller rankings still use actual "
+"sales."
+msgstr ""
+
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:282
 msgid ""
 "Frontend displayed student count = actual student count + padded student "
 "count"
@@ -7222,7 +7242,7 @@ msgstr ""
 msgid "Missing required parameters"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:412
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:429
 msgid ""
 "Mobile CTA: if there is only one course, it will directly add the course "
 "and go to checkout; if there are multiple bundles, it will scroll to the "
@@ -7522,11 +7542,11 @@ msgstr ""
 msgid "Only show courses that users have not been granted access to"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:387
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:404
 msgid "Only takes effect when you have set the course stock quantity"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:72
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:89
 msgid "OO units remaining"
 msgstr ""
 
@@ -7593,11 +7613,16 @@ msgstr ""
 msgid "Out of stock"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:197
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:214
 msgid "Padded review count"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:263
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:325
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:67
+msgid "Padded sales count"
+msgstr ""
+
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:280
 msgid "Padded student count"
 msgstr ""
 
@@ -7654,7 +7679,7 @@ msgstr ""
 
 #: js/src/pages/admin/Analytics/utils/index.tsx:128
 #: js/src/pages/admin/Analytics/utils/index.tsx:176
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:273
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:290
 msgid "people"
 msgstr ""
 
@@ -7791,7 +7816,7 @@ msgstr ""
 msgid "Please type the confirmation text above"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:98
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:115
 msgid "Popular Course"
 msgstr ""
 
@@ -7808,8 +7833,8 @@ msgid "Prevent your hard-recorded videos from being pirated"
 msgstr ""
 
 #: js/src/components/chapters/Edit.tsx:105
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:185
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:186
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:202
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:203
 msgid "Preview"
 msgstr ""
 
@@ -8238,7 +8263,7 @@ msgstr ""
 msgid "Scheduled time"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:540
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:557
 msgid "Scheduling is based on the site timezone"
 msgstr ""
 
@@ -8422,23 +8447,23 @@ msgid "Shortcodes"
 msgstr ""
 
 #: inc/assets/src/events/comment/components/CommentItem.ts:190
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:109
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:139
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:100
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:126
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:156
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:57
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:70
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:83
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:87
 msgid "Show"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:220
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:237
 msgid "Show \"Course fully launched\""
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:376
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:393
 msgid "Show \"OO students have purchased this bundle\" text"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:386
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:403
 msgid "Show \"OO units remaining\" text"
 msgstr ""
 
@@ -8450,32 +8475,32 @@ msgstr ""
 msgid "Show all courses granted to the user"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:296
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:313
 msgid "Show chapters"
 msgstr ""
 
 #: js/src/components/chapters/Edit.tsx:157
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:302
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:319
 msgid "Show comments"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:235
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:252
 msgid "Show course duration"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:172
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:189
 msgid "Show course rating stars"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:227
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:244
 msgid "Show course start date"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:257
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:274
 msgid "Show course students"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:287
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:304
 msgid "Show introduction"
 msgstr ""
 
@@ -8483,19 +8508,19 @@ msgstr ""
 msgid "Show more filters"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:243
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:260
 msgid "Show number of chapters"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:424
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:441
 msgid "Show price in mobile CTA"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:310
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:327
 msgid "Show Q&A"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:317
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:334
 msgid "Show reviews"
 msgstr ""
 
@@ -8503,11 +8528,11 @@ msgstr ""
 msgid "Show timely announcements above the course tabs on the sales page."
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:325
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:342
 msgid "Show user course reviews"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:250
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:267
 msgid "Show watch time"
 msgstr ""
 
@@ -8610,7 +8635,7 @@ msgstr ""
 msgid "Start date"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:159
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:176
 msgid "Start Learning Now"
 msgstr ""
 
@@ -8634,7 +8659,7 @@ msgstr ""
 msgid "Status"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:397
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:414
 msgid "Sticky bundles on desktop (>= 810px)"
 msgstr ""
 
@@ -9127,7 +9152,7 @@ msgstr ""
 msgid "Username is required"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:338
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:355
 msgid ""
 "Users must meet both conditions \"Purchased course\" and \"Not yet reviewed "
 "this course\" to review the course"
@@ -9189,7 +9214,7 @@ msgstr ""
 msgid "Virtual product"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:544
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:561
 msgid "Virtual Product"
 msgstr ""
 
@@ -9285,7 +9310,7 @@ msgid ""
 "period; re-granting access after revocation starts a new round."
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:425
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:442
 msgid ""
 "When disabled, the fixed mobile CTA hides the price and the enroll button "
 "expands to full width. Useful when bundles have different prices and the "
@@ -9314,13 +9339,13 @@ msgstr ""
 msgid "When enabled, course products will not be found in search results."
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:401
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:418
 msgid ""
 "When enabled, if your course introduction is too long, the bundles on the "
 "side will stick to the screen"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:358
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:375
 msgid ""
 "When enabled, students must complete chapters in order. The next chapter "
 "will only unlock after the current one is completed."
@@ -9403,7 +9428,7 @@ msgstr ""
 msgid "You have finished this chapter."
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:336
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:353
 msgid ""
 "You may also skip adding any product and simply create a subscription "
 "bundle for the course"

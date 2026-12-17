@@ -87,40 +87,40 @@ msgstr "留言刪除成功"
 msgid "Guest"
 msgstr "訪客"
 
-#: inc/classes/Api/Course.php:574
-#: inc/classes/Api/Product.php:802
+#: inc/classes/Api/Course.php:577
+#: inc/classes/Api/Product.php:805
 msgid "Added successfully"
 msgstr "新增成功"
 
-#: inc/classes/Api/Course.php:684
+#: inc/classes/Api/Course.php:687
 msgid "Switch target type only supports simple or external."
 msgstr "切換目標類型僅支援 simple 或 external"
 
-#: inc/classes/Api/Course.php:825
-#: inc/classes/Api/Course.php:996
+#: inc/classes/Api/Course.php:828
+#: inc/classes/Api/Course.php:1000
 msgid "product_url is required for external courses"
 msgstr "外部課程必須提供 product_url"
 
-#: inc/classes/Api/Course.php:840
+#: inc/classes/Api/Course.php:843
 #: inc/templates/components/card/single-product-external.php:29
 #: inc/templates/pages/course-product/body.php:195
 msgid "Visit course"
 msgstr "前往課程"
 
-#: inc/classes/Api/Course.php:1005
+#: inc/classes/Api/Course.php:1009
 msgid "product_url must start with http:// or https://"
 msgstr "product_url 必須以 http:// 或 https:// 開頭"
 
-#: inc/classes/Api/Course.php:1014
+#: inc/classes/Api/Course.php:1018
 msgid "product_url format is invalid, please provide a complete URL"
 msgstr "product_url 格式錯誤，請提供完整的 URL"
 
-#: inc/classes/Api/Course.php:1097
-#: inc/classes/Api/Course.php:1107
+#: inc/classes/Api/Course.php:1101
+#: inc/classes/Api/Course.php:1111
 msgid "trial_videos must be an array"
 msgstr "trial_videos 必須是陣列"
 
-#: inc/classes/Api/Course.php:1117
+#: inc/classes/Api/Course.php:1121
 #: js/src/components/formItem/TrialVideosList/index.tsx:101
 #. translators: %d: 試看影片數量上限
 #. %d: 試看影片數量上限
@@ -128,28 +128,28 @@ msgstr "trial_videos 必須是陣列"
 msgid "At most %d trial videos can be added"
 msgstr "最多可新增 %d 部"
 
-#: inc/classes/Api/Course.php:1129
+#: inc/classes/Api/Course.php:1133
 msgid "Each trial video must be an object"
 msgstr "每部試看影片必須是物件"
 
-#: inc/classes/Api/Course.php:1136
+#: inc/classes/Api/Course.php:1140
 msgid "Each trial video must contain \"type\" field"
 msgstr "每部試看影片必須包含 type 欄位"
 
-#: inc/classes/Api/Course.php:1198
-#: inc/classes/Api/Product.php:358
+#: inc/classes/Api/Course.php:1202
+#: inc/classes/Api/Product.php:359
 #: inc/classes/PowerEmail/Resources/Email/Api.php:393
 #: inc/classes/Resources/Chapter/Core/Api.php:267
 msgid "Updated successfully"
 msgstr "更新成功"
 
-#: inc/classes/Api/Course.php:1230
+#: inc/classes/Api/Course.php:1234
 msgid "Failed to delete course data"
 msgstr "刪除課程資料失敗"
 
-#: inc/classes/Api/Course.php:1237
-#: inc/classes/Api/Course.php:1269
-#: inc/classes/Api/Product.php:1032
+#: inc/classes/Api/Course.php:1241
+#: inc/classes/Api/Course.php:1273
+#: inc/classes/Api/Product.php:1035
 #: inc/classes/PowerEmail/Resources/Email/Api.php:569
 #: inc/classes/PowerEmail/Resources/Email/Api.php:592
 #: inc/classes/Resources/Chapter/Core/Api.php:292
@@ -157,8 +157,8 @@ msgstr "刪除課程資料失敗"
 msgid "Deleted successfully"
 msgstr "刪除成功"
 
-#: inc/classes/Api/Course.php:1257
-#: inc/classes/Api/Product.php:1020
+#: inc/classes/Api/Course.php:1261
+#: inc/classes/Api/Product.php:1023
 msgid "Failed to delete, please provide ID"
 msgstr "刪除失敗，請提供 ID"
 
@@ -2255,56 +2255,56 @@ msgstr "是否移除成功"
 msgid "Duplicated successfully"
 msgstr "複製成功"
 
-#: inc/classes/Api/Product.php:288
+#: inc/classes/Api/Product.php:289
 msgid "Modification failed, unknown action"
 msgstr "修改失敗，未知的操作"
 
-#: inc/classes/Api/Product.php:323
+#: inc/classes/Api/Product.php:324
 #: inc/classes/Shortcodes/General.php:406
 #: inc/classes/Shortcodes/General.php:441
 msgid "Product not found"
 msgstr "找不到商品"
 
-#: inc/classes/Api/Product.php:414
+#: inc/classes/Api/Product.php:415
 msgid "Bound successfully"
 msgstr "綁定成功"
 
-#: inc/classes/Api/Product.php:461
-#: inc/classes/Api/Product.php:982
+#: inc/classes/Api/Product.php:462
+#: inc/classes/Api/Product.php:985
 #: inc/classes/Api/User.php:215
 #: inc/classes/Api/User.php:831
 #: js/src/components/user/StudentEditModal/index.tsx:163
 msgid "Modified successfully"
 msgstr "修改成功"
 
-#: inc/classes/Api/Product.php:517
+#: inc/classes/Api/Product.php:518
 #: js/src/components/product/UnbindCourses/index.tsx:41
 msgid "Unbound successfully"
 msgstr "解除綁定成功"
 
-#: inc/classes/Api/Product.php:852
+#: inc/classes/Api/Product.php:855
 msgid "Sorted successfully"
 msgstr "排序成功"
 
-#: inc/classes/Api/Product.php:882
+#: inc/classes/Api/Product.php:885
 msgid "Modification failed, product not found"
 msgstr "修改失敗，找不到商品"
 
-#: inc/classes/Api/Product.php:1077
+#: inc/classes/Api/Product.php:1083
 #. translators: 1: 商品 ID, 2: 目前數量
 #, php-format
 msgid "Product %1$s quantity must be a positive integer (>= 1), current value is %2$d"
 msgstr "商品 %1$s 數量必須為正整數（>= 1），目前數值為 %2$d"
 
-#: inc/classes/Api/Product.php:1360
+#: inc/classes/Api/Product.php:1366
 msgid "The scheduled time has already passed, so the bundle has been taken offline immediately."
 msgstr "排程時間已過，方案已立即下線。"
 
-#: inc/classes/Api/Product.php:1361
+#: inc/classes/Api/Product.php:1367
 msgid "The scheduled time has already passed, so the bundle has been published immediately."
 msgstr "排程時間已過，方案已立即上線。"
 
-#: inc/classes/Api/Product.php:1369
+#: inc/classes/Api/Product.php:1375
 msgid "The bundle has been set to draft and will be published automatically at the scheduled online time."
 msgstr "方案已轉為草稿，將於設定的上線時間自動發佈。"
 
@@ -4390,7 +4390,7 @@ msgstr "免費"
 msgid "Remaining"
 msgstr "剩餘"
 
-#: inc/templates/components/customer_amount/index.php:48
+#: inc/templates/components/customer_amount/index.php:50
 #. translators: %d: 學員人數
 #, php-format
 msgid "%d students have purchased this bundle"
@@ -4429,7 +4429,7 @@ msgstr "$product_comment 不是 WP_Comment 實例"
 msgid "%s left in stock"
 msgstr "庫存剩餘 %s"
 
-#: inc/templates/components/stock/total_sales.php:37
+#: inc/templates/components/stock/total_sales.php:38
 #. translators: %s: 已售出數量
 #, php-format
 msgid "%s sold"
@@ -4912,7 +4912,12 @@ msgstr "操作"
 msgid "Active"
 msgstr "生效中"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:272
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:333
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:76
+msgid "Actual sales + "
+msgstr "實際銷量 + "
+
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:289
 msgid "Actual student count + "
 msgstr "實際學員人數 + "
 
@@ -4952,7 +4957,7 @@ msgstr "新增留言"
 msgid "Add course"
 msgstr "新增課程"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:510
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:527
 #. %s: 課程名稱
 msgid "Add current course %s"
 msgstr "新增目前課程 %s"
@@ -5045,11 +5050,11 @@ msgstr "允許延期出貨"
 msgid "Allow file submission"
 msgstr "允許檔案繳交"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:329
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:346
 msgid "Allow purchased users to review course"
 msgstr "允許已購買的使用者評價課程"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:334
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:351
 msgid "Allow purchased users to review the course. You can also design it to only collect user reviews without displaying them."
 msgstr "允許已購買的使用者評價課程。您也可以設計成只收集使用者評價但不顯示。"
 
@@ -5182,15 +5187,15 @@ msgstr "已授權學員"
 msgid "Auto fill"
 msgstr "自動填入"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:534
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:551
 msgid "Auto offline time"
 msgstr "自動下線時間"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:527
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:544
 msgid "Auto online time"
 msgstr "自動上線時間"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:521
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:538
 msgid "Auto online/offline schedule"
 msgstr "自動上下線排程"
 
@@ -5375,7 +5380,7 @@ msgid "Bundle Type Display Text"
 msgstr "銷售方案類型顯示文字"
 
 #: js/src/pages/admin/Courses/Edit/index.tsx:204
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:371
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:388
 msgid "Bundles"
 msgstr "銷售方案"
 
@@ -5489,7 +5494,7 @@ msgstr "選擇行動版捲動時要吸附在頂端的元素。只吸附分頁可
 msgid "City"
 msgstr "城市"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:352
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:369
 msgid "Classroom Settings"
 msgstr "教室設定"
 
@@ -5690,7 +5695,7 @@ msgstr "課程封面影片"
 msgid "Course Description"
 msgstr "課程描述"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:282
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:299
 msgid "Course Details"
 msgstr "課程詳細資訊"
 
@@ -5698,7 +5703,7 @@ msgstr "課程詳細資訊"
 msgid "Course Free Preview Videos"
 msgstr "課程試看影片"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:211
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:228
 msgid "Course Information"
 msgstr "課程資訊"
 
@@ -5806,7 +5811,7 @@ msgstr "當前購物車"
 msgid "Current cart contains:"
 msgstr "用戶當前購物車包含："
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:426
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:443
 msgid "Current Course"
 msgstr "目前課程"
 
@@ -5823,7 +5828,7 @@ msgstr "Cursor"
 msgid "Custom code"
 msgstr "自訂程式碼"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:178
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:195
 msgid "Custom course rating"
 msgstr "自訂課程評分"
 
@@ -6112,7 +6117,7 @@ msgstr "信件 %s 已成功刪除"
 msgid "Enable"
 msgstr "啟用"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:357
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:374
 msgid "Enable sequential learning mode"
 msgstr "啟用循序學習模式"
 
@@ -6144,7 +6149,7 @@ msgstr "輸入 0 可停用浮水印。建議數量為 3-10，過多會影響觀�
 msgid "Enter keyword and press ENTER to search, maximum 20 records per search"
 msgstr "輸入關鍵字並按 ENTER 搜尋，每次搜尋最多 20 筆紀錄"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:343
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:360
 msgid "Enter keywords and press ENTER to search. Up to 20 results per query"
 msgstr "輸入關鍵字並按 ENTER 搜尋，每次查詢最多 20 筆結果"
 
@@ -6414,7 +6419,7 @@ msgstr "附件上傳失敗"
 msgid "Failed to upload subtitle"
 msgstr "上傳字幕失敗"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:127
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:144
 msgid "Featured Course"
 msgstr "精選課程"
 
@@ -6456,7 +6461,7 @@ msgstr "已完成"
 msgid "Finished lessons count"
 msgstr "已完成的小節數"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:411
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:428
 msgid "Fix mobile CTA at bottom (< 810px)"
 msgstr "行動裝置 CTA 固定於底部（< 810px）"
 
@@ -6502,15 +6507,23 @@ msgstr "永久"
 msgid "Free trial"
 msgstr "免費試用"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:327
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:344
 msgid "Freely customize your bundle by selecting products to include"
 msgstr "自由選擇要組合的商品，打造您的銷售方案"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:199
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:326
+msgid "Frontend displayed \"OO students have purchased this bundle\" = actual sales + padded sales count. Reports and bestseller rankings still use actual sales."
+msgstr "前台顯示的「OO 位學員已購買此方案」= 實際銷量 + 灌水銷量。報表與暢銷排行仍使用實際銷量。"
+
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:216
 msgid "Frontend displayed review count = actual review count + padded review count"
 msgstr "前台顯示評論數 = 實際評論數 + 灌水評論數"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:265
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:69
+msgid "Frontend displayed sales = actual sales + padded sales count. Applies to \"Sold OO units\" on the course page and \"OO students have purchased\" on the single course card. Reports and bestseller rankings still use actual sales."
+msgstr "前台顯示銷量 = 實際銷量 + 灌水銷量。套用於課程頁的「已售出 OO 個」與單堂課方案卡的「OO 位學員已購買」。報表與暢銷排行仍使用實際銷量。"
+
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:282
 msgid "Frontend displayed student count = actual student count + padded student count"
 msgstr "前台顯示學員數 = 實際學員數 + 灌水學員數"
 
@@ -7010,7 +7023,7 @@ msgstr "缺少 %s"
 msgid "Missing required parameters"
 msgstr "缺少必要參數"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:412
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:429
 msgid "Mobile CTA: if there is only one course, it will directly add the course and go to checkout; if there are multiple bundles, it will scroll to the bundles section for user selection"
 msgstr "手機 CTA：若只有一個課程，會直接加入課程並前往結帳；若有多個銷售方案，會捲動至銷售方案區供使用者選擇"
 
@@ -7304,11 +7317,11 @@ msgstr "僅在教室內上傳的 PDF 才會顯示浮水印"
 msgid "Only show courses that users have not been granted access to"
 msgstr "僅顯示使用者尚未取得權限的課程"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:387
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:404
 msgid "Only takes effect when you have set the course stock quantity"
 msgstr "僅在已設定課程庫存數量時生效"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:72
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:89
 msgid "OO units remaining"
 msgstr "剩餘 OO 件"
 
@@ -7375,11 +7388,16 @@ msgstr "其他設定"
 msgid "Out of stock"
 msgstr "已售完"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:197
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:214
 msgid "Padded review count"
 msgstr "灌水評論數"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:263
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:325
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:67
+msgid "Padded sales count"
+msgstr "灌水銷量"
+
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:280
 msgid "Padded student count"
 msgstr "灌水學員數"
 
@@ -7436,7 +7454,7 @@ msgstr "待審核"
 
 #: js/src/pages/admin/Analytics/utils/index.tsx:128
 #: js/src/pages/admin/Analytics/utils/index.tsx:176
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:273
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:290
 msgid "people"
 msgstr "人"
 
@@ -7573,7 +7591,7 @@ msgstr "請再試一次"
 msgid "Please type the confirmation text above"
 msgstr "請輸入上方的確認文字"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:98
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:115
 msgid "Popular Course"
 msgstr "熱門課程"
 
@@ -7590,8 +7608,8 @@ msgid "Prevent your hard-recorded videos from being pirated"
 msgstr "防止您辛苦錄製的影片被盜用"
 
 #: js/src/components/chapters/Edit.tsx:105
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:185
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:186
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:202
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:203
 msgid "Preview"
 msgstr "預覽"
 
@@ -8016,7 +8034,7 @@ msgstr "排程作業"
 msgid "Scheduled time"
 msgstr "排程時間"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:540
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:557
 msgid "Scheduling is based on the site timezone"
 msgstr "排程時間以站台時區為準"
 
@@ -8197,23 +8215,23 @@ msgid "Shortcodes"
 msgstr "短代碼"
 
 #: inc/assets/src/events/comment/components/CommentItem.ts:190
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:109
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:139
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:100
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:126
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:156
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:57
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:70
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:83
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:87
 msgid "Show"
 msgstr "顯示"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:220
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:237
 msgid "Show \"Course fully launched\""
 msgstr "顯示「課程已完整上架」"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:376
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:393
 msgid "Show \"OO students have purchased this bundle\" text"
 msgstr "顯示「已有 OO 位學員購買此銷售方案」文字"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:386
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:403
 msgid "Show \"OO units remaining\" text"
 msgstr "顯示「剩餘 OO 個」文字"
 
@@ -8225,32 +8243,32 @@ msgstr "顯示用戶所有課程"
 msgid "Show all courses granted to the user"
 msgstr "顯示授予該用戶的所有課程"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:296
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:313
 msgid "Show chapters"
 msgstr "顯示章節"
 
 #: js/src/components/chapters/Edit.tsx:157
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:302
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:319
 msgid "Show comments"
 msgstr "顯示留言"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:235
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:252
 msgid "Show course duration"
 msgstr "顯示課程時長"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:172
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:189
 msgid "Show course rating stars"
 msgstr "顯示課程評分星等"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:227
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:244
 msgid "Show course start date"
 msgstr "顯示課程開課日期"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:257
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:274
 msgid "Show course students"
 msgstr "顯示課程學員"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:287
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:304
 msgid "Show introduction"
 msgstr "顯示介紹"
 
@@ -8258,19 +8276,19 @@ msgstr "顯示介紹"
 msgid "Show more filters"
 msgstr "顯示更多篩選"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:243
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:260
 msgid "Show number of chapters"
 msgstr "顯示章節數"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:424
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:441
 msgid "Show price in mobile CTA"
 msgstr "行動裝置 CTA 顯示價格"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:310
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:327
 msgid "Show Q&A"
 msgstr "顯示問答"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:317
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:334
 msgid "Show reviews"
 msgstr "顯示評論"
 
@@ -8278,11 +8296,11 @@ msgstr "顯示評論"
 msgid "Show timely announcements above the course tabs on the sales page."
 msgstr "在銷售頁的課程 Tab 上方顯示時效性公告。"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:325
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:342
 msgid "Show user course reviews"
 msgstr "顯示用戶課程評論"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:250
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:267
 msgid "Show watch time"
 msgstr "顯示觀看時間"
 
@@ -8381,7 +8399,7 @@ msgstr "學員下載的 PDF 會蓋上名稱、Email 等資料，內容在下方�
 msgid "Start date"
 msgstr "開始日期"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:159
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:176
 msgid "Start Learning Now"
 msgstr "立即開始學習"
 
@@ -8405,7 +8423,7 @@ msgstr "縣市"
 msgid "Status"
 msgstr "狀態"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:397
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:414
 msgid "Sticky bundles on desktop (>= 810px)"
 msgstr "桌面版（>= 810px）銷售方案吸附"
 
@@ -8868,7 +8886,7 @@ msgstr "用戶名稱"
 msgid "Username is required"
 msgstr "用戶名稱為必填"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:338
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:355
 msgid "Users must meet both conditions \"Purchased course\" and \"Not yet reviewed this course\" to review the course"
 msgstr "用戶必須同時符合「已購買課程」與「尚未評論此課程」兩個條件，才能評論該課程"
 
@@ -8928,7 +8946,7 @@ msgstr "Vimeo 內嵌"
 msgid "Virtual product"
 msgstr "虛擬商品"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:544
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:561
 msgid "Virtual Product"
 msgstr "虛擬商品"
 
@@ -9020,7 +9038,7 @@ msgstr "課程上架時"
 msgid "When disabled, each student receives this email at most once per enrollment period; re-granting access after revocation starts a new round."
 msgstr "關閉後，每位學員在同一報名期間內最多只會收到一次此信；撤銷權限後重新取得權限會視為新的一輪。"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:425
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:442
 msgid "When disabled, the fixed mobile CTA hides the price and the enroll button expands to full width. Useful when bundles have different prices and the course price would mislead customers."
 msgstr "關閉後，行動裝置底部固定 CTA 不顯示價格，報名按鈕會撐滿整列。當銷售方案價格與課程本體不同、顯示課程價格可能誤導顧客時建議關閉。"
 
@@ -9040,11 +9058,11 @@ msgstr "啟用後，課程商品不會顯示在商店頁或彙整頁上。請改
 msgid "When enabled, course products will not be found in search results."
 msgstr "啟用後，課程商品將不會出現在搜尋結果中。"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:401
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:418
 msgid "When enabled, if your course introduction is too long, the bundles on the side will stick to the screen"
 msgstr "啟用後，若課程介紹過長，側邊的銷售方案會吸附在畫面上"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:358
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:375
 msgid "When enabled, students must complete chapters in order. The next chapter will only unlock after the current one is completed."
 msgstr "啟用後，學員必須依序完成章節。當前章節完成後，下一章節才會解鎖。"
 
@@ -9108,7 +9126,7 @@ msgstr "你可以在此放置任何 HTML、iframe 或 JavaScript 內嵌程式碼
 msgid "You have finished this chapter."
 msgstr "您已完成本章節。"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:336
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:353
 msgid "You may also skip adding any product and simply create a subscription bundle for the course"
 msgstr "你也可以不新增任何商品，直接為課程建立訂閱銷售方案"
 

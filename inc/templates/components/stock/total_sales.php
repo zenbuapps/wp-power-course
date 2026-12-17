@@ -3,6 +3,8 @@
  * 顯示已售總數
  */
 
+use J7\PowerCourse\Utils\SalesCount;
+
 $default_args = [
 	'product' => $GLOBALS['course'] ?? null,
 	'class'   => 'mt-1',
@@ -25,9 +27,8 @@ if (!$show_total_sales) {
 	return;
 }
 
-
-
-$total_sales = $product->get_total_sales();
+// 前台顯示用銷量 = 真實銷量 + 額外銷量（Issue #269），與「OO 位學員已購買」共用同一個數字
+$total_sales = SalesCount::get_display_total( $product );
 
 $color_class = 'bg-red-100 text-red-500';
 
