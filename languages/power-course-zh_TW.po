@@ -87,40 +87,40 @@ msgstr "留言刪除成功"
 msgid "Guest"
 msgstr "訪客"
 
-#: inc/classes/Api/Course.php:577
+#: inc/classes/Api/Course.php:578
 #: inc/classes/Api/Product.php:805
 msgid "Added successfully"
 msgstr "新增成功"
 
-#: inc/classes/Api/Course.php:687
+#: inc/classes/Api/Course.php:688
 msgid "Switch target type only supports simple or external."
 msgstr "切換目標類型僅支援 simple 或 external"
 
-#: inc/classes/Api/Course.php:828
-#: inc/classes/Api/Course.php:1000
+#: inc/classes/Api/Course.php:829
+#: inc/classes/Api/Course.php:1005
 msgid "product_url is required for external courses"
 msgstr "外部課程必須提供 product_url"
 
-#: inc/classes/Api/Course.php:843
+#: inc/classes/Api/Course.php:844
 #: inc/templates/components/card/single-product-external.php:29
 #: inc/templates/pages/course-product/body.php:195
 msgid "Visit course"
 msgstr "前往課程"
 
-#: inc/classes/Api/Course.php:1009
+#: inc/classes/Api/Course.php:1014
 msgid "product_url must start with http:// or https://"
 msgstr "product_url 必須以 http:// 或 https:// 開頭"
 
-#: inc/classes/Api/Course.php:1018
+#: inc/classes/Api/Course.php:1023
 msgid "product_url format is invalid, please provide a complete URL"
 msgstr "product_url 格式錯誤，請提供完整的 URL"
 
-#: inc/classes/Api/Course.php:1101
-#: inc/classes/Api/Course.php:1111
+#: inc/classes/Api/Course.php:1106
+#: inc/classes/Api/Course.php:1116
 msgid "trial_videos must be an array"
 msgstr "trial_videos 必須是陣列"
 
-#: inc/classes/Api/Course.php:1121
+#: inc/classes/Api/Course.php:1126
 #: js/src/components/formItem/TrialVideosList/index.tsx:101
 #. translators: %d: 試看影片數量上限
 #. %d: 試看影片數量上限
@@ -128,36 +128,36 @@ msgstr "trial_videos 必須是陣列"
 msgid "At most %d trial videos can be added"
 msgstr "最多可新增 %d 部"
 
-#: inc/classes/Api/Course.php:1133
+#: inc/classes/Api/Course.php:1138
 msgid "Each trial video must be an object"
 msgstr "每部試看影片必須是物件"
 
-#: inc/classes/Api/Course.php:1140
+#: inc/classes/Api/Course.php:1145
 msgid "Each trial video must contain \"type\" field"
 msgstr "每部試看影片必須包含 type 欄位"
 
-#: inc/classes/Api/Course.php:1202
+#: inc/classes/Api/Course.php:1207
 #: inc/classes/Api/Product.php:359
 #: inc/classes/PowerEmail/Resources/Email/Api.php:393
-#: inc/classes/Resources/Chapter/Core/Api.php:267
+#: inc/classes/Resources/Chapter/Core/Api.php:272
 msgid "Updated successfully"
 msgstr "更新成功"
 
-#: inc/classes/Api/Course.php:1234
+#: inc/classes/Api/Course.php:1239
 msgid "Failed to delete course data"
 msgstr "刪除課程資料失敗"
 
-#: inc/classes/Api/Course.php:1241
-#: inc/classes/Api/Course.php:1273
+#: inc/classes/Api/Course.php:1246
+#: inc/classes/Api/Course.php:1278
 #: inc/classes/Api/Product.php:1035
 #: inc/classes/PowerEmail/Resources/Email/Api.php:569
 #: inc/classes/PowerEmail/Resources/Email/Api.php:592
-#: inc/classes/Resources/Chapter/Core/Api.php:292
-#: inc/classes/Resources/Chapter/Core/Api.php:470
+#: inc/classes/Resources/Chapter/Core/Api.php:297
+#: inc/classes/Resources/Chapter/Core/Api.php:475
 msgid "Deleted successfully"
 msgstr "刪除成功"
 
-#: inc/classes/Api/Course.php:1261
+#: inc/classes/Api/Course.php:1266
 #: inc/classes/Api/Product.php:1023
 msgid "Failed to delete, please provide ID"
 msgstr "刪除失敗，請提供 ID"
@@ -2527,29 +2527,29 @@ msgstr "資料遷移成功"
 msgid "Migration failed"
 msgstr "資料遷移失敗"
 
-#: inc/classes/Compatibility/Compatibility.php:107
+#: inc/classes/Compatibility/Compatibility.php:114
 #. translators: %s: 外掛版本號
 #, php-format
 msgid "%s compatibility setup completed"
 msgstr "%s 相容性設定已完成"
 
-#: inc/classes/Compatibility/Compatibility.php:204
+#: inc/classes/Compatibility/Compatibility.php:211
 #. translators: %s: 資料表名稱
 #, php-format
 msgid "Table %s does not exist, cannot add identifier column"
 msgstr "資料表 %s 不存在，無法新增 identifier 欄位"
 
-#: inc/classes/Compatibility/Compatibility.php:235
+#: inc/classes/Compatibility/Compatibility.php:242
 msgid "Failed to add identifier column"
 msgstr "新增 identifier 欄位失敗"
 
-#: inc/classes/Compatibility/Compatibility.php:249
+#: inc/classes/Compatibility/Compatibility.php:256
 #. translators: %s: 資料表名稱
 #, php-format
 msgid "Identifier column added to table %s successfully"
 msgstr "已成功為資料表 %s 新增 identifier 欄位"
 
-#: inc/classes/Compatibility/Compatibility.php:257
+#: inc/classes/Compatibility/Compatibility.php:264
 msgid "Exception occurred while adding identifier column"
 msgstr "新增 identifier 欄位時發生例外"
 
@@ -3170,7 +3170,7 @@ msgid "Failed to save submission"
 msgstr "繳交失敗，請稍後再試"
 
 #: inc/classes/Resources/Assignment/Service/Submission.php:140
-#: inc/classes/Resources/Chapter/Core/Api.php:344
+#: inc/classes/Resources/Chapter/Core/Api.php:349
 #: inc/templates/components/assignment/section.php:86
 msgid "This chapter is not yet unlocked. Please complete the previous chapters first."
 msgstr "此章節尚未解鎖，請先完成前面的章節。"
@@ -3253,43 +3253,43 @@ msgstr "CSV 解析失敗"
 msgid "You are not enrolled in this course"
 msgstr "尚未報名此課程"
 
-#: inc/classes/Resources/Chapter/Core/Api.php:191
+#: inc/classes/Resources/Chapter/Core/Api.php:196
 msgid "This course has sequential learning enabled. Changing the chapter order will affect students' chapter unlock status."
 msgstr "此課程已啟用循序學習。變更章節順序將影響學員的章節解鎖狀態。"
 
-#: inc/classes/Resources/Chapter/Core/Api.php:200
+#: inc/classes/Resources/Chapter/Core/Api.php:205
 msgid "Sort order updated successfully"
 msgstr "排序更新成功"
 
-#: inc/classes/Resources/Chapter/Core/Api.php:332
+#: inc/classes/Resources/Chapter/Core/Api.php:337
 msgid "Course not found"
 msgstr "找不到課程"
 
-#: inc/classes/Resources/Chapter/Core/Api.php:385
+#: inc/classes/Resources/Chapter/Core/Api.php:390
 #. translators: %s: 單元名稱
 #, php-format
 msgid "Lesson \"%s\" marked as finished"
 msgstr "小節「%s」已標記為完成"
 
-#: inc/classes/Resources/Chapter/Core/Api.php:390
+#: inc/classes/Resources/Chapter/Core/Api.php:395
 #. translators: %s: 單元名稱
 #, php-format
 msgid "Failed to mark lesson \"%s\" as finished"
 msgstr "將小節「%s」標記為完成失敗"
 
-#: inc/classes/Resources/Chapter/Core/Api.php:397
+#: inc/classes/Resources/Chapter/Core/Api.php:402
 #. translators: %s: 單元名稱
 #, php-format
 msgid "Lesson \"%s\" marked as unfinished"
 msgstr "小節「%s」已標記為未完成"
 
-#: inc/classes/Resources/Chapter/Core/Api.php:402
+#: inc/classes/Resources/Chapter/Core/Api.php:407
 #. translators: %s: 單元名稱
 #, php-format
 msgid "Failed to mark lesson \"%s\" as unfinished"
 msgstr "將小節「%s」標記為未完成失敗"
 
-#: inc/classes/Resources/Chapter/Core/Api.php:464
+#: inc/classes/Resources/Chapter/Core/Api.php:469
 msgid "Failed to delete chapter data"
 msgstr "刪除章節資料失敗"
 
@@ -3415,19 +3415,19 @@ msgstr "章節已排程"
 msgid "chapter updated"
 msgstr "章節已更新"
 
-#: inc/classes/Resources/Chapter/Core/LifeCycle.php:108
+#: inc/classes/Resources/Chapter/Core/LifeCycle.php:111
 #. translators: 1: 章節名稱, 2: 章節 ID
 #, php-format
 msgid "First entered chapter “%1$s” #%2$d"
 msgstr "首次進入章節「%1$s」#%2$d"
 
-#: inc/classes/Resources/Chapter/Core/LifeCycle.php:152
+#: inc/classes/Resources/Chapter/Core/LifeCycle.php:155
 #. translators: 1: 章節名稱, 2: 章節 ID
 #, php-format
 msgid "Completed chapter “%1$s” #%2$d"
 msgstr "完成章節「%1$s」#%2$d"
 
-#: inc/classes/Resources/Chapter/Core/LifeCycle.php:184
+#: inc/classes/Resources/Chapter/Core/LifeCycle.php:187
 #. translators: 1: 章節名稱, 2: 章節 ID
 #, php-format
 msgid "Chapter “%1$s” #%2$d marked as unfinished"
@@ -3562,92 +3562,92 @@ msgstr "無限制"
 msgid "Unable to get time"
 msgstr "無法取得時間"
 
-#: inc/classes/Resources/Course/LifeCycle.php:107
+#: inc/classes/Resources/Course/LifeCycle.php:110
 #. translators: 1: 課程 ID, 2: 訂單 ID
 #, php-format
 msgid "Purchased product including course #%1$d access via order #%2$d"
 msgstr "透過訂單 #%2$d 購買的商品已包含課程 #%1$d 權限"
 
-#: inc/classes/Resources/Course/LifeCycle.php:147
+#: inc/classes/Resources/Course/LifeCycle.php:150
 #. translators: 1: 課程 ID, 2: 用戶 ID, 3: 到期日
 #, php-format
 msgid "Failed to update course expire date course_id: %1$d user_id: %2$d expire_date: %3$s"
 msgstr "更新課程到期日失敗 course_id：%1$d user_id：%2$d expire_date：%3$s"
 
-#: inc/classes/Resources/Course/LifeCycle.php:160
+#: inc/classes/Resources/Course/LifeCycle.php:163
 #. translators: 1: 課程 ID, 2: 用戶 ID, 3: meta key
 #, php-format
 msgid "Failed to update course grant time course_id: %1$d user_id: %2$d meta_key: %3$s"
 msgstr "更新課程授權時間失敗 course_id：%1$d user_id：%2$d meta_key：%3$s"
 
-#: inc/classes/Resources/Course/LifeCycle.php:177
+#: inc/classes/Resources/Course/LifeCycle.php:180
 #. translators: %s: 錯誤訊息
 #, php-format
 msgid "Failed to add student: %s"
 msgstr "新增學員失敗：%s"
 
-#: inc/classes/Resources/Course/LifeCycle.php:200
+#: inc/classes/Resources/Course/LifeCycle.php:203
 #. translators: %d: 訂單 ID
 #, php-format
 msgid "via order #%d"
 msgstr "透過訂單 #%d"
 
-#: inc/classes/Resources/Course/LifeCycle.php:203
+#: inc/classes/Resources/Course/LifeCycle.php:206
 msgid "via admin manual grant"
 msgstr "透過管理員手動授權"
 
-#: inc/classes/Resources/Course/LifeCycle.php:210
+#: inc/classes/Resources/Course/LifeCycle.php:213
 #. translators: 1: 授權來源, 2: 課程 ID, 3: 到期日
 #, php-format
 msgid "%1$s granted course #%2$d access, expire date %3$s"
 msgstr "%1$s 已授權課程 #%2$d 權限，到期日 %3$s"
 
-#: inc/classes/Resources/Course/LifeCycle.php:237
+#: inc/classes/Resources/Course/LifeCycle.php:240
 #. translators: %d: 課程 ID
 #, php-format
 msgid "Course #%d started"
 msgstr "課程 #%d 已開課"
 
-#: inc/classes/Resources/Course/LifeCycle.php:480
+#: inc/classes/Resources/Course/LifeCycle.php:499
 #. translators: %d: 課程 ID
 #, php-format
 msgid "Admin manually revoked course #%d access successfully"
 msgstr "管理員已成功手動撤銷課程 #%d 權限"
 
-#: inc/classes/Resources/Course/LifeCycle.php:485
+#: inc/classes/Resources/Course/LifeCycle.php:504
 #. translators: %d: 課程 ID
 #, php-format
 msgid "Admin manually revoked course #%d access failed"
 msgstr "管理員手動撤銷課程 #%d 權限失敗"
 
-#: inc/classes/Resources/Course/LifeCycle.php:494
+#: inc/classes/Resources/Course/LifeCycle.php:513
 #: js/src/components/user/RemoveCourseAccess/index.tsx:51
 msgid "Failed to remove student"
 msgstr "移除學員失敗"
 
-#: inc/classes/Resources/Course/LifeCycle.php:592
+#: inc/classes/Resources/Course/LifeCycle.php:611
 #. translators: 1: 課程 ID, 2: 到期日
 #, php-format
 msgid "Admin manually updated course #%1$d expire date to %2$s successfully"
 msgstr "管理員已成功手動將課程 #%1$d 到期日更新為 %2$s"
 
-#: inc/classes/Resources/Course/LifeCycle.php:598
+#: inc/classes/Resources/Course/LifeCycle.php:617
 #. translators: 1: 課程 ID, 2: 到期日
 #, php-format
 msgid "Admin manually updated course #%1$d expire date to %2$s failed"
 msgstr "管理員手動將課程 #%1$d 到期日更新為 %2$s 失敗"
 
-#: inc/classes/Resources/Course/LifeCycle.php:608
+#: inc/classes/Resources/Course/LifeCycle.php:627
 msgid "Failed to update student course expire date"
 msgstr "更新學員課程到期日失敗"
 
-#: inc/classes/Resources/Course/LifeCycle.php:632
+#: inc/classes/Resources/Course/LifeCycle.php:651
 #. translators: %d: 課程 ID
 #, php-format
 msgid "Course #%d completed"
 msgstr "課程 #%d 已完成"
 
-#: inc/classes/Resources/Course/LifeCycle.php:637
+#: inc/classes/Resources/Course/LifeCycle.php:656
 #. translators: %d: 課程 ID
 #, php-format
 msgid "Course #%d failed to complete"
@@ -4848,7 +4848,7 @@ msgstr "%s 標籤"
 msgid "%s uploaded successfully, the administrator will be notified by email when processing is complete"
 msgstr "%s 上傳成功，處理完成後將以 Email 通知管理員"
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:122
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:140
 msgid "※ A mistyped date (e.g. 2025.1.1) means forever, and imports cannot be undone. Test with 2–3 rows first."
 msgstr "※ 日期打錯（如 2025.1.1）會變成永久可看，且匯入無法復原，請先用 2～3 筆試。"
 
@@ -5482,7 +5482,7 @@ msgstr "章節與課程是分開儲存的，編輯後請記得儲存。"
 msgid "Checkout draft"
 msgstr "結帳草稿"
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:103
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:121
 msgid "Choose the file to start importing in the background. The admin gets an email when done. <a>Check progress</a>"
 msgstr "選好檔案就會在背景匯入，完成後寄信通知管理員。<a>查看進度</a>"
 
@@ -5962,7 +5962,7 @@ msgstr "顯示價格"
 msgid "Documentation"
 msgstr "說明文件"
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:36
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:38
 msgid "Download sample CSV file"
 msgstr "下載 CSV 範例檔"
 
@@ -6158,7 +6158,7 @@ msgstr "輸入關鍵字並按 ENTER 搜尋，每次查詢最多 20 筆結果"
 msgid "Enter new password"
 msgstr "請輸入新密碼"
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:69
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:79
 msgid "Enter this"
 msgstr "填這個"
 
@@ -6235,7 +6235,7 @@ msgstr "到期時間"
 msgid "Expires on %s"
 msgstr "到期時間 %s"
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:62
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:64
 msgid "Expiry date:"
 msgstr "到期日："
 
@@ -6436,7 +6436,7 @@ msgstr "評語"
 msgid "File required"
 msgstr "檔案必填"
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:24
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:26
 msgid "Fill in the sample file and save it as CSV."
 msgstr "照範例檔填好，存成 CSV。"
 
@@ -6479,7 +6479,7 @@ msgstr "固定區間"
 msgid "Follow subscription #%s"
 msgstr "跟隨訂閱 #%s"
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:92
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:102
 msgid "Follows subscription #123; stops when it ends"
 msgstr "跟著訂閱 #123，停訂就不能看"
 
@@ -6499,7 +6499,7 @@ msgstr "僅作為內部管理使用，不會發送給使用者"
 msgid "For internal management only, will not be shown to users"
 msgstr "僅供內部管理，不會顯示給使用者"
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:79
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:89
 msgid "Forever"
 msgstr "永久"
 
@@ -6664,7 +6664,7 @@ msgstr "按住把手拖曳可調整順序"
 msgid "Hook name"
 msgstr "Hook 名稱"
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:19
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:21
 msgid "How to import"
 msgstr "匯入方式"
 
@@ -6997,7 +6997,7 @@ msgstr "MCP Token 管理"
 msgid "Me"
 msgstr "我"
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:72
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:82
 msgid "Meaning"
 msgstr "意思"
 
@@ -8071,7 +8071,9 @@ msgid "Search product keyword"
 msgstr "搜尋商品關鍵字"
 
 #: js/src/components/emails/SendCondition/index.tsx:78
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:57
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:112
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:59
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:71
 msgid "See screenshot"
 msgstr "看圖"
 
@@ -8481,7 +8483,7 @@ msgstr "學員新增成功"
 msgid "Student count"
 msgstr "學員人數"
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:41
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:43
 msgid "Student email. New emails get an account and a set-password email."
 msgstr "學員 Email；沒有帳號會自動建立並寄設定密碼信"
 
@@ -8573,7 +8575,7 @@ msgstr "負責課程"
 msgid "Text required"
 msgstr "文字必填"
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:48
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:50
 msgid "The #number next to the course name in the course list"
 msgstr "課程列表中課程名稱旁的 #數字"
 
@@ -8818,11 +8820,11 @@ msgstr "未知狀態"
 msgid "Unsaved changes"
 msgstr "有未儲存的變更"
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:83
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:93
 msgid "Until 2025-01-01 00:00"
 msgstr "到 2025-01-01 00:00"
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:87
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:97
 msgid "Until 2025-01-01 20:00"
 msgstr "到 2025-01-01 20:00"
 
@@ -8842,7 +8844,7 @@ msgstr "上傳課程內容"
 msgid "Upload CSV file"
 msgstr "上傳 CSV 檔案"
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:142
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:160
 msgid "Upload CSV file (please backup database first)"
 msgstr "上傳 CSV 檔案（請先備份資料庫）"
 

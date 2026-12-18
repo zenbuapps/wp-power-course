@@ -87,40 +87,40 @@ msgstr "コメントを削除しました"
 msgid "Guest"
 msgstr "ゲスト"
 
-#: inc/classes/Api/Course.php:577
+#: inc/classes/Api/Course.php:578
 #: inc/classes/Api/Product.php:805
 msgid "Added successfully"
 msgstr "追加しました"
 
-#: inc/classes/Api/Course.php:687
+#: inc/classes/Api/Course.php:688
 msgid "Switch target type only supports simple or external."
 msgstr "切り替え対象タイプは simple または external のみサポートしています"
 
-#: inc/classes/Api/Course.php:828
-#: inc/classes/Api/Course.php:1000
+#: inc/classes/Api/Course.php:829
+#: inc/classes/Api/Course.php:1005
 msgid "product_url is required for external courses"
 msgstr "外部コースには product_url が必須です"
 
-#: inc/classes/Api/Course.php:843
+#: inc/classes/Api/Course.php:844
 #: inc/templates/components/card/single-product-external.php:29
 #: inc/templates/pages/course-product/body.php:195
 msgid "Visit course"
 msgstr "コースを見る"
 
-#: inc/classes/Api/Course.php:1009
+#: inc/classes/Api/Course.php:1014
 msgid "product_url must start with http:// or https://"
 msgstr "product_url は http:// または https:// で始まる必要があります"
 
-#: inc/classes/Api/Course.php:1018
+#: inc/classes/Api/Course.php:1023
 msgid "product_url format is invalid, please provide a complete URL"
 msgstr "product_url の形式が無効です。完全な URL を指定してください"
 
-#: inc/classes/Api/Course.php:1101
-#: inc/classes/Api/Course.php:1111
+#: inc/classes/Api/Course.php:1106
+#: inc/classes/Api/Course.php:1116
 msgid "trial_videos must be an array"
 msgstr ""
 
-#: inc/classes/Api/Course.php:1121
+#: inc/classes/Api/Course.php:1126
 #: js/src/components/formItem/TrialVideosList/index.tsx:101
 #. translators: %d: 試看影片數量上限
 #. %d: 試看影片數量上限
@@ -128,36 +128,36 @@ msgstr ""
 msgid "At most %d trial videos can be added"
 msgstr ""
 
-#: inc/classes/Api/Course.php:1133
+#: inc/classes/Api/Course.php:1138
 msgid "Each trial video must be an object"
 msgstr ""
 
-#: inc/classes/Api/Course.php:1140
+#: inc/classes/Api/Course.php:1145
 msgid "Each trial video must contain \"type\" field"
 msgstr ""
 
-#: inc/classes/Api/Course.php:1202
+#: inc/classes/Api/Course.php:1207
 #: inc/classes/Api/Product.php:359
 #: inc/classes/PowerEmail/Resources/Email/Api.php:393
-#: inc/classes/Resources/Chapter/Core/Api.php:267
+#: inc/classes/Resources/Chapter/Core/Api.php:272
 msgid "Updated successfully"
 msgstr "更新しました"
 
-#: inc/classes/Api/Course.php:1234
+#: inc/classes/Api/Course.php:1239
 msgid "Failed to delete course data"
 msgstr "コースデータの削除に失敗しました"
 
-#: inc/classes/Api/Course.php:1241
-#: inc/classes/Api/Course.php:1273
+#: inc/classes/Api/Course.php:1246
+#: inc/classes/Api/Course.php:1278
 #: inc/classes/Api/Product.php:1035
 #: inc/classes/PowerEmail/Resources/Email/Api.php:569
 #: inc/classes/PowerEmail/Resources/Email/Api.php:592
-#: inc/classes/Resources/Chapter/Core/Api.php:292
-#: inc/classes/Resources/Chapter/Core/Api.php:470
+#: inc/classes/Resources/Chapter/Core/Api.php:297
+#: inc/classes/Resources/Chapter/Core/Api.php:475
 msgid "Deleted successfully"
 msgstr "削除しました"
 
-#: inc/classes/Api/Course.php:1261
+#: inc/classes/Api/Course.php:1266
 #: inc/classes/Api/Product.php:1023
 msgid "Failed to delete, please provide ID"
 msgstr "削除に失敗しました。ID を指定してください"
@@ -2527,29 +2527,29 @@ msgstr "マイグレーションに成功しました"
 msgid "Migration failed"
 msgstr "マイグレーションに失敗しました"
 
-#: inc/classes/Compatibility/Compatibility.php:107
+#: inc/classes/Compatibility/Compatibility.php:114
 #. translators: %s: 外掛版本號
 #, php-format
 msgid "%s compatibility setup completed"
 msgstr "%s の互換性設定が完了しました"
 
-#: inc/classes/Compatibility/Compatibility.php:204
+#: inc/classes/Compatibility/Compatibility.php:211
 #. translators: %s: 資料表名稱
 #, php-format
 msgid "Table %s does not exist, cannot add identifier column"
 msgstr "テーブル %s が存在しないため、識別子カラムを追加できません"
 
-#: inc/classes/Compatibility/Compatibility.php:235
+#: inc/classes/Compatibility/Compatibility.php:242
 msgid "Failed to add identifier column"
 msgstr "識別子カラムの追加に失敗しました"
 
-#: inc/classes/Compatibility/Compatibility.php:249
+#: inc/classes/Compatibility/Compatibility.php:256
 #. translators: %s: 資料表名稱
 #, php-format
 msgid "Identifier column added to table %s successfully"
 msgstr "テーブル %s への識別子カラムの追加に成功しました"
 
-#: inc/classes/Compatibility/Compatibility.php:257
+#: inc/classes/Compatibility/Compatibility.php:264
 msgid "Exception occurred while adding identifier column"
 msgstr "識別子カラムの追加中に例外が発生しました"
 
@@ -3170,7 +3170,7 @@ msgid "Failed to save submission"
 msgstr "提出の保存に失敗しました。しばらくしてからもう一度お試しください"
 
 #: inc/classes/Resources/Assignment/Service/Submission.php:140
-#: inc/classes/Resources/Chapter/Core/Api.php:344
+#: inc/classes/Resources/Chapter/Core/Api.php:349
 #: inc/templates/components/assignment/section.php:86
 msgid "This chapter is not yet unlocked. Please complete the previous chapters first."
 msgstr "このチャプターはまだアンロックされていません。先に前のチャプターを完了してください。"
@@ -3253,43 +3253,43 @@ msgstr "CSV の解析に失敗しました"
 msgid "You are not enrolled in this course"
 msgstr "このコースに登録されていません"
 
-#: inc/classes/Resources/Chapter/Core/Api.php:191
+#: inc/classes/Resources/Chapter/Core/Api.php:196
 msgid "This course has sequential learning enabled. Changing the chapter order will affect students' chapter unlock status."
 msgstr "このコースは順次学習が有効になっています。チャプターの順序を変更すると、受講生のチャプターのアンロック状態に影響します。"
 
-#: inc/classes/Resources/Chapter/Core/Api.php:200
+#: inc/classes/Resources/Chapter/Core/Api.php:205
 msgid "Sort order updated successfully"
 msgstr "並び順の更新に成功しました"
 
-#: inc/classes/Resources/Chapter/Core/Api.php:332
+#: inc/classes/Resources/Chapter/Core/Api.php:337
 msgid "Course not found"
 msgstr "コースが見つかりません"
 
-#: inc/classes/Resources/Chapter/Core/Api.php:385
+#: inc/classes/Resources/Chapter/Core/Api.php:390
 #. translators: %s: 單元名稱
 #, php-format
 msgid "Lesson \"%s\" marked as finished"
 msgstr "レッスン「%s」を完了済みとしてマークしました"
 
-#: inc/classes/Resources/Chapter/Core/Api.php:390
+#: inc/classes/Resources/Chapter/Core/Api.php:395
 #. translators: %s: 單元名稱
 #, php-format
 msgid "Failed to mark lesson \"%s\" as finished"
 msgstr "レッスン「%s」の完了済みマークに失敗しました"
 
-#: inc/classes/Resources/Chapter/Core/Api.php:397
+#: inc/classes/Resources/Chapter/Core/Api.php:402
 #. translators: %s: 單元名稱
 #, php-format
 msgid "Lesson \"%s\" marked as unfinished"
 msgstr "レッスン「%s」を未完了としてマークしました"
 
-#: inc/classes/Resources/Chapter/Core/Api.php:402
+#: inc/classes/Resources/Chapter/Core/Api.php:407
 #. translators: %s: 單元名稱
 #, php-format
 msgid "Failed to mark lesson \"%s\" as unfinished"
 msgstr "レッスン「%s」の未完了マークに失敗しました"
 
-#: inc/classes/Resources/Chapter/Core/Api.php:464
+#: inc/classes/Resources/Chapter/Core/Api.php:469
 msgid "Failed to delete chapter data"
 msgstr "チャプターデータの削除に失敗しました"
 
@@ -3415,19 +3415,19 @@ msgstr "チャプターを予約投稿しました"
 msgid "chapter updated"
 msgstr "チャプターを更新しました"
 
-#: inc/classes/Resources/Chapter/Core/LifeCycle.php:108
+#: inc/classes/Resources/Chapter/Core/LifeCycle.php:111
 #. translators: 1: 章節名稱, 2: 章節 ID
 #, php-format
 msgid "First entered chapter “%1$s” #%2$d"
 msgstr "チャプター「%1$s」#%2$d を初めて開始"
 
-#: inc/classes/Resources/Chapter/Core/LifeCycle.php:152
+#: inc/classes/Resources/Chapter/Core/LifeCycle.php:155
 #. translators: 1: 章節名稱, 2: 章節 ID
 #, php-format
 msgid "Completed chapter “%1$s” #%2$d"
 msgstr "チャプター「%1$s」#%2$d を完了"
 
-#: inc/classes/Resources/Chapter/Core/LifeCycle.php:184
+#: inc/classes/Resources/Chapter/Core/LifeCycle.php:187
 #. translators: 1: 章節名稱, 2: 章節 ID
 #, php-format
 msgid "Chapter “%1$s” #%2$d marked as unfinished"
@@ -3562,92 +3562,92 @@ msgstr "無制限"
 msgid "Unable to get time"
 msgstr "時刻を取得できません"
 
-#: inc/classes/Resources/Course/LifeCycle.php:107
+#: inc/classes/Resources/Course/LifeCycle.php:110
 #. translators: 1: 課程 ID, 2: 訂單 ID
 #, php-format
 msgid "Purchased product including course #%1$d access via order #%2$d"
 msgstr "コース #%1$d へのアクセス権を含む商品を注文 #%2$d で購入"
 
-#: inc/classes/Resources/Course/LifeCycle.php:147
+#: inc/classes/Resources/Course/LifeCycle.php:150
 #. translators: 1: 課程 ID, 2: 用戶 ID, 3: 到期日
 #, php-format
 msgid "Failed to update course expire date course_id: %1$d user_id: %2$d expire_date: %3$s"
 msgstr "コース有効期限の更新に失敗しました course_id: %1$d user_id: %2$d expire_date: %3$s"
 
-#: inc/classes/Resources/Course/LifeCycle.php:160
+#: inc/classes/Resources/Course/LifeCycle.php:163
 #. translators: 1: 課程 ID, 2: 用戶 ID, 3: meta key
 #, php-format
 msgid "Failed to update course grant time course_id: %1$d user_id: %2$d meta_key: %3$s"
 msgstr "コース付与時刻の更新に失敗しました course_id: %1$d user_id: %2$d meta_key: %3$s"
 
-#: inc/classes/Resources/Course/LifeCycle.php:177
+#: inc/classes/Resources/Course/LifeCycle.php:180
 #. translators: %s: 錯誤訊息
 #, php-format
 msgid "Failed to add student: %s"
 msgstr "受講生の追加に失敗しました: %s"
 
-#: inc/classes/Resources/Course/LifeCycle.php:200
+#: inc/classes/Resources/Course/LifeCycle.php:203
 #. translators: %d: 訂單 ID
 #, php-format
 msgid "via order #%d"
 msgstr "注文 #%d 経由"
 
-#: inc/classes/Resources/Course/LifeCycle.php:203
+#: inc/classes/Resources/Course/LifeCycle.php:206
 msgid "via admin manual grant"
 msgstr "管理者の手動付与経由"
 
-#: inc/classes/Resources/Course/LifeCycle.php:210
+#: inc/classes/Resources/Course/LifeCycle.php:213
 #. translators: 1: 授權來源, 2: 課程 ID, 3: 到期日
 #, php-format
 msgid "%1$s granted course #%2$d access, expire date %3$s"
 msgstr "%1$s がコース #%2$d へのアクセス権を付与しました。有効期限は %3$s"
 
-#: inc/classes/Resources/Course/LifeCycle.php:237
+#: inc/classes/Resources/Course/LifeCycle.php:240
 #. translators: %d: 課程 ID
 #, php-format
 msgid "Course #%d started"
 msgstr "コース #%d を開始しました"
 
-#: inc/classes/Resources/Course/LifeCycle.php:480
+#: inc/classes/Resources/Course/LifeCycle.php:499
 #. translators: %d: 課程 ID
 #, php-format
 msgid "Admin manually revoked course #%d access successfully"
 msgstr "管理者がコース #%d のアクセス権を手動で取り消すことに成功しました"
 
-#: inc/classes/Resources/Course/LifeCycle.php:485
+#: inc/classes/Resources/Course/LifeCycle.php:504
 #. translators: %d: 課程 ID
 #, php-format
 msgid "Admin manually revoked course #%d access failed"
 msgstr "管理者によるコース #%d のアクセス権の手動取り消しに失敗しました"
 
-#: inc/classes/Resources/Course/LifeCycle.php:494
+#: inc/classes/Resources/Course/LifeCycle.php:513
 #: js/src/components/user/RemoveCourseAccess/index.tsx:51
 msgid "Failed to remove student"
 msgstr "受講生の削除に失敗しました"
 
-#: inc/classes/Resources/Course/LifeCycle.php:592
+#: inc/classes/Resources/Course/LifeCycle.php:611
 #. translators: 1: 課程 ID, 2: 到期日
 #, php-format
 msgid "Admin manually updated course #%1$d expire date to %2$s successfully"
 msgstr "管理者がコース #%1$d の有効期限を %2$s に手動更新することに成功しました"
 
-#: inc/classes/Resources/Course/LifeCycle.php:598
+#: inc/classes/Resources/Course/LifeCycle.php:617
 #. translators: 1: 課程 ID, 2: 到期日
 #, php-format
 msgid "Admin manually updated course #%1$d expire date to %2$s failed"
 msgstr "管理者によるコース #%1$d の有効期限を %2$s への手動更新に失敗しました"
 
-#: inc/classes/Resources/Course/LifeCycle.php:608
+#: inc/classes/Resources/Course/LifeCycle.php:627
 msgid "Failed to update student course expire date"
 msgstr "受講生のコース有効期限の更新に失敗しました"
 
-#: inc/classes/Resources/Course/LifeCycle.php:632
+#: inc/classes/Resources/Course/LifeCycle.php:651
 #. translators: %d: 課程 ID
 #, php-format
 msgid "Course #%d completed"
 msgstr "コース #%d を完了しました"
 
-#: inc/classes/Resources/Course/LifeCycle.php:637
+#: inc/classes/Resources/Course/LifeCycle.php:656
 #. translators: %d: 課程 ID
 #, php-format
 msgid "Course #%d failed to complete"
@@ -4848,7 +4848,7 @@ msgstr "%s タグ"
 msgid "%s uploaded successfully, the administrator will be notified by email when processing is complete"
 msgstr "%s を正常にアップロードしました。処理が完了したら管理者にメールで通知されます"
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:122
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:140
 msgid "※ A mistyped date (e.g. 2025.1.1) means forever, and imports cannot be undone. Test with 2–3 rows first."
 msgstr "※ 日付の入力ミス（例：2025.1.1）は無期限になり、インポートは元に戻せません。まず 2～3 行で試してください。"
 
@@ -5482,7 +5482,7 @@ msgstr "チャプターとコースは別途保存されます。編集後は保
 msgid "Checkout draft"
 msgstr "チェックアウトの下書き"
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:103
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:121
 msgid "Choose the file to start importing in the background. The admin gets an email when done. <a>Check progress</a>"
 msgstr "ファイルを選ぶとバックグラウンドでインポートが始まり、完了すると管理者にメールが届きます。<a>進捗を確認</a>"
 
@@ -5962,7 +5962,7 @@ msgstr "表示価格"
 msgid "Documentation"
 msgstr "ドキュメント"
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:36
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:38
 msgid "Download sample CSV file"
 msgstr "サンプルCSVファイルをダウンロード"
 
@@ -6158,7 +6158,7 @@ msgstr "キーワードを入力してEnterで検索。クエリごとに最大2
 msgid "Enter new password"
 msgstr "新しいパスワードを入力"
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:69
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:79
 msgid "Enter this"
 msgstr "入力する値"
 
@@ -6235,7 +6235,7 @@ msgstr ""
 msgid "Expires on %s"
 msgstr "有効期限 %s"
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:62
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:64
 msgid "Expiry date:"
 msgstr "期限："
 
@@ -6436,7 +6436,7 @@ msgstr "フィードバック"
 msgid "File required"
 msgstr "ファイル必須"
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:24
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:26
 msgid "Fill in the sample file and save it as CSV."
 msgstr "サンプルファイルに入力し、CSV で保存します。"
 
@@ -6479,7 +6479,7 @@ msgstr "固定期間"
 msgid "Follow subscription #%s"
 msgstr "サブスクリプション #%s に従う"
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:92
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:102
 msgid "Follows subscription #123; stops when it ends"
 msgstr "サブスクリプション #123 に連動し、終了すると視聴できなくなります"
 
@@ -6499,7 +6499,7 @@ msgstr "内部管理用のみ、ユーザーには送信されません"
 msgid "For internal management only, will not be shown to users"
 msgstr "内部管理用のみで、ユーザーには表示されません"
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:79
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:89
 msgid "Forever"
 msgstr "無期限"
 
@@ -6664,7 +6664,7 @@ msgstr "ハンドルをドラッグして並び替え"
 msgid "Hook name"
 msgstr "フック名"
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:19
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:21
 msgid "How to import"
 msgstr "インポート方法"
 
@@ -6997,7 +6997,7 @@ msgstr ""
 msgid "Me"
 msgstr "自分"
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:72
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:82
 msgid "Meaning"
 msgstr "意味"
 
@@ -8071,7 +8071,9 @@ msgid "Search product keyword"
 msgstr "商品キーワードを検索"
 
 #: js/src/components/emails/SendCondition/index.tsx:78
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:57
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:112
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:59
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:71
 msgid "See screenshot"
 msgstr "スクリーンショットを見る"
 
@@ -8481,7 +8483,7 @@ msgstr "受講生を追加しました"
 msgid "Student count"
 msgstr "受講生数"
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:41
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:43
 msgid "Student email. New emails get an account and a set-password email."
 msgstr "受講生のメール。アカウントがなければ作成し、パスワード設定メールを送ります。"
 
@@ -8573,7 +8575,7 @@ msgstr "担当コース"
 msgid "Text required"
 msgstr "テキスト必須"
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:48
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:50
 msgid "The #number next to the course name in the course list"
 msgstr "コース一覧でコース名の横にある #番号"
 
@@ -8818,11 +8820,11 @@ msgstr "不明なステータス"
 msgid "Unsaved changes"
 msgstr ""
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:83
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:93
 msgid "Until 2025-01-01 00:00"
 msgstr "2025-01-01 00:00 まで"
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:87
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:97
 msgid "Until 2025-01-01 20:00"
 msgstr "2025-01-01 20:00 まで"
 
@@ -8842,7 +8844,7 @@ msgstr "コースコンテンツをアップロード"
 msgid "Upload CSV file"
 msgstr "CSV ファイルをアップロード"
 
-#: js/src/components/user/UserTable/CsvUpload/index.tsx:142
+#: js/src/components/user/UserTable/CsvUpload/index.tsx:160
 msgid "Upload CSV file (please backup database first)"
 msgstr "CSV ファイルをアップロード（先にデータベースをバックアップしてください）"
 
