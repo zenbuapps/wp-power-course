@@ -27,6 +27,25 @@ if (!defined('ABSPATH')) {
 if (!\class_exists('J7\PowerCourse\Plugin')) {
 	$autoload = __DIR__ . '/vendor/autoload.php';
 	if (! \is_readable($autoload)) {
+		// 缺 vendor/ 通常代表裝到的是 GitHub 原始碼 zipball 而不是 release 打包的 zip，
+		// 外掛無法載入，但不能無聲失敗：在後台顯示通知，讓站長知道要重新安裝 release 版本
+		\add_action(
+			'admin_notices',
+			static function (): void {
+				if (! \current_user_can('activate_plugins')) {
+					return;
+				}
+				// 外掛沒有載入，翻譯檔也不會被載入，這裡自行載入 languages/
+				\load_plugin_textdomain('power-course', false, \dirname(\plugin_basename(__FILE__)) . '/languages');
+				\printf(
+					'<div class="notice notice-error"><p><strong>%1$s</strong></p><p>%2$s</p><p><a href="%3$s" target="_blank" rel="noopener noreferrer">%4$s</a></p></div>',
+					\esc_html__('Power Course cannot be loaded: vendor/autoload.php is missing.', 'power-course'),
+					\esc_html__('This usually means the plugin was replaced by the GitHub source code archive instead of the release package. Please download power-course.zip from the latest GitHub release and reinstall it via Plugins > Add New > Upload Plugin (replace current version).', 'power-course'),
+					\esc_url('https://github.com/zenbuapps/wp-power-course/releases/latest'),
+					\esc_html__('Download the release package', 'power-course')
+				);
+			}
+		);
 		return;
 	}
 	require_once $autoload;

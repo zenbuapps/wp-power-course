@@ -4731,6 +4731,18 @@ msgid "%d of your access passes is expiring soon. Renew it to keep watching."
 msgid_plural "%d of your access passes are expiring soon. Renew them to keep watching."
 msgstr[0] "您有 %d 張通行證即將到期，續購後才能繼續觀看。"
 
+#: plugin.php:42
+msgid "Power Course cannot be loaded: vendor/autoload.php is missing."
+msgstr "Power Course 無法載入：缺少 vendor/autoload.php。"
+
+#: plugin.php:43
+msgid "This usually means the plugin was replaced by the GitHub source code archive instead of the release package. Please download power-course.zip from the latest GitHub release and reinstall it via Plugins > Add New > Upload Plugin (replace current version)."
+msgstr "這通常代表外掛被換成了 GitHub 原始碼壓縮檔，而不是正式的 release 打包檔。請到 GitHub 最新 release 下載 power-course.zip，再從「外掛 > 安裝外掛 > 上傳外掛」重新安裝（選擇以上傳版本取代目前版本）。"
+
+#: plugin.php:45
+msgid "Download the release package"
+msgstr "下載 release 打包檔"
+
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:216
 msgid ": By default, the course access duration will be tied to the subscription product in this bundle. Please make sure the access duration is already saved"
 msgstr "：預設情況下，課程的存取期間將會跟隨此銷售方案中的訂閱商品。請確認存取期間已儲存"

@@ -2,13 +2,13 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Power Course 1.8.25\n"
+"Project-Id-Version: Power Course 1.8.26\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugins/power-course\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"POT-Creation-Date: 2026-12-18T10:27:16.649Z\n"
+"POT-Creation-Date: 2026-12-19T04:42:34.204Z\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: J7 <j7.dev.gg@gmail.com>\n"
 "Language-Team: J7 <j7.dev.gg@gmail.com>\n"
@@ -4868,6 +4868,22 @@ msgid "%d of your access passes is expiring soon. Renew it to keep watching."
 msgid_plural "%d of your access passes are expiring soon. Renew them to keep watching."
 msgstr[0] ""
 msgstr[1] ""
+
+#: plugin.php:42
+msgid "Power Course cannot be loaded: vendor/autoload.php is missing."
+msgstr ""
+
+#: plugin.php:43
+msgid ""
+"This usually means the plugin was replaced by the GitHub source code "
+"archive instead of the release package. Please download power-course.zip "
+"from the latest GitHub release and reinstall it via Plugins > Add New > "
+"Upload Plugin (replace current version)."
+msgstr ""
+
+#: plugin.php:45
+msgid "Download the release package"
+msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:216
 msgid ""
