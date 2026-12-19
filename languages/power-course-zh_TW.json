@@ -1,5 +1,5 @@
 {
-	"translation-revision-date": "2026-12-18T10:27:17.147Z",
+	"translation-revision-date": "2026-12-19T04:42:35.593Z",
 	"generator": "power-course/i18n-make-json",
 	"domain": "messages",
 	"locale_data": {
@@ -3032,6 +3032,15 @@
 			],
 			"%d of your access passes is expiring soon. Renew it to keep watching.": [
 				"您有 %d 張通行證即將到期，續購後才能繼續觀看。"
+			],
+			"Power Course cannot be loaded: vendor/autoload.php is missing.": [
+				"Power Course 無法載入：缺少 vendor/autoload.php。"
+			],
+			"This usually means the plugin was replaced by the GitHub source code archive instead of the release package. Please download power-course.zip from the latest GitHub release and reinstall it via Plugins > Add New > Upload Plugin (replace current version).": [
+				"這通常代表外掛被換成了 GitHub 原始碼壓縮檔，而不是正式的 release 打包檔。請到 GitHub 最新 release 下載 power-course.zip，再從「外掛 > 安裝外掛 > 上傳外掛」重新安裝（選擇以上傳版本取代目前版本）。"
+			],
+			"Download the release package": [
+				"下載 release 打包檔"
 			],
 			": By default, the course access duration will be tied to the subscription product in this bundle. Please make sure the access duration is already saved": [
 				"：預設情況下，課程的存取期間將會跟隨此銷售方案中的訂閱商品。請確認存取期間已儲存"
