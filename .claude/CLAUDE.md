@@ -11,7 +11,7 @@ PHP >= 8.0 | Node >= 22（.nvmrc）, pnpm 10.x | TypeScript 5.5
 | 層級 | 技術 |
 |------|------|
 | 後端語言 | PHP 8.0+, `declare(strict_types=1)` |
-| 後端框架 | WordPress, WooCommerce >= 7.6.0, Powerhouse >= 3.3.41 |
+| 後端框架 | WordPress, WooCommerce >= 7.6.0, Powerhouse >= 3.6.4 |
 | 後端 Namespace | `J7\PowerCourse` (PSR-4: `inc/classes/`, `inc/src/`) |
 | 前端語言 | TypeScript 5.5 (strict mode) |
 | 前端框架 | React 18, Refine.dev 4.x, Ant Design 5.x, Ant Design Pro Components |

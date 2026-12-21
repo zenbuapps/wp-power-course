@@ -116,7 +116,7 @@ Power Course transforms WooCommerce products into online courses with hierarchic
 | WordPress | 5.7 | [wordpress.org](https://wordpress.org/) |
 | PHP | 8.0 | |
 | WooCommerce | 7.6.0 | [wordpress.org/plugins/woocommerce](https://wordpress.org/plugins/woocommerce/) |
-| [Powerhouse](https://github.com/zenbuapps/wp-powerhouse) | 3.3.41 | GitHub |
+| [Powerhouse](https://github.com/zenbuapps/wp-powerhouse) | 3.6.4 | GitHub |
 
 **Optional:**
 - WooCommerce Subscriptions — required for subscription-based access control
@@ -158,7 +158,7 @@ pnpm run build
 | Layer | Technology |
 |-------|-----------|
 | Backend language | PHP 8.0+, `declare(strict_types=1)` |
-| Backend framework | WordPress, WooCommerce 7.6.0+, Powerhouse 3.3.41+ |
+| Backend framework | WordPress, WooCommerce 7.6.0+, Powerhouse 3.6.4+ |
 | PHP namespace | `J7\PowerCourse` (PSR-4: `inc/classes/`, `inc/src/`) |
 | Frontend language | TypeScript 5.5 (strict mode) |
 | Frontend framework | React 18, Refine.dev 4.x, Ant Design 5.x |
