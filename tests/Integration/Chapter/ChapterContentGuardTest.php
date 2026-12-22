@@ -443,6 +443,16 @@ class ChapterContentGuardTest extends TestCase {
 		ContentGuard::disable_embed_template();
 
 		$this->assertTrue( \is_404() );
+		// embed 模板以 have_posts() 決定是否輸出文章，404 時不能還留著章節
+		$this->assertFalse( \have_posts() );
+		$this->assertSame( [], $GLOBALS['wp_query']->posts );
+		$this->assertNull( $GLOBALS['post'] ?? null );
+
+		\ob_start();
+		require ABSPATH . WPINC . '/theme-compat/embed.php';
+		$html = (string) \ob_get_clean();
+		$this->assertStringNotContainsString( 'post-' . $this->sub_chapter_id, $html );
+		$this->assertStringNotContainsString( (string) \get_the_title( $this->sub_chapter_id ), $html );
 	}
 
 	public function test_一般文章的embed頁不受影響(): void {
