@@ -15,5 +15,6 @@ final class Loader {
 		SubtitleApi::instance();
 		LifeCycle::instance();
 		Templates::instance();
+		ContentGuard::instance();
 	}
 }
