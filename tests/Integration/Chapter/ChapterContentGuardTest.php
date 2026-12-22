@@ -463,6 +463,55 @@ class ChapterContentGuardTest extends TestCase {
 		$this->assertFalse( \is_404() );
 	}
 
+	/**
+	 * 切換成漂亮永久連結，並重新註冊章節 CPT 讓 /classroom/ 的 rewrite 規則生效
+	 */
+	private function use_pretty_permalinks(): void {
+		$this->set_permalink_structure( '/%postname%/' );
+		CPT::register_cpt();
+		\flush_rewrite_rules( false );
+	}
+
+	// ========== 404 猜測轉址 ==========
+
+	public function test_章節網址404時仍會猜測轉址到該章節(): void {
+		$this->use_pretty_permalinks();
+		$slug = (string) \get_post_field( 'post_name', $this->chapter_id );
+
+		// 舊版或外部連結常見的「課程 slug / 章節 slug」形式，找不到時要轉到章節本身
+		$this->go_to( \home_url( '/classroom/guard-course-old-path/' . $slug . '/' ) );
+		$this->assertTrue( \is_404() );
+		$this->assertSame( CPT::POST_TYPE, \get_query_var( 'post_type' ) );
+		$this->assertStringContainsString( '/classroom/', (string) \get_permalink( $this->chapter_id ) );
+		$this->assertSame( \get_permalink( $this->chapter_id ), \redirect_guess_404_permalink() );
+	}
+
+	public function test_猜測轉址不會導向未發佈的章節(): void {
+		$this->use_pretty_permalinks();
+		$draft_id = $this->create_chapter(
+			$this->course_id,
+			[
+				'post_title'  => 'guard draft chapter',
+				'post_name'   => 'guard-draft-chapter',
+				'post_status' => 'draft',
+			]
+		);
+		$this->assertGreaterThan( 0, $draft_id );
+
+		$this->go_to( \home_url( '/classroom/guard-course-old-path/guard-draft-chapter/' ) );
+		$this->assertTrue( \is_404() );
+		$this->assertFalse( \redirect_guess_404_permalink() );
+	}
+
+	public function test_一般文章的猜測轉址不受影響(): void {
+		$this->use_pretty_permalinks();
+		$slug = (string) \get_post_field( 'post_name', $this->public_post_id );
+
+		$this->go_to( \home_url( '/' . \substr( $slug, 0, 8 ) . '/' ) );
+		$this->assertTrue( \is_404() );
+		$this->assertSame( \get_permalink( $this->public_post_id ), \redirect_guess_404_permalink() );
+	}
+
 	public function test_sitemap不列出章節(): void {
 		$provider = \wp_sitemaps_get_server()->registry->get_provider( 'posts' );
 		$this->assertNotNull( $provider );

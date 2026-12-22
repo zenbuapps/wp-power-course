@@ -21,6 +21,9 @@ namespace J7\PowerCourse\Resources\Chapter\Core;
  * 6. 掛在章節上的留言（Issue #234 之前的舊資料）：不出現在留言 feed、最新留言區塊 / 小工具、`wp/v2/comments`。
  * 7. 掛在章節上的附件：無編輯權限者無法經 `wp/v2/media` 列出。
  *
+ * 章節設為 exclude_from_search 後，WordPress 的 404 猜測轉址會略過章節，
+ * 這裡另外補回章節的猜測轉址（舊版「課程 slug / 章節 slug」網址仍可導到章節）。
+ *
  * 上課頁、章節永久連結、已購學員、權限到期、課程通行證的判斷都不在這裡，維持原樣。
  */
 final class ContentGuard {
@@ -45,6 +48,9 @@ final class ContentGuard {
 
 		// sitemap
 		\add_filter( 'wp_sitemaps_post_types', [ __CLASS__, 'exclude_from_sitemap' ], 10, 1 );
+
+		// 404 猜測轉址
+		\add_filter( 'pre_redirect_guess_404_permalink', [ __CLASS__, 'guess_chapter_permalink' ], 10, 1 );
 	}
 
 	/**
@@ -362,6 +368,57 @@ final class ContentGuard {
 		$post                   = null; // phpcs:ignore WordPress.WP.GlobalVariablesOverride.Prohibited
 		\status_header( 404 );
 		\nocache_headers();
+	}
+
+	/**
+	 * 章節網址 404 時，依 WordPress 預設方式猜測轉址到章節
+	 *
+	 * 核心的 redirect_guess_404_permalink() 只考慮 exclude_from_search = false 的文章類型，
+	 * 章節設為 exclude_from_search 後，舊版的「課程 slug / 章節 slug」或打錯的章節網址會直接 404。
+	 * 這裡只對章節補回同樣的猜測：只找已發佈章節，比對方式與核心相同（預設前綴比對，
+	 * strict_redirect_guess_404_permalink 為 true 時完全比對）。轉址後仍由上課頁判斷觀看權限。
+	 *
+	 * @param mixed $pre 其他 filter 的結果，非 null 時不處理.
+	 * @return mixed
+	 */
+	public static function guess_chapter_permalink( $pre ) {
+		if ( null !== $pre || \get_query_var( 'feed' ) ) {
+			return $pre;
+		}
+
+		if ( CPT::POST_TYPE !== \get_query_var( 'post_type' ) ) {
+			return $pre;
+		}
+
+		$name = \get_query_var( 'name' );
+		if ( ! \is_string( $name ) || '' === $name ) {
+			$name = \get_query_var( CPT::POST_TYPE );
+		}
+		$name = \is_string( $name ) ? \sanitize_title( \basename( $name ) ) : '';
+		if ( '' === $name ) {
+			return $pre;
+		}
+
+		global $wpdb;
+		$strict = (bool) \apply_filters( 'strict_redirect_guess_404_permalink', false );
+		$like   = $wpdb->esc_like( $name ) . ( $strict ? '' : '%' );
+
+		// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching
+		$post_id = (int) $wpdb->get_var(
+			$wpdb->prepare(
+				"SELECT ID FROM {$wpdb->posts} WHERE post_type = %s AND post_status = 'publish' AND post_name LIKE %s ORDER BY post_name = %s DESC, ID ASC LIMIT 1",
+				CPT::POST_TYPE,
+				$like,
+				$name
+			)
+		);
+
+		if ( $post_id <= 0 ) {
+			return $pre;
+		}
+
+		$permalink = \get_permalink( $post_id );
+		return \is_string( $permalink ) ? $permalink : $pre;
 	}
 
 	/**
