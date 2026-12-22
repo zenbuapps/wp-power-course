@@ -18,4 +18,4 @@ WordPress 課程外掛（LMS），讓站長可以在 WordPress + WooCommerce 環
 
 ## 必要依賴外掛
 - WooCommerce >= 7.6.0
-- Powerhouse >= 3.3.41 (提供 `J7\WpUtils` 工具庫)
+- Powerhouse >= 3.6.4 (提供 `J7\WpUtils` 工具庫)

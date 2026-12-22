@@ -119,7 +119,7 @@ Power Course 將 WooCommerce 商品轉化為線上課程，提供階層式章節
 | WordPress | 5.7 | [wordpress.org](https://wordpress.org/) |
 | PHP | 8.0 | |
 | WooCommerce | 7.6.0 | [wordpress.org/plugins/woocommerce](https://wordpress.org/plugins/woocommerce/) |
-| [Powerhouse](https://github.com/zenbuapps/wp-powerhouse) | 3.3.41 | GitHub |
+| [Powerhouse](https://github.com/zenbuapps/wp-powerhouse) | 3.6.4 | GitHub |
 
 **選用：**
 - WooCommerce Subscriptions — 訂閱制存取控制所需
@@ -161,7 +161,7 @@ pnpm run build
 | 層級 | 技術 |
 |------|------|
 | 後端語言 | PHP 8.0+，`declare(strict_types=1)` |
-| 後端框架 | WordPress、WooCommerce 7.6.0+、Powerhouse 3.3.41+ |
+| 後端框架 | WordPress、WooCommerce 7.6.0+、Powerhouse 3.6.4+ |
 | PHP 命名空間 | `J7\PowerCourse`（PSR-4：`inc/classes/`、`inc/src/`） |
 | 前端語言 | TypeScript 5.5（strict mode） |
 | 前端框架 | React 18、Refine.dev 4.x、Ant Design 5.x |

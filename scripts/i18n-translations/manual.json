@@ -12229,5 +12229,24 @@
 		"msgstr_zh_TW": "前台顯示的「OO 位學員已購買此方案」= 實際銷量 + 灌水銷量。報表與暢銷排行仍使用實際銷量。",
 		"msgstr_ja": "フロントエンドに表示される「OO人の受講生がこのプランを購入済み」= 実際の販売数 + 水増し販売数。レポートと売上ランキングは引き続き実際の販売数を使用します。",
 		"context": "Issue #269 extra sales count"
+	},
+	{
+		"_comment": "=== PHP: plugin.php 缺 vendor 時的後台通知（Issue 253）===",
+		"msgid": "Power Course cannot be loaded: vendor/autoload.php is missing.",
+		"msgstr_zh_TW": "Power Course 無法載入：缺少 vendor/autoload.php。",
+		"msgstr_ja": "Power Course を読み込めません：vendor/autoload.php がありません。",
+		"context": "plugin.php"
+	},
+	{
+		"msgid": "This usually means the plugin was replaced by the GitHub source code archive instead of the release package. Please download power-course.zip from the latest GitHub release and reinstall it via Plugins > Add New > Upload Plugin (replace current version).",
+		"msgstr_zh_TW": "這通常代表外掛被換成了 GitHub 原始碼壓縮檔，而不是正式的 release 打包檔。請到 GitHub 最新 release 下載 power-course.zip，再從「外掛 > 安裝外掛 > 上傳外掛」重新安裝（選擇以上傳版本取代目前版本）。",
+		"msgstr_ja": "プラグインがリリースパッケージではなく GitHub のソースコードアーカイブに置き換えられた可能性があります。GitHub の最新リリースから power-course.zip をダウンロードし、「プラグイン > 新規追加 > プラグインのアップロード」から再インストールしてください（現在のバージョンを置き換え）。",
+		"context": "plugin.php"
+	},
+	{
+		"msgid": "Download the release package",
+		"msgstr_zh_TW": "下載 release 打包檔",
+		"msgstr_ja": "リリースパッケージをダウンロード",
+		"context": "plugin.php"
 	}
 ]
