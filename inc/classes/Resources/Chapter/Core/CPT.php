@@ -62,7 +62,8 @@ final class CPT {
 			'description'           => '',
 			'public'                => true,
 			'hierarchical'          => true,
-			'exclude_from_search'   => false,
+			// 章節是付費內容，不讓 post_type = any / 站內搜尋把它帶出來（其他管道見 ContentGuard）
+			'exclude_from_search'   => true,
 			'publicly_queryable'    => true,
 			'show_ui'               => Plugin::$is_local,
 			'show_in_nav_menus'     => Plugin::$is_local,
