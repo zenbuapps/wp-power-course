@@ -351,8 +351,15 @@ final class ContentGuard {
 			return;
 		}
 
-		global $wp_query;
+		global $wp_query, $post;
 		$wp_query->set_404();
+		// set_404() 不會重設 is_embed，也不會清掉已查到的文章；
+		// 不清空的話 embed 模板仍會在 404 回應中輸出章節標題與摘要
+		$wp_query->posts        = [];
+		$wp_query->post         = null;
+		$wp_query->post_count   = 0;
+		$wp_query->current_post = -1;
+		$post                   = null; // phpcs:ignore WordPress.WP.GlobalVariablesOverride.Prohibited
 		\status_header( 404 );
 		\nocache_headers();
 	}
