@@ -1,7 +1,9 @@
 import { __ } from '@wordpress/i18n'
-import { Form, Button, Tabs, TabsProps, Spin } from 'antd'
+import { Form, Button, Tabs, TabsProps, Spin, theme } from 'antd'
 import { lazy, memo, Suspense } from 'react'
 
+import { PageTitle } from '@/components/general'
+import { useStickyTop } from '@/hooks'
 import { IS_ADMIN } from '@/utils/env'
 
 import Appearance from './Appearance'
@@ -71,26 +73,38 @@ const Settings = () => {
 	const { handleSave, mutation } = useSave({ form })
 	const { isLoading: isSaveLoading } = mutation
 	const { isLoading: isGetLoading } = useSettings({ form })
+	const stickyTop = useStickyTop()
+	const { token } = theme.useToken()
 
 	return (
 		<Form layout="vertical" form={form} onFinish={handleSave}>
-			<Tabs
-				tabBarExtraContent={{
-					left: (
-						<Button
-							className="mr-8"
-							type="primary"
-							htmlType="submit"
-							loading={isSaveLoading}
-							disabled={isGetLoading}
-						>
-							{__('Save', 'power-course')}
-						</Button>
-					),
+			{/* 頂部黏著列：標題＋說明，右側唯一一顆儲存；頁籤在下方跟著內容捲動（#349） */}
+			<div
+				className="sticky flex items-center justify-between gap-4 py-3 mb-2"
+				style={{
+					top: stickyTop,
+					// 頁內有 z-20 的元素（外觀設定的示意圖），要蓋過它；仍低於 antd 浮層（1000+）
+					zIndex: 100,
+					backgroundColor: token.colorBgLayout,
 				}}
-				defaultActiveKey="general"
-				items={getItems()}
-			/>
+			>
+				<PageTitle
+					title={__('Settings', 'power-course')}
+					description={__(
+						'Site-wide options for courses, the classroom, auto-grant and AI.',
+						'power-course'
+					)}
+				/>
+				<Button
+					type="primary"
+					htmlType="submit"
+					loading={isSaveLoading}
+					disabled={isGetLoading}
+				>
+					{__('Save', 'power-course')}
+				</Button>
+			</div>
+			<Tabs defaultActiveKey="general" items={getItems()} />
 		</Form>
 	)
 }

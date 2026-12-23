@@ -5067,7 +5067,7 @@ msgstr "切換後上述資料將被隱藏（不會刪除），可隨時切回站
 msgid "After trigger condition is met"
 msgstr "觸發條件達成後"
 
-#: js/src/pages/admin/Settings/index.tsx:61
+#: js/src/pages/admin/Settings/index.tsx:63
 msgid "AI"
 msgstr "AI"
 
@@ -5145,7 +5145,7 @@ msgstr "公告已永久刪除"
 msgid "Announcement title"
 msgstr "公告標題"
 
-#: js/src/pages/admin/Settings/index.tsx:48
+#: js/src/pages/admin/Settings/index.tsx:50
 msgid "Appearance settings"
 msgstr "外觀設定"
 
@@ -5235,7 +5235,7 @@ msgstr "自動上線時間"
 msgid "Auto online/offline schedule"
 msgstr "自動上下線排程"
 
-#: js/src/pages/admin/Settings/index.tsx:53
+#: js/src/pages/admin/Settings/index.tsx:55
 msgid "Auto-grant"
 msgstr "自動授予"
 
@@ -6608,7 +6608,7 @@ msgstr "模糊搜尋"
 msgid "General"
 msgstr "一般"
 
-#: js/src/pages/admin/Settings/index.tsx:43
+#: js/src/pages/admin/Settings/index.tsx:45
 msgid "General settings"
 msgstr "一般設定"
 
@@ -8099,7 +8099,7 @@ msgstr "銷售量（前 80%）"
 #: js/src/pages/admin/AccessPasses/Edit/index.tsx:123
 #: js/src/pages/admin/Courses/Edit/index.tsx:348
 #: js/src/pages/admin/Settings/Ai/index.tsx:110
-#: js/src/pages/admin/Settings/index.tsx:87
+#: js/src/pages/admin/Settings/index.tsx:104
 #: js/src/pages/admin/Teachers/Edit/index.tsx:93
 msgid "Save"
 msgstr "儲存"
@@ -8313,6 +8313,7 @@ msgid "Set the site-wide default purchase button text shown on course sales page
 msgstr "設定全站預設的購買按鈕文字，顯示於課程銷售頁。個別課程可於課程編輯頁覆蓋此設定。留空則顯示預設的「立即報名」。"
 
 #: js/src/pages/admin/AccessPasses/Edit/index.tsx:135
+#: js/src/pages/admin/Settings/index.tsx:92
 #: js/src/resources/index.tsx:89
 msgid "Settings"
 msgstr "設定"
@@ -8468,6 +8469,10 @@ msgstr "簡單訂閱"
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:271
 msgid "Site time zone is used. Future date triggers scheduled publish."
 msgstr "使用站台時區。設定為未來時間將觸發預約發佈。"
+
+#: js/src/pages/admin/Settings/index.tsx:93
+msgid "Site-wide options for courses, the classroom, auto-grant and AI."
+msgstr "全站的課程、教室、自動授權與 AI 相關設定。"
 
 #: js/src/components/product/ProductTable/utils/index.ts:16
 msgid "SKU"
