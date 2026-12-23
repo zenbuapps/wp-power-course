@@ -53,7 +53,7 @@ msgstr "コース管理 | %s"
 #: js/src/hooks/useEditorDrawer.tsx:31
 #: js/src/pages/admin/Analytics/Filter/index.tsx:191
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:41
-#: js/src/pages/admin/Courses/List/Table/index.tsx:103
+#: js/src/pages/admin/Courses/List/Table/index.tsx:112
 #: js/src/pages/admin/Settings/AutoGrant/index.tsx:73
 msgid "Course"
 msgstr "コース"
@@ -3348,6 +3348,7 @@ msgstr "親項目"
 #: js/src/pages/admin/Assignments/components/CourseTabs.tsx:23
 #: js/src/pages/admin/Assignments/components/StatsCards.tsx:28
 #: js/src/pages/admin/Assignments/components/StatusFilter.tsx:31
+#: js/src/pages/admin/Courses/List/Table/StatusTabs/index.tsx:92
 msgid "All"
 msgstr "すべて"
 
@@ -6512,7 +6513,7 @@ msgstr "ファイル必須"
 msgid "Fill in the sample file and save it as CSV."
 msgstr "サンプルファイルに入力し、CSV で保存します。"
 
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:202
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:207
 #: js/src/components/teacher/TeacherTable/Filter/index.tsx:108
 #: js/src/components/teacher/TeacherTable/index.tsx:148
 #: js/src/components/user/UserTable/Filter/index.tsx:73
@@ -6520,7 +6521,7 @@ msgstr "サンプルファイルに入力し、CSV で保存します。"
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:131
 #: js/src/pages/admin/AccessPasses/List/index.tsx:151
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/Filter/index.tsx:160
-#: js/src/pages/admin/Courses/List/Table/index.tsx:68
+#: js/src/pages/admin/Courses/List/Table/index.tsx:76
 #: js/src/pages/admin/Products/ProductTable/Table/index.tsx:139
 msgid "Filter"
 msgstr "フィルター"
@@ -6599,7 +6600,7 @@ msgstr "フロントエンド表示販売数 = 実際の販売数 + 水増し販
 msgid "Frontend displayed student count = actual student count + padded student count"
 msgstr "フロントエンド表示受講生数 = 実際の受講生数 + 水増し受講生数"
 
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:190
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:195
 #: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:80
 msgid "Fuzzy search"
 msgstr "あいまい検索"
@@ -7177,9 +7178,9 @@ msgstr "定期的に位置が変わるため、切り取りにくくなります
 
 #: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:103
 #: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:114
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:168
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:175
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:182
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:172
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:180
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:187
 #: js/src/components/product/ProductTable/Filter/TermSelector/index.tsx:77
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:189
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:200
@@ -7983,7 +7984,7 @@ msgstr "返信"
 msgid "Require comment moderation"
 msgstr "コメントの承認を必須にする"
 
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:210
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:215
 #: js/src/components/teacher/TeacherTable/Filter/index.tsx:119
 #: js/src/components/user/UserTable/Filter/index.tsx:84
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:139

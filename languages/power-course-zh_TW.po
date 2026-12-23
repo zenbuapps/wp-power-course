@@ -53,7 +53,7 @@ msgstr "課程管理 | %s"
 #: js/src/hooks/useEditorDrawer.tsx:31
 #: js/src/pages/admin/Analytics/Filter/index.tsx:191
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:41
-#: js/src/pages/admin/Courses/List/Table/index.tsx:103
+#: js/src/pages/admin/Courses/List/Table/index.tsx:112
 #: js/src/pages/admin/Settings/AutoGrant/index.tsx:73
 msgid "Course"
 msgstr "課程"
@@ -3348,6 +3348,7 @@ msgstr "父項目"
 #: js/src/pages/admin/Assignments/components/CourseTabs.tsx:23
 #: js/src/pages/admin/Assignments/components/StatsCards.tsx:28
 #: js/src/pages/admin/Assignments/components/StatusFilter.tsx:31
+#: js/src/pages/admin/Courses/List/Table/StatusTabs/index.tsx:92
 msgid "All"
 msgstr "全部"
 
@@ -6512,7 +6513,7 @@ msgstr "檔案必填"
 msgid "Fill in the sample file and save it as CSV."
 msgstr "照範例檔填好，存成 CSV。"
 
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:202
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:207
 #: js/src/components/teacher/TeacherTable/Filter/index.tsx:108
 #: js/src/components/teacher/TeacherTable/index.tsx:148
 #: js/src/components/user/UserTable/Filter/index.tsx:73
@@ -6520,7 +6521,7 @@ msgstr "照範例檔填好，存成 CSV。"
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:131
 #: js/src/pages/admin/AccessPasses/List/index.tsx:151
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/Filter/index.tsx:160
-#: js/src/pages/admin/Courses/List/Table/index.tsx:68
+#: js/src/pages/admin/Courses/List/Table/index.tsx:76
 #: js/src/pages/admin/Products/ProductTable/Table/index.tsx:139
 msgid "Filter"
 msgstr "篩選"
@@ -6599,7 +6600,7 @@ msgstr "前台顯示銷量 = 實際銷量 + 灌水銷量。套用於課程頁的
 msgid "Frontend displayed student count = actual student count + padded student count"
 msgstr "前台顯示學員數 = 實際學員數 + 灌水學員數"
 
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:190
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:195
 #: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:80
 msgid "Fuzzy search"
 msgstr "模糊搜尋"
@@ -7177,9 +7178,9 @@ msgstr "會定時換位置，難以裁掉"
 
 #: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:103
 #: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:114
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:168
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:175
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:182
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:172
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:180
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:187
 #: js/src/components/product/ProductTable/Filter/TermSelector/index.tsx:77
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:189
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:200
@@ -7983,7 +7984,7 @@ msgstr "回覆"
 msgid "Require comment moderation"
 msgstr "留言需要審核"
 
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:210
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:215
 #: js/src/components/teacher/TeacherTable/Filter/index.tsx:119
 #: js/src/components/user/UserTable/Filter/index.tsx:84
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:139
