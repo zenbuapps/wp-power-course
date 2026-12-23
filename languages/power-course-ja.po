@@ -2347,6 +2347,7 @@ msgstr "現在ログインしていません。"
 #: inc/classes/Api/User.php:123
 #: inc/classes/Api/User.php:151
 #: inc/classes/Resources/AccessPass/Core/Api.php:572
+#: inc/classes/Resources/Chapter/Core/ContentGuard.php:107
 #: inc/classes/Resources/Student/Core/Api.php:87
 msgid "Sorry, you are not allowed to do that."
 msgstr "申し訳ありませんが、その操作は許可されていません。"
@@ -3343,7 +3344,7 @@ msgstr "親項目"
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:120
 #: js/src/pages/admin/Assignments/components/CourseTabs.tsx:23
 #: js/src/pages/admin/Assignments/components/StatsCards.tsx:28
-#: js/src/pages/admin/Assignments/components/StatusFilter.tsx:23
+#: js/src/pages/admin/Assignments/components/StatusFilter.tsx:31
 msgid "All"
 msgstr "すべて"
 
@@ -5162,6 +5163,7 @@ msgstr "昇順 (ASC)"
 msgid "Assignment deleted"
 msgstr "課題を削除しました"
 
+#: js/src/pages/admin/Assignments/index.tsx:158
 #: js/src/resources/index.tsx:55
 msgid "Assignment grading"
 msgstr "課題の採点"
@@ -7895,6 +7897,10 @@ msgstr "リセット"
 msgid "Restore"
 msgstr ""
 
+#: js/src/pages/admin/Assignments/index.tsx:159
+msgid "Review student submissions across courses, grade them and reply to questions."
+msgstr "コースをまたいで受講生の提出物を確認し、採点や質問への返信を行います。"
+
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:291
 #: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:47
 msgid "Revoke"
@@ -9233,7 +9239,7 @@ msgstr "空欄"
 #: inc/assets/src/events/assignments/render.ts:29
 #: js/src/pages/admin/Assignments/components/GradeForm.tsx:47
 #: js/src/pages/admin/Assignments/components/StatsCards.tsx:31
-#: js/src/pages/admin/Assignments/components/StatusFilter.tsx:26
+#: js/src/pages/admin/Assignments/components/StatusFilter.tsx:36
 #: js/src/pages/admin/Assignments/utils.tsx:40
 msgctxt "assignment submission status"
 msgid "Pending"
@@ -9243,7 +9249,7 @@ msgstr "採点待ち"
 #: inc/assets/src/events/assignments/render.ts:31
 #: js/src/pages/admin/Assignments/components/GradeForm.tsx:39
 #: js/src/pages/admin/Assignments/components/StatsCards.tsx:36
-#: js/src/pages/admin/Assignments/components/StatusFilter.tsx:30
+#: js/src/pages/admin/Assignments/components/StatusFilter.tsx:41
 #: js/src/pages/admin/Assignments/utils.tsx:36
 msgctxt "assignment submission status"
 msgid "Passed"
@@ -9253,7 +9259,7 @@ msgstr "合格"
 #: inc/assets/src/events/assignments/render.ts:33
 #: js/src/pages/admin/Assignments/components/GradeForm.tsx:43
 #: js/src/pages/admin/Assignments/components/StatsCards.tsx:41
-#: js/src/pages/admin/Assignments/components/StatusFilter.tsx:34
+#: js/src/pages/admin/Assignments/components/StatusFilter.tsx:46
 #: js/src/pages/admin/Assignments/utils.tsx:38
 msgctxt "assignment submission status"
 msgid "Failed"
