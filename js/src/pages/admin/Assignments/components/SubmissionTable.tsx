@@ -7,7 +7,12 @@
  * 刻意不設定 `scroll` 與欄位 `ellipsis`：rc-table 只要偵測到水平捲動或 ellipsis
  * 就會在 tbody 多插一列 `.ant-table-measure-row`，讓「列數」的語意變得不可靠。
  * 窄螢幕改由外層 div 的 overflow-x-auto 水平捲動，不會插入 measure row（#342）。
+ * 表格本身要有最小寬度，外層才會出現捲軸；否則表格會跟著容器縮到 300px 左右，欄位文字一字一行。
+ * 最小寬度只加在內層 <table>（components.table），Table 外框與分頁器維持容器寬度，手機上分頁器不會被推出畫面。
  */
+
+/** 表格最小寬度（px）：8 個欄位在這個寬度下都能維持單行標題 */
+const TABLE_MIN_WIDTH = 960
 import { __ } from '@wordpress/i18n'
 import { Empty, Table } from 'antd'
 import { memo } from 'react'
@@ -17,6 +22,11 @@ import { type TSubmissionRecord, type TSubmissionTableProps } from '../types'
 
 /** 每頁筆數選項（後端 SubmissionFilter 上限 200） */
 const PAGE_SIZE_OPTIONS = ['20', '50', '100', '200']
+
+/** 內層 <table>：加上最小寬度 */
+const MinWidthTable = (props: React.TableHTMLAttributes<HTMLTableElement>) => (
+	<table {...props} style={{ ...props.style, minWidth: TABLE_MIN_WIDTH }} />
+)
 
 /**
  * 繳交列表元件
@@ -35,6 +45,7 @@ const SubmissionTableComponent = ({
 	return (
 		<div className="pc-assignment-submission-table overflow-x-auto">
 			<Table<TSubmissionRecord>
+				components={{ table: MinWidthTable }}
 				rowKey="id"
 				columns={columns}
 				dataSource={items}
