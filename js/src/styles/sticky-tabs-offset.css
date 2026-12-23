@@ -1,0 +1,13 @@
+/*
+ * 編輯頁頁籤的黏著位置（#343）
+ *
+ * Powerhouse 的 `.sticky-tabs-nav .ant-tabs-nav` 只考慮 WP 深色頂列：
+ * 810px 以下 top: 0、以上 top: 2rem。但 lg（992px）以下本外掛還有一條黏在頂端、
+ * z-index 1001 的選單列（layout.tsx 的 MobileHeader，48px），頁籤會黏在它底下被蓋住。
+ *
+ * 編輯頁外框以 inline style 設定 `--pc-sticky-top`（useStickyTopStyle：頂列＋選單列的實際高度），
+ * 這裡多一個屬性選擇器提高 specificity，蓋過 Powerhouse 的兩條規則（含 media query），與載入順序無關。
+ */
+.sticky-tabs-nav[style*='--pc-sticky-top'] .ant-tabs-nav {
+	top: var(--pc-sticky-top);
+}

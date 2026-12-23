@@ -9,6 +9,7 @@ import { memo, useEffect, useMemo, useState } from 'react'
 
 import { TTeacherDetails } from '@/components/teacher/types'
 import { UserName } from '@/components/user'
+import { useStickyTopStyle } from '@/hooks'
 
 import { Detail } from './Detail'
 import { IsEditingContext, RecordContext } from './hooks'
@@ -26,6 +27,7 @@ import { IsEditingContext, RecordContext } from './hooks'
 const EditComponent = () => {
 	const { id } = useParsed()
 	const [isEditing, setIsEditing] = useState(false)
+	const stickyTopStyle = useStickyTopStyle()
 	const { list } = useNavigation()
 	const { open: openNotification } = useNotification()
 
@@ -81,7 +83,10 @@ const EditComponent = () => {
 	return (
 		<IsEditingContext.Provider value={isEditing}>
 			<RecordContext.Provider value={record}>
-				<div className="sticky-card-actions sticky-tabs-nav">
+				<div
+					className="sticky-card-actions sticky-tabs-nav"
+					style={stickyTopStyle}
+				>
 					<Edit
 						resource="teachers"
 						title={

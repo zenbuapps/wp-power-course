@@ -15,7 +15,7 @@ import { TImage } from 'antd-toolkit/wp'
 import { memo, useMemo, useState } from 'react'
 
 import { SortableChapters } from '@/components/course'
-import { useEnv } from '@/hooks'
+import { useEnv, useStickyTopStyle } from '@/hooks'
 import TypeSwitcher from '@/pages/admin/Courses/Edit/components/TypeSwitcher'
 import {
 	RecordContext,
@@ -80,6 +80,7 @@ const ARRAY_CLEARABLE_FIELDS = ['trial_videos'] as const
 export const CoursesEdit = () => {
 	const { SITE_URL, COURSE_PERMALINK_STRUCTURE } = useEnv()
 	const [activeKey, setActiveKey] = useState('CourseDescription')
+	const stickyTopStyle = useStickyTopStyle()
 
 	// 初始化資料
 	const {
@@ -271,7 +272,7 @@ export const CoursesEdit = () => {
 		].includes(activeKey) && !isExternal
 
 	return (
-		<div className="sticky-card-actions sticky-tabs-nav">
+		<div className="sticky-card-actions sticky-tabs-nav" style={stickyTopStyle}>
 			<ParseDataContext.Provider value={parseData}>
 				<RecordContext.Provider value={record}>
 					<Edit

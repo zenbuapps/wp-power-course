@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { CSSProperties, useEffect, useState } from 'react'
 
 /**
  * 頁內黏著列（sticky）要讓出的頂端高度（px）
@@ -29,3 +29,10 @@ export const useStickyTop = (): number => {
 
 	return top
 }
+
+/**
+ * 給 `.sticky-tabs-nav` 外框用的 inline style：以 CSS 變數 `--pc-sticky-top` 傳入黏著高度，
+ * 由 `styles/sticky-tabs-offset.css` 套到頁籤列（#343）
+ */
+export const useStickyTopStyle = (): CSSProperties =>
+	({ '--pc-sticky-top': `${useStickyTop()}px` }) as CSSProperties
