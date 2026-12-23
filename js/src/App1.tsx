@@ -57,8 +57,9 @@ function App() {
 	)
 
 	return (
-		<div className="overflow-x-auto">
-			<div className="w-[1200px] xl:w-full">
+		// Issue #342：不再固定 1200px 寬再包水平捲動，內容跟著視窗伸縮；過寬的表格由 antd Table 的 scroll.x 自行處理
+		<div className="w-full">
+			<div className="w-full">
 				<HashRouter>
 					<Refine
 						dataProvider={{

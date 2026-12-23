@@ -97,7 +97,8 @@ const AnalyticsFilter = () => {
 
 	return (
 		<Form form={form} layout="vertical">
-			<div className="flex items-center gap-x-4">
+			{/* 手機改上下排列，避免篩選列超出視窗（Issue #342） */}
+			<div className="flex flex-col md:flex-row md:gap-x-4">
 				<Item
 					label={__('Date range', 'power-course')}
 					name={['date_range']}
