@@ -1,3 +1,4 @@
+import { DeleteOutlined } from '@ant-design/icons'
 import { useDeleteMany } from '@refinedev/core'
 import { __, sprintf } from '@wordpress/i18n'
 import { memo } from 'react'
@@ -57,14 +58,10 @@ const DeleteButton = ({
 					onConfirm: handleDelete,
 				}}
 				buttonProps={{
-					children: selectedRowKeys.length
-						? sprintf(
-								// translators: %d: 選取的 Email 數量
-								__('Bulk delete emails (%d)', 'power-course'),
-								selectedRowKeys.length
-							)
-						: __('Bulk delete emails', 'power-course'),
-					disabled: !selectedRowKeys.length,
+					// 只出現在浮動批次列內（#347），有勾選才會渲染
+					type: 'default',
+					icon: <DeleteOutlined />,
+					children: __('Delete', 'power-course'),
 					loading: isDeleting,
 				}}
 			/>

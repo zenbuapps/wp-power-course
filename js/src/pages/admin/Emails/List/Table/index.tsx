@@ -6,6 +6,7 @@ import { Table, Button, TableProps, Card } from 'antd'
 import { useRowSelection } from 'antd-toolkit'
 import { memo } from 'react'
 
+import { FloatingBatchBar } from '@/components/general'
 import { TFilterProps } from '@/components/product/ProductTable/types'
 import {
 	getDefaultPaginationProps,
@@ -52,11 +53,6 @@ const Main = () => {
 				>
 					{__('Add email', 'power-course')}
 				</Button>
-
-				<DeleteButton
-					selectedRowKeys={selectedRowKeys}
-					setSelectedRowKeys={setSelectedRowKeys}
-				/>
 			</div>
 			<Table
 				{...(defaultTableProps as unknown as TableProps<TEmailListRecord>)}
@@ -69,6 +65,16 @@ const Main = () => {
 				columns={columns}
 				rowKey={(record) => record.id.toString()}
 			/>
+			{/* 勾選後才浮出的批次列（#347） */}
+			<FloatingBatchBar
+				selectedCount={selectedRowKeys.length}
+				onClear={() => setSelectedRowKeys([])}
+			>
+				<DeleteButton
+					selectedRowKeys={selectedRowKeys}
+					setSelectedRowKeys={setSelectedRowKeys}
+				/>
+			</FloatingBatchBar>
 		</Card>
 	)
 }

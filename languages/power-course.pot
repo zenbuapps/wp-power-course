@@ -8,7 +8,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"POT-Creation-Date: 2026-12-23T05:50:09.360Z\n"
+"POT-Creation-Date: 2026-12-23T06:02:42.248Z\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: J7 <j7.dev.gg@gmail.com>\n"
 "Language-Team: J7 <j7.dev.gg@gmail.com>\n"
@@ -52,7 +52,7 @@ msgstr ""
 #: js/src/hooks/useEditorDrawer.tsx:31
 #: js/src/pages/admin/Analytics/Filter/index.tsx:191
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:41
-#: js/src/pages/admin/Courses/List/Table/index.tsx:112
+#: js/src/pages/admin/Courses/List/Table/index.tsx:107
 #: js/src/pages/admin/Settings/AutoGrant/index.tsx:73
 msgid "Course"
 msgstr ""
@@ -176,7 +176,7 @@ msgid "Cannot add students to external courses"
 msgstr ""
 
 #: inc/classes/Api/Course/UserTrait.php:114
-#: js/src/components/user/UserTable/index.tsx:231
+#: js/src/components/user/UserTable/index.tsx:246
 msgid "Students added successfully"
 msgstr ""
 
@@ -3905,7 +3905,7 @@ msgid "Failed to get export count of all students, %s"
 msgstr ""
 
 #: inc/classes/Resources/Student/Core/Api.php:215
-#: js/src/components/user/UserTable/index.tsx:324
+#: js/src/components/user/UserTable/index.tsx:339
 msgid "Failed to get export count"
 msgstr ""
 
@@ -4639,7 +4639,7 @@ msgstr ""
 #: js/src/components/teacher/TeacherTable/BulkAction/RemoveRoleButton/index.tsx:129
 #: js/src/components/user/ContactRemarks/index.tsx:91
 #: js/src/components/user/StudentEditModal/index.tsx:216
-#: js/src/components/user/UserTable/index.tsx:309
+#: js/src/components/user/UserTable/index.tsx:324
 #: js/src/hooks/useUserFormDrawer.tsx:157
 #: js/src/pages/admin/AccessPasses/components/DeletePassModal/index.tsx:79
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:286
@@ -4651,7 +4651,7 @@ msgstr ""
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:220
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:217
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:229
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:52
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:46
 #: js/src/pages/admin/Emails/List/JsonHealth/Item/index.tsx:81
 #: js/src/pages/admin/Settings/Ai/Tokens/CreateTokenModal.tsx:66
 #: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:42
@@ -4792,7 +4792,7 @@ msgstr ""
 
 #: inc/templates/pages/course-product/body.php:121
 #: js/src/pages/admin/Courses/Edit/index.tsx:247
-#: js/src/pages/admin/Students/index.tsx:12
+#: js/src/pages/admin/Students/index.tsx:13
 #: js/src/resources/index.tsx:47
 msgid "Students"
 msgstr ""
@@ -4973,6 +4973,13 @@ msgid_plural "%d more errors"
 msgstr[0] ""
 msgstr[1] ""
 
+#: js/src/components/general/FloatingBatchBar/index.tsx:73
+#. %d: 已勾選的筆數
+msgid "%d selected"
+msgid_plural "%d selected"
+msgstr[0] ""
+msgstr[1] ""
+
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:55
 #. %d: 分類 / 標籤數量
 msgid "%d term(s)"
@@ -5116,7 +5123,7 @@ msgstr ""
 msgid "Add"
 msgstr ""
 
-#: js/src/components/user/UserTable/index.tsx:446
+#: js/src/components/user/UserTable/index.tsx:413
 #. %s: 勾選人數
 msgid "Add %s students to this course"
 msgstr ""
@@ -5150,7 +5157,7 @@ msgstr ""
 msgid "Add current course %s"
 msgstr ""
 
-#: js/src/pages/admin/Emails/List/Table/index.tsx:53
+#: js/src/pages/admin/Emails/List/Table/index.tsx:54
 msgid "Add email"
 msgstr ""
 
@@ -5158,8 +5165,9 @@ msgstr ""
 msgid "Add instructor"
 msgstr ""
 
-#: js/src/components/user/GrantCourseAccess/index.tsx:86
-#: js/src/components/user/UserTable/index.tsx:366
+#: js/src/components/user/GrantCourseAccess/index.tsx:90
+#: js/src/components/user/UserTable/index.tsx:473
+#: js/src/components/user/UserTable/index.tsx:494
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/AddOtherCourse/index.tsx:18
 msgid "Add other courses"
 msgstr ""
@@ -5172,7 +5180,7 @@ msgstr ""
 msgid "Add review"
 msgstr ""
 
-#: js/src/components/user/UserTable/index.tsx:449
+#: js/src/components/user/UserTable/index.tsx:416
 msgid "Add students to this course"
 msgstr ""
 
@@ -5331,7 +5339,7 @@ msgstr ""
 msgid "Are you sure you want to delete this subtitle?"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:131
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:125
 msgid "Are you sure you want to do this?"
 msgstr ""
 
@@ -5452,6 +5460,10 @@ msgstr ""
 msgid "Basic info"
 msgstr ""
 
+#: js/src/components/general/FloatingBatchBar/index.tsx:53
+msgid "Batch actions"
+msgstr ""
+
 #: js/src/components/course/SortableChapters/index.tsx:240
 msgid "Batch delete"
 msgstr ""
@@ -5467,12 +5479,11 @@ msgid "Batch modify expire date successfully"
 msgstr ""
 
 #: js/src/components/teacher/TeacherTable/index.tsx:165
-#: js/src/components/user/UserTable/index.tsx:374
 msgid "Batch operation"
 msgstr ""
 
-#: js/src/components/user/UserTable/index.tsx:415
-#: js/src/components/user/UserTable/index.tsx:493
+#: js/src/components/user/UserTable/CsvUploadButton/index.tsx:20
+#: js/src/components/user/UserTable/CsvUploadButton/index.tsx:25
 msgid "Batch upload student access via CSV"
 msgstr ""
 
@@ -5522,19 +5533,6 @@ msgstr ""
 
 #: js/src/pages/admin/Products/ProductTable/Table/index.tsx:178
 msgid "Bulk actions"
-msgstr ""
-
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:35
-msgid "Bulk delete courses"
-msgstr ""
-
-#: js/src/pages/admin/Emails/List/Table/DeleteButton/index.tsx:66
-msgid "Bulk delete emails"
-msgstr ""
-
-#: js/src/pages/admin/Emails/List/Table/DeleteButton/index.tsx:63
-#. %d: 選取的 Email 數量
-msgid "Bulk delete emails (%d)"
 msgstr ""
 
 #: js/src/components/product/ProductType/index.tsx:88
@@ -5736,6 +5734,8 @@ msgid "Claude Code (JSON)"
 msgstr ""
 
 #: js/src/components/course/SortableChapters/index.tsx:209
+#: js/src/components/general/FloatingBatchBar/index.tsx:77
+#: js/src/components/general/FloatingBatchBar/index.tsx:82
 #: js/src/components/user/UserTable/SelectedUser/index.tsx:38
 msgid "Clear selection"
 msgstr ""
@@ -5823,7 +5823,7 @@ msgstr ""
 msgid "Confirm delete?"
 msgstr ""
 
-#: js/src/components/user/UserTable/index.tsx:308
+#: js/src/components/user/UserTable/index.tsx:323
 #: js/src/pages/admin/Assignments/components/ExportButtons.tsx:60
 msgid "Confirm export"
 msgstr ""
@@ -5841,7 +5841,7 @@ msgstr ""
 msgid "Confirm switch"
 msgstr ""
 
-#: js/src/pages/admin/Emails/List/Table/DeleteButton/index.tsx:56
+#: js/src/pages/admin/Emails/List/Table/DeleteButton/index.tsx:57
 msgid "Confirm to delete these emails?"
 msgstr ""
 
@@ -5918,7 +5918,7 @@ msgstr ""
 msgid "Course access trigger"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:116
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:110
 msgid "Course chapters will also be deleted"
 msgstr ""
 
@@ -5990,7 +5990,7 @@ msgstr ""
 msgid "Course type"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:64
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:58
 #. %s: 以逗號分隔的課程 ID 列表
 msgid "Courses %s deleted successfully"
 msgstr ""
@@ -6102,7 +6102,7 @@ msgid "Danger zone"
 msgstr ""
 
 #: js/src/components/user/StudentEditModal/Detail/Meta/index.tsx:36
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:91
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:85
 msgid "Dangerous operation"
 msgstr ""
 
@@ -6134,6 +6134,8 @@ msgstr ""
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:64
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:233
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/ListItem/index.tsx:103
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:30
+#: js/src/pages/admin/Emails/List/Table/DeleteButton/index.tsx:64
 msgid "Delete"
 msgstr ""
 
@@ -6142,7 +6144,7 @@ msgstr ""
 msgid "Delete assignment"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:43
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:37
 #. %s: 以逗號分隔的課程 ID 列表，例如 "#12, #34"
 msgid "Delete courses %s"
 msgstr ""
@@ -6155,7 +6157,7 @@ msgstr ""
 msgid "Delete this assignment?"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:95
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:89
 msgid "Deleting courses will affect:"
 msgstr ""
 
@@ -6367,7 +6369,7 @@ msgstr ""
 msgid "Email templates that need attention"
 msgstr ""
 
-#: js/src/pages/admin/Emails/List/Table/DeleteButton/index.tsx:27
+#: js/src/pages/admin/Emails/List/Table/DeleteButton/index.tsx:28
 #. %s: Email id 清單（以逗號分隔）
 msgid "Emails %s deleted successfully"
 msgstr ""
@@ -6443,7 +6445,7 @@ msgstr ""
 msgid "Error"
 msgstr ""
 
-#: js/src/components/user/UserTable/index.tsx:298
+#: js/src/components/user/UserTable/index.tsx:313
 #. %s: 預估筆數
 msgid "Estimated %s records to export. Confirm to export?"
 msgstr ""
@@ -6468,7 +6470,7 @@ msgstr ""
 msgid "Existing email content could not be parsed"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:104
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:98
 msgid "Existing user watch history will be deleted"
 msgstr ""
 
@@ -6484,7 +6486,7 @@ msgstr ""
 msgid "Expiration date"
 msgstr ""
 
-#: js/src/components/user/UserTable/index.tsx:454
+#: js/src/components/user/UserTable/index.tsx:421
 msgid "Expire date (applied to all selected)"
 msgstr ""
 
@@ -6509,8 +6511,8 @@ msgstr ""
 msgid "Export single assignment CSV"
 msgstr ""
 
-#: js/src/components/user/UserTable/index.tsx:293
-#: js/src/components/user/UserTable/index.tsx:411
+#: js/src/components/user/UserTable/index.tsx:308
+#: js/src/components/user/UserTable/index.tsx:377
 msgid "Export students as CSV"
 msgstr ""
 
@@ -6558,11 +6560,11 @@ msgstr ""
 msgid "Failed"
 msgstr ""
 
-#: js/src/components/user/GrantCourseAccess/index.tsx:58
+#: js/src/components/user/GrantCourseAccess/index.tsx:62
 msgid "Failed to add student"
 msgstr ""
 
-#: js/src/components/user/UserTable/index.tsx:244
+#: js/src/components/user/UserTable/index.tsx:259
 msgid "Failed to add students to course"
 msgstr ""
 
@@ -6714,11 +6716,11 @@ msgstr ""
 #: js/src/components/teacher/TeacherTable/Filter/index.tsx:108
 #: js/src/components/teacher/TeacherTable/index.tsx:148
 #: js/src/components/user/UserTable/Filter/index.tsx:73
-#: js/src/components/user/UserTable/index.tsx:349
+#: js/src/components/user/UserTable/index.tsx:364
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:131
 #: js/src/pages/admin/AccessPasses/List/index.tsx:151
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/Filter/index.tsx:160
-#: js/src/pages/admin/Courses/List/Table/index.tsx:76
+#: js/src/pages/admin/Courses/List/Table/index.tsx:77
 #: js/src/pages/admin/Products/ProductTable/Table/index.tsx:139
 msgid "Filter"
 msgstr ""
@@ -6977,7 +6979,7 @@ msgstr ""
 msgid "I know what I am doing"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:51
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:45
 msgid "I understand the impact, confirm delete"
 msgstr ""
 
@@ -7000,7 +7002,7 @@ msgstr ""
 msgid "If length is 0, duration will not be displayed on the frontend"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:132
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:126
 msgid ""
 "If you understand the impact of deleting courses and still want to delete "
 "them, please type the following in the input box below:"
@@ -7189,7 +7191,7 @@ msgstr ""
 msgid "Leave empty = select all courses"
 msgstr ""
 
-#: js/src/components/user/UserTable/index.tsx:459
+#: js/src/components/user/UserTable/index.tsx:426
 msgid "Leave empty for permanent access"
 msgstr ""
 
@@ -7197,7 +7199,7 @@ msgstr ""
 msgid "Leave empty for permanent display. Must be later than the start time."
 msgstr ""
 
-#: js/src/components/user/GrantCourseAccess/index.tsx:72
+#: js/src/components/user/GrantCourseAccess/index.tsx:76
 #: js/src/components/user/ModifyCourseExpireDate/index.tsx:70
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:214
 msgid "Leave empty for unlimited"
@@ -7356,6 +7358,8 @@ msgstr ""
 
 #: js/src/components/product/UpdateBoundCourses/index.tsx:75
 #: js/src/components/user/ModifyCourseExpireDate/index.tsx:84
+#: js/src/components/user/UserTable/index.tsx:479
+#: js/src/components/user/UserTable/index.tsx:513
 msgid "Modify expire date"
 msgstr ""
 
@@ -7534,7 +7538,7 @@ msgstr ""
 msgid "No reviews yet"
 msgstr ""
 
-#: js/src/components/user/UserTable/index.tsx:304
+#: js/src/components/user/UserTable/index.tsx:319
 msgid "No student data under current filter conditions"
 msgstr ""
 
@@ -7660,11 +7664,11 @@ msgstr ""
 msgid "OO units remaining"
 msgstr ""
 
-#: js/src/pages/admin/Emails/List/Table/DeleteButton/index.tsx:35
+#: js/src/pages/admin/Emails/List/Table/DeleteButton/index.tsx:36
 msgid "Oops, something went wrong, please try again"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:72
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:66
 msgid "Oops, something went wrong. Please try again"
 msgstr ""
 
@@ -7857,7 +7861,7 @@ msgstr ""
 msgid "Please enter the bundle name"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:142
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:136
 msgid "Please enter the text above"
 msgstr ""
 
@@ -8029,7 +8033,7 @@ msgstr ""
 msgid "Products"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:119
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:113
 msgid "Products linked to the courses will no longer be linked"
 msgstr ""
 
@@ -8169,6 +8173,8 @@ msgid "Remove"
 msgstr ""
 
 #: js/src/components/user/RemoveCourseAccess/index.tsx:73
+#: js/src/components/user/UserTable/index.tsx:486
+#: js/src/components/user/UserTable/index.tsx:512
 msgid "Remove course"
 msgstr ""
 
@@ -8450,7 +8456,7 @@ msgstr ""
 
 #: js/src/components/emails/SendCondition/Condition.tsx:216
 #: js/src/components/teacher/TeacherTable/Filter/index.tsx:84
-#: js/src/components/user/UserTable/index.tsx:397
+#: js/src/components/user/UserTable/index.tsx:530
 msgid "Select course"
 msgstr ""
 
@@ -8664,6 +8670,7 @@ msgstr ""
 msgid "Show reviews"
 msgstr ""
 
+#: js/src/components/user/UserTable/index.tsx:466
 #: js/src/components/user/UserTable/SelectedUser/index.tsx:44
 msgid "Show selected users"
 msgstr ""
@@ -8861,7 +8868,7 @@ msgstr ""
 msgid "Student"
 msgstr ""
 
-#: js/src/components/user/GrantCourseAccess/index.tsx:43
+#: js/src/components/user/GrantCourseAccess/index.tsx:46
 msgid "Student added successfully"
 msgstr ""
 
@@ -8991,6 +8998,10 @@ msgid ""
 "The saved content is corrupted and cannot be displayed. Saving now will NOT "
 "overwrite the original data unless you edit the content below. Please "
 "contact support if you need to recover it."
+msgstr ""
+
+#: js/src/components/user/UserTable/index.tsx:538
+msgid "The selected users have no courses in common"
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:281
@@ -9280,11 +9291,11 @@ msgstr ""
 msgid "Use <br /> for line breaks"
 msgstr ""
 
-#: js/src/components/user/UserTable/index.tsx:483
+#: js/src/components/user/UserTable/index.tsx:450
 msgid "user"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:110
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:104
 msgid "User comments and reviews on courses will be deleted"
 msgstr ""
 
@@ -9310,7 +9321,7 @@ msgid ""
 "this course\" to review the course"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:98
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:92
 msgid "Users who purchased the courses will no longer have access"
 msgstr ""
 
@@ -9352,7 +9363,7 @@ msgstr ""
 msgid "View specific courses/products"
 msgstr ""
 
-#: js/src/pages/admin/Students/index.tsx:13
+#: js/src/pages/admin/Students/index.tsx:14
 msgid "View students, grant or remove course access, and update expiry dates."
 msgstr ""
 

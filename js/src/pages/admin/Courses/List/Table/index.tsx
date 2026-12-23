@@ -6,6 +6,7 @@ import { useRowSelection } from 'antd-toolkit'
 import { FilterTags } from 'antd-toolkit/refine'
 import { memo } from 'react'
 
+import { FloatingBatchBar } from '@/components/general'
 import Filter, {
 	initialFilteredValues,
 } from '@/components/product/ProductTable/Filter'
@@ -97,12 +98,6 @@ const Main = () => {
 			</Card>
 			<Card>
 				<StatusTabs filters={filters} onChange={handleStatusTabChange} />
-				<div className="mb-4 flex justify-end">
-					<DeleteButton
-						selectedRowKeys={selectedRowKeys}
-						setSelectedRowKeys={setSelectedRowKeys}
-					/>
-				</div>
 				<Table
 					{...(defaultTableProps as unknown as TableProps<TCourseBaseRecord>)}
 					{...tableProps}
@@ -117,6 +112,16 @@ const Main = () => {
 					scroll={{ x: 1700 }}
 					rowKey={(record) => record.id.toString()}
 				/>
+				{/* 勾選後才浮出的批次列（#347） */}
+				<FloatingBatchBar
+					selectedCount={selectedRowKeys.length}
+					onClear={() => setSelectedRowKeys([])}
+				>
+					<DeleteButton
+						selectedRowKeys={selectedRowKeys}
+						setSelectedRowKeys={setSelectedRowKeys}
+					/>
+				</FloatingBatchBar>
 			</Card>
 		</Spin>
 	)

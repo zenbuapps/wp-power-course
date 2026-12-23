@@ -3,6 +3,7 @@ import { __ } from '@wordpress/i18n'
 
 import { PageTitle } from '@/components/general'
 import { UserTable } from '@/components/user'
+import { CsvUploadButton } from '@/components/user/UserTable'
 
 const Students = () => {
 	return (
@@ -16,7 +17,8 @@ const Students = () => {
 					)}
 				/>
 			}
-			headerButtons={() => null}
+			// CSV 上傳不依賴勾選，是頁面主動作，放頁首（#347）
+			headerButtons={() => <CsvUploadButton />}
 		>
 			<UserTable canGrantCourseAccess={true} />
 		</List>
