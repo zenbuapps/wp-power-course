@@ -51,7 +51,7 @@ msgstr "課程管理 | %s"
 #: inc/classes/Admin/Product.php:57
 #: js/src/hooks/useEditorDrawer.tsx:18
 #: js/src/hooks/useEditorDrawer.tsx:31
-#: js/src/pages/admin/Analytics/Filter/index.tsx:183
+#: js/src/pages/admin/Analytics/Filter/index.tsx:191
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:41
 #: js/src/pages/admin/Courses/List/Table/index.tsx:184
 #: js/src/pages/admin/Settings/AutoGrant/index.tsx:73
@@ -5427,19 +5427,19 @@ msgstr "銷售方案是分開儲存的，編輯後請記得儲存"
 msgid "Bunny media library"
 msgstr "Bunny 媒體庫"
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:206
+#: js/src/pages/admin/Analytics/Filter/index.tsx:214
 msgid "By day"
 msgstr "依日"
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:214
+#: js/src/pages/admin/Analytics/Filter/index.tsx:222
 msgid "By month"
 msgstr "依月"
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:218
+#: js/src/pages/admin/Analytics/Filter/index.tsx:226
 msgid "By quarter"
 msgstr "依季"
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:210
+#: js/src/pages/admin/Analytics/Filter/index.tsx:218
 msgid "By week"
 msgstr "依週"
 
@@ -5508,6 +5508,10 @@ msgstr "章節尚未解鎖"
 #: js/src/components/chapters/Edit.tsx:82
 msgid "Chapters and courses are saved separately. Please remember to save after editing."
 msgstr "章節與課程是分開儲存的，編輯後請記得儲存。"
+
+#: js/src/pages/admin/Analytics/Filter/index.tsx:260
+msgid "Chart view"
+msgstr "圖表檢視方式"
 
 #: js/src/utils/functions/order.tsx:53
 msgid "Checkout draft"
@@ -5587,7 +5591,7 @@ msgstr "留言與評價"
 msgid "Company"
 msgstr "公司"
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:247
+#: js/src/pages/admin/Analytics/Filter/index.tsx:255
 msgid "Compare with same period last year"
 msgstr "與去年同期比較"
 
@@ -5899,7 +5903,7 @@ msgstr "危險操作"
 msgid "Dangerous operation"
 msgstr "危險操作"
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:103
+#: js/src/pages/admin/Analytics/Filter/index.tsx:111
 msgid "Date range"
 msgstr "日期區間"
 
@@ -6174,7 +6178,7 @@ msgid "Enabled"
 msgstr "已啟用"
 
 #: js/src/components/formItem/RangePicker/index.tsx:32
-#: js/src/pages/admin/Analytics/Filter/index.tsx:149
+#: js/src/pages/admin/Analytics/Filter/index.tsx:157
 msgid "End date"
 msgstr "結束日期"
 
@@ -7037,7 +7041,7 @@ msgstr "標記為未完成"
 msgid "Max attachments"
 msgstr "附件數量上限"
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:105
+#: js/src/pages/admin/Analytics/Filter/index.tsx:113
 msgid "Maximum selectable range is 1 year"
 msgstr "最大可選範圍為 1 年"
 
@@ -7159,7 +7163,7 @@ msgstr "多選"
 msgid "Multiple selection supported, keyword search available"
 msgstr "支援多選，可關鍵字搜尋"
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:166
+#: js/src/pages/admin/Analytics/Filter/index.tsx:174
 msgid "Multiple selection, searchable by keyword"
 msgstr "可多選，支援關鍵字搜尋"
 
@@ -7635,7 +7639,7 @@ msgstr "請至少選擇一門課程"
 msgid "Please select at least one product"
 msgstr "請至少選擇一項商品"
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:120
+#: js/src/pages/admin/Analytics/Filter/index.tsx:128
 msgid "Please select date range"
 msgstr "請選擇日期範圍"
 
@@ -8134,7 +8138,7 @@ msgstr "範圍"
 msgid "Scope type"
 msgstr "範圍類型"
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:226
+#: js/src/pages/admin/Analytics/Filter/index.tsx:234
 msgid "Search"
 msgstr "搜尋"
 
@@ -8260,7 +8264,7 @@ msgstr "批次傳送密碼重設連結 (%s)"
 msgid "Send time is approximate, not 100% accurate, depending on system load"
 msgstr "寄送時間為估計值，並非 100% 準確，會依系統負載而定"
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:252
+#: js/src/pages/admin/Analytics/Filter/index.tsx:267
 msgid "Separate view"
 msgstr "分開檢視"
 
@@ -8481,7 +8485,7 @@ msgstr "指定到期日"
 msgid "Specified time"
 msgstr "指定時間"
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:258
+#: js/src/pages/admin/Analytics/Filter/index.tsx:272
 msgid "Stacked comparison"
 msgstr "堆疊比較"
 
@@ -8490,7 +8494,7 @@ msgid "Stamps the student's name, email, etc. on downloaded PDFs. Set the conten
 msgstr "學員下載的 PDF 會蓋上名稱、Email 等資料，內容在下方「浮水印文字」設定"
 
 #: js/src/components/formItem/RangePicker/index.tsx:31
-#: js/src/pages/admin/Analytics/Filter/index.tsx:148
+#: js/src/pages/admin/Analytics/Filter/index.tsx:156
 msgid "Start date"
 msgstr "開始日期"
 
@@ -8775,7 +8779,7 @@ msgstr "此時間影響課程在列表中的排列順序"
 msgid "This token is designed for Power Course MCP. You do not need a WordPress application password."
 msgstr "此 Token 專為 Power Course MCP 設計，不需使用 WordPress 應用程式密碼。"
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:200
+#: js/src/pages/admin/Analytics/Filter/index.tsx:208
 msgid "Time interval"
 msgstr "時間間隔"
 
@@ -9010,7 +9014,7 @@ msgstr "只吸附影片"
 msgid "Video player"
 msgstr "影片播放器"
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:194
+#: js/src/pages/admin/Analytics/Filter/index.tsx:202
 msgid "View bundles"
 msgstr "查看銷售方案"
 
@@ -9023,7 +9027,7 @@ msgstr "查看詳情"
 msgid "View Sales Page"
 msgstr "查看銷售頁"
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:159
+#: js/src/pages/admin/Analytics/Filter/index.tsx:167
 msgid "View specific courses/products"
 msgstr "查看特定課程／商品"
 
