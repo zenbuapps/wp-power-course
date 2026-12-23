@@ -166,9 +166,10 @@ export const useColumns = () => {
 			title: __('Actions', 'power-course'),
 			dataIndex: '_actions',
 			align: 'center',
-			// 1280 以上按鈕帶文字（編輯／銷售頁／教室／⋯），以下只剩圖示
-			width: 300,
-			fixed: 'right',
+			// 1280 以上按鈕帶文字（編輯／銷售頁／教室／⋯），以下只剩圖示，欄寬跟著縮小
+			width: (width || 0) >= 1280 ? 300 : 160,
+			// 手機（< 576）不固定：表格容器只剩約 300px，固定欄會把其他欄整個蓋住
+			fixed: (width || 400) >= 576 ? 'right' : undefined,
 			render: (_, record) =>
 				!isVariation(record?.type) && <ProductAction record={record} />,
 		},
