@@ -23,6 +23,8 @@ const MobileHeader: React.FC = () => {
 
 	return (
 		<div
+			// 頁內其他黏著列（如設定頁頂部列）會讀這個屬性的高度，避免被本列蓋住
+			data-pc-sticky-header=""
 			style={{
 				position: 'sticky',
 				top: 0,
