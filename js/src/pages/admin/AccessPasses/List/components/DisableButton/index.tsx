@@ -17,7 +17,10 @@ type TDisableButtonProps = {
  * 停用後權限包不可再掛載到新商品，但已購用戶的觀看權保留（OR 疊加）。
  * 後端契約：POST /access-passes/{id}/disable。已是 disabled 時按鈕禁用。
  */
-const DisableButtonComponent = ({ record }: TDisableButtonProps) => {
+/**
+ * 停用通行證的邏輯（DisableButton 與列操作欄「⋯」選單共用）
+ */
+export const useDisableAccessPass = (record: TAccessPassRecord) => {
 	const apiUrl = useApiUrl('power-course')
 	const invalidate = useInvalidate()
 	const { mutate, isLoading } = useCustomMutation()
@@ -54,6 +57,12 @@ const DisableButtonComponent = ({ record }: TDisableButtonProps) => {
 			}
 		)
 	}
+
+	return { handleDisable, isLoading, isDisabled }
+}
+
+const DisableButtonComponent = ({ record }: TDisableButtonProps) => {
+	const { handleDisable, isLoading, isDisabled } = useDisableAccessPass(record)
 
 	if (isDisabled) {
 		return (

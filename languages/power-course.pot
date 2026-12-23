@@ -8,7 +8,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"POT-Creation-Date: 2026-12-23T05:46:56.856Z\n"
+"POT-Creation-Date: 2026-12-23T05:47:39.027Z\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: J7 <j7.dev.gg@gmail.com>\n"
 "Language-Team: J7 <j7.dev.gg@gmail.com>\n"
@@ -2757,7 +2757,7 @@ msgstr ""
 
 #: inc/classes/PowerEmail/Resources/Email/Replace/AccessPass.php:48
 #: js/src/pages/admin/AccessPasses/components/AccessPassFormFields/index.tsx:26
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:32
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:31
 msgid "Access pass name"
 msgstr ""
 
@@ -3425,7 +3425,8 @@ msgid "Add new item"
 msgstr ""
 
 #: inc/classes/Resources/Chapter/Core/CPT.php:30
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:119
+#: js/src/components/product/ProductAction/index.tsx:43
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:47
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:198
 #: js/src/pages/admin/Emails/Edit/index.tsx:99
 #: js/src/utils/i18nProvider.ts:16
@@ -4642,7 +4643,8 @@ msgstr ""
 #: js/src/pages/admin/AccessPasses/components/DeletePassModal/index.tsx:79
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:286
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:352
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:74
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:83
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:37
 #: js/src/pages/admin/Assignments/components/ExportButtons.tsx:61
 #: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/ConfirmModal.tsx:42
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:220
@@ -4946,7 +4948,7 @@ msgstr ""
 msgid "%1$s total: %2$s %3$s"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:70
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:69
 #. %d: 課程數量
 msgid "%d course(s)"
 msgstr ""
@@ -4970,7 +4972,7 @@ msgid_plural "%d more errors"
 msgstr[0] ""
 msgstr[1] ""
 
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:56
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:55
 #. %d: 分類 / 標籤數量
 msgid "%d term(s)"
 msgstr ""
@@ -5071,21 +5073,21 @@ msgstr ""
 msgid "Access pass \"%s\" deleted"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:36
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:39
 #. %s: 通行證名稱
 msgid "Access pass \"%s\" disabled"
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/components/AccessPassFormFields/index.tsx:52
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:115
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:81
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:80
 #: js/src/pages/admin/AccessPasses/List/index.tsx:106
 #: js/src/pages/admin/Settings/AutoGrant/index.tsx:90
 msgid "Access period"
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:275
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:112
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:111
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:189
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:166
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:70
@@ -5271,7 +5273,8 @@ msgstr ""
 msgid "Allowed only when out of stock"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:60
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:69
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:56
 msgid "Already disabled"
 msgstr ""
 
@@ -5367,7 +5370,7 @@ msgstr ""
 msgid "Assignment submitted"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:105
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:104
 msgid "Attached products"
 msgstr ""
 
@@ -5706,6 +5709,10 @@ msgstr ""
 msgid "City"
 msgstr ""
 
+#: js/src/components/product/ProductAction/index.tsx:56
+msgid "Classroom"
+msgstr ""
+
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:369
 msgid "Classroom Settings"
 msgstr ""
@@ -5787,7 +5794,8 @@ msgstr ""
 #: js/src/components/formItem/VideoInput/SubtitleManager.tsx:134
 #: js/src/components/general/PopconfirmDelete/index.tsx:28
 #: js/src/components/user/ContactRemarks/index.tsx:90
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:73
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:82
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:36
 msgid "Confirm"
 msgstr ""
 
@@ -6121,7 +6129,7 @@ msgstr ""
 #: js/src/components/course/SortableChapters/NodeRender/index.tsx:102
 #: js/src/components/general/PopconfirmDelete/index.tsx:53
 #: js/src/components/general/PopconfirmDelete/index.tsx:68
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:127
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:64
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:233
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/ListItem/index.tsx:103
 msgid "Delete"
@@ -6172,12 +6180,14 @@ msgid ""
 msgstr ""
 
 #: js/src/components/emails/SendCondition/Condition.tsx:436
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:78
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:87
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:57
 #: js/src/pages/admin/Emails/Edit/index.tsx:114
 msgid "Disable"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:68
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:77
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:31
 msgid "Disable this access pass?"
 msgstr ""
 
@@ -6233,7 +6243,7 @@ msgstr ""
 msgid "Due date"
 msgstr ""
 
-#: js/src/components/general/DuplicateButton/index.tsx:42
+#: js/src/components/general/DuplicateButton/index.tsx:57
 #: js/src/utils/i18nProvider.ts:18
 msgid "Duplicate"
 msgstr ""
@@ -6246,7 +6256,7 @@ msgstr ""
 msgid "Duplicate chapter/lesson"
 msgstr ""
 
-#: js/src/components/product/ProductAction/index.tsx:22
+#: js/src/components/product/ProductAction/index.tsx:70
 msgid "Duplicate course"
 msgstr ""
 
@@ -6583,7 +6593,7 @@ msgstr ""
 msgid "Failed to delete subtitle"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:42
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:45
 msgid "Failed to disable access pass"
 msgstr ""
 
@@ -6891,7 +6901,7 @@ msgstr ""
 msgid "Have you saved?"
 msgstr ""
 
-#: js/src/components/product/ProductAction/ToggleVisibility/index.tsx:38
+#: js/src/components/product/ProductAction/ToggleVisibility/index.tsx:47
 msgid "hidden"
 msgstr ""
 
@@ -6909,6 +6919,10 @@ msgstr ""
 
 #: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:134
 msgid "Hide filters"
+msgstr ""
+
+#: js/src/components/product/ProductAction/index.tsx:78
+msgid "Hide from catalog"
 msgstr ""
 
 #: js/src/pages/admin/Settings/Appearance/index.tsx:92
@@ -7072,7 +7086,8 @@ msgstr ""
 msgid "Is course product"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:69
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:78
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:32
 msgid ""
 "It cannot be attached to new products after disabling. Purchased users keep "
 "their access."
@@ -7355,6 +7370,11 @@ msgstr ""
 
 #: js/src/pages/admin/Analytics/utils/index.tsx:37
 msgid "Month to date"
+msgstr ""
+
+#: js/src/components/general/RowActions/index.tsx:105
+#: js/src/components/general/RowActions/index.tsx:106
+msgid "More actions"
 msgstr ""
 
 #: js/src/components/product/ProductTable/Filter/MobileFilter/index.tsx:23
@@ -7656,14 +7676,6 @@ msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/index.tsx:331
 msgid "Open Classroom"
-msgstr ""
-
-#: js/src/components/product/ProductAction/index.tsx:27
-msgid "Open course classroom"
-msgstr ""
-
-#: js/src/components/product/ProductAction/index.tsx:45
-msgid "Open course sales page"
 msgstr ""
 
 #: js/src/components/layout/layout.tsx:47
@@ -8290,6 +8302,10 @@ msgstr ""
 msgid "Sales cards"
 msgstr ""
 
+#: js/src/components/product/ProductAction/index.tsx:49
+msgid "Sales page"
+msgstr ""
+
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:109
 msgid "Sales URL"
 msgstr ""
@@ -8378,7 +8394,7 @@ msgstr ""
 
 #: js/src/pages/admin/AccessPasses/components/ScopeFields/index.tsx:33
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:106
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:44
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:43
 #: js/src/pages/admin/AccessPasses/List/index.tsx:104
 msgid "Scope type"
 msgstr ""
@@ -8611,6 +8627,10 @@ msgstr ""
 msgid "Show course students"
 msgstr ""
 
+#: js/src/components/product/ProductAction/index.tsx:79
+msgid "Show in catalog"
+msgstr ""
+
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:304
 msgid "Show introduction"
 msgstr ""
@@ -8767,7 +8787,7 @@ msgid "State"
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:97
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:95
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:94
 #: js/src/pages/admin/AccessPasses/List/index.tsx:102
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:53
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:144
@@ -8990,7 +9010,7 @@ msgstr ""
 msgid "This chapter is not yet unlocked"
 msgstr ""
 
-#: js/src/components/product/ProductAction/index.tsx:28
+#: js/src/components/product/ProductAction/index.tsx:61
 msgid "This course has no chapters and cannot enter the classroom"
 msgstr ""
 
@@ -9073,7 +9093,7 @@ msgstr ""
 msgid "Today"
 msgstr ""
 
-#: js/src/components/product/ProductAction/ToggleVisibility/index.tsx:37
+#: js/src/components/product/ProductAction/ToggleVisibility/index.tsx:46
 #. %s: 目前可見度狀態
 msgid "Toggle product catalog visibility, currently %s"
 msgstr ""
@@ -9350,7 +9370,7 @@ msgstr ""
 msgid "Visibility"
 msgstr ""
 
-#: js/src/components/product/ProductAction/ToggleVisibility/index.tsx:38
+#: js/src/components/product/ProductAction/ToggleVisibility/index.tsx:47
 msgid "visible"
 msgstr ""
 
