@@ -160,13 +160,18 @@ const FullFilter: FC<{
 							}}
 						/>
 					))}
-					<Item name={['status']} label={keyLabelMapper('status')}>
-						<Select
-							{...defaultSelectProps}
-							options={statusOptions}
-							placeholder={__('Multiple selection', 'power-course')}
-						/>
-					</Item>
+					{/* 課程列表的狀態改由表格上方的狀態頁籤切換（#355）；仍保留隱藏欄位，讓頁籤寫入的值會隨表單送出 */}
+					{isCourse ? (
+						<Item name={['status']} hidden />
+					) : (
+						<Item name={['status']} label={keyLabelMapper('status')}>
+							<Select
+								{...defaultSelectProps}
+								options={statusOptions}
+								placeholder={__('Multiple selection', 'power-course')}
+							/>
+						</Item>
+					)}
 					<Item name={['backorders']} label={keyLabelMapper('backorders')}>
 						<Select
 							{...defaultSelectProps}

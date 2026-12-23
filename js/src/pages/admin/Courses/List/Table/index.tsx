@@ -32,9 +32,10 @@ import { TCourseBaseRecord } from '@/pages/admin/Courses/List/types'
 import { getInitialFilters, getIsVariation } from '@/utils'
 
 import DeleteButton from './DeleteButton'
+import { StatusTabs, STATUS_TAB_ALL } from './StatusTabs'
 
 const Main = () => {
-	const { tableProps, searchFormProps } = useTable<
+	const { tableProps, searchFormProps, filters } = useTable<
 		TCourseBaseRecord,
 		HttpError,
 		TFilterProps
@@ -51,6 +52,13 @@ const Main = () => {
 	})
 
 	const { valueLabelMapper } = useValueLabelMapper()
+
+	/** 點狀態頁籤：寫進篩選表單的 status 再送出，與篩選卡其他條件疊加（#355） */
+	const handleStatusTabChange = (key: string) => {
+		const form = searchFormProps?.form
+		form?.setFieldValue('status', STATUS_TAB_ALL === key ? [] : [key])
+		form?.submit()
+	}
 
 	const { rowSelection, selectedRowKeys, setSelectedRowKeys } =
 		useRowSelection<TCourseBaseRecord>({
@@ -156,6 +164,7 @@ const Main = () => {
 				</div>
 			</Card>
 			<Card>
+				<StatusTabs filters={filters} onChange={handleStatusTabChange} />
 				<div className="mb-4 flex justify-between">
 					<Dropdown menu={{ items: createMenuItems }} disabled={isCreating}>
 						<Button loading={isCreating} type="primary" icon={<PlusOutlined />}>
