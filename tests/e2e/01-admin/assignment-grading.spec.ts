@@ -345,8 +345,11 @@ test.describe('作業批改頁（Issue #131 P7）', () => {
 		await page.waitForSelector('.ant-tabs', { timeout: 30_000 })
 
 		await expect(
-			// 狀態頁籤也有「全部」（名稱帶筆數，如「全部 3」），exact 只對到課程分頁
-			page.getByRole('tab', { name: '全部', exact: true }),
+			// 狀態頁籤也有「全部」：統計載入前它的名稱不帶筆數，exact 仍會同時對到兩個頁籤
+			// （strict mode violation），所以排除狀態頁籤的外框、只找課程分頁（#360 後的不穩定）
+			page
+				.locator(':not(.pc-assignment-status-filter) > .ant-tabs')
+				.getByRole('tab', { name: '全部', exact: true }),
 			'應有「全部」分頁',
 		).toBeVisible({ timeout: 30_000 })
 
