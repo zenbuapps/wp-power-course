@@ -8,7 +8,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"POT-Creation-Date: 2026-12-23T05:47:39.027Z\n"
+"POT-Creation-Date: 2026-12-23T05:48:15.882Z\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: J7 <j7.dev.gg@gmail.com>\n"
 "Language-Team: J7 <j7.dev.gg@gmail.com>\n"
@@ -3466,7 +3466,7 @@ msgstr ""
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:120
 #: js/src/pages/admin/Assignments/components/CourseTabs.tsx:23
 #: js/src/pages/admin/Assignments/components/StatsCards.tsx:28
-#: js/src/pages/admin/Assignments/components/StatusFilter.tsx:23
+#: js/src/pages/admin/Assignments/components/StatusFilter.tsx:31
 msgid "All"
 msgstr ""
 
@@ -5350,6 +5350,7 @@ msgstr ""
 msgid "Assignment deleted"
 msgstr ""
 
+#: js/src/pages/admin/Assignments/index.tsx:158
 #: js/src/resources/index.tsx:55
 msgid "Assignment grading"
 msgstr ""
@@ -8226,6 +8227,12 @@ msgstr ""
 msgid "Restore"
 msgstr ""
 
+#: js/src/pages/admin/Assignments/index.tsx:159
+msgid ""
+"Review student submissions across courses, grade them and reply to "
+"questions."
+msgstr ""
+
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:291
 #: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:47
 msgid "Revoke"
@@ -9671,7 +9678,7 @@ msgstr ""
 #: inc/assets/src/events/assignments/render.ts:29
 #: js/src/pages/admin/Assignments/components/GradeForm.tsx:47
 #: js/src/pages/admin/Assignments/components/StatsCards.tsx:31
-#: js/src/pages/admin/Assignments/components/StatusFilter.tsx:26
+#: js/src/pages/admin/Assignments/components/StatusFilter.tsx:36
 #: js/src/pages/admin/Assignments/utils.tsx:40
 msgctxt "assignment submission status"
 msgid "Pending"
@@ -9681,7 +9688,7 @@ msgstr ""
 #: inc/assets/src/events/assignments/render.ts:31
 #: js/src/pages/admin/Assignments/components/GradeForm.tsx:39
 #: js/src/pages/admin/Assignments/components/StatsCards.tsx:36
-#: js/src/pages/admin/Assignments/components/StatusFilter.tsx:30
+#: js/src/pages/admin/Assignments/components/StatusFilter.tsx:41
 #: js/src/pages/admin/Assignments/utils.tsx:36
 msgctxt "assignment submission status"
 msgid "Passed"
@@ -9691,7 +9698,7 @@ msgstr ""
 #: inc/assets/src/events/assignments/render.ts:33
 #: js/src/pages/admin/Assignments/components/GradeForm.tsx:43
 #: js/src/pages/admin/Assignments/components/StatsCards.tsx:41
-#: js/src/pages/admin/Assignments/components/StatusFilter.tsx:34
+#: js/src/pages/admin/Assignments/components/StatusFilter.tsx:46
 #: js/src/pages/admin/Assignments/utils.tsx:38
 msgctxt "assignment submission status"
 msgid "Failed"

@@ -3347,7 +3347,7 @@ msgstr "父項目"
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:120
 #: js/src/pages/admin/Assignments/components/CourseTabs.tsx:23
 #: js/src/pages/admin/Assignments/components/StatsCards.tsx:28
-#: js/src/pages/admin/Assignments/components/StatusFilter.tsx:23
+#: js/src/pages/admin/Assignments/components/StatusFilter.tsx:31
 msgid "All"
 msgstr "全部"
 
@@ -5185,6 +5185,7 @@ msgstr "升冪 (ASC)"
 msgid "Assignment deleted"
 msgstr "作業已刪除"
 
+#: js/src/pages/admin/Assignments/index.tsx:158
 #: js/src/resources/index.tsx:55
 msgid "Assignment grading"
 msgstr "作業批改"
@@ -7994,6 +7995,10 @@ msgstr "重設"
 msgid "Restore"
 msgstr "還原"
 
+#: js/src/pages/admin/Assignments/index.tsx:159
+msgid "Review student submissions across courses, grade them and reply to questions."
+msgstr "跨課程查看學員繳交的作業、批改並回覆學員的提問。"
+
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:291
 #: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:47
 msgid "Revoke"
@@ -9362,7 +9367,7 @@ msgstr "空白"
 #: inc/assets/src/events/assignments/render.ts:29
 #: js/src/pages/admin/Assignments/components/GradeForm.tsx:47
 #: js/src/pages/admin/Assignments/components/StatsCards.tsx:31
-#: js/src/pages/admin/Assignments/components/StatusFilter.tsx:26
+#: js/src/pages/admin/Assignments/components/StatusFilter.tsx:36
 #: js/src/pages/admin/Assignments/utils.tsx:40
 msgctxt "assignment submission status"
 msgid "Pending"
@@ -9372,7 +9377,7 @@ msgstr "待批改"
 #: inc/assets/src/events/assignments/render.ts:31
 #: js/src/pages/admin/Assignments/components/GradeForm.tsx:39
 #: js/src/pages/admin/Assignments/components/StatsCards.tsx:36
-#: js/src/pages/admin/Assignments/components/StatusFilter.tsx:30
+#: js/src/pages/admin/Assignments/components/StatusFilter.tsx:41
 #: js/src/pages/admin/Assignments/utils.tsx:36
 msgctxt "assignment submission status"
 msgid "Passed"
@@ -9382,7 +9387,7 @@ msgstr "通過"
 #: inc/assets/src/events/assignments/render.ts:33
 #: js/src/pages/admin/Assignments/components/GradeForm.tsx:43
 #: js/src/pages/admin/Assignments/components/StatsCards.tsx:41
-#: js/src/pages/admin/Assignments/components/StatusFilter.tsx:34
+#: js/src/pages/admin/Assignments/components/StatusFilter.tsx:46
 #: js/src/pages/admin/Assignments/utils.tsx:38
 msgctxt "assignment submission status"
 msgid "Failed"

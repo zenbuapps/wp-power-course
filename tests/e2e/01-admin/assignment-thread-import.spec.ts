@@ -709,7 +709,8 @@ test.describe('作業批改頁：討論串與匯入批改結果 CSV（Issue #131
 		await test.step('狀態篩選預設選中「待批改」', async () => {
 			const filter = page.locator('.pc-assignment-status-filter')
 			await expect(filter, '應有狀態篩選區塊').toBeVisible({ timeout: 30_000 })
-			const checked = filter.locator('.ant-radio-button-wrapper-checked')
+			// 狀態篩選為帶筆數的頁籤（#360），只比對標籤文字、不含筆數
+			const checked = filter.locator('.ant-tabs-tab-active .pc-assignment-status-label')
 			await expect(checked, '狀態篩選應恰有一個選中項').toHaveCount(1, { timeout: 15_000 })
 			await expect(checked, '進入批改頁時，預設選中的狀態篩選應為「待批改」').toHaveText('待批改', {
 				timeout: 15_000,
