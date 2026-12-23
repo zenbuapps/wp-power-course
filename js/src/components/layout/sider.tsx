@@ -2,7 +2,6 @@ import {
 	DashboardOutlined,
 	LogoutOutlined,
 	UnorderedListOutlined,
-	BarsOutlined,
 	LeftOutlined,
 	RightOutlined,
 } from '@ant-design/icons'
@@ -36,16 +35,10 @@ import {
 	ConfigProvider,
 	Divider,
 } from 'antd'
-import React, { useContext, type CSSProperties } from 'react'
+import React, { useContext } from 'react'
 import { FaBook } from 'react-icons/fa'
 
-const drawerButtonStyles: CSSProperties = {
-	borderStartStartRadius: 0,
-	borderEndStartRadius: 0,
-	position: 'fixed',
-	top: 64,
-	zIndex: 999,
-}
+import { MOBILE_HEADER_HEIGHT } from './constants'
 
 export const ThemedSiderV2: React.FC<RefineThemedLayoutV2SiderProps> = ({
 	Title: TitleFromProps,
@@ -251,6 +244,8 @@ export const ThemedSiderV2: React.FC<RefineThemedLayoutV2SiderProps> = ({
 					placement={direction === 'rtl' ? 'right' : 'left'}
 					closable={false}
 					width={200}
+					// 抽屜從手機頁首（48px）下方開始，頁首的 ☰ / ✕ 不被遮住（Issue #346）
+					rootStyle={{ top: MOBILE_HEADER_HEIGHT }}
 					bodyStyle={{
 						padding: 0,
 					}}
@@ -259,7 +254,7 @@ export const ThemedSiderV2: React.FC<RefineThemedLayoutV2SiderProps> = ({
 					<Layout>
 						<Layout.Sider
 							style={{
-								height: '100vh',
+								height: `calc(100vh - ${MOBILE_HEADER_HEIGHT}px)`,
 								backgroundColor: token.colorBgContainer,
 								borderRight: `1px solid ${token.colorBgElevated}`,
 							}}
@@ -281,12 +276,7 @@ export const ThemedSiderV2: React.FC<RefineThemedLayoutV2SiderProps> = ({
 						</Layout.Sider>
 					</Layout>
 				</Drawer>
-				<Button
-					style={drawerButtonStyles}
-					size="large"
-					onClick={() => setMobileSiderOpen(true)}
-					icon={<BarsOutlined />}
-				/>
+				{/* Issue #346：開關鈕改放在 layout 的手機頁首（MobileHeader），不再浮在內容上 */}
 			</>
 		)
 	}

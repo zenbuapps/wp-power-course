@@ -26,6 +26,7 @@ const useColumns = () => {
 			title: __('Product name', 'power-course'),
 			dataIndex: 'name',
 			width: 300,
+			fixed: 'left',
 			render: (_, record) => (
 				<ProductName<TProductRecord>
 					record={record}
@@ -38,6 +39,7 @@ const useColumns = () => {
 		{
 			title: __('Product type', 'power-course'),
 			dataIndex: 'type',
+			width: 160,
 			render: (_, record) => <ProductType record={record} />,
 		},
 		{
@@ -54,7 +56,7 @@ const useColumns = () => {
 		{
 			title: __('Total sales', 'power-course'),
 			dataIndex: 'total_sales',
-			width: 80,
+			width: 100,
 			align: 'center',
 			render: (_, record) => <ProductTotalSales record={record} />,
 		},
@@ -85,11 +87,21 @@ const useColumns = () => {
 		{
 			title: __('Product category / Product tag', 'power-course'),
 			dataIndex: 'category_ids',
+			width: 220,
 			render: (_, record) => <ProductCat record={record} />,
 		},
 	]
 
-	return columns
+	// Issue #354：表頭一律單行，不讓「總銷售額」這類表頭被擠成兩三行
+	// SELECTION_COLUMN / EXPAND_COLUMN 是 antd 以物件 identity 辨識的佔位欄，不可展開複製
+	return columns.map((column) =>
+		column === Table.SELECTION_COLUMN || column === Table.EXPAND_COLUMN
+			? column
+			: {
+					...column,
+					onHeaderCell: () => ({ style: { whiteSpace: 'nowrap' } }),
+				}
+	)
 }
 
 export default useColumns

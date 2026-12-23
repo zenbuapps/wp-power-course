@@ -1,11 +1,10 @@
-import { EditOutlined, DeleteOutlined } from '@ant-design/icons'
 import { useNavigation } from '@refinedev/core'
 import { __, sprintf } from '@wordpress/i18n'
-import { TableProps, Tag, Button, Tooltip, Space } from 'antd'
+import { TableProps, Tag } from 'antd'
 import { NameId } from 'antd-toolkit'
 
 import { useLabels } from '@/pages/admin/AccessPasses/hooks'
-import { DisableButton } from '@/pages/admin/AccessPasses/List/components'
+import { AccessPassRowActions } from '@/pages/admin/AccessPasses/List/components'
 import { TAccessPassRecord } from '@/pages/admin/AccessPasses/types'
 
 type TUseColumnsParams = {
@@ -112,27 +111,10 @@ const useColumns = ({
 			title: __('Actions', 'power-course'),
 			dataIndex: '_actions',
 			key: '_actions',
-			width: 140,
+			width: 160,
 			align: 'center',
 			render: (_, record) => (
-				<Space size={0}>
-					<Tooltip title={__('Edit', 'power-course')}>
-						<Button
-							type="text"
-							icon={<EditOutlined />}
-							onClick={() => edit('access-passes', record.id)}
-						/>
-					</Tooltip>
-					<DisableButton record={record} />
-					<Tooltip title={__('Delete', 'power-course')}>
-						<Button
-							type="text"
-							danger
-							icon={<DeleteOutlined />}
-							onClick={() => onDelete(record)}
-						/>
-					</Tooltip>
-				</Space>
+				<AccessPassRowActions record={record} onDelete={onDelete} />
 			),
 		},
 	]

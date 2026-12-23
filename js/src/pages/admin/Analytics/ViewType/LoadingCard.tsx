@@ -1,3 +1,4 @@
+import { _x } from '@wordpress/i18n'
 import { Card } from 'antd'
 import { nanoid } from 'nanoid'
 import { useMemo } from 'react'
@@ -13,7 +14,7 @@ const LoadingCard = ({ card }: { card: any }) => {
 			title={card?.title}
 			extra={
 				<span className="text-sm text-gray-400 flex items-center">
-					共
+					{_x('Total', 'analytics card total prefix', 'power-course')}
 					<span className="bg-gray-200 inline-block w-10 h-4 rounded-md mx-2 animate-pulse"></span>
 					{card.unit}
 				</span>

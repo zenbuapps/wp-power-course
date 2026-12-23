@@ -345,7 +345,8 @@ test.describe('作業批改頁（Issue #131 P7）', () => {
 		await page.waitForSelector('.ant-tabs', { timeout: 30_000 })
 
 		await expect(
-			page.getByRole('tab', { name: '全部' }),
+			// 狀態頁籤也有「全部」（名稱帶筆數，如「全部 3」），exact 只對到課程分頁
+			page.getByRole('tab', { name: '全部', exact: true }),
 			'應有「全部」分頁',
 		).toBeVisible({ timeout: 30_000 })
 

@@ -291,6 +291,8 @@ export type TStatusFilterProps = {
 	value: TStatusFilter
 	/** 切換狀態篩選的回呼 */
 	onChange: (value: TStatusFilter) => void
+	/** 各狀態筆數（範圍跟課程分頁一致）；尚未取得時不顯示筆數 */
+	stats?: TSubmissionStats | null
 }
 
 /** 匯出單一作業 CSV 的作業選項 */
