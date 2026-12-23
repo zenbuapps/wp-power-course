@@ -1,7 +1,15 @@
 import { AreaChartOutlined, LineChartOutlined } from '@ant-design/icons'
 import { useSelect } from '@refinedev/antd'
 import { __ } from '@wordpress/i18n'
-import { DatePicker, Button, Select, Form, Checkbox, Tooltip, Tag } from 'antd'
+import {
+	DatePicker,
+	Button,
+	Select,
+	Form,
+	Checkbox,
+	Tag,
+	Segmented,
+} from 'antd'
 import { defaultSelectProps } from 'antd-toolkit'
 import { objToCrudFilters } from 'antd-toolkit/refine'
 import dayjs from 'dayjs'
@@ -234,7 +242,7 @@ const AnalyticsFilter = () => {
 				/>
 			)}
 
-			<div className="flex justify-between">
+			<div className="flex flex-wrap items-center justify-between gap-2">
 				<div className="flex items-center gap-x-4">
 					<Item
 						name={['compare_last_year']}
@@ -247,20 +255,23 @@ const AnalyticsFilter = () => {
 						</Checkbox>
 					</Item>
 				</div>
-				<div className="flex items-center gap-x-2">
-					<Tooltip title={__('Separate view', 'power-course')}>
-						<LineChartOutlined
-							className={`text-xl ${EViewType.DEFAULT === viewType ? 'text-primary' : 'text-gray-400'}`}
-							onClick={() => setViewType(EViewType.DEFAULT)}
-						/>
-					</Tooltip>
-					<Tooltip title={__('Stacked comparison', 'power-course')}>
-						<AreaChartOutlined
-							className={`text-xl ${EViewType.AREA === viewType ? 'text-primary' : 'text-gray-400'}`}
-							onClick={() => setViewType(EViewType.AREA)}
-						/>
-					</Tooltip>
-				</div>
+				<Segmented<EViewType>
+					aria-label={__('Chart view', 'power-course')}
+					value={viewType}
+					onChange={(value) => setViewType(value)}
+					options={[
+						{
+							value: EViewType.DEFAULT,
+							icon: <LineChartOutlined />,
+							label: __('Separate view', 'power-course'),
+						},
+						{
+							value: EViewType.AREA,
+							icon: <AreaChartOutlined />,
+							label: __('Stacked comparison', 'power-course'),
+						},
+					]}
+				/>
 			</div>
 		</Form>
 	)

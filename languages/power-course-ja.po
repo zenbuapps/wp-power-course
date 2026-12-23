@@ -51,7 +51,7 @@ msgstr "コース管理 | %s"
 #: inc/classes/Admin/Product.php:57
 #: js/src/hooks/useEditorDrawer.tsx:18
 #: js/src/hooks/useEditorDrawer.tsx:31
-#: js/src/pages/admin/Analytics/Filter/index.tsx:182
+#: js/src/pages/admin/Analytics/Filter/index.tsx:190
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:41
 #: js/src/pages/admin/Courses/List/Table/index.tsx:176
 #: js/src/pages/admin/Settings/AutoGrant/index.tsx:73
@@ -2347,6 +2347,7 @@ msgstr "現在ログインしていません。"
 #: inc/classes/Api/User.php:123
 #: inc/classes/Api/User.php:151
 #: inc/classes/Resources/AccessPass/Core/Api.php:572
+#: inc/classes/Resources/Chapter/Core/ContentGuard.php:107
 #: inc/classes/Resources/Student/Core/Api.php:87
 msgid "Sorry, you are not allowed to do that."
 msgstr "申し訳ありませんが、その操作は許可されていません。"
@@ -5408,19 +5409,19 @@ msgstr "バンドルは別途保存されます。編集後は保存すること
 msgid "Bunny media library"
 msgstr "Bunny メディアライブラリ"
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:205
+#: js/src/pages/admin/Analytics/Filter/index.tsx:213
 msgid "By day"
 msgstr "日別"
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:213
+#: js/src/pages/admin/Analytics/Filter/index.tsx:221
 msgid "By month"
 msgstr "月別"
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:217
+#: js/src/pages/admin/Analytics/Filter/index.tsx:225
 msgid "By quarter"
 msgstr "四半期別"
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:209
+#: js/src/pages/admin/Analytics/Filter/index.tsx:217
 msgid "By week"
 msgstr "週別"
 
@@ -5489,6 +5490,10 @@ msgstr "チャプターはまだアンロックされていません"
 #: js/src/components/chapters/Edit.tsx:82
 msgid "Chapters and courses are saved separately. Please remember to save after editing."
 msgstr "チャプターとコースは別途保存されます。編集後は保存することを忘れないでください。"
+
+#: js/src/pages/admin/Analytics/Filter/index.tsx:259
+msgid "Chart view"
+msgstr "グラフの表示方法"
 
 #: js/src/utils/functions/order.tsx:53
 msgid "Checkout draft"
@@ -5559,7 +5564,7 @@ msgstr "コメントとレビュー"
 msgid "Company"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:246
+#: js/src/pages/admin/Analytics/Filter/index.tsx:254
 msgid "Compare with same period last year"
 msgstr "前年同期と比較"
 
@@ -5865,7 +5870,7 @@ msgstr "危険ゾーン"
 msgid "Dangerous operation"
 msgstr "危険な操作"
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:102
+#: js/src/pages/admin/Analytics/Filter/index.tsx:110
 msgid "Date range"
 msgstr "日付範囲"
 
@@ -6139,7 +6144,7 @@ msgid "Enabled"
 msgstr "有効"
 
 #: js/src/components/formItem/RangePicker/index.tsx:32
-#: js/src/pages/admin/Analytics/Filter/index.tsx:148
+#: js/src/pages/admin/Analytics/Filter/index.tsx:156
 msgid "End date"
 msgstr "終了日"
 
@@ -6989,7 +6994,7 @@ msgstr "未完了としてマーク"
 msgid "Max attachments"
 msgstr "添付ファイル数の上限"
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:104
+#: js/src/pages/admin/Analytics/Filter/index.tsx:112
 msgid "Maximum selectable range is 1 year"
 msgstr "選択可能な最大範囲は1年です"
 
@@ -7107,7 +7112,7 @@ msgstr "複数選択"
 msgid "Multiple selection supported, keyword search available"
 msgstr "複数選択対応、キーワード検索可能"
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:165
+#: js/src/pages/admin/Analytics/Filter/index.tsx:173
 msgid "Multiple selection, searchable by keyword"
 msgstr "複数選択、キーワードで検索可能"
 
@@ -7575,7 +7580,7 @@ msgstr "コースを少なくとも1つ選択してください"
 msgid "Please select at least one product"
 msgstr "少なくとも1つの商品を選択してください"
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:119
+#: js/src/pages/admin/Analytics/Filter/index.tsx:127
 msgid "Please select date range"
 msgstr "日付範囲を選択してください"
 
@@ -8061,7 +8066,7 @@ msgstr "範囲"
 msgid "Scope type"
 msgstr "範囲タイプ"
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:225
+#: js/src/pages/admin/Analytics/Filter/index.tsx:233
 msgid "Search"
 msgstr "検索"
 
@@ -8187,7 +8192,7 @@ msgstr "パスワードリセットリンクを送信（%s）"
 msgid "Send time is approximate, not 100% accurate, depending on system load"
 msgstr "送信時刻はおおよそで、システム負荷により100%正確ではありません"
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:251
+#: js/src/pages/admin/Analytics/Filter/index.tsx:266
 msgid "Separate view"
 msgstr "個別表示"
 
@@ -8400,7 +8405,7 @@ msgstr "特定の有効期限"
 msgid "Specified time"
 msgstr "指定時刻"
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:257
+#: js/src/pages/admin/Analytics/Filter/index.tsx:271
 msgid "Stacked comparison"
 msgstr "積み上げ比較"
 
@@ -8409,7 +8414,7 @@ msgid "Stamps the student's name, email, etc. on downloaded PDFs. Set the conten
 msgstr "ダウンロードした PDF に受講生の名前・メールなどを刻印します。内容は下の「ウォーターマークテキスト」で設定します。"
 
 #: js/src/components/formItem/RangePicker/index.tsx:31
-#: js/src/pages/admin/Analytics/Filter/index.tsx:147
+#: js/src/pages/admin/Analytics/Filter/index.tsx:155
 msgid "Start date"
 msgstr "開始日"
 
@@ -8694,7 +8699,7 @@ msgstr "この時刻はリスト内のコースの並び順に影響します"
 msgid "This token is designed for Power Course MCP. You do not need a WordPress application password."
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:199
+#: js/src/pages/admin/Analytics/Filter/index.tsx:207
 msgid "Time interval"
 msgstr "時間間隔"
 
@@ -8929,7 +8934,7 @@ msgstr "動画のみ"
 msgid "Video player"
 msgstr "動画プレーヤー"
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:193
+#: js/src/pages/admin/Analytics/Filter/index.tsx:201
 msgid "View bundles"
 msgstr "バンドルを表示"
 
@@ -8942,7 +8947,7 @@ msgstr "詳細を見る"
 msgid "View Sales Page"
 msgstr "セールスページを表示"
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:158
+#: js/src/pages/admin/Analytics/Filter/index.tsx:166
 msgid "View specific courses/products"
 msgstr "特定のコース／商品を表示"
 

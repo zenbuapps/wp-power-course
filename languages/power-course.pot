@@ -2,13 +2,13 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Power Course 1.8.26\n"
+"Project-Id-Version: Power Course 1.8.28\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugins/power-course\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"POT-Creation-Date: 2026-12-19T04:42:34.204Z\n"
+"POT-Creation-Date: 2026-12-23T04:45:33.018Z\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: J7 <j7.dev.gg@gmail.com>\n"
 "Language-Team: J7 <j7.dev.gg@gmail.com>\n"
@@ -50,7 +50,7 @@ msgstr ""
 #: inc/classes/Admin/Product.php:57
 #: js/src/hooks/useEditorDrawer.tsx:18
 #: js/src/hooks/useEditorDrawer.tsx:31
-#: js/src/pages/admin/Analytics/Filter/index.tsx:182
+#: js/src/pages/admin/Analytics/Filter/index.tsx:190
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:41
 #: js/src/pages/admin/Courses/List/Table/index.tsx:176
 #: js/src/pages/admin/Settings/AutoGrant/index.tsx:73
@@ -2460,6 +2460,7 @@ msgstr ""
 #: inc/classes/Api/User.php:123
 #: inc/classes/Api/User.php:151
 #: inc/classes/Resources/AccessPass/Core/Api.php:572
+#: inc/classes/Resources/Chapter/Core/ContentGuard.php:107
 #: inc/classes/Resources/Student/Core/Api.php:87
 msgid "Sorry, you are not allowed to do that."
 msgstr ""
@@ -5575,19 +5576,19 @@ msgstr ""
 msgid "Bunny media library"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:205
+#: js/src/pages/admin/Analytics/Filter/index.tsx:213
 msgid "By day"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:213
+#: js/src/pages/admin/Analytics/Filter/index.tsx:221
 msgid "By month"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:217
+#: js/src/pages/admin/Analytics/Filter/index.tsx:225
 msgid "By quarter"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:209
+#: js/src/pages/admin/Analytics/Filter/index.tsx:217
 msgid "By week"
 msgstr ""
 
@@ -5659,6 +5660,10 @@ msgstr ""
 msgid ""
 "Chapters and courses are saved separately. Please remember to save after "
 "editing."
+msgstr ""
+
+#: js/src/pages/admin/Analytics/Filter/index.tsx:259
+msgid "Chart view"
 msgstr ""
 
 #: js/src/utils/functions/order.tsx:53
@@ -5734,7 +5739,7 @@ msgstr ""
 msgid "Company"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:246
+#: js/src/pages/admin/Analytics/Filter/index.tsx:254
 msgid "Compare with same period last year"
 msgstr ""
 
@@ -6051,7 +6056,7 @@ msgstr ""
 msgid "Dangerous operation"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:102
+#: js/src/pages/admin/Analytics/Filter/index.tsx:110
 msgid "Date range"
 msgstr ""
 
@@ -6329,7 +6334,7 @@ msgid "Enabled"
 msgstr ""
 
 #: js/src/components/formItem/RangePicker/index.tsx:32
-#: js/src/pages/admin/Analytics/Filter/index.tsx:148
+#: js/src/pages/admin/Analytics/Filter/index.tsx:156
 msgid "End date"
 msgstr ""
 
@@ -7210,7 +7215,7 @@ msgstr ""
 msgid "Max attachments"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:104
+#: js/src/pages/admin/Analytics/Filter/index.tsx:112
 msgid "Maximum selectable range is 1 year"
 msgstr ""
 
@@ -7333,7 +7338,7 @@ msgstr ""
 msgid "Multiple selection supported, keyword search available"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:165
+#: js/src/pages/admin/Analytics/Filter/index.tsx:173
 msgid "Multiple selection, searchable by keyword"
 msgstr ""
 
@@ -7804,7 +7809,7 @@ msgstr ""
 msgid "Please select at least one product"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:119
+#: js/src/pages/admin/Analytics/Filter/index.tsx:127
 msgid "Please select date range"
 msgstr ""
 
@@ -8294,7 +8299,7 @@ msgstr ""
 msgid "Scope type"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:225
+#: js/src/pages/admin/Analytics/Filter/index.tsx:233
 msgid "Search"
 msgstr ""
 
@@ -8420,7 +8425,7 @@ msgstr ""
 msgid "Send time is approximate, not 100% accurate, depending on system load"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:251
+#: js/src/pages/admin/Analytics/Filter/index.tsx:266
 msgid "Separate view"
 msgstr ""
 
@@ -8638,7 +8643,7 @@ msgstr ""
 msgid "Specified time"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:257
+#: js/src/pages/admin/Analytics/Filter/index.tsx:271
 msgid "Stacked comparison"
 msgstr ""
 
@@ -8649,7 +8654,7 @@ msgid ""
 msgstr ""
 
 #: js/src/components/formItem/RangePicker/index.tsx:31
-#: js/src/pages/admin/Analytics/Filter/index.tsx:147
+#: js/src/pages/admin/Analytics/Filter/index.tsx:155
 msgid "Start date"
 msgstr ""
 
@@ -8960,7 +8965,7 @@ msgid ""
 "application password."
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:199
+#: js/src/pages/admin/Analytics/Filter/index.tsx:207
 msgid "Time interval"
 msgstr ""
 
@@ -9201,7 +9206,7 @@ msgstr ""
 msgid "Video player"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:193
+#: js/src/pages/admin/Analytics/Filter/index.tsx:201
 msgid "View bundles"
 msgstr ""
 
@@ -9214,7 +9219,7 @@ msgstr ""
 msgid "View Sales Page"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:158
+#: js/src/pages/admin/Analytics/Filter/index.tsx:166
 msgid "View specific courses/products"
 msgstr ""
 
