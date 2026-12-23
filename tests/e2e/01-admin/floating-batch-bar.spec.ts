@@ -12,6 +12,18 @@ import {
 } from '../helpers/admin-page'
 
 const BAR = '.pc-floating-batch-bar'
+const ADD_COURSES = /新增其他課程|Add other courses/
+const CSV_UPLOAD = /批次上傳學員存取權限|Batch upload student access via CSV/
+
+/** 等表格資料列出現（列表為空時 30 秒後放棄，交給 test.skip 判斷） */
+async function rowCount(page: Page): Promise<number> {
+	await page
+		.locator('.ant-table-tbody tr.ant-table-row')
+		.first()
+		.waitFor({ timeout: 30_000 })
+		.catch(() => {})
+	return page.locator('.ant-table-tbody tr.ant-table-row').count()
+}
 
 /** 表格第一列的 top（px） */
 async function firstRowTop(page: Page): Promise<number> {
@@ -63,7 +75,7 @@ test.describe('浮動批次列 #347', () => {
 		await navigateToAdmin(page, '/courses')
 		await waitForProTableLoaded(page)
 		test.skip(
-			(await page.locator('.ant-table-tbody tr.ant-table-row').count()) === 0,
+			(await rowCount(page)) === 0,
 			'沒有課程可勾選',
 		)
 		await expect(
@@ -91,7 +103,7 @@ test.describe('浮動批次列 #347', () => {
 		await navigateToAdmin(page, '/emails')
 		await waitForProTableLoaded(page)
 		test.skip(
-			(await page.locator('.ant-table-tbody tr.ant-table-row').count()) === 0,
+			(await rowCount(page)) === 0,
 			'沒有信件可勾選',
 		)
 		await expect(
@@ -107,21 +119,20 @@ test.describe('浮動批次列 #347', () => {
 		await navigateToAdmin(page, '/students')
 		await waitForProTableLoaded(page)
 
-		// CSV 上傳不依賴勾選，位於頁首
-		const csv = page
-			.locator('.ant-page-header')
-			.getByRole('button', {
-				name: /CSV 批次上傳學員權限|Batch upload student access via CSV/,
-			})
+		// CSV 上傳不依賴勾選，位於頁首（在篩選卡上方）
+		const csv = page.getByRole('button', { name: CSV_UPLOAD })
 		await expect(csv).toBeVisible()
+		const csvBox = await csv.boundingBox()
+		const filterBox = await page.locator('.ant-card').first().boundingBox()
+		expect(csvBox?.y ?? 0).toBeLessThan(filterBox?.y ?? 0)
 
 		test.skip(
-			(await page.locator('.ant-table-tbody tr.ant-table-row').count()) === 0,
+			(await rowCount(page)) === 0,
 			'沒有學員可勾選',
 		)
-		// 未勾選時沒有「加入其他課程」等批次表單
+		// 未勾選時沒有「新增其他課程」等批次表單
 		await expect(
-			page.getByRole('button', { name: /加入其他課程|Add other courses/ }),
+			page.getByRole('button', { name: ADD_COURSES }),
 		).toHaveCount(0)
 
 		await assertBarLifecycle(page)
@@ -129,7 +140,7 @@ test.describe('浮動批次列 #347', () => {
 		await checkFirstRow(page)
 		await page
 			.locator(BAR)
-			.getByRole('button', { name: /加入其他課程|Add other courses/ })
+			.getByRole('button', { name: ADD_COURSES })
 			.click()
 		const modal = page.locator('.ant-modal-content')
 		await expect(modal).toBeVisible()
