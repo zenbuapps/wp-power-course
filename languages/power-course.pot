@@ -2,13 +2,13 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Power Course 1.8.26\n"
+"Project-Id-Version: Power Course 1.8.28\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugins/power-course\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"POT-Creation-Date: 2026-12-19T04:42:34.204Z\n"
+"POT-Creation-Date: 2026-12-23T04:56:25.400Z\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: J7 <j7.dev.gg@gmail.com>\n"
 "Language-Team: J7 <j7.dev.gg@gmail.com>\n"
@@ -2460,6 +2460,7 @@ msgstr ""
 #: inc/classes/Api/User.php:123
 #: inc/classes/Api/User.php:151
 #: inc/classes/Resources/AccessPass/Core/Api.php:572
+#: inc/classes/Resources/Chapter/Core/ContentGuard.php:107
 #: inc/classes/Resources/Student/Core/Api.php:87
 msgid "Sorry, you are not allowed to do that."
 msgstr ""
@@ -5207,7 +5208,7 @@ msgstr ""
 msgid "After trigger condition is met"
 msgstr ""
 
-#: js/src/pages/admin/Settings/index.tsx:61
+#: js/src/pages/admin/Settings/index.tsx:63
 msgid "AI"
 msgstr ""
 
@@ -5286,7 +5287,7 @@ msgstr ""
 msgid "Announcement title"
 msgstr ""
 
-#: js/src/pages/admin/Settings/index.tsx:48
+#: js/src/pages/admin/Settings/index.tsx:50
 msgid "Appearance settings"
 msgstr ""
 
@@ -5375,7 +5376,7 @@ msgstr ""
 msgid "Auto online/offline schedule"
 msgstr ""
 
-#: js/src/pages/admin/Settings/index.tsx:53
+#: js/src/pages/admin/Settings/index.tsx:55
 msgid "Auto-grant"
 msgstr ""
 
@@ -6757,7 +6758,7 @@ msgstr ""
 msgid "General"
 msgstr ""
 
-#: js/src/pages/admin/Settings/index.tsx:43
+#: js/src/pages/admin/Settings/index.tsx:45
 msgid "General settings"
 msgstr ""
 
@@ -8224,7 +8225,7 @@ msgstr ""
 #: js/src/pages/admin/AccessPasses/Edit/index.tsx:123
 #: js/src/pages/admin/Courses/Edit/index.tsx:296
 #: js/src/pages/admin/Settings/Ai/index.tsx:110
-#: js/src/pages/admin/Settings/index.tsx:87
+#: js/src/pages/admin/Settings/index.tsx:99
 #: js/src/pages/admin/Teachers/Edit/index.tsx:93
 msgid "Save"
 msgstr ""
@@ -8436,6 +8437,7 @@ msgid ""
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/Edit/index.tsx:135
+#: js/src/pages/admin/Settings/index.tsx:87
 #: js/src/resources/index.tsx:89
 msgid "Settings"
 msgstr ""
@@ -8584,6 +8586,10 @@ msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:271
 msgid "Site time zone is used. Future date triggers scheduled publish."
+msgstr ""
+
+#: js/src/pages/admin/Settings/index.tsx:88
+msgid "Site-wide options for courses, the classroom, auto-grant and AI."
 msgstr ""
 
 #: js/src/components/product/ProductTable/utils/index.ts:16

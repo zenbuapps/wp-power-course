@@ -2347,6 +2347,7 @@ msgstr "現在ログインしていません。"
 #: inc/classes/Api/User.php:123
 #: inc/classes/Api/User.php:151
 #: inc/classes/Resources/AccessPass/Core/Api.php:572
+#: inc/classes/Resources/Chapter/Core/ContentGuard.php:107
 #: inc/classes/Resources/Student/Core/Api.php:87
 msgid "Sorry, you are not allowed to do that."
 msgstr "申し訳ありませんが、その操作は許可されていません。"
@@ -5045,7 +5046,7 @@ msgstr "切り替え後、上記データは非表示になりますが削除さ
 msgid "After trigger condition is met"
 msgstr "トリガー条件が満たされた後"
 
-#: js/src/pages/admin/Settings/index.tsx:61
+#: js/src/pages/admin/Settings/index.tsx:63
 msgid "AI"
 msgstr ""
 
@@ -5122,7 +5123,7 @@ msgstr ""
 msgid "Announcement title"
 msgstr ""
 
-#: js/src/pages/admin/Settings/index.tsx:48
+#: js/src/pages/admin/Settings/index.tsx:50
 msgid "Appearance settings"
 msgstr "外観設定"
 
@@ -5211,7 +5212,7 @@ msgstr "自動公開時刻"
 msgid "Auto online/offline schedule"
 msgstr "自動公開・非公開スケジュール"
 
-#: js/src/pages/admin/Settings/index.tsx:53
+#: js/src/pages/admin/Settings/index.tsx:55
 msgid "Auto-grant"
 msgstr "自動付与"
 
@@ -6548,7 +6549,7 @@ msgstr "あいまい検索"
 msgid "General"
 msgstr "一般"
 
-#: js/src/pages/admin/Settings/index.tsx:43
+#: js/src/pages/admin/Settings/index.tsx:45
 msgid "General settings"
 msgstr "一般設定"
 
@@ -7991,7 +7992,7 @@ msgstr "販売数（上位80%）"
 #: js/src/pages/admin/AccessPasses/Edit/index.tsx:123
 #: js/src/pages/admin/Courses/Edit/index.tsx:296
 #: js/src/pages/admin/Settings/Ai/index.tsx:110
-#: js/src/pages/admin/Settings/index.tsx:87
+#: js/src/pages/admin/Settings/index.tsx:99
 #: js/src/pages/admin/Teachers/Edit/index.tsx:93
 msgid "Save"
 msgstr "保存"
@@ -8200,6 +8201,7 @@ msgid "Set the site-wide default purchase button text shown on course sales page
 msgstr "コース販売ページに表示されるサイト全体のデフォルト購入ボタンのテキストを設定します。個別のコースは編集ページでこれを上書きできます。空欄の場合はデフォルトの「今すぐ登録」が表示されます。"
 
 #: js/src/pages/admin/AccessPasses/Edit/index.tsx:135
+#: js/src/pages/admin/Settings/index.tsx:87
 #: js/src/resources/index.tsx:89
 msgid "Settings"
 msgstr "設定"
@@ -8347,6 +8349,10 @@ msgstr "シンプルサブスクリプション"
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:271
 msgid "Site time zone is used. Future date triggers scheduled publish."
 msgstr ""
+
+#: js/src/pages/admin/Settings/index.tsx:88
+msgid "Site-wide options for courses, the classroom, auto-grant and AI."
+msgstr "コース・教室・自動付与・AI に関するサイト全体の設定です。"
 
 #: js/src/components/product/ProductTable/utils/index.ts:16
 msgid "SKU"
