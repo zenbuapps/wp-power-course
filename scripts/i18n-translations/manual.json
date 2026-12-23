@@ -12440,5 +12440,28 @@
 		"msgstr_zh_TW": "儲存失敗，請稍後再試",
 		"msgstr_ja": "保存に失敗しました。しばらくしてから再度お試しください",
 		"context": "js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx"
+	},
+	{
+		"msgid": "%d selected",
+		"msgid_plural": "%d selected",
+		"msgstr_zh_TW": [
+			"已選 %d 筆"
+		],
+		"msgstr_ja": [
+			"%d 件選択中"
+		],
+		"context": "js/src/components/general/FloatingBatchBar"
+	},
+	{
+		"msgid": "Batch actions",
+		"msgstr_zh_TW": "批次操作",
+		"msgstr_ja": "一括操作",
+		"context": "js/src/components/general/FloatingBatchBar"
+	},
+	{
+		"msgid": "The selected users have no courses in common",
+		"msgstr_zh_TW": "勾選的用戶沒有共同的課程",
+		"msgstr_ja": "選択したユーザーに共通のコースはありません",
+		"context": "js/src/components/user/UserTable"
 	}
 ]

@@ -1,4 +1,4 @@
-import { useTable, useModal } from '@refinedev/antd'
+import { useTable } from '@refinedev/antd'
 import {
 	HttpError,
 	useApiUrl,
@@ -17,6 +17,7 @@ import {
 	CardProps,
 	message,
 	DatePicker,
+	Typography,
 } from 'antd'
 import { useRowSelection, Card } from 'antd-toolkit'
 import { FilterTags } from 'antd-toolkit/refine'
@@ -24,6 +25,7 @@ import dayjs, { type Dayjs } from 'dayjs'
 import { useAtom } from 'jotai'
 import React, { memo, useEffect, useState } from 'react'
 
+import { FloatingBatchBar } from '@/components/general'
 import {
 	getDefaultPaginationProps,
 	defaultTableProps,
@@ -39,7 +41,6 @@ import { TUserRecord, TAVLCourse } from '@/components/user/types'
 import { useGCDItems, useEnv } from '@/hooks'
 
 import { selectedUserIdsAtom } from './atom'
-import CsvUpload from './CsvUpload'
 import Filter, { TFilterValues } from './Filter'
 import HistoryDrawer from './HistoryDrawer'
 import useColumns from './hooks/useColumns'
@@ -196,8 +197,22 @@ const UserTableComponent = ({
 			allItems: selectedAllAVLCourses,
 		})
 
-	// CSV 上傳 Modal
-	const { show, modalProps } = useModal()
+	// 浮動批次列開啟的 Modal（#347）
+	const [batchModal, setBatchModal] = useState<
+		'grant' | 'expire' | 'remove' | null
+	>(null)
+	const closeBatchModal = () => {
+		setBatchModal(null)
+		setSelectedGCDs([])
+	}
+
+	/** 只顯示已勾選的用戶（跨頁勾選也算） */
+	const showSelectedUsers = () => {
+		const searchForm = searchFormProps?.form
+		if (!searchForm) return
+		searchForm.setFieldValue(['include'], selectedUserIds)
+		searchForm.submit()
+	}
 
 	// 學員匯出 CSV
 	const apiUrl = useApiUrl('power-course')
@@ -349,6 +364,21 @@ const UserTableComponent = ({
 				title={__('Filter', 'power-course')}
 				variant="borderless"
 				className="mb-4"
+				extra={
+					showAdminFeatures ? (
+						/* F5/Q6：匯出 CSV（含 billing/shipping 個資）按鈕僅 Administrator 可見；依篩選條件匯出，與勾選無關（#347） */
+						<RoleGate capability="admin">
+							<Button
+								onClick={handleExportClick}
+								color="primary"
+								variant="outlined"
+								loading={exportLoading}
+							>
+								{__('Export students as CSV', 'power-course')}
+							</Button>
+						</RoleGate>
+					) : undefined
+				}
 				{...cardProps}
 			>
 				<Filter formProps={searchFormProps} />
@@ -358,79 +388,16 @@ const UserTableComponent = ({
 				/>
 			</Card>
 			<Card variant="borderless" {...cardProps}>
-				{showAdminFeatures && (
-					<>
-						<div className="mt-4">
-							<GrantCourseAccess
-								user_ids={selectedRowKeys as string[]}
-								label={__('Add other courses', 'power-course')}
-							/>
-						</div>
-
-						<div className="mt-4 flex flex-wrap gap-x-6 gap-y-4 justify-between">
-							<div>
-								{/* eslint-disable-next-line jsx-a11y/label-has-associated-control */}
-								<label className="tw-block mb-2">
-									{__('Batch operation', 'power-course')}
-								</label>
-								<div className="flex gap-x-4">
-									<ModifyCourseExpireDate
-										user_ids={selectedRowKeys as string[]}
-										course_ids={selectedGCDs}
-										onSettled={() => {
-											setSelectedGCDs([])
-										}}
-									/>
-									<RemoveCourseAccess
-										user_ids={selectedRowKeys}
-										course_ids={selectedGCDs}
-										onSettled={() => {
-											setSelectedGCDs([])
-										}}
-									/>
-								</div>
-							</div>
-							{!!gcdItems.length && (
-								<div className="flex-1">
-									{/* eslint-disable-next-line jsx-a11y/label-has-associated-control */}
-									<label className="tw-block mb-2">
-										{__('Select course', 'power-course')}
-									</label>
-									<GcdItemsTags />
-								</div>
-							)}
-							<div className="flex flex-wrap gap-x-4 gap-y-2 self-end">
-								{/* F5/Q6：匯出 CSV（含 billing/shipping 個資）按鈕僅 Administrator 可見 */}
-								<RoleGate capability="admin">
-									<Button
-										onClick={handleExportClick}
-										color="primary"
-										variant="outlined"
-										loading={exportLoading}
-									>
-										{__('Export students as CSV', 'power-course')}
-									</Button>
-								</RoleGate>
-								<Button onClick={show} color="primary" variant="outlined">
-									{__('Batch upload student access via CSV', 'power-course')}
-								</Button>
-							</div>
-						</div>
-					</>
+				{/* 全域學員頁的勾選狀態改由浮動批次列顯示（#347），這裡不再佔位 */}
+				{!showAdminFeatures && (
+					<SelectedUser
+						user_ids={selectedUserIds}
+						onClear={() => {
+							setSelectedUserIds([])
+						}}
+						onSelected={showSelectedUsers}
+					/>
 				)}
-
-				<SelectedUser
-					user_ids={selectedUserIds}
-					onClear={() => {
-						setSelectedUserIds([])
-					}}
-					onSelected={() => {
-						const searchForm = searchFormProps?.form
-						if (!searchForm) return
-						searchForm.setFieldValue(['include'], selectedUserIds)
-						searchForm.submit()
-					}}
-				/>
 
 				{mode === 'course-exclude' && (
 					<div className="mt-4 flex gap-x-4 items-end">
@@ -487,15 +454,112 @@ const UserTableComponent = ({
 				/>
 			</Card>
 			{showAdminFeatures && (
-				<Modal
-					{...modalProps}
-					centered
-					title={__('Batch upload student access via CSV', 'power-course')}
-					footer={null}
-					width={800}
-				>
-					<CsvUpload />
-				</Modal>
+				<>
+					{/* 勾選後才浮出的批次列（#347）；動作只套用在本頁勾選的學員，與改版前相同 */}
+					<FloatingBatchBar
+						selectedCount={selectedUserIds.length}
+						onClear={() => {
+							setSelectedUserIds([])
+						}}
+					>
+						<Button onClick={showSelectedUsers}>
+							{__('Show selected users', 'power-course')}
+						</Button>
+						<Button
+							type="primary"
+							disabled={!selectedRowKeys.length}
+							onClick={() => setBatchModal('grant')}
+						>
+							{__('Add other courses', 'power-course')}
+						</Button>
+						<Button
+							disabled={!selectedRowKeys.length}
+							onClick={() => setBatchModal('expire')}
+						>
+							{__('Modify expire date', 'power-course')}
+						</Button>
+						<Button
+							danger
+							disabled={!selectedRowKeys.length}
+							onClick={() => setBatchModal('remove')}
+						>
+							{__('Remove course', 'power-course')}
+						</Button>
+					</FloatingBatchBar>
+
+					<Modal
+						open={batchModal === 'grant'}
+						onCancel={closeBatchModal}
+						centered
+						title={__('Add other courses', 'power-course')}
+						footer={null}
+						destroyOnClose
+					>
+						<div style={{ padding: '8px 0' }}>
+							<GrantCourseAccess
+								user_ids={selectedRowKeys as string[]}
+								onSuccess={closeBatchModal}
+							/>
+						</div>
+					</Modal>
+
+					<Modal
+						open={batchModal === 'expire' || batchModal === 'remove'}
+						onCancel={closeBatchModal}
+						centered
+						title={
+							batchModal === 'remove'
+								? __('Remove course', 'power-course')
+								: __('Modify expire date', 'power-course')
+						}
+						footer={null}
+					>
+						<div
+							style={{
+								display: 'flex',
+								flexDirection: 'column',
+								gap: 16,
+								padding: '8px 0',
+							}}
+						>
+							<div>
+								<Typography.Text
+									type="secondary"
+									style={{ display: 'block', marginBottom: 8 }}
+								>
+									{__('Select course', 'power-course')}
+								</Typography.Text>
+								{gcdItems.length ? (
+									<div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+										<GcdItemsTags />
+									</div>
+								) : (
+									<Typography.Text type="secondary">
+										{__(
+											'The selected users have no courses in common',
+											'power-course'
+										)}
+									</Typography.Text>
+								)}
+							</div>
+							<div>
+								{batchModal === 'remove' ? (
+									<RemoveCourseAccess
+										user_ids={selectedRowKeys}
+										course_ids={selectedGCDs}
+										onSettled={closeBatchModal}
+									/>
+								) : (
+									<ModifyCourseExpireDate
+										user_ids={selectedRowKeys as string[]}
+										course_ids={selectedGCDs}
+										onSettled={closeBatchModal}
+									/>
+								)}
+							</div>
+						</div>
+					</Modal>
+				</>
 			)}
 
 			{mode === 'global' && <HistoryDrawer />}
@@ -508,3 +572,4 @@ const UserTableComponent = ({
 export const UserTable = memo(UserTableComponent)
 export * from './atom'
 export { default as SelectedUser } from './SelectedUser'
+export * from './CsvUploadButton'

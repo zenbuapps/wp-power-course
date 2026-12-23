@@ -9,9 +9,12 @@ import { useCourseSelect } from '@/hooks'
 const GrantCourseAccessComponent = ({
 	user_ids,
 	label,
+	onSuccess,
 }: {
 	user_ids: string[]
 	label?: string
+	/** 加入成功後的 callback（例如關閉外層 Modal） */
+	onSuccess?: () => void
 }) => {
 	const { selectProps, courseIds: course_ids } = useCourseSelect()
 
@@ -52,6 +55,7 @@ const GrantCourseAccessComponent = ({
 						dataProviderName: 'power-course',
 						invalidates: ['list'],
 					})
+					onSuccess?.()
 				},
 				onError: () => {
 					message.error({

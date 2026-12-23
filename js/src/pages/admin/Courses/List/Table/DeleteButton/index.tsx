@@ -25,15 +25,9 @@ const DeleteButton = ({
 
 	return (
 		<>
-			<Button
-				type="primary"
-				danger
-				icon={<DeleteOutlined />}
-				onClick={show}
-				disabled={!selectedRowKeys.length}
-			>
-				{__('Bulk delete courses', 'power-course')}
-				{selectedRowKeys.length ? ` (${selectedRowKeys.length})` : ''}
+			{/* 只出現在浮動批次列內（#347），有勾選才會渲染，所以不再需要 disabled */}
+			<Button danger icon={<DeleteOutlined />} onClick={show}>
+				{__('Delete', 'power-course')}
 			</Button>
 
 			<Modal
