@@ -1,6 +1,7 @@
 import { PlusOutlined } from '@ant-design/icons'
 import { useTable } from '@refinedev/antd'
 import { HttpError, useCreate } from '@refinedev/core'
+import { __ } from '@wordpress/i18n'
 import { Table, Button, TableProps, Card } from 'antd'
 import { useRowSelection } from 'antd-toolkit'
 import { memo } from 'react'
@@ -49,7 +50,7 @@ const Main = () => {
 					icon={<PlusOutlined />}
 					onClick={createEmail}
 				>
-					新增 Email
+					{__('Add email', 'power-course')}
 				</Button>
 
 				<DeleteButton

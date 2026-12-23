@@ -2347,6 +2347,7 @@ msgstr "您尚未登入"
 #: inc/classes/Api/User.php:123
 #: inc/classes/Api/User.php:151
 #: inc/classes/Resources/AccessPass/Core/Api.php:572
+#: inc/classes/Resources/Chapter/Core/ContentGuard.php:107
 #: inc/classes/Resources/Student/Core/Api.php:87
 msgid "Sorry, you are not allowed to do that."
 msgstr "抱歉，您沒有執行此操作的權限"
@@ -3308,6 +3309,7 @@ msgstr "新增項目"
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:119
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:198
 #: js/src/pages/admin/Emails/Edit/index.tsx:99
+#: js/src/utils/i18nProvider.ts:16
 msgid "Edit"
 msgstr "編輯"
 
@@ -3318,6 +3320,7 @@ msgstr "新增"
 #: inc/classes/Resources/Chapter/Core/CPT.php:32
 #: inc/classes/Resources/Chapter/Core/CPT.php:33
 #: js/src/pages/admin/Settings/Ai/Tokens/RevealTokenButton.tsx:39
+#: js/src/utils/i18nProvider.ts:17
 msgid "View"
 msgstr "檢視"
 
@@ -4788,6 +4791,12 @@ msgstr "已完成 %1$s / %2$s 個小節"
 msgid "%1$s h %2$s m %3$s s"
 msgstr "%1$s 時 %2$s 分 %3$s 秒"
 
+#: js/src/pages/admin/Analytics/ViewType/DefaultView.tsx:103
+#: js/src/pages/admin/Analytics/ViewType/DefaultView.tsx:117
+#. 1: 年份, 2: 合計數值, 3: 單位
+msgid "%1$s total: %2$s %3$s"
+msgstr "%1$s年共 %2$s %3$s"
+
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:70
 #. %d: 課程數量
 msgid "%d course(s)"
@@ -4814,6 +4823,12 @@ msgstr[0] "另有 %d 筆錯誤"
 #. %d: 分類 / 標籤數量
 msgid "%d term(s)"
 msgstr "%d 個分類 / 標籤"
+
+#: js/src/components/user/UserTable/SelectedUser/index.tsx:27
+#. %d: 已選擇的用戶數
+msgid "%d user selected"
+msgid_plural "%d users selected"
+msgstr[0] "已選擇 %d 個用戶"
 
 #: js/src/components/product/ProductTable/utils/index.ts:19
 #. %s: 資源名稱（如「商品」或「課程」）
@@ -4973,6 +4988,10 @@ msgstr "新增課程"
 #. %s: 課程名稱
 msgid "Add current course %s"
 msgstr "新增目前課程 %s"
+
+#: js/src/pages/admin/Emails/List/Table/index.tsx:53
+msgid "Add email"
+msgstr "新增 Email"
 
 #: js/src/hooks/useUserFormDrawer.tsx:141
 msgid "Add instructor"
@@ -5527,12 +5546,17 @@ msgid "Claude Code (JSON)"
 msgstr "Claude Code（JSON）"
 
 #: js/src/components/course/SortableChapters/index.tsx:209
+#: js/src/components/user/UserTable/SelectedUser/index.tsx:38
 msgid "Clear selection"
 msgstr "清除選取"
 
 #: js/src/pages/admin/Settings/General/index.tsx:267
 msgid "Click \"Stream\" > your video library > \"Security\" > \"DRM\""
 msgstr "點「Stream」> 你的影片庫 >「Security」>「DRM」"
+
+#: js/src/components/general/Upload/index.tsx:19
+msgid "Click or drag a file here to upload"
+msgstr "點擊或拖曳檔案到這裡上傳"
 
 #: inc/assets/src/events/announcementToggle.ts:86
 #: inc/assets/src/events/toggleContent.ts:19
@@ -5647,6 +5671,11 @@ msgstr "控制 AI 能透過 MCP tools 執行哪些操作。讀取永遠允許；
 #: js/src/pages/admin/Settings/Ai/Tokens/PlaintextTokenModal.tsx:70
 msgid "Copied"
 msgstr "已複製"
+
+#: js/src/components/emails/SendCondition/Variables.tsx:27
+#. %s: 信件變數，例如 {user_name}
+msgid "Copied %s"
+msgstr "已複製 %s"
 
 #: js/src/pages/admin/Settings/Ai/Tokens/PlaintextTokenModal.tsx:102
 #: js/src/pages/admin/Settings/Ai/Tokens/PlaintextTokenModal.tsx:50
@@ -5792,6 +5821,7 @@ msgstr "封面"
 
 #: js/src/pages/admin/AccessPasses/Create/index.tsx:73
 #: js/src/pages/admin/Settings/Ai/Tokens/CreateTokenModal.tsx:65
+#: js/src/utils/i18nProvider.ts:15
 msgid "Create"
 msgstr "建立"
 
@@ -6001,6 +6031,7 @@ msgid "Due date"
 msgstr "截止時間"
 
 #: js/src/components/general/DuplicateButton/index.tsx:42
+#: js/src/utils/i18nProvider.ts:18
 msgid "Duplicate"
 msgstr "複製"
 
@@ -6391,6 +6422,10 @@ msgstr "儲存失敗"
 msgid "Failed to save sort order"
 msgstr "儲存排序失敗"
 
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:79
+msgid "Failed to save, please try again later"
+msgstr "儲存失敗，請稍後再試"
+
 #: js/src/components/emails/SendCondition/Specific.tsx:94
 msgid "Failed to schedule email"
 msgstr "排程信件失敗"
@@ -6762,6 +6797,11 @@ msgstr "站內課程：在本站直接觀看的課程，包含章節、影片與
 msgid "Include specific users"
 msgstr "包含特定使用者"
 
+#: js/src/components/user/UserTable/SelectedUser/index.tsx:20
+#. %s: 以逗號分隔的用戶 ID
+msgid "Included user IDs: %s"
+msgstr "包含用戶 id: %s"
+
 #: js/src/components/teacher/TeacherTable/Filter/index.tsx:58
 #: js/src/components/teacher/TeacherTable/hooks/useColumns.tsx:25
 #: js/src/components/teacher/TeacherTable/utils/index.tsx:14
@@ -6933,6 +6973,10 @@ msgstr "綁定課程"
 msgid "Linked Product"
 msgstr "綁定商品"
 
+#: js/src/utils/i18nProvider.ts:14
+msgid "List"
+msgstr "列表"
+
 #: js/src/pages/admin/Shortcodes/Cart/Bundle.tsx:80
 #: js/src/pages/admin/Shortcodes/Cart/Simple.tsx:70
 #: js/src/pages/admin/Shortcodes/General/Courses.tsx:105
@@ -7000,6 +7044,10 @@ msgstr "MCP 預設為唯讀模式。開啟下方開關後，AI 才能透過 MCP 
 #: js/src/pages/admin/Settings/Ai/PermissionControl.tsx:34
 msgid "MCP permission control"
 msgstr "MCP 權限控制"
+
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:72
+msgid "MCP settings saved"
+msgstr "MCP 設定已儲存"
 
 #: js/src/pages/admin/Settings/Ai/index.tsx:121
 msgid "MCP token management"
@@ -7333,6 +7381,10 @@ msgstr "僅顯示使用者尚未取得權限的課程"
 msgid "Only takes effect when you have set the course stock quantity"
 msgstr "僅在已設定課程庫存數量時生效"
 
+#: js/src/components/general/Upload/index.tsx:22
+msgid "Only video/mp4 files are supported"
+msgstr "僅支援 video/mp4 格式的檔案"
+
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:89
 msgid "OO units remaining"
 msgstr "剩餘 OO 件"
@@ -7651,6 +7703,14 @@ msgstr "商品"
 msgid "Product"
 msgstr "商品"
 
+#: js/src/components/product/ProductVariationsSelector/index.tsx:84
+msgid "Product attributes not selected"
+msgstr "未選擇商品屬性"
+
+#: js/src/components/product/ProductVariationsSelector/index.tsx:90
+msgid "Product attributes selected"
+msgstr "已選擇商品屬性"
+
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:158
 msgid "Product categories / Tags"
 msgstr "商品分類 / 標籤"
@@ -7782,6 +7842,10 @@ msgstr "隨機"
 #: js/src/pages/admin/Teachers/Edit/Detail/Orders/index.tsx:83
 msgid "Recent orders"
 msgstr "最近訂單"
+
+#: js/src/components/user/UserAvatarUpload/index.tsx:59
+msgid "Recommended size"
+msgstr "建議尺寸"
 
 #: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:56
 msgid "Recurrence"
@@ -8025,6 +8089,7 @@ msgstr "儲存成功"
 msgid "Saving sort order..."
 msgstr "儲存排序中..."
 
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:59
 #: js/src/pages/admin/Settings/hooks/useSave.tsx:13
 msgid "Saving..."
 msgstr "儲存中..."
@@ -8306,6 +8371,10 @@ msgstr "顯示問答"
 msgid "Show reviews"
 msgstr "顯示評論"
 
+#: js/src/components/user/UserTable/SelectedUser/index.tsx:44
+msgid "Show selected users"
+msgstr "顯示已選用戶"
+
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:261
 msgid "Show timely announcements above the course tabs on the sales page."
 msgstr "在銷售頁的課程 Tab 上方顯示時效性公告。"
@@ -8319,9 +8388,9 @@ msgid "Show watch time"
 msgstr "顯示觀看時間"
 
 #: js/src/components/product/ProductTable/utils/index.ts:92
-#. 1: 起始序號, 2: 結束序號, 3: 資源名稱, 4: 總筆數, 5: 資源名稱
-msgid "Showing %1$s ~ %2$s of %3$s, total %4$s %5$s"
-msgstr "顯示第 %1$s ~ %2$s 筆，共 %3$s 筆，總計 %4$s %5$s"
+#. 1: 起始序號, 2: 結束序號, 3: 總筆數, 4: 資源名稱（繁中譯文可省略）
+msgid "Showing %1$s ~ %2$s of %3$s %4$s"
+msgstr "顯示第 %1$s ~ %2$s 筆，共 %3$s 筆"
 
 #: js/src/pages/admin/Settings/General/index.tsx:74
 msgid "Shows the student's name, email, etc. on the video. Set the content in \"Watermark text\" below."
@@ -8363,6 +8432,10 @@ msgstr "單獨販售"
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:59
 msgid "Sold OO units"
 msgstr "已售出 OO 個"
+
+#: js/src/components/user/UserWatchLimit/index.tsx:17
+msgid "Something went wrong: course not found"
+msgstr "出錯了！找不到課程"
 
 #: js/src/pages/admin/Shortcodes/General/Courses.tsx:139
 msgid "Sort by"
@@ -9111,6 +9184,11 @@ msgstr "年"
 msgid "Year"
 msgstr "年"
 
+#: js/src/pages/admin/Analytics/hooks/useRevenue.tsx:164
+#. %s: 西元年份
+msgid "Year %s"
+msgstr "%s年"
+
 #: js/src/pages/admin/Analytics/utils/index.tsx:41
 msgid "Year to date"
 msgstr "年初至今"
@@ -9313,6 +9391,12 @@ msgstr "已讀"
 msgctxt "access pass status"
 msgid "Active"
 msgstr "已啟用"
+
+#: js/src/pages/admin/Analytics/ViewType/DefaultView.tsx:113
+#: js/src/pages/admin/Analytics/ViewType/LoadingCard.tsx:17
+msgctxt "analytics card total prefix"
+msgid "Total"
+msgstr "共"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/StatusTag.tsx:25
 msgctxt "announcement status"

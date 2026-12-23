@@ -2,13 +2,13 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Power Course 1.8.26\n"
+"Project-Id-Version: Power Course 1.8.28\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugins/power-course\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"POT-Creation-Date: 2026-12-19T04:42:34.204Z\n"
+"POT-Creation-Date: 2026-12-23T03:58:41.817Z\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: J7 <j7.dev.gg@gmail.com>\n"
 "Language-Team: J7 <j7.dev.gg@gmail.com>\n"
@@ -2460,6 +2460,7 @@ msgstr ""
 #: inc/classes/Api/User.php:123
 #: inc/classes/Api/User.php:151
 #: inc/classes/Resources/AccessPass/Core/Api.php:572
+#: inc/classes/Resources/Chapter/Core/ContentGuard.php:107
 #: inc/classes/Resources/Student/Core/Api.php:87
 msgid "Sorry, you are not allowed to do that."
 msgstr ""
@@ -3427,6 +3428,7 @@ msgstr ""
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:119
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:198
 #: js/src/pages/admin/Emails/Edit/index.tsx:99
+#: js/src/utils/i18nProvider.ts:16
 msgid "Edit"
 msgstr ""
 
@@ -3437,6 +3439,7 @@ msgstr ""
 #: inc/classes/Resources/Chapter/Core/CPT.php:32
 #: inc/classes/Resources/Chapter/Core/CPT.php:33
 #: js/src/pages/admin/Settings/Ai/Tokens/RevealTokenButton.tsx:39
+#: js/src/utils/i18nProvider.ts:17
 msgid "View"
 msgstr ""
 
@@ -4936,6 +4939,12 @@ msgstr ""
 msgid "%1$s h %2$s m %3$s s"
 msgstr ""
 
+#: js/src/pages/admin/Analytics/ViewType/DefaultView.tsx:103
+#: js/src/pages/admin/Analytics/ViewType/DefaultView.tsx:117
+#. 1: 年份, 2: 合計數值, 3: 單位
+msgid "%1$s total: %2$s %3$s"
+msgstr ""
+
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:70
 #. %d: 課程數量
 msgid "%d course(s)"
@@ -4964,6 +4973,13 @@ msgstr[1] ""
 #. %d: 分類 / 標籤數量
 msgid "%d term(s)"
 msgstr ""
+
+#: js/src/components/user/UserTable/SelectedUser/index.tsx:27
+#. %d: 已選擇的用戶數
+msgid "%d user selected"
+msgid_plural "%d users selected"
+msgstr[0] ""
+msgstr[1] ""
 
 #: js/src/components/product/ProductTable/utils/index.ts:19
 #. %s: 資源名稱（如「商品」或「課程」）
@@ -5128,6 +5144,10 @@ msgstr ""
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:527
 #. %s: 課程名稱
 msgid "Add current course %s"
+msgstr ""
+
+#: js/src/pages/admin/Emails/List/Table/index.tsx:53
+msgid "Add email"
 msgstr ""
 
 #: js/src/hooks/useUserFormDrawer.tsx:141
@@ -5702,11 +5722,16 @@ msgid "Claude Code (JSON)"
 msgstr ""
 
 #: js/src/components/course/SortableChapters/index.tsx:209
+#: js/src/components/user/UserTable/SelectedUser/index.tsx:38
 msgid "Clear selection"
 msgstr ""
 
 #: js/src/pages/admin/Settings/General/index.tsx:267
 msgid "Click \"Stream\" > your video library > \"Security\" > \"DRM\""
+msgstr ""
+
+#: js/src/components/general/Upload/index.tsx:19
+msgid "Click or drag a file here to upload"
 msgstr ""
 
 #: inc/assets/src/events/announcementToggle.ts:86
@@ -5823,6 +5848,11 @@ msgstr ""
 #: js/src/pages/admin/Settings/Ai/Tokens/PlaintextTokenModal.tsx:168
 #: js/src/pages/admin/Settings/Ai/Tokens/PlaintextTokenModal.tsx:70
 msgid "Copied"
+msgstr ""
+
+#: js/src/components/emails/SendCondition/Variables.tsx:27
+#. %s: 信件變數，例如 {user_name}
+msgid "Copied %s"
 msgstr ""
 
 #: js/src/pages/admin/Settings/Ai/Tokens/PlaintextTokenModal.tsx:102
@@ -5975,6 +6005,7 @@ msgstr ""
 
 #: js/src/pages/admin/AccessPasses/Create/index.tsx:73
 #: js/src/pages/admin/Settings/Ai/Tokens/CreateTokenModal.tsx:65
+#: js/src/utils/i18nProvider.ts:15
 msgid "Create"
 msgstr ""
 
@@ -6189,6 +6220,7 @@ msgid "Due date"
 msgstr ""
 
 #: js/src/components/general/DuplicateButton/index.tsx:42
+#: js/src/utils/i18nProvider.ts:18
 msgid "Duplicate"
 msgstr ""
 
@@ -6587,6 +6619,10 @@ msgstr ""
 msgid "Failed to save sort order"
 msgstr ""
 
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:79
+msgid "Failed to save, please try again later"
+msgstr ""
+
 #: js/src/components/emails/SendCondition/Specific.tsx:94
 msgid "Failed to schedule email"
 msgstr ""
@@ -6979,6 +7015,11 @@ msgstr ""
 msgid "Include specific users"
 msgstr ""
 
+#: js/src/components/user/UserTable/SelectedUser/index.tsx:20
+#. %s: 以逗號分隔的用戶 ID
+msgid "Included user IDs: %s"
+msgstr ""
+
 #: js/src/components/teacher/TeacherTable/Filter/index.tsx:58
 #: js/src/components/teacher/TeacherTable/hooks/useColumns.tsx:25
 #: js/src/components/teacher/TeacherTable/utils/index.tsx:14
@@ -7154,6 +7195,10 @@ msgstr ""
 msgid "Linked Product"
 msgstr ""
 
+#: js/src/utils/i18nProvider.ts:14
+msgid "List"
+msgstr ""
+
 #: js/src/pages/admin/Shortcodes/Cart/Bundle.tsx:80
 #: js/src/pages/admin/Shortcodes/Cart/Simple.tsx:70
 #: js/src/pages/admin/Shortcodes/General/Courses.tsx:105
@@ -7222,6 +7267,10 @@ msgstr ""
 
 #: js/src/pages/admin/Settings/Ai/PermissionControl.tsx:34
 msgid "MCP permission control"
+msgstr ""
+
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:72
+msgid "MCP settings saved"
 msgstr ""
 
 #: js/src/pages/admin/Settings/Ai/index.tsx:121
@@ -7562,6 +7611,10 @@ msgstr ""
 msgid "Only takes effect when you have set the course stock quantity"
 msgstr ""
 
+#: js/src/components/general/Upload/index.tsx:22
+msgid "Only video/mp4 files are supported"
+msgstr ""
+
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:89
 msgid "OO units remaining"
 msgstr ""
@@ -7880,6 +7933,14 @@ msgstr ""
 msgid "Product"
 msgstr ""
 
+#: js/src/components/product/ProductVariationsSelector/index.tsx:84
+msgid "Product attributes not selected"
+msgstr ""
+
+#: js/src/components/product/ProductVariationsSelector/index.tsx:90
+msgid "Product attributes selected"
+msgstr ""
+
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:158
 msgid "Product categories / Tags"
 msgstr ""
@@ -8010,6 +8071,10 @@ msgstr ""
 #: js/src/components/user/StudentEditModal/Detail/index.tsx:141
 #: js/src/pages/admin/Teachers/Edit/Detail/Orders/index.tsx:83
 msgid "Recent orders"
+msgstr ""
+
+#: js/src/components/user/UserAvatarUpload/index.tsx:59
+msgid "Recommended size"
 msgstr ""
 
 #: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:56
@@ -8258,6 +8323,7 @@ msgstr ""
 msgid "Saving sort order..."
 msgstr ""
 
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:59
 #: js/src/pages/admin/Settings/hooks/useSave.tsx:13
 msgid "Saving..."
 msgstr ""
@@ -8542,6 +8608,10 @@ msgstr ""
 msgid "Show reviews"
 msgstr ""
 
+#: js/src/components/user/UserTable/SelectedUser/index.tsx:44
+msgid "Show selected users"
+msgstr ""
+
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:261
 msgid "Show timely announcements above the course tabs on the sales page."
 msgstr ""
@@ -8555,8 +8625,8 @@ msgid "Show watch time"
 msgstr ""
 
 #: js/src/components/product/ProductTable/utils/index.ts:92
-#. 1: 起始序號, 2: 結束序號, 3: 資源名稱, 4: 總筆數, 5: 資源名稱
-msgid "Showing %1$s ~ %2$s of %3$s, total %4$s %5$s"
+#. 1: 起始序號, 2: 結束序號, 3: 總筆數, 4: 資源名稱（繁中譯文可省略）
+msgid "Showing %1$s ~ %2$s of %3$s %4$s"
 msgstr ""
 
 #: js/src/pages/admin/Settings/General/index.tsx:74
@@ -8600,6 +8670,10 @@ msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:59
 msgid "Sold OO units"
+msgstr ""
+
+#: js/src/components/user/UserWatchLimit/index.tsx:17
+msgid "Something went wrong: course not found"
 msgstr ""
 
 #: js/src/pages/admin/Shortcodes/General/Courses.tsx:139
@@ -9412,6 +9486,11 @@ msgstr ""
 msgid "Year"
 msgstr ""
 
+#: js/src/pages/admin/Analytics/hooks/useRevenue.tsx:164
+#. %s: 西元年份
+msgid "Year %s"
+msgstr ""
+
 #: js/src/pages/admin/Analytics/utils/index.tsx:41
 msgid "Year to date"
 msgstr ""
@@ -9620,6 +9699,12 @@ msgstr ""
 #: js/src/pages/admin/AccessPasses/hooks/useLabels.tsx:111
 msgctxt "access pass status"
 msgid "Active"
+msgstr ""
+
+#: js/src/pages/admin/Analytics/ViewType/DefaultView.tsx:113
+#: js/src/pages/admin/Analytics/ViewType/LoadingCard.tsx:17
+msgctxt "analytics card total prefix"
+msgid "Total"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/StatusTag.tsx:25
