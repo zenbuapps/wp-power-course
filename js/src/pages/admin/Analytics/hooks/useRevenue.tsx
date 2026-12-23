@@ -6,6 +6,7 @@ import {
 	UseLoadingOvertimeReturnType,
 } from '@refinedev/core'
 import { QueryObserverResult } from '@tanstack/react-query'
+import { __, sprintf } from '@wordpress/i18n'
 import { Form } from 'antd'
 import { objToCrudFilters } from 'antd-toolkit/refine'
 import dayjs from 'dayjs'
@@ -158,7 +159,11 @@ function getFormattedResult(
 		const newInterval = {
 			...restInterval,
 			...roundedSubtotals,
-			dataLabel: `${lastIntervals?.interval?.slice(0, 4)}年`,
+			dataLabel: sprintf(
+				// translators: %s: 西元年份
+				__('Year %s', 'power-course'),
+				lastIntervals?.interval?.slice(0, 4) ?? ''
+			),
 			interval_compared,
 		}
 		return newInterval

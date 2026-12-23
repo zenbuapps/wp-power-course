@@ -20,7 +20,7 @@ import { PageLoading } from '@/components/general'
 import { ThemedLayoutV2, ThemedSiderV2 } from '@/components/layout'
 import { useEnv } from '@/hooks'
 import { resources } from '@/resources'
-import { ensureJsonForNonPostRequests } from '@/utils'
+import { ensureJsonForNonPostRequests, i18nProvider } from '@/utils'
 
 const Analytics = lazy(() => import('@/pages/admin/Analytics'))
 const CoursesList = lazy(() => import('@/pages/admin/Courses/List'))
@@ -85,6 +85,7 @@ function App() {
 							'bunny-stream': bunny_data_provider_result,
 						}}
 						notificationProvider={notificationProvider}
+						i18nProvider={i18nProvider}
 						routerProvider={routerBindings}
 						resources={resources}
 						options={{

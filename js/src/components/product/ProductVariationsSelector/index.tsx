@@ -1,4 +1,5 @@
 import { CloseCircleFilled, CheckCircleFilled } from '@ant-design/icons'
+import { __ } from '@wordpress/i18n'
 import { Button } from 'antd'
 import React, { FC } from 'react'
 
@@ -80,13 +81,13 @@ export const ProductVariationsSelector: FC<
 			{!hasSelectedAllAttributes && (
 				<p className="m-0 text-gray-400 text-xs">
 					<CloseCircleFilled className="mr-2 text-red-500" />
-					未選擇商品屬性
+					{__('Product attributes not selected', 'power-course')}
 				</p>
 			)}
 			{hasSelectedAllAttributes && !!selectedVariation && (
 				<p className="m-0 text-gray-400 text-xs">
 					<CheckCircleFilled className="mr-2 text-green-500" />
-					已選擇商品屬性
+					{__('Product attributes selected', 'power-course')}
 				</p>
 			)}
 		</>

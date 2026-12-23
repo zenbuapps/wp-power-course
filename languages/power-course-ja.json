@@ -1,5 +1,5 @@
 {
-	"translation-revision-date": "2026-12-19T04:42:35.562Z",
+	"translation-revision-date": "2026-12-23T05:44:07.651Z",
 	"generator": "power-course/i18n-make-json",
 	"domain": "messages",
 	"locale_data": {
@@ -2895,6 +2895,9 @@
 			"%1$s h %2$s m %3$s s": [
 				"%1$s 時間 %2$s 分 %3$s 秒"
 			],
+			"%1$s total: %2$s %3$s": [
+				"%1$s年 合計 %2$s %3$s"
+			],
 			"%d course(s)": [
 				"%d 個のコース"
 			],
@@ -2909,6 +2912,9 @@
 			],
 			"%d term(s)": [
 				"%d 個のターム"
+			],
+			"%d user selected": [
+				"%d 人のユーザーを選択中"
 			],
 			"%s category": [
 				"%s カテゴリー"
@@ -2984,6 +2990,9 @@
 			],
 			"Add current course %s": [
 				"現在のコース %s を追加"
+			],
+			"Add email": [
+				"メールを追加"
 			],
 			"Add instructor": [
 				"講師を追加"
@@ -3315,6 +3324,9 @@
 			"Click \"Stream\" > your video library > \"Security\" > \"DRM\"": [
 				"「Stream」> 動画ライブラリ >「Security」>「DRM」をクリック"
 			],
+			"Click or drag a file here to upload": [
+				"クリックまたはファイルをここにドラッグしてアップロード"
+			],
 			"Collapse": [
 				"折りたたむ"
 			],
@@ -3365,6 +3377,9 @@
 			],
 			"Confirm to remove instructor role for %d teachers": [
 				"%d 名の講師の講師ロールを削除することを確認"
+			],
+			"Copied %s": [
+				"%s をコピーしました"
 			],
 			"Coupon amount": [
 				"クーポン金額"
@@ -3807,6 +3822,9 @@
 			"Failed to save sort order": [
 				"並び順の保存に失敗しました"
 			],
+			"Failed to save, please try again later": [
+				"保存に失敗しました。しばらくしてから再度お試しください"
+			],
 			"Failed to schedule email": [
 				"メールのスケジュールに失敗しました"
 			],
@@ -4044,6 +4062,9 @@
 			"Include specific users": [
 				"特定のユーザーを含める"
 			],
+			"Included user IDs: %s": [
+				"含まれるユーザー ID：%s"
+			],
 			"Instructor": [
 				"講師"
 			],
@@ -4140,6 +4161,9 @@
 			"Linked Product": [
 				"リンク済み商品"
 			],
+			"List": [
+				"一覧"
+			],
 			"Live preview": [
 				"ライブプレビュー"
 			],
@@ -4178,6 +4202,9 @@
 			],
 			"Maximum selectable range is 1 year": [
 				"選択可能な最大範囲は1年です"
+			],
+			"MCP settings saved": [
+				"MCP 設定を保存しました"
 			],
 			"Me": [
 				"自分"
@@ -4358,6 +4385,9 @@
 			],
 			"Only takes effect when you have set the course stock quantity": [
 				"コースの在庫数を設定している場合のみ有効"
+			],
+			"Only video/mp4 files are supported": [
+				"video/mp4 形式のファイルのみ対応しています"
 			],
 			"OO units remaining": [
 				"残りOO個"
@@ -4557,6 +4587,12 @@
 			"Product": [
 				"商品"
 			],
+			"Product attributes not selected": [
+				"商品属性が選択されていません"
+			],
+			"Product attributes selected": [
+				"商品属性を選択済み"
+			],
 			"Product categories / Tags": [
 				"商品カテゴリー / タグ"
 			],
@@ -4628,6 +4664,9 @@
 			],
 			"Recent orders": [
 				"最近の注文"
+			],
+			"Recommended size": [
+				"推奨サイズ"
 			],
 			"Recurrence": [
 				"繰り返し"
@@ -4950,14 +4989,17 @@
 			"Show reviews": [
 				"レビューを表示"
 			],
+			"Show selected users": [
+				"選択したユーザーを表示"
+			],
 			"Show user course reviews": [
 				"ユーザーのコースレビューを表示"
 			],
 			"Show watch time": [
 				"視聴時間を表示"
 			],
-			"Showing %1$s ~ %2$s of %3$s, total %4$s %5$s": [
-				"%3$s 件中 %1$s ～ %2$s を表示、合計 %4$s %5$s"
+			"Showing %1$s ~ %2$s of %3$s %4$s": [
+				"全 %3$s 件中 %1$s ～ %2$s 件を表示"
 			],
 			"Shows the student's name, email, etc. on the video. Set the content in \"Watermark text\" below.": [
 				"動画に受講生の名前・メールなどを表示します。内容は下の「ウォーターマークテキスト」で設定します。"
@@ -4985,6 +5027,9 @@
 			],
 			"Sold OO units": [
 				"OO個販売"
+			],
+			"Something went wrong: course not found": [
+				"エラー：コースが見つかりません"
 			],
 			"Sort by": [
 				"並び替え"
@@ -5463,6 +5508,9 @@
 			"Year": [
 				"年"
 			],
+			"Year %s": [
+				"%s年"
+			],
 			"Year to date": [
 				"年初から今日まで"
 			],
@@ -5573,6 +5621,9 @@
 			],
 			"access pass status\u0004Active": [
 				"有効"
+			],
+			"analytics card total prefix\u0004Total": [
+				"合計"
 			],
 			"assignment attachment kind\u0004Archive": [
 				"圧縮ファイル"

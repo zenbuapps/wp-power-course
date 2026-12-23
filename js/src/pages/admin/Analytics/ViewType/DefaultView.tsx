@@ -1,5 +1,6 @@
 import { QuestionCircleOutlined } from '@ant-design/icons'
 import { Line, LineConfig } from '@ant-design/plots'
+import { __, _x, sprintf } from '@wordpress/i18n'
 import { Card, Form, Tooltip } from 'antd'
 import { TrendIndicator } from 'antd-toolkit'
 import dayjs from 'dayjs'
@@ -104,15 +105,27 @@ const Default = () => {
 									{isLastYear && (
 										<TrendIndicator
 											tooltipProps={{
-												title: `${lastYear}年共 ${lastYearTotal.toLocaleString()} ${card.unit}`,
+												title: sprintf(
+													// translators: 1: 年份, 2: 合計數值, 3: 單位
+													__('%1$s total: %2$s %3$s', 'power-course'),
+													lastYear,
+													lastYearTotal.toLocaleString(),
+													card.unit
+												),
 											}}
 											value={total}
 											compareValue={lastYearTotal}
 										/>
 									)}
-									共
+									{_x('Total', 'analytics card total prefix', 'power-course')}
 									<Tooltip
-										title={`${thisYear}年共 ${total.toLocaleString()} ${card.unit}`}
+										title={sprintf(
+											// translators: 1: 年份, 2: 合計數值, 3: 單位
+											__('%1$s total: %2$s %3$s', 'power-course'),
+											thisYear,
+											total.toLocaleString(),
+											card.unit
+										)}
 									>
 										<span className="text-2xl text-primary font-semibold mx-2">
 											{total.toLocaleString()}
