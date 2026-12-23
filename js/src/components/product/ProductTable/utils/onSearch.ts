@@ -32,8 +32,12 @@ export const onSearch = (
 			value: values.product_brand_id,
 		},
 		{
+			// 用 eq 而不是 in：初始篩選（getInitialFilters）是 status eq []，
+			// Refine 依 field + operator 合併，operator 不同會兩筆並存，
+			// dataProvider 又是後寫蓋前寫，空陣列會把選到的狀態蓋掉（#355）。
+			// dataProvider 對 eq / in 的陣列值序列化方式相同（status[]=...）。
 			field: 'status',
-			operator: 'in',
+			operator: 'eq',
 			value: values.status,
 		},
 		{
