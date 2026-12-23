@@ -26,9 +26,12 @@ type TStatusTabsProps = {
 
 /** 從已套用的篩選取出「單一狀態」，沒有或多選時視為「全部」 */
 export const getActiveStatusKey = (filters: CrudFilters): string => {
-	const statusFilter = filters.find(
-		(filter) => 'field' in filter && 'status' === filter.field
-	) as LogicalFilter | undefined
+	// 取最後一筆：dataProvider 對同一個 field 是後寫蓋前寫
+	const statusFilter = [...filters]
+		.reverse()
+		.find((filter) => 'field' in filter && 'status' === filter.field) as
+		| LogicalFilter
+		| undefined
 	const value = statusFilter?.value
 	const statuses = (Array.isArray(value) ? value : [value]).filter(Boolean)
 	return 1 === statuses.length ? String(statuses[0]) : STATUS_TAB_ALL
@@ -64,9 +67,13 @@ const StatusCount = ({
 		queryOptions: { keepPreviousData: true },
 	})
 
+	// antd-toolkit 的 dataProvider 把 X-WP-Total 為 0 視為 falsy 而回傳 1，
+	// 所以沒有任何資料列時以 0 為準
+	const count = data?.data?.length ? data.total : 0
+
 	return (
 		<span className="pc-course-status-count rounded-full bg-gray-100 px-2 text-xs text-gray-500">
-			{data?.total ?? 0}
+			{count}
 		</span>
 	)
 }
