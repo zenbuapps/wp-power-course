@@ -11,6 +11,15 @@ import { test, expect, type Page } from '@playwright/test'
 import { navigateToAdmin, waitForFormLoaded } from '../helpers/admin-page'
 import { setupApiFromBrowser } from '../helpers/api-client'
 
+/** 等載入遮罩（antd Spin）消失，否則 elementFromPoint 會點到遮罩 */
+async function waitForSpinGone(page: Page) {
+	await page.waitForFunction(
+		() => document.querySelectorAll('.ant-spin-spinning').length === 0,
+		null,
+		{ timeout: 60_000 },
+	)
+}
+
 /** 量測儲存鈕與頁籤列的位置，以及頁籤中心點是否真的點得到（沒被其他元素蓋住） */
 async function measure(page: Page) {
 	return page.evaluate(() => {
@@ -75,6 +84,7 @@ test.describe('編輯頁黏著儲存列與頁籤 #343', () => {
 			await page.setViewportSize(viewport)
 			await navigateToAdmin(page, `/courses/edit/${courseId}`)
 			await waitForFormLoaded(page)
+			await waitForSpinGone(page)
 
 			const before = await measure(page)
 			expect(before.saveTop).not.toBeNull()
@@ -94,6 +104,7 @@ test.describe('編輯頁黏著儲存列與頁籤 #343', () => {
 			})
 			test.skip(scrolled < 200, '頁面不夠長，無法驗證捲動後的黏著')
 			await page.waitForTimeout(300)
+			await waitForSpinGone(page)
 
 			const after = await measure(page)
 			expect(after.saveTop as number).toBeGreaterThanOrEqual(0)
