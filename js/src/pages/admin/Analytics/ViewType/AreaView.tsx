@@ -6,7 +6,12 @@ import { memo } from 'react'
 
 import { useRevenueContext } from '@/pages/admin/Analytics/hooks'
 import { TTotals, TIntervalBase } from '@/pages/admin/Analytics/types'
-import { cards, tickFilter } from '@/pages/admin/Analytics/utils'
+import {
+	cards,
+	tickFilter,
+	getXLabelFormatter,
+	isCrossYear,
+} from '@/pages/admin/Analytics/utils'
 
 type TData = {
 	interval: string
@@ -59,7 +64,6 @@ const AreaView = () => {
 		xField: 'interval',
 		yField: 'value',
 		colorField: 'key',
-		shapeField: 'smooth',
 		stack: true, // Try to remove this line.
 		legend: {
 			titlePosition: 'right',
@@ -76,7 +80,8 @@ const AreaView = () => {
 
 			x: {
 				tickFilter,
-				labelFilter: tickFilter,
+				labelAutoRotate: false,
+				labelFormatter: getXLabelFormatter(isCrossYear(intervals)),
 			},
 		},
 	}

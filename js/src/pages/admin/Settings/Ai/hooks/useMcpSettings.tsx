@@ -1,4 +1,5 @@
 import { useCustom, useApiUrl, useCustomMutation } from '@refinedev/core'
+import { __ } from '@wordpress/i18n'
 import { message } from 'antd'
 import { useCallback } from 'react'
 
@@ -55,7 +56,7 @@ export const useSaveMcpSettings = () => {
 	const save = useCallback(
 		(values: TMcpSettings, onSuccess?: () => void) => {
 			message.loading({
-				content: '儲存中...',
+				content: __('Saving...', 'power-course'),
 				duration: 0,
 				key: 'save-mcp-settings',
 			})
@@ -68,14 +69,17 @@ export const useSaveMcpSettings = () => {
 				{
 					onSuccess: () => {
 						message.success({
-							content: 'MCP 設定已儲存',
+							content: __('MCP settings saved', 'power-course'),
 							key: 'save-mcp-settings',
 						})
 						onSuccess?.()
 					},
 					onError: () => {
 						message.error({
-							content: '儲存失敗，請稍後再試',
+							content: __(
+								'Failed to save, please try again later',
+								'power-course'
+							),
 							key: 'save-mcp-settings',
 						})
 					},

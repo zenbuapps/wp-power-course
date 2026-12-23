@@ -1,4 +1,5 @@
 import { useCopyToClipboard } from '@uidotdev/usehooks'
+import { __, sprintf } from '@wordpress/i18n'
 import { Form, Tooltip, Tag, message } from 'antd'
 
 import { TriggerAt, TTriggerAt, isAssignmentTriggerAt } from './enum'
@@ -20,7 +21,13 @@ const Variables = ({ activeKey }: { activeKey: string }) => {
 
 	const handleCopy = (key: string) => async () => {
 		await copyToClipboard(`{${key}}`)
-		message.success(`已複製 {${key}}`)
+		message.success(
+			sprintf(
+				// translators: %s: 信件變數，例如 {user_name}
+				__('Copied %s', 'power-course'),
+				`{${key}}`
+			)
+		)
 	}
 
 	if ('specific' === activeKey) {
