@@ -2347,6 +2347,7 @@ msgstr "現在ログインしていません。"
 #: inc/classes/Api/User.php:123
 #: inc/classes/Api/User.php:151
 #: inc/classes/Resources/AccessPass/Core/Api.php:572
+#: inc/classes/Resources/Chapter/Core/ContentGuard.php:107
 #: inc/classes/Resources/Student/Core/Api.php:87
 msgid "Sorry, you are not allowed to do that."
 msgstr "申し訳ありませんが、その操作は許可されていません。"
@@ -2644,7 +2645,7 @@ msgstr "メールの内容を修復できませんでした。"
 
 #: inc/classes/PowerEmail/Resources/Email/Replace/AccessPass.php:48
 #: js/src/pages/admin/AccessPasses/components/AccessPassFormFields/index.tsx:26
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:32
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:31
 msgid "Access pass name"
 msgstr "パス名"
 
@@ -3305,7 +3306,8 @@ msgid "Add new item"
 msgstr "新しい項目を追加"
 
 #: inc/classes/Resources/Chapter/Core/CPT.php:30
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:119
+#: js/src/components/product/ProductAction/index.tsx:43
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:47
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:198
 #: js/src/pages/admin/Emails/Edit/index.tsx:99
 msgid "Edit"
@@ -4502,7 +4504,8 @@ msgstr "それでも購入しますか？"
 #: js/src/pages/admin/AccessPasses/components/DeletePassModal/index.tsx:79
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:286
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:352
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:74
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:83
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:37
 #: js/src/pages/admin/Assignments/components/ExportButtons.tsx:61
 #: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/ConfirmModal.tsx:42
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:220
@@ -4788,7 +4791,7 @@ msgstr "%1$s 完了 / %2$s レッスン"
 msgid "%1$s h %2$s m %3$s s"
 msgstr "%1$s 時間 %2$s 分 %3$s 秒"
 
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:70
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:69
 #. %d: 課程數量
 msgid "%d course(s)"
 msgstr "%d 個のコース"
@@ -4810,7 +4813,7 @@ msgid "%d more error"
 msgid_plural "%d more errors"
 msgstr[0] "ほか %d 件のエラー"
 
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:56
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:55
 #. %d: 分類 / 標籤數量
 msgid "%d term(s)"
 msgstr "%d 個のターム"
@@ -4898,21 +4901,21 @@ msgstr ""
 msgid "Access pass \"%s\" deleted"
 msgstr "アクセスパス「%s」を削除しました"
 
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:36
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:39
 #. %s: 通行證名稱
 msgid "Access pass \"%s\" disabled"
 msgstr "アクセスパス「%s」を無効化しました"
 
 #: js/src/pages/admin/AccessPasses/components/AccessPassFormFields/index.tsx:52
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:115
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:81
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:80
 #: js/src/pages/admin/AccessPasses/List/index.tsx:105
 #: js/src/pages/admin/Settings/AutoGrant/index.tsx:90
 msgid "Access period"
 msgstr "アクセス期間"
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:275
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:112
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:111
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:189
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:166
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:70
@@ -5086,7 +5089,8 @@ msgstr "許可"
 msgid "Allowed only when out of stock"
 msgstr "在庫切れの場合のみ許可"
 
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:60
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:69
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:56
 msgid "Already disabled"
 msgstr "すでに無効"
 
@@ -5182,7 +5186,7 @@ msgstr "課題を保存しました"
 msgid "Assignment submitted"
 msgstr "課題を提出しました"
 
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:105
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:104
 msgid "Attached products"
 msgstr "紐付け商品数"
 
@@ -5506,6 +5510,10 @@ msgstr "モバイルで画面上部に固定表示する要素を選択します
 msgid "City"
 msgstr ""
 
+#: js/src/components/product/ProductAction/index.tsx:56
+msgid "Classroom"
+msgstr "教室"
+
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:369
 msgid "Classroom Settings"
 msgstr "教室設定"
@@ -5578,7 +5586,8 @@ msgstr "送信タイミングを設定"
 #: js/src/components/formItem/VideoInput/SubtitleManager.tsx:134
 #: js/src/components/general/PopconfirmDelete/index.tsx:28
 #: js/src/components/user/ContactRemarks/index.tsx:90
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:73
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:82
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:36
 msgid "Confirm"
 msgstr "確認"
 
@@ -5890,7 +5899,7 @@ msgstr "デフォルト 3"
 #: js/src/components/course/SortableChapters/NodeRender/index.tsx:102
 #: js/src/components/general/PopconfirmDelete/index.tsx:53
 #: js/src/components/general/PopconfirmDelete/index.tsx:68
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:127
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:64
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:233
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/ListItem/index.tsx:103
 msgid "Delete"
@@ -5939,12 +5948,14 @@ msgid "Detected a price of 0. Consider enabling the \"This is a free course\" op
 msgstr "価格が 0 に設定されています。「これは無料コースです」スイッチの利用をご検討ください。"
 
 #: js/src/components/emails/SendCondition/Condition.tsx:436
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:78
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:87
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:57
 #: js/src/pages/admin/Emails/Edit/index.tsx:114
 msgid "Disable"
 msgstr "無効化"
 
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:68
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:77
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:31
 msgid "Disable this access pass?"
 msgstr "このアクセスパスを無効化しますか？"
 
@@ -6000,7 +6011,7 @@ msgstr "Bunny の動画ライブラリで DRM が有効だとウォーターマ�
 msgid "Due date"
 msgstr "締切日時"
 
-#: js/src/components/general/DuplicateButton/index.tsx:42
+#: js/src/components/general/DuplicateButton/index.tsx:57
 msgid "Duplicate"
 msgstr "複製"
 
@@ -6012,7 +6023,7 @@ msgstr "バンドルを複製"
 msgid "Duplicate chapter/lesson"
 msgstr "チャプター/レッスンを複製"
 
-#: js/src/components/product/ProductAction/index.tsx:22
+#: js/src/components/product/ProductAction/index.tsx:70
 msgid "Duplicate course"
 msgstr "コースを複製"
 
@@ -6341,7 +6352,7 @@ msgstr "アクセスパスの削除に失敗しました"
 msgid "Failed to delete subtitle"
 msgstr "字幕の削除に失敗しました"
 
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:42
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:45
 msgid "Failed to disable access pass"
 msgstr "アクセスパスの無効化に失敗しました"
 
@@ -6632,7 +6643,7 @@ msgstr "時間"
 msgid "Have you saved?"
 msgstr "保存しましたか？"
 
-#: js/src/components/product/ProductAction/ToggleVisibility/index.tsx:38
+#: js/src/components/product/ProductAction/ToggleVisibility/index.tsx:47
 msgid "hidden"
 msgstr "非表示"
 
@@ -6651,6 +6662,10 @@ msgstr "ショップページでコース商品を非表示にする"
 #: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:133
 msgid "Hide filters"
 msgstr "フィルターを非表示"
+
+#: js/src/components/product/ProductAction/index.tsx:78
+msgid "Hide from catalog"
+msgstr "カタログで非表示"
 
 #: js/src/pages/admin/Settings/Appearance/index.tsx:92
 msgid "Hide My Courses menu in My Account"
@@ -6799,7 +6814,8 @@ msgstr ""
 msgid "Is course product"
 msgstr "コース商品ですか"
 
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:69
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:78
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:32
 msgid "It cannot be attached to new products after disabling. Purchased users keep their access."
 msgstr "無効化後は新しい商品に紐付けできませんが、購入済みユーザーのアクセス権は保持されます。"
 
@@ -7062,6 +7078,11 @@ msgstr "月"
 #: js/src/pages/admin/Analytics/utils/index.tsx:37
 msgid "Month to date"
 msgstr "今月"
+
+#: js/src/components/general/RowActions/index.tsx:105
+#: js/src/components/general/RowActions/index.tsx:106
+msgid "More actions"
+msgstr "その他の操作"
 
 #: js/src/components/product/ProductTable/Filter/MobileFilter/index.tsx:23
 msgid "More filter conditions"
@@ -7356,14 +7377,6 @@ msgstr "クラシック商品エディタを開く"
 #: js/src/pages/admin/Courses/Edit/index.tsx:364
 msgid "Open Classroom"
 msgstr "教室を開く"
-
-#: js/src/components/product/ProductAction/index.tsx:27
-msgid "Open course classroom"
-msgstr "コース教室を開く"
-
-#: js/src/components/product/ProductAction/index.tsx:45
-msgid "Open course sales page"
-msgstr "コース販売ページを開く"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/Filter/index.tsx:96
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/utils/index.tsx:55
@@ -7969,6 +7982,10 @@ msgstr "セール開始日"
 msgid "Sales cards"
 msgstr "販売カード"
 
+#: js/src/components/product/ProductAction/index.tsx:49
+msgid "Sales page"
+msgstr "販売ページ"
+
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:109
 msgid "Sales URL"
 msgstr "販売URL"
@@ -8056,7 +8073,7 @@ msgstr "範囲"
 
 #: js/src/pages/admin/AccessPasses/components/ScopeFields/index.tsx:33
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:106
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:44
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:43
 #: js/src/pages/admin/AccessPasses/List/index.tsx:103
 msgid "Scope type"
 msgstr "範囲タイプ"
@@ -8282,6 +8299,10 @@ msgstr "コース開始日を表示"
 msgid "Show course students"
 msgstr "コース受講生を表示"
 
+#: js/src/components/product/ProductAction/index.tsx:79
+msgid "Show in catalog"
+msgstr "カタログに表示"
+
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:304
 msgid "Show introduction"
 msgstr "紹介を表示"
@@ -8426,7 +8447,7 @@ msgid "State"
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:97
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:95
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:94
 #: js/src/pages/admin/AccessPasses/List/index.tsx:101
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:53
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:144
@@ -8635,7 +8656,7 @@ msgstr "このアクセスパスはサブスクリプションに連動します
 msgid "This chapter is not yet unlocked"
 msgstr "このチャプターはまだ解放されていません"
 
-#: js/src/components/product/ProductAction/index.tsx:28
+#: js/src/components/product/ProductAction/index.tsx:61
 msgid "This course has no chapters and cannot enter the classroom"
 msgstr "このコースにはチャプターがないため、教室に入れません"
 
@@ -8706,7 +8727,7 @@ msgstr "コースのアクセス権と視聴期間をさらに調整するには
 msgid "Today"
 msgstr "今日"
 
-#: js/src/components/product/ProductAction/ToggleVisibility/index.tsx:37
+#: js/src/components/product/ProductAction/ToggleVisibility/index.tsx:46
 #. %s: 目前可見度狀態
 msgid "Toggle product catalog visibility, currently %s"
 msgstr "商品カタログの表示を切り替え、現在は %s"
@@ -8973,7 +8994,7 @@ msgstr "バーチャル商品は無形商品のため、配送設定は不要で
 msgid "Visibility"
 msgstr ""
 
-#: js/src/components/product/ProductAction/ToggleVisibility/index.tsx:38
+#: js/src/components/product/ProductAction/ToggleVisibility/index.tsx:47
 msgid "visible"
 msgstr "表示"
 

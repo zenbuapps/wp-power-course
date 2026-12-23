@@ -166,7 +166,8 @@ export const useColumns = () => {
 			title: __('Actions', 'power-course'),
 			dataIndex: '_actions',
 			align: 'center',
-			width: 180,
+			// 1280 以上按鈕帶文字（編輯／銷售頁／教室／⋯），以下只剩圖示
+			width: 300,
 			fixed: 'right',
 			render: (_, record) =>
 				!isVariation(record?.type) && <ProductAction record={record} />,

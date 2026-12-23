@@ -2347,6 +2347,7 @@ msgstr "您尚未登入"
 #: inc/classes/Api/User.php:123
 #: inc/classes/Api/User.php:151
 #: inc/classes/Resources/AccessPass/Core/Api.php:572
+#: inc/classes/Resources/Chapter/Core/ContentGuard.php:107
 #: inc/classes/Resources/Student/Core/Api.php:87
 msgid "Sorry, you are not allowed to do that."
 msgstr "抱歉，您沒有執行此操作的權限"
@@ -2644,7 +2645,7 @@ msgstr "修復信件內容失敗。"
 
 #: inc/classes/PowerEmail/Resources/Email/Replace/AccessPass.php:48
 #: js/src/pages/admin/AccessPasses/components/AccessPassFormFields/index.tsx:26
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:32
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:31
 msgid "Access pass name"
 msgstr "通行證名稱"
 
@@ -3305,7 +3306,8 @@ msgid "Add new item"
 msgstr "新增項目"
 
 #: inc/classes/Resources/Chapter/Core/CPT.php:30
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:119
+#: js/src/components/product/ProductAction/index.tsx:43
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:47
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:198
 #: js/src/pages/admin/Emails/Edit/index.tsx:99
 msgid "Edit"
@@ -4502,7 +4504,8 @@ msgstr "您仍要購買嗎？"
 #: js/src/pages/admin/AccessPasses/components/DeletePassModal/index.tsx:79
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:286
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:352
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:74
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:83
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:37
 #: js/src/pages/admin/Assignments/components/ExportButtons.tsx:61
 #: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/ConfirmModal.tsx:42
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:220
@@ -4788,7 +4791,7 @@ msgstr "已完成 %1$s / %2$s 個小節"
 msgid "%1$s h %2$s m %3$s s"
 msgstr "%1$s 時 %2$s 分 %3$s 秒"
 
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:70
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:69
 #. %d: 課程數量
 msgid "%d course(s)"
 msgstr "%d 門課程"
@@ -4810,7 +4813,7 @@ msgid "%d more error"
 msgid_plural "%d more errors"
 msgstr[0] "另有 %d 筆錯誤"
 
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:56
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:55
 #. %d: 分類 / 標籤數量
 msgid "%d term(s)"
 msgstr "%d 個分類 / 標籤"
@@ -4898,21 +4901,21 @@ msgstr "永不過期的 Token 在撤銷前皆持續有效。"
 msgid "Access pass \"%s\" deleted"
 msgstr "已刪除課程通行證「%s」"
 
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:36
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:39
 #. %s: 通行證名稱
 msgid "Access pass \"%s\" disabled"
 msgstr "已停用課程通行證「%s」"
 
 #: js/src/pages/admin/AccessPasses/components/AccessPassFormFields/index.tsx:52
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:115
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:81
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:80
 #: js/src/pages/admin/AccessPasses/List/index.tsx:105
 #: js/src/pages/admin/Settings/AutoGrant/index.tsx:90
 msgid "Access period"
 msgstr "存取期間"
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:275
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:112
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:111
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:189
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:166
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:70
@@ -5086,7 +5089,8 @@ msgstr "允許"
 msgid "Allowed only when out of stock"
 msgstr "僅在缺貨時允許"
 
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:60
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:69
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:56
 msgid "Already disabled"
 msgstr "已停用"
 
@@ -5182,7 +5186,7 @@ msgstr "作業已儲存"
 msgid "Assignment submitted"
 msgstr "作業已繳交"
 
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:105
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:104
 msgid "Attached products"
 msgstr "已掛載商品數"
 
@@ -5506,6 +5510,10 @@ msgstr "選擇行動版捲動時要吸附在頂端的元素。只吸附分頁可
 msgid "City"
 msgstr "城市"
 
+#: js/src/components/product/ProductAction/index.tsx:56
+msgid "Classroom"
+msgstr "教室"
+
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:369
 msgid "Classroom Settings"
 msgstr "教室設定"
@@ -5578,7 +5586,8 @@ msgstr "設定發送時機"
 #: js/src/components/formItem/VideoInput/SubtitleManager.tsx:134
 #: js/src/components/general/PopconfirmDelete/index.tsx:28
 #: js/src/components/user/ContactRemarks/index.tsx:90
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:73
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:82
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:36
 msgid "Confirm"
 msgstr "確認"
 
@@ -5890,7 +5899,7 @@ msgstr "預設 3"
 #: js/src/components/course/SortableChapters/NodeRender/index.tsx:102
 #: js/src/components/general/PopconfirmDelete/index.tsx:53
 #: js/src/components/general/PopconfirmDelete/index.tsx:68
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:127
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:64
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:233
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/ListItem/index.tsx:103
 msgid "Delete"
@@ -5939,12 +5948,14 @@ msgid "Detected a price of 0. Consider enabling the \"This is a free course\" op
 msgstr "偵測到價格為 0，建議改用「這是免費課程」開關。"
 
 #: js/src/components/emails/SendCondition/Condition.tsx:436
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:78
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:87
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:57
 #: js/src/pages/admin/Emails/Edit/index.tsx:114
 msgid "Disable"
 msgstr "停用"
 
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:68
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:77
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:31
 msgid "Disable this access pass?"
 msgstr "確定停用此課程通行證？"
 
@@ -6000,7 +6011,7 @@ msgstr "Bunny 影片庫開了 DRM 會擋住浮水印，請關掉："
 msgid "Due date"
 msgstr "截止時間"
 
-#: js/src/components/general/DuplicateButton/index.tsx:42
+#: js/src/components/general/DuplicateButton/index.tsx:57
 msgid "Duplicate"
 msgstr "複製"
 
@@ -6012,7 +6023,7 @@ msgstr "複製銷售方案"
 msgid "Duplicate chapter/lesson"
 msgstr "複製章節／小節"
 
-#: js/src/components/product/ProductAction/index.tsx:22
+#: js/src/components/product/ProductAction/index.tsx:70
 msgid "Duplicate course"
 msgstr "複製課程"
 
@@ -6341,7 +6352,7 @@ msgstr "刪除課程通行證失敗"
 msgid "Failed to delete subtitle"
 msgstr "刪除字幕失敗"
 
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:42
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:45
 msgid "Failed to disable access pass"
 msgstr "停用課程通行證失敗"
 
@@ -6632,7 +6643,7 @@ msgstr "時"
 msgid "Have you saved?"
 msgstr "您已儲存了嗎？"
 
-#: js/src/components/product/ProductAction/ToggleVisibility/index.tsx:38
+#: js/src/components/product/ProductAction/ToggleVisibility/index.tsx:47
 msgid "hidden"
 msgstr "隱藏"
 
@@ -6651,6 +6662,10 @@ msgstr "於商店頁隱藏課程商品"
 #: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:133
 msgid "Hide filters"
 msgstr "隱藏篩選條件"
+
+#: js/src/components/product/ProductAction/index.tsx:78
+msgid "Hide from catalog"
+msgstr "在商品目錄隱藏"
 
 #: js/src/pages/admin/Settings/Appearance/index.tsx:92
 msgid "Hide My Courses menu in My Account"
@@ -6799,7 +6814,8 @@ msgstr "Email 格式不正確"
 msgid "Is course product"
 msgstr "是否為課程商品"
 
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:69
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:78
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:32
 msgid "It cannot be attached to new products after disabling. Purchased users keep their access."
 msgstr "停用後不可再掛載到新商品，已購用戶的觀看權保留。"
 
@@ -7062,6 +7078,11 @@ msgstr "月"
 #: js/src/pages/admin/Analytics/utils/index.tsx:37
 msgid "Month to date"
 msgstr "本月至今"
+
+#: js/src/components/general/RowActions/index.tsx:105
+#: js/src/components/general/RowActions/index.tsx:106
+msgid "More actions"
+msgstr "更多操作"
 
 #: js/src/components/product/ProductTable/Filter/MobileFilter/index.tsx:23
 msgid "More filter conditions"
@@ -7356,14 +7377,6 @@ msgstr "開啟傳統商品編輯器"
 #: js/src/pages/admin/Courses/Edit/index.tsx:364
 msgid "Open Classroom"
 msgstr "開啟教室"
-
-#: js/src/components/product/ProductAction/index.tsx:27
-msgid "Open course classroom"
-msgstr "開啟課程教室"
-
-#: js/src/components/product/ProductAction/index.tsx:45
-msgid "Open course sales page"
-msgstr "開啟課程銷售頁"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/Filter/index.tsx:96
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/utils/index.tsx:55
@@ -7969,6 +7982,10 @@ msgstr "特價開始日期"
 msgid "Sales cards"
 msgstr "銷售卡片"
 
+#: js/src/components/product/ProductAction/index.tsx:49
+msgid "Sales page"
+msgstr "銷售頁"
+
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:109
 msgid "Sales URL"
 msgstr "銷售頁網址"
@@ -8056,7 +8073,7 @@ msgstr "範圍"
 
 #: js/src/pages/admin/AccessPasses/components/ScopeFields/index.tsx:33
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:106
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:44
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:43
 #: js/src/pages/admin/AccessPasses/List/index.tsx:103
 msgid "Scope type"
 msgstr "範圍類型"
@@ -8282,6 +8299,10 @@ msgstr "顯示課程開課日期"
 msgid "Show course students"
 msgstr "顯示課程學員"
 
+#: js/src/components/product/ProductAction/index.tsx:79
+msgid "Show in catalog"
+msgstr "在商品目錄顯示"
+
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:304
 msgid "Show introduction"
 msgstr "顯示介紹"
@@ -8426,7 +8447,7 @@ msgid "State"
 msgstr "縣市"
 
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:97
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:95
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:94
 #: js/src/pages/admin/AccessPasses/List/index.tsx:101
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:53
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:144
@@ -8635,7 +8656,7 @@ msgstr "這張通行證跟隨訂閱"
 msgid "This chapter is not yet unlocked"
 msgstr "此章節尚未解鎖"
 
-#: js/src/components/product/ProductAction/index.tsx:28
+#: js/src/components/product/ProductAction/index.tsx:61
 msgid "This course has no chapters and cannot enter the classroom"
 msgstr "此課程沒有任何章節，無法進入教室"
 
@@ -8706,7 +8727,7 @@ msgstr "進一步調整課程觀看權限與觀看時長"
 msgid "Today"
 msgstr "今天"
 
-#: js/src/components/product/ProductAction/ToggleVisibility/index.tsx:37
+#: js/src/components/product/ProductAction/ToggleVisibility/index.tsx:46
 #. %s: 目前可見度狀態
 msgid "Toggle product catalog visibility, currently %s"
 msgstr "切換商品目錄顯示狀態，目前為 %s"
@@ -8973,7 +8994,7 @@ msgstr "虛擬商品為無形商品，不需要設定運送資訊。"
 msgid "Visibility"
 msgstr "可見性"
 
-#: js/src/components/product/ProductAction/ToggleVisibility/index.tsx:38
+#: js/src/components/product/ProductAction/ToggleVisibility/index.tsx:47
 msgid "visible"
 msgstr "顯示中"
 
