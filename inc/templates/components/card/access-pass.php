@@ -155,7 +155,7 @@ if ( $pass_model instanceof AccessPass && $course_count > 0 ) {
 
 printf(
 	/*html*/'
-<div class="pc-access-pass-card border border-gray-200 rounded-lg p-4 mb-4 %11$s">
+<div class="pc-access-pass-card border border-solid border-gray-200 rounded-lg p-4 mb-4 %11$s">
 	<div class="flex items-start justify-between gap-2 mb-2">
 		<h3 class="text-base font-bold m-0">%1$s</h3>
 		<span class="text-xs px-2 py-1 rounded-full text-nowrap %2$s">%3$s</span>
