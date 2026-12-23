@@ -53,7 +53,7 @@ msgstr "コース管理 | %s"
 #: js/src/hooks/useEditorDrawer.tsx:31
 #: js/src/pages/admin/Analytics/Filter/index.tsx:182
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:41
-#: js/src/pages/admin/Courses/List/Table/index.tsx:176
+#: js/src/pages/admin/Courses/List/Table/index.tsx:95
 #: js/src/pages/admin/Settings/AutoGrant/index.tsx:73
 msgid "Course"
 msgstr "コース"
@@ -2347,6 +2347,7 @@ msgstr "現在ログインしていません。"
 #: inc/classes/Api/User.php:123
 #: inc/classes/Api/User.php:151
 #: inc/classes/Resources/AccessPass/Core/Api.php:572
+#: inc/classes/Resources/Chapter/Core/ContentGuard.php:107
 #: inc/classes/Resources/Student/Core/Api.php:87
 msgid "Sorry, you are not allowed to do that."
 msgstr "申し訳ありませんが、その操作は許可されていません。"
@@ -2840,7 +2841,7 @@ msgstr "アクセスパスを取り消しました"
 #: inc/classes/Resources/AccessPass/Core/CPT.php:45
 #: inc/classes/Resources/AccessPass/Core/CPT.php:59
 #: inc/classes/Resources/AccessPass/Core/CPT.php:66
-#: js/src/pages/admin/AccessPasses/List/index.tsx:131
+#: js/src/pages/admin/AccessPasses/List/index.tsx:134
 #: js/src/resources/index.tsx:73
 msgid "Access passes"
 msgstr "アクセスパス"
@@ -4335,7 +4336,7 @@ msgstr "%1$d 時間 %2$d 分"
 
 #: inc/templates/components/card/pricing.php:101
 #: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/index.tsx:112
-#: js/src/pages/admin/Courses/List/Table/index.tsx:121
+#: js/src/pages/admin/Courses/List/CreateCourseButton/index.tsx:66
 msgid "External platform course"
 msgstr "外部プラットフォームコース"
 
@@ -4649,6 +4650,7 @@ msgstr "視聴時間"
 
 #: inc/templates/pages/course-product/body.php:121
 #: js/src/pages/admin/Courses/Edit/index.tsx:238
+#: js/src/pages/admin/Students/index.tsx:12
 #: js/src/resources/index.tsx:47
 msgid "Students"
 msgstr "受講生"
@@ -4906,7 +4908,7 @@ msgstr "アクセスパス「%s」を無効化しました"
 #: js/src/pages/admin/AccessPasses/components/AccessPassFormFields/index.tsx:52
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:115
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:81
-#: js/src/pages/admin/AccessPasses/List/index.tsx:105
+#: js/src/pages/admin/AccessPasses/List/index.tsx:106
 #: js/src/pages/admin/Settings/AutoGrant/index.tsx:90
 msgid "Access period"
 msgstr "アクセス期間"
@@ -4946,7 +4948,7 @@ msgid "Add %s students to this course"
 msgstr "%s 名の受講生をこのコースに追加"
 
 #: js/src/pages/admin/AccessPasses/Create/index.tsx:70
-#: js/src/pages/admin/AccessPasses/List/index.tsx:151
+#: js/src/pages/admin/AccessPasses/List/index.tsx:147
 msgid "Add access pass"
 msgstr "アクセスパスを追加"
 
@@ -4964,7 +4966,7 @@ msgstr "課題を追加"
 msgid "Add comment"
 msgstr "コメントを追加"
 
-#: js/src/pages/admin/Courses/List/Table/index.tsx:162
+#: js/src/pages/admin/Courses/List/CreateCourseButton/index.tsx:82
 #: js/src/pages/admin/Settings/AutoGrant/index.tsx:215
 msgid "Add course"
 msgstr "コースを追加"
@@ -5724,6 +5726,7 @@ msgid "Course Introduction Section"
 msgstr "コース紹介セクション"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:44
+#: js/src/pages/admin/Courses/List/index.tsx:15
 #: js/src/pages/admin/Shortcodes/General/Courses.tsx:93
 #: js/src/resources/index.tsx:22
 msgid "Course list"
@@ -5782,7 +5785,7 @@ msgstr "個別購入またはコース単位の紐付けで取得したコース
 msgid "Courses taught"
 msgstr "担当コース"
 
-#: js/src/pages/admin/Courses/List/Table/index.tsx:108
+#: js/src/pages/admin/Courses/List/CreateCourseButton/index.tsx:53
 msgid "Courses watched directly on this site, with chapter/video/student management."
 msgstr "本サイトで直接視聴するコース。チャプター・動画・受講生管理を含みます"
 
@@ -5794,6 +5797,10 @@ msgstr "カバー"
 #: js/src/pages/admin/Settings/Ai/Tokens/CreateTokenModal.tsx:65
 msgid "Create"
 msgstr ""
+
+#: js/src/pages/admin/Courses/List/index.tsx:16
+msgid "Create and manage courses, their chapters, prices and students."
+msgstr "コースを作成・管理し、チャプター・価格・受講生を設定します。"
 
 #: js/src/components/teacher/TeacherTable/AddTeacherArea/index.tsx:18
 msgid "Create instructor"
@@ -6458,9 +6465,9 @@ msgstr "サンプルファイルに入力し、CSV で保存します。"
 #: js/src/components/user/UserTable/Filter/index.tsx:73
 #: js/src/components/user/UserTable/index.tsx:349
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:131
-#: js/src/pages/admin/AccessPasses/List/index.tsx:134
+#: js/src/pages/admin/AccessPasses/List/index.tsx:151
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/Filter/index.tsx:160
-#: js/src/pages/admin/Courses/List/Table/index.tsx:136
+#: js/src/pages/admin/Courses/List/Table/index.tsx:60
 #: js/src/pages/admin/Products/ProductTable/Table/index.tsx:139
 msgid "Filter"
 msgstr "フィルター"
@@ -6748,7 +6755,7 @@ msgid "In trash"
 msgstr "ゴミ箱内"
 
 #: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/index.tsx:108
-#: js/src/pages/admin/Courses/List/Table/index.tsx:106
+#: js/src/pages/admin/Courses/List/CreateCourseButton/index.tsx:51
 msgid "In-site course"
 msgstr "サイト内コース"
 
@@ -6782,6 +6789,7 @@ msgid "Instructor Information"
 msgstr "講師情報"
 
 #: js/src/components/teacher/TeacherTable/index.tsx:180
+#: js/src/pages/admin/Teachers/index.tsx:12
 #: js/src/resources/index.tsx:39
 msgid "Instructors"
 msgstr "講師"
@@ -6977,6 +6985,10 @@ msgstr "分"
 msgid "Manage stock"
 msgstr "在庫管理"
 
+#: js/src/pages/admin/Teachers/index.tsx:13
+msgid "Manage which users are instructors and the courses they teach."
+msgstr "講師となるユーザーと担当コースを管理します。"
+
 #: inc/assets/src/events/finishChapter.ts:82
 msgid "Mark as finished"
 msgstr "完了としてマーク"
@@ -7122,7 +7134,7 @@ msgstr "マイコース"
 #: js/src/components/user/InfoTable/index.tsx:48
 #: js/src/components/user/StudentEditModal/Detail/Basic/index.tsx:81
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:90
-#: js/src/pages/admin/AccessPasses/List/index.tsx:99
+#: js/src/pages/admin/AccessPasses/List/index.tsx:100
 #: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:80
 #: js/src/pages/admin/Shortcodes/General/Courses.tsx:150
 #: js/src/pages/admin/Teachers/Edit/Detail/Basic/index.tsx:45
@@ -7154,11 +7166,11 @@ msgstr ""
 msgid "Never used"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/index.tsx:81
+#: js/src/pages/admin/Courses/List/CreateCourseButton/index.tsx:26
 msgid "New course"
 msgstr "新規コース"
 
-#: js/src/pages/admin/Courses/List/Table/index.tsx:93
+#: js/src/pages/admin/Courses/List/CreateCourseButton/index.tsx:38
 msgid "New external platform course"
 msgstr "新規外部プラットフォームコース"
 
@@ -7787,7 +7799,7 @@ msgstr "最近の注文"
 msgid "Recurrence"
 msgstr "繰り返し"
 
-#: js/src/pages/admin/Courses/List/Table/index.tsx:123
+#: js/src/pages/admin/Courses/List/CreateCourseButton/index.tsx:68
 msgid "Redirects to courses on other platforms (e.g., Hahow, Udemy); only the sales page is shown on this site."
 msgstr "他のプラットフォーム（Hahow、Udemy など）のコースに誘導し、本サイトでは販売ページのみ表示します"
 
@@ -8057,7 +8069,7 @@ msgstr "範囲"
 #: js/src/pages/admin/AccessPasses/components/ScopeFields/index.tsx:33
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:106
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:44
-#: js/src/pages/admin/AccessPasses/List/index.tsx:103
+#: js/src/pages/admin/AccessPasses/List/index.tsx:104
 msgid "Scope type"
 msgstr "範囲タイプ"
 
@@ -8153,6 +8165,10 @@ msgstr "ユーザーを選択"
 #: js/src/components/emails/SendCondition/Specific.tsx:110
 msgid "Select users to send"
 msgstr "送信するユーザーを選択"
+
+#: js/src/pages/admin/AccessPasses/List/index.tsx:135
+msgid "Sell one pass that unlocks a group of courses, and manage who holds it."
+msgstr "1 枚のパスで複数のコースを解放し、保有者を管理します。"
 
 #: js/src/components/emails/SendCondition/Condition.tsx:327
 msgid "Send immediately"
@@ -8427,7 +8443,7 @@ msgstr ""
 
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:97
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:95
-#: js/src/pages/admin/AccessPasses/List/index.tsx:101
+#: js/src/pages/admin/AccessPasses/List/index.tsx:102
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:53
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:144
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:67
@@ -8724,7 +8740,7 @@ msgstr ""
 msgid "Top selling product (top 20%)"
 msgstr "売上トップ商品（上位 20%）"
 
-#: js/src/pages/admin/AccessPasses/List/index.tsx:167
+#: js/src/pages/admin/AccessPasses/List/index.tsx:175
 #. %d: 課程通行證總筆數
 msgid "Total %d access passes"
 msgstr "アクセスパス合計 %d 件"
@@ -8945,6 +8961,10 @@ msgstr "セールスページを表示"
 #: js/src/pages/admin/Analytics/Filter/index.tsx:158
 msgid "View specific courses/products"
 msgstr "特定のコース／商品を表示"
+
+#: js/src/pages/admin/Students/index.tsx:13
+msgid "View students, grant or remove course access, and update expiry dates."
+msgstr "受講生を確認し、コースの受講権限の付与・削除や有効期限の変更を行います。"
 
 #: js/src/pages/admin/Emails/List/index.tsx:19
 msgid "View WooCommerce scheduled actions"
