@@ -9,11 +9,16 @@ import { __ } from '@wordpress/i18n'
 import { Button, Tooltip, TooltipProps } from 'antd'
 import { FC, memo } from 'react'
 
-const DuplicateButtonComponent: FC<{
+/**
+ * 複製文章 / 商品的邏輯（DuplicateButton 與列操作欄的「⋯」選單共用）
+ */
+export const useDuplicate = ({
+	id,
+	invalidateProps,
+}: {
 	id: string
-	tooltipProps?: TooltipProps
 	invalidateProps: Omit<UseInvalidateProp, 'invalidates'>
-}> = ({ id, invalidateProps, tooltipProps }) => {
+}) => {
 	const { mutate: duplicate, isLoading } = useCustomMutation()
 	const apiUrl = useApiUrl('power-course')
 	const invalidate = useInvalidate()
@@ -36,6 +41,16 @@ const DuplicateButtonComponent: FC<{
 			}
 		)
 	}
+
+	return { handleDuplicate, isLoading }
+}
+
+const DuplicateButtonComponent: FC<{
+	id: string
+	tooltipProps?: TooltipProps
+	invalidateProps: Omit<UseInvalidateProp, 'invalidates'>
+}> = ({ id, invalidateProps, tooltipProps }) => {
+	const { handleDuplicate, isLoading } = useDuplicate({ id, invalidateProps })
 
 	return (
 		<>

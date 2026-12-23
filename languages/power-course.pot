@@ -8,7 +8,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"POT-Creation-Date: 2026-12-23T05:02:01.779Z\n"
+"POT-Creation-Date: 2026-12-23T05:48:15.882Z\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: J7 <j7.dev.gg@gmail.com>\n"
 "Language-Team: J7 <j7.dev.gg@gmail.com>\n"
@@ -50,9 +50,9 @@ msgstr ""
 #: inc/classes/Admin/Product.php:57
 #: js/src/hooks/useEditorDrawer.tsx:18
 #: js/src/hooks/useEditorDrawer.tsx:31
-#: js/src/pages/admin/Analytics/Filter/index.tsx:182
+#: js/src/pages/admin/Analytics/Filter/index.tsx:191
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:41
-#: js/src/pages/admin/Courses/List/Table/index.tsx:176
+#: js/src/pages/admin/Courses/List/Table/index.tsx:103
 #: js/src/pages/admin/Settings/AutoGrant/index.tsx:73
 msgid "Course"
 msgstr ""
@@ -2757,7 +2757,7 @@ msgstr ""
 
 #: inc/classes/PowerEmail/Resources/Email/Replace/AccessPass.php:48
 #: js/src/pages/admin/AccessPasses/components/AccessPassFormFields/index.tsx:26
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:32
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:31
 msgid "Access pass name"
 msgstr ""
 
@@ -2953,13 +2953,13 @@ msgstr ""
 #: inc/classes/Resources/AccessPass/Core/CPT.php:45
 #: inc/classes/Resources/AccessPass/Core/CPT.php:59
 #: inc/classes/Resources/AccessPass/Core/CPT.php:66
-#: js/src/pages/admin/AccessPasses/List/index.tsx:131
+#: js/src/pages/admin/AccessPasses/List/index.tsx:134
 #: js/src/resources/index.tsx:73
 msgid "Access passes"
 msgstr ""
 
 #: inc/classes/Resources/AccessPass/Core/CPT.php:46
-#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:74
+#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:76
 msgid "Access pass"
 msgstr ""
 
@@ -3058,7 +3058,7 @@ msgstr ""
 #: inc/classes/Resources/Announcement/Core/CPT.php:52
 #: inc/classes/Resources/Announcement/Core/CPT.php:59
 #: inc/templates/pages/course-product/announcement.php:58
-#: js/src/pages/admin/Courses/Edit/index.tsx:226
+#: js/src/pages/admin/Courses/Edit/index.tsx:235
 msgid "Announcements"
 msgstr ""
 
@@ -3425,9 +3425,11 @@ msgid "Add new item"
 msgstr ""
 
 #: inc/classes/Resources/Chapter/Core/CPT.php:30
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:119
+#: js/src/components/product/ProductAction/index.tsx:43
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:47
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:198
 #: js/src/pages/admin/Emails/Edit/index.tsx:99
+#: js/src/utils/i18nProvider.ts:16
 msgid "Edit"
 msgstr ""
 
@@ -3438,6 +3440,7 @@ msgstr ""
 #: inc/classes/Resources/Chapter/Core/CPT.php:32
 #: inc/classes/Resources/Chapter/Core/CPT.php:33
 #: js/src/pages/admin/Settings/Ai/Tokens/RevealTokenButton.tsx:39
+#: js/src/utils/i18nProvider.ts:17
 msgid "View"
 msgstr ""
 
@@ -4422,7 +4425,7 @@ msgid "New courses added to this scope are covered automatically."
 msgstr ""
 
 #: inc/templates/components/card/access-pass.php:183
-#: inc/templates/components/card/available.php:136
+#: inc/templates/components/card/available.php:141
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:255
 msgid "Watch period"
 msgstr ""
@@ -4445,7 +4448,7 @@ msgstr ""
 msgid "Granted on %s"
 msgstr ""
 
-#: inc/templates/components/card/available.php:50
+#: inc/templates/components/card/available.php:53
 #: inc/templates/components/card/pricing.php:47
 #. translators: %s: 講師名稱列表（可多位，中間以 & 連接）
 #, php-format
@@ -4467,7 +4470,7 @@ msgstr ""
 
 #: inc/templates/components/card/pricing.php:101
 #: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/index.tsx:112
-#: js/src/pages/admin/Courses/List/Table/index.tsx:121
+#: js/src/pages/admin/Courses/List/CreateCourseButton/index.tsx:66
 msgid "External platform course"
 msgstr ""
 
@@ -4640,7 +4643,8 @@ msgstr ""
 #: js/src/pages/admin/AccessPasses/components/DeletePassModal/index.tsx:79
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:286
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:352
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:74
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:83
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:37
 #: js/src/pages/admin/Assignments/components/ExportButtons.tsx:61
 #: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/ConfirmModal.tsx:42
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:220
@@ -4786,7 +4790,8 @@ msgid "Watch time"
 msgstr ""
 
 #: inc/templates/pages/course-product/body.php:121
-#: js/src/pages/admin/Courses/Edit/index.tsx:238
+#: js/src/pages/admin/Courses/Edit/index.tsx:247
+#: js/src/pages/admin/Students/index.tsx:12
 #: js/src/resources/index.tsx:47
 msgid "Students"
 msgstr ""
@@ -4811,7 +4816,7 @@ msgstr ""
 msgid "OOPS! No courses found."
 msgstr ""
 
-#: inc/templates/pages/course-product/header/index.php:127
+#: inc/templates/pages/course-product/header/index.php:132
 msgid "View course"
 msgstr ""
 
@@ -4925,7 +4930,7 @@ msgstr ""
 msgid "%1$s chapters added successfully (%2$s). Check at the bottom."
 msgstr ""
 
-#: js/src/components/user/AvlCoursesList/index.tsx:147
+#: js/src/components/user/AvlCoursesList/index.tsx:149
 #. 1: 已完成單元數, 2: 總單元數
 msgid "%1$s completed / %2$s lessons"
 msgstr ""
@@ -4937,7 +4942,13 @@ msgstr ""
 msgid "%1$s h %2$s m %3$s s"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:70
+#: js/src/pages/admin/Analytics/ViewType/DefaultView.tsx:110
+#: js/src/pages/admin/Analytics/ViewType/DefaultView.tsx:124
+#. 1: 年份, 2: 合計數值, 3: 單位
+msgid "%1$s total: %2$s %3$s"
+msgstr ""
+
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:69
 #. %d: 課程數量
 msgid "%d course(s)"
 msgstr ""
@@ -4961,10 +4972,17 @@ msgid_plural "%d more errors"
 msgstr[0] ""
 msgstr[1] ""
 
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:56
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:55
 #. %d: 分類 / 標籤數量
 msgid "%d term(s)"
 msgstr ""
+
+#: js/src/components/user/UserTable/SelectedUser/index.tsx:27
+#. %d: 已選擇的用戶數
+msgid "%d user selected"
+msgid_plural "%d users selected"
+msgstr[0] ""
+msgstr[1] ""
 
 #: js/src/components/product/ProductTable/utils/index.ts:19
 #. %s: 資源名稱（如「商品」或「課程」）
@@ -5055,21 +5073,21 @@ msgstr ""
 msgid "Access pass \"%s\" deleted"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:36
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:39
 #. %s: 通行證名稱
 msgid "Access pass \"%s\" disabled"
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/components/AccessPassFormFields/index.tsx:52
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:115
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:81
-#: js/src/pages/admin/AccessPasses/List/index.tsx:105
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:80
+#: js/src/pages/admin/AccessPasses/List/index.tsx:106
 #: js/src/pages/admin/Settings/AutoGrant/index.tsx:90
 msgid "Access period"
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:275
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:112
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:111
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:189
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:166
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:70
@@ -5103,7 +5121,7 @@ msgid "Add %s students to this course"
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/Create/index.tsx:70
-#: js/src/pages/admin/AccessPasses/List/index.tsx:151
+#: js/src/pages/admin/AccessPasses/List/index.tsx:147
 msgid "Add access pass"
 msgstr ""
 
@@ -5121,7 +5139,7 @@ msgstr ""
 msgid "Add comment"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/index.tsx:162
+#: js/src/pages/admin/Courses/List/CreateCourseButton/index.tsx:82
 #: js/src/pages/admin/Settings/AutoGrant/index.tsx:215
 msgid "Add course"
 msgstr ""
@@ -5129,6 +5147,10 @@ msgstr ""
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:527
 #. %s: 課程名稱
 msgid "Add current course %s"
+msgstr ""
+
+#: js/src/pages/admin/Emails/List/Table/index.tsx:53
+msgid "Add email"
 msgstr ""
 
 #: js/src/hooks/useUserFormDrawer.tsx:141
@@ -5251,7 +5273,8 @@ msgstr ""
 msgid "Allowed only when out of stock"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:60
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:69
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:56
 msgid "Already disabled"
 msgstr ""
 
@@ -5265,7 +5288,7 @@ msgstr ""
 msgid "An error occurred. Please try again later"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:244
+#: js/src/pages/admin/Courses/Edit/index.tsx:253
 #: js/src/resources/index.tsx:97
 msgid "Analytics"
 msgstr ""
@@ -5348,7 +5371,7 @@ msgstr ""
 msgid "Assignment submitted"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:105
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:104
 msgid "Attached products"
 msgstr ""
 
@@ -5415,11 +5438,11 @@ msgstr ""
 msgid "Average order value"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/utils/index.tsx:164
+#: js/src/pages/admin/Analytics/utils/index.tsx:191
 msgid "Avg items per order"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/utils/index.tsx:169
+#: js/src/pages/admin/Analytics/utils/index.tsx:196
 msgid "Avg order value"
 msgstr ""
 
@@ -5488,7 +5511,7 @@ msgstr ""
 msgid "Both operator and value are required"
 msgstr ""
 
-#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:68
+#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:70
 msgid "Bound courses"
 msgstr ""
 
@@ -5560,7 +5583,7 @@ msgstr ""
 msgid "Bundle Type Display Text"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:204
+#: js/src/pages/admin/Courses/Edit/index.tsx:213
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:388
 msgid "Bundles"
 msgstr ""
@@ -5577,19 +5600,19 @@ msgstr ""
 msgid "Bunny media library"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:205
+#: js/src/pages/admin/Analytics/Filter/index.tsx:214
 msgid "By day"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:213
+#: js/src/pages/admin/Analytics/Filter/index.tsx:222
 msgid "By month"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:217
+#: js/src/pages/admin/Analytics/Filter/index.tsx:226
 msgid "By quarter"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:209
+#: js/src/pages/admin/Analytics/Filter/index.tsx:218
 msgid "By week"
 msgstr ""
 
@@ -5649,7 +5672,7 @@ msgstr ""
 msgid "Changes here take effect immediately, no save required"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:213
+#: js/src/pages/admin/Courses/Edit/index.tsx:222
 msgid "Chapter management"
 msgstr ""
 
@@ -5661,6 +5684,10 @@ msgstr ""
 msgid ""
 "Chapters and courses are saved separately. Please remember to save after "
 "editing."
+msgstr ""
+
+#: js/src/pages/admin/Analytics/Filter/index.tsx:260
+msgid "Chart view"
 msgstr ""
 
 #: js/src/utils/functions/order.tsx:53
@@ -5681,6 +5708,10 @@ msgstr ""
 
 #: js/src/utils/constants.ts:60
 msgid "City"
+msgstr ""
+
+#: js/src/components/product/ProductAction/index.tsx:56
+msgid "Classroom"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:369
@@ -5704,11 +5735,20 @@ msgid "Claude Code (JSON)"
 msgstr ""
 
 #: js/src/components/course/SortableChapters/index.tsx:209
+#: js/src/components/user/UserTable/SelectedUser/index.tsx:38
 msgid "Clear selection"
 msgstr ""
 
 #: js/src/pages/admin/Settings/General/index.tsx:267
 msgid "Click \"Stream\" > your video library > \"Security\" > \"DRM\""
+msgstr ""
+
+#: js/src/components/general/Upload/index.tsx:19
+msgid "Click or drag a file here to upload"
+msgstr ""
+
+#: js/src/components/layout/layout.tsx:46
+msgid "Close menu"
 msgstr ""
 
 #: inc/assets/src/events/announcementToggle.ts:86
@@ -5736,15 +5776,15 @@ msgstr ""
 msgid "Company"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:246
+#: js/src/pages/admin/Analytics/Filter/index.tsx:255
 msgid "Compare with same period last year"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/utils/index.tsx:107
+#: js/src/pages/admin/Analytics/utils/index.tsx:127
 msgid "Completed orders"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/utils/index.tsx:110
+#: js/src/pages/admin/Analytics/utils/index.tsx:131
 msgid "Completed orders = Total orders - Refunded orders"
 msgstr ""
 
@@ -5755,7 +5795,8 @@ msgstr ""
 #: js/src/components/formItem/VideoInput/SubtitleManager.tsx:134
 #: js/src/components/general/PopconfirmDelete/index.tsx:28
 #: js/src/components/user/ContactRemarks/index.tsx:90
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:73
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:82
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:36
 msgid "Confirm"
 msgstr ""
 
@@ -5827,6 +5868,11 @@ msgstr ""
 msgid "Copied"
 msgstr ""
 
+#: js/src/components/emails/SendCondition/Variables.tsx:27
+#. %s: 信件變數，例如 {user_name}
+msgid "Copied %s"
+msgstr ""
+
 #: js/src/pages/admin/Settings/Ai/Tokens/PlaintextTokenModal.tsx:102
 #: js/src/pages/admin/Settings/Ai/Tokens/PlaintextTokenModal.tsx:50
 msgid "Copied to clipboard"
@@ -5851,11 +5897,11 @@ msgstr ""
 msgid "Country"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/utils/index.tsx:148
+#: js/src/pages/admin/Analytics/utils/index.tsx:174
 msgid "Coupon amount"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/utils/index.tsx:153
+#: js/src/pages/admin/Analytics/utils/index.tsx:179
 msgid "Coupon count"
 msgstr ""
 
@@ -5883,7 +5929,7 @@ msgstr ""
 msgid "Course Cover Video"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:192
+#: js/src/pages/admin/Courses/Edit/index.tsx:201
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:173
 msgid "Course Description"
 msgstr ""
@@ -5905,6 +5951,7 @@ msgid "Course Introduction Section"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:44
+#: js/src/pages/admin/Courses/List/index.tsx:15
 #: js/src/pages/admin/Shortcodes/General/Courses.tsx:93
 #: js/src/resources/index.tsx:22
 msgid "Course list"
@@ -5922,7 +5969,7 @@ msgstr ""
 msgid "Course pricing"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:198
+#: js/src/pages/admin/Courses/Edit/index.tsx:207
 msgid "Course Pricing"
 msgstr ""
 
@@ -5965,7 +6012,7 @@ msgstr ""
 msgid "Courses taught"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/index.tsx:108
+#: js/src/pages/admin/Courses/List/CreateCourseButton/index.tsx:53
 msgid ""
 "Courses watched directly on this site, with chapter/video/student "
 "management."
@@ -5977,7 +6024,12 @@ msgstr ""
 
 #: js/src/pages/admin/AccessPasses/Create/index.tsx:73
 #: js/src/pages/admin/Settings/Ai/Tokens/CreateTokenModal.tsx:65
+#: js/src/utils/i18nProvider.ts:15
 msgid "Create"
+msgstr ""
+
+#: js/src/pages/admin/Courses/List/index.tsx:16
+msgid "Create and manage courses, their chapters, prices and students."
 msgstr ""
 
 #: js/src/components/teacher/TeacherTable/AddTeacherArea/index.tsx:18
@@ -6053,7 +6105,7 @@ msgstr ""
 msgid "Dangerous operation"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:102
+#: js/src/pages/admin/Analytics/Filter/index.tsx:111
 msgid "Date range"
 msgstr ""
 
@@ -6078,7 +6130,7 @@ msgstr ""
 #: js/src/components/course/SortableChapters/NodeRender/index.tsx:102
 #: js/src/components/general/PopconfirmDelete/index.tsx:53
 #: js/src/components/general/PopconfirmDelete/index.tsx:68
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:127
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:64
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:233
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/ListItem/index.tsx:103
 msgid "Delete"
@@ -6129,12 +6181,14 @@ msgid ""
 msgstr ""
 
 #: js/src/components/emails/SendCondition/Condition.tsx:436
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:78
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:87
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:57
 #: js/src/pages/admin/Emails/Edit/index.tsx:114
 msgid "Disable"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:68
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:77
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:31
 msgid "Disable this access pass?"
 msgstr ""
 
@@ -6160,7 +6214,7 @@ msgstr ""
 msgid "Display price"
 msgstr ""
 
-#: js/src/components/layout/sider.tsx:174
+#: js/src/components/layout/sider.tsx:167
 msgid "Documentation"
 msgstr ""
 
@@ -6174,7 +6228,7 @@ msgid "Downloadable"
 msgstr ""
 
 #: js/src/components/chapters/Edit.tsx:91
-#: js/src/pages/admin/Courses/Edit/index.tsx:319
+#: js/src/pages/admin/Courses/Edit/index.tsx:371
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:184
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:126
 #: js/src/utils/constants.ts:20
@@ -6190,7 +6244,8 @@ msgstr ""
 msgid "Due date"
 msgstr ""
 
-#: js/src/components/general/DuplicateButton/index.tsx:42
+#: js/src/components/general/DuplicateButton/index.tsx:57
+#: js/src/utils/i18nProvider.ts:18
 msgid "Duplicate"
 msgstr ""
 
@@ -6202,7 +6257,7 @@ msgstr ""
 msgid "Duplicate chapter/lesson"
 msgstr ""
 
-#: js/src/components/product/ProductAction/index.tsx:22
+#: js/src/components/product/ProductAction/index.tsx:70
 msgid "Duplicate course"
 msgstr ""
 
@@ -6331,7 +6386,7 @@ msgid "Enabled"
 msgstr ""
 
 #: js/src/components/formItem/RangePicker/index.tsx:32
-#: js/src/pages/admin/Analytics/Filter/index.tsx:148
+#: js/src/pages/admin/Analytics/Filter/index.tsx:157
 msgid "End date"
 msgstr ""
 
@@ -6539,7 +6594,7 @@ msgstr ""
 msgid "Failed to delete subtitle"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:42
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:45
 msgid "Failed to disable access pass"
 msgstr ""
 
@@ -6587,6 +6642,10 @@ msgstr ""
 #: js/src/components/chapters/Assignments/hooks/index.ts:150
 #: js/src/components/course/SortableChapters/index.tsx:163
 msgid "Failed to save sort order"
+msgstr ""
+
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:79
+msgid "Failed to save, please try again later"
 msgstr ""
 
 #: js/src/components/emails/SendCondition/Specific.tsx:94
@@ -6650,15 +6709,15 @@ msgstr ""
 msgid "Fill in the sample file and save it as CSV."
 msgstr ""
 
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:201
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:202
 #: js/src/components/teacher/TeacherTable/Filter/index.tsx:108
 #: js/src/components/teacher/TeacherTable/index.tsx:148
 #: js/src/components/user/UserTable/Filter/index.tsx:73
 #: js/src/components/user/UserTable/index.tsx:349
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:131
-#: js/src/pages/admin/AccessPasses/List/index.tsx:134
+#: js/src/pages/admin/AccessPasses/List/index.tsx:151
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/Filter/index.tsx:160
-#: js/src/pages/admin/Courses/List/Table/index.tsx:136
+#: js/src/pages/admin/Courses/List/Table/index.tsx:68
 #: js/src/pages/admin/Products/ProductTable/Table/index.tsx:139
 msgid "Filter"
 msgstr ""
@@ -6667,7 +6726,7 @@ msgstr ""
 msgid "Finished"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/utils/index.tsx:131
+#: js/src/pages/admin/Analytics/utils/index.tsx:154
 msgid "Finished lessons count"
 msgstr ""
 
@@ -6750,7 +6809,7 @@ msgid ""
 "count"
 msgstr ""
 
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:189
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:190
 #: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:80
 msgid "Fuzzy search"
 msgstr ""
@@ -6843,7 +6902,7 @@ msgstr ""
 msgid "Have you saved?"
 msgstr ""
 
-#: js/src/components/product/ProductAction/ToggleVisibility/index.tsx:38
+#: js/src/components/product/ProductAction/ToggleVisibility/index.tsx:47
 msgid "hidden"
 msgstr ""
 
@@ -6859,8 +6918,12 @@ msgstr ""
 msgid "Hide course products on shop page"
 msgstr ""
 
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:133
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:134
 msgid "Hide filters"
+msgstr ""
+
+#: js/src/components/product/ProductAction/index.tsx:78
+msgid "Hide from catalog"
 msgstr ""
 
 #: js/src/pages/admin/Settings/Appearance/index.tsx:92
@@ -6965,7 +7028,7 @@ msgid "In trash"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/index.tsx:108
-#: js/src/pages/admin/Courses/List/Table/index.tsx:106
+#: js/src/pages/admin/Courses/List/CreateCourseButton/index.tsx:51
 msgid "In-site course"
 msgstr ""
 
@@ -6979,6 +7042,11 @@ msgstr ""
 #: js/src/components/teacher/TeacherTable/utils/index.tsx:20
 #: js/src/components/user/UserTable/Filter/index.tsx:50
 msgid "Include specific users"
+msgstr ""
+
+#: js/src/components/user/UserTable/SelectedUser/index.tsx:20
+#. %s: 以逗號分隔的用戶 ID
+msgid "Included user IDs: %s"
 msgstr ""
 
 #: js/src/components/teacher/TeacherTable/Filter/index.tsx:58
@@ -7001,6 +7069,7 @@ msgid "Instructor Information"
 msgstr ""
 
 #: js/src/components/teacher/TeacherTable/index.tsx:180
+#: js/src/pages/admin/Teachers/index.tsx:12
 #: js/src/resources/index.tsx:39
 msgid "Instructors"
 msgstr ""
@@ -7018,7 +7087,8 @@ msgstr ""
 msgid "Is course product"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:69
+#: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:78
+#: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:32
 msgid ""
 "It cannot be attached to new products after disabling. Purchased users keep "
 "their access."
@@ -7028,8 +7098,8 @@ msgstr ""
 msgid "items"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/utils/index.tsx:138
-#: js/src/pages/admin/Analytics/utils/index.tsx:143
+#: js/src/pages/admin/Analytics/utils/index.tsx:162
+#: js/src/pages/admin/Analytics/utils/index.tsx:168
 msgid "Items sold"
 msgstr ""
 
@@ -7101,7 +7171,7 @@ msgstr ""
 msgid "later at"
 msgstr ""
 
-#: js/src/components/user/AvlCoursesList/index.tsx:127
+#: js/src/components/user/AvlCoursesList/index.tsx:129
 #: js/src/components/user/UserTable/HistoryDrawer/index.tsx:84
 msgid "Learning history"
 msgstr ""
@@ -7156,6 +7226,10 @@ msgstr ""
 msgid "Linked Product"
 msgstr ""
 
+#: js/src/utils/i18nProvider.ts:14
+msgid "List"
+msgstr ""
+
 #: js/src/pages/admin/Shortcodes/Cart/Bundle.tsx:80
 #: js/src/pages/admin/Shortcodes/Cart/Simple.tsx:70
 #: js/src/pages/admin/Shortcodes/General/Courses.tsx:105
@@ -7200,6 +7274,10 @@ msgstr ""
 msgid "Manage stock"
 msgstr ""
 
+#: js/src/pages/admin/Teachers/index.tsx:13
+msgid "Manage which users are instructors and the courses they teach."
+msgstr ""
+
 #: inc/assets/src/events/finishChapter.ts:82
 msgid "Mark as finished"
 msgstr ""
@@ -7212,7 +7290,7 @@ msgstr ""
 msgid "Max attachments"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:104
+#: js/src/pages/admin/Analytics/Filter/index.tsx:113
 msgid "Maximum selectable range is 1 year"
 msgstr ""
 
@@ -7224,6 +7302,10 @@ msgstr ""
 
 #: js/src/pages/admin/Settings/Ai/PermissionControl.tsx:34
 msgid "MCP permission control"
+msgstr ""
+
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:72
+msgid "MCP settings saved"
 msgstr ""
 
 #: js/src/pages/admin/Settings/Ai/index.tsx:121
@@ -7291,6 +7373,11 @@ msgstr ""
 msgid "Month to date"
 msgstr ""
 
+#: js/src/components/general/RowActions/index.tsx:105
+#: js/src/components/general/RowActions/index.tsx:106
+msgid "More actions"
+msgstr ""
+
 #: js/src/components/product/ProductTable/Filter/MobileFilter/index.tsx:23
 msgid "More filter conditions"
 msgstr ""
@@ -7315,11 +7402,11 @@ msgstr ""
 msgid "Moves around regularly, so it is hard to crop out"
 msgstr ""
 
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:102
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:113
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:167
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:174
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:181
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:103
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:114
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:168
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:175
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:182
 #: js/src/components/product/ProductTable/Filter/TermSelector/index.tsx:77
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:189
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:200
@@ -7335,7 +7422,7 @@ msgstr ""
 msgid "Multiple selection supported, keyword search available"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:165
+#: js/src/pages/admin/Analytics/Filter/index.tsx:174
 msgid "Multiple selection, searchable by keyword"
 msgstr ""
 
@@ -7350,7 +7437,7 @@ msgstr ""
 #: js/src/components/user/InfoTable/index.tsx:48
 #: js/src/components/user/StudentEditModal/Detail/Basic/index.tsx:81
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:90
-#: js/src/pages/admin/AccessPasses/List/index.tsx:99
+#: js/src/pages/admin/AccessPasses/List/index.tsx:100
 #: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:80
 #: js/src/pages/admin/Shortcodes/General/Courses.tsx:150
 #: js/src/pages/admin/Teachers/Edit/Detail/Basic/index.tsx:45
@@ -7365,11 +7452,11 @@ msgstr ""
 msgid "Needs re-saving"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/utils/index.tsx:91
+#: js/src/pages/admin/Analytics/utils/index.tsx:110
 msgid "Net revenue"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/utils/index.tsx:94
+#: js/src/pages/admin/Analytics/utils/index.tsx:113
 msgid "Net revenue = Total revenue - Shipping"
 msgstr ""
 
@@ -7382,11 +7469,11 @@ msgstr ""
 msgid "Never used"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/index.tsx:81
+#: js/src/pages/admin/Courses/List/CreateCourseButton/index.tsx:26
 msgid "New course"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/index.tsx:93
+#: js/src/pages/admin/Courses/List/CreateCourseButton/index.tsx:38
 msgid "New external platform course"
 msgstr ""
 
@@ -7450,7 +7537,7 @@ msgstr ""
 msgid "No student data under current filter conditions"
 msgstr ""
 
-#: js/src/pages/admin/Assignments/components/SubmissionTable.tsx:45
+#: js/src/pages/admin/Assignments/components/SubmissionTable.tsx:46
 msgid "No submissions"
 msgstr ""
 
@@ -7505,12 +7592,12 @@ msgstr ""
 msgid "Notice"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/utils/index.tsx:123
-#: js/src/pages/admin/Analytics/utils/index.tsx:150
-#: js/src/pages/admin/Analytics/utils/index.tsx:171
-#: js/src/pages/admin/Analytics/utils/index.tsx:84
-#: js/src/pages/admin/Analytics/utils/index.tsx:93
-#: js/src/pages/admin/Analytics/utils/index.tsx:99
+#: js/src/pages/admin/Analytics/utils/index.tsx:103
+#: js/src/pages/admin/Analytics/utils/index.tsx:112
+#: js/src/pages/admin/Analytics/utils/index.tsx:118
+#: js/src/pages/admin/Analytics/utils/index.tsx:145
+#: js/src/pages/admin/Analytics/utils/index.tsx:176
+#: js/src/pages/admin/Analytics/utils/index.tsx:198
 msgid "NT$"
 msgstr ""
 
@@ -7564,6 +7651,10 @@ msgstr ""
 msgid "Only takes effect when you have set the course stock quantity"
 msgstr ""
 
+#: js/src/components/general/Upload/index.tsx:22
+msgid "Only video/mp4 files are supported"
+msgstr ""
+
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:89
 msgid "OO units remaining"
 msgstr ""
@@ -7580,20 +7671,16 @@ msgstr ""
 msgid "Open Bunny media library"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:343
+#: js/src/pages/admin/Courses/Edit/index.tsx:311
 msgid "Open Classic Product Editor"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:364
+#: js/src/pages/admin/Courses/Edit/index.tsx:331
 msgid "Open Classroom"
 msgstr ""
 
-#: js/src/components/product/ProductAction/index.tsx:27
-msgid "Open course classroom"
-msgstr ""
-
-#: js/src/components/product/ProductAction/index.tsx:45
-msgid "Open course sales page"
+#: js/src/components/layout/layout.tsx:47
+msgid "Open menu"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/Filter/index.tsx:96
@@ -7622,7 +7709,7 @@ msgstr ""
 msgid "Other fields"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:232
+#: js/src/pages/admin/Courses/Edit/index.tsx:241
 msgid "Other Settings"
 msgstr ""
 
@@ -7675,14 +7762,14 @@ msgstr ""
 msgid "Passwords do not match"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/utils/index.tsx:104
-#: js/src/pages/admin/Analytics/utils/index.tsx:109
-#: js/src/pages/admin/Analytics/utils/index.tsx:118
-#: js/src/pages/admin/Analytics/utils/index.tsx:133
+#: js/src/pages/admin/Analytics/utils/index.tsx:124
+#: js/src/pages/admin/Analytics/utils/index.tsx:130
 #: js/src/pages/admin/Analytics/utils/index.tsx:140
-#: js/src/pages/admin/Analytics/utils/index.tsx:145
-#: js/src/pages/admin/Analytics/utils/index.tsx:155
-#: js/src/pages/admin/Analytics/utils/index.tsx:166
+#: js/src/pages/admin/Analytics/utils/index.tsx:157
+#: js/src/pages/admin/Analytics/utils/index.tsx:165
+#: js/src/pages/admin/Analytics/utils/index.tsx:171
+#: js/src/pages/admin/Analytics/utils/index.tsx:182
+#: js/src/pages/admin/Analytics/utils/index.tsx:193
 msgid "pcs"
 msgstr ""
 
@@ -7695,8 +7782,8 @@ msgstr ""
 msgid "Pending review"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/utils/index.tsx:128
-#: js/src/pages/admin/Analytics/utils/index.tsx:176
+#: js/src/pages/admin/Analytics/utils/index.tsx:151
+#: js/src/pages/admin/Analytics/utils/index.tsx:203
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:290
 msgid "people"
 msgstr ""
@@ -7707,7 +7794,7 @@ msgstr ""
 
 #: js/src/components/teacher/TeacherTable/hooks/useColumns.tsx:38
 #: js/src/components/user/InfoTable/index.tsx:74
-#: js/src/components/user/UserTable/hooks/useColumns.tsx:77
+#: js/src/components/user/UserTable/hooks/useColumns.tsx:78
 msgid "Phone"
 msgstr ""
 
@@ -7806,7 +7893,7 @@ msgstr ""
 msgid "Please select at least one product"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:119
+#: js/src/pages/admin/Analytics/Filter/index.tsx:128
 msgid "Please select date range"
 msgstr ""
 
@@ -7857,7 +7944,7 @@ msgid "Preview"
 msgstr ""
 
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:96
-#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:62
+#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:64
 msgid "Price"
 msgstr ""
 
@@ -7882,6 +7969,14 @@ msgstr ""
 msgid "Product"
 msgstr ""
 
+#: js/src/components/product/ProductVariationsSelector/index.tsx:84
+msgid "Product attributes not selected"
+msgstr ""
+
+#: js/src/components/product/ProductVariationsSelector/index.tsx:90
+msgid "Product attributes selected"
+msgstr ""
+
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:158
 msgid "Product categories / Tags"
 msgstr ""
@@ -7891,7 +7986,7 @@ msgid "Product category"
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/components/ScopeFields/index.tsx:75
-#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:86
+#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:88
 msgid "Product category / Product tag"
 msgstr ""
 
@@ -7921,7 +8016,7 @@ msgid "Product tag"
 msgstr ""
 
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:55
-#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:39
+#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:40
 msgid "Product type"
 msgstr ""
 
@@ -7966,7 +8061,7 @@ msgstr ""
 msgid "Publish Time"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:318
+#: js/src/pages/admin/Courses/Edit/index.tsx:370
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:183
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:119
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:125
@@ -7993,7 +8088,7 @@ msgstr ""
 msgid "Purchase note"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:219
+#: js/src/pages/admin/Courses/Edit/index.tsx:228
 msgid "Q&A Settings"
 msgstr ""
 
@@ -8014,17 +8109,21 @@ msgstr ""
 msgid "Recent orders"
 msgstr ""
 
+#: js/src/components/user/UserAvatarUpload/index.tsx:59
+msgid "Recommended size"
+msgstr ""
+
 #: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:56
 msgid "Recurrence"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/index.tsx:123
+#: js/src/pages/admin/Courses/List/CreateCourseButton/index.tsx:68
 msgid ""
 "Redirects to courses on other platforms (e.g., Hahow, Udemy); only the "
 "sales page is shown on this site."
 msgstr ""
 
-#: js/src/pages/admin/Analytics/utils/index.tsx:121
+#: js/src/pages/admin/Analytics/utils/index.tsx:143
 msgid "Refund amount"
 msgstr ""
 
@@ -8032,18 +8131,18 @@ msgstr ""
 msgid "Refunded"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/utils/index.tsx:116
+#: js/src/pages/admin/Analytics/utils/index.tsx:137
 msgid "Refunded orders"
 msgstr ""
 
 #: js/src/components/teacher/TeacherTable/hooks/useColumns.tsx:83
-#: js/src/components/user/UserTable/hooks/useColumns.tsx:91
+#: js/src/components/user/UserTable/hooks/useColumns.tsx:92
 #. %s: 相對時間，如「3天前」
 msgid "Registered %s"
 msgstr ""
 
 #: js/src/components/teacher/TeacherTable/hooks/useColumns.tsx:74
-#: js/src/components/user/UserTable/hooks/useColumns.tsx:83
+#: js/src/components/user/UserTable/hooks/useColumns.tsx:84
 #: js/src/pages/admin/Assignments/components/StudentOverview.tsx:33
 #: js/src/pages/admin/Teachers/Edit/Detail/index.tsx:75
 #: js/src/pages/admin/Teachers/Edit/Detail/index.tsx:76
@@ -8116,7 +8215,7 @@ msgstr ""
 msgid "Require comment moderation"
 msgstr ""
 
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:209
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:210
 #: js/src/components/teacher/TeacherTable/Filter/index.tsx:119
 #: js/src/components/user/UserTable/Filter/index.tsx:84
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:139
@@ -8210,6 +8309,10 @@ msgstr ""
 msgid "Sales cards"
 msgstr ""
 
+#: js/src/components/product/ProductAction/index.tsx:49
+msgid "Sales page"
+msgstr ""
+
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:109
 msgid "Sales URL"
 msgstr ""
@@ -8230,7 +8333,7 @@ msgstr ""
 #: js/src/components/user/StudentEditModal/index.tsx:219
 #: js/src/hooks/useUserFormDrawer.tsx:171
 #: js/src/pages/admin/AccessPasses/Edit/index.tsx:123
-#: js/src/pages/admin/Courses/Edit/index.tsx:296
+#: js/src/pages/admin/Courses/Edit/index.tsx:348
 #: js/src/pages/admin/Settings/Ai/index.tsx:110
 #: js/src/pages/admin/Settings/index.tsx:87
 #: js/src/pages/admin/Teachers/Edit/index.tsx:93
@@ -8266,6 +8369,7 @@ msgstr ""
 msgid "Saving sort order..."
 msgstr ""
 
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:59
 #: js/src/pages/admin/Settings/hooks/useSave.tsx:13
 msgid "Saving..."
 msgstr ""
@@ -8297,12 +8401,12 @@ msgstr ""
 
 #: js/src/pages/admin/AccessPasses/components/ScopeFields/index.tsx:33
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:106
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:44
-#: js/src/pages/admin/AccessPasses/List/index.tsx:103
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:43
+#: js/src/pages/admin/AccessPasses/List/index.tsx:104
 msgid "Scope type"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:225
+#: js/src/pages/admin/Analytics/Filter/index.tsx:234
 msgid "Search"
 msgstr ""
 
@@ -8395,6 +8499,10 @@ msgstr ""
 msgid "Select users to send"
 msgstr ""
 
+#: js/src/pages/admin/AccessPasses/List/index.tsx:135
+msgid "Sell one pass that unlocks a group of courses, and manage who holds it."
+msgstr ""
+
 #: js/src/components/emails/SendCondition/Condition.tsx:327
 msgid "Send immediately"
 msgstr ""
@@ -8428,7 +8536,7 @@ msgstr ""
 msgid "Send time is approximate, not 100% accurate, depending on system load"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:251
+#: js/src/pages/admin/Analytics/Filter/index.tsx:267
 msgid "Separate view"
 msgstr ""
 
@@ -8452,7 +8560,7 @@ msgstr ""
 msgid "Shipped"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/utils/index.tsx:97
+#: js/src/pages/admin/Analytics/utils/index.tsx:116
 msgid "Shipping"
 msgstr ""
 
@@ -8526,11 +8634,15 @@ msgstr ""
 msgid "Show course students"
 msgstr ""
 
+#: js/src/components/product/ProductAction/index.tsx:79
+msgid "Show in catalog"
+msgstr ""
+
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:304
 msgid "Show introduction"
 msgstr ""
 
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:138
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:139
 msgid "Show more filters"
 msgstr ""
 
@@ -8550,6 +8662,10 @@ msgstr ""
 msgid "Show reviews"
 msgstr ""
 
+#: js/src/components/user/UserTable/SelectedUser/index.tsx:44
+msgid "Show selected users"
+msgstr ""
+
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:261
 msgid "Show timely announcements above the course tabs on the sales page."
 msgstr ""
@@ -8563,8 +8679,8 @@ msgid "Show watch time"
 msgstr ""
 
 #: js/src/components/product/ProductTable/utils/index.ts:92
-#. 1: 起始序號, 2: 結束序號, 3: 資源名稱, 4: 總筆數, 5: 資源名稱
-msgid "Showing %1$s ~ %2$s of %3$s, total %4$s %5$s"
+#. 1: 起始序號, 2: 結束序號, 3: 總筆數, 4: 資源名稱（繁中譯文可省略）
+msgid "Showing %1$s ~ %2$s of %3$s %4$s"
 msgstr ""
 
 #: js/src/pages/admin/Settings/General/index.tsx:74
@@ -8610,6 +8726,10 @@ msgstr ""
 msgid "Sold OO units"
 msgstr ""
 
+#: js/src/components/user/UserWatchLimit/index.tsx:18
+msgid "Something went wrong: course not found"
+msgstr ""
+
 #: js/src/pages/admin/Shortcodes/General/Courses.tsx:139
 msgid "Sort by"
 msgstr ""
@@ -8646,7 +8766,7 @@ msgstr ""
 msgid "Specified time"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:257
+#: js/src/pages/admin/Analytics/Filter/index.tsx:272
 msgid "Stacked comparison"
 msgstr ""
 
@@ -8657,7 +8777,7 @@ msgid ""
 msgstr ""
 
 #: js/src/components/formItem/RangePicker/index.tsx:31
-#: js/src/pages/admin/Analytics/Filter/index.tsx:147
+#: js/src/pages/admin/Analytics/Filter/index.tsx:156
 msgid "Start date"
 msgstr ""
 
@@ -8674,14 +8794,14 @@ msgid "State"
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:97
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:95
-#: js/src/pages/admin/AccessPasses/List/index.tsx:101
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:94
+#: js/src/pages/admin/AccessPasses/List/index.tsx:102
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:53
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:144
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:67
 #: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:32
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:31
-#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:44
+#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:46
 msgid "Status"
 msgstr ""
 
@@ -8739,7 +8859,7 @@ msgstr ""
 msgid "Student added successfully"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/utils/index.tsx:126
+#: js/src/pages/admin/Analytics/utils/index.tsx:148
 msgid "Student count"
 msgstr ""
 
@@ -8897,11 +9017,11 @@ msgstr ""
 msgid "This chapter is not yet unlocked"
 msgstr ""
 
-#: js/src/components/product/ProductAction/index.tsx:28
+#: js/src/components/product/ProductAction/index.tsx:61
 msgid "This course has no chapters and cannot enter the classroom"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:350
+#: js/src/pages/admin/Courses/Edit/index.tsx:318
 msgid "This course has no chapters yet, the classroom is unavailable."
 msgstr ""
 
@@ -8968,7 +9088,7 @@ msgid ""
 "application password."
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:199
+#: js/src/pages/admin/Analytics/Filter/index.tsx:208
 msgid "Time interval"
 msgstr ""
 
@@ -8980,7 +9100,7 @@ msgstr ""
 msgid "Today"
 msgstr ""
 
-#: js/src/components/product/ProductAction/ToggleVisibility/index.tsx:37
+#: js/src/components/product/ProductAction/ToggleVisibility/index.tsx:46
 #. %s: 目前可見度狀態
 msgid "Toggle product catalog visibility, currently %s"
 msgstr ""
@@ -8998,32 +9118,32 @@ msgstr ""
 msgid "Top selling product (top 20%)"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/List/index.tsx:167
+#: js/src/pages/admin/AccessPasses/List/index.tsx:175
 #. %d: 課程通行證總筆數
 msgid "Total %d access passes"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/utils/index.tsx:174
+#: js/src/pages/admin/Analytics/utils/index.tsx:201
 msgid "Total customers"
 msgstr ""
 
 #: js/src/components/user/StudentEditModal/Detail/index.tsx:84
-#: js/src/pages/admin/Analytics/utils/index.tsx:102
+#: js/src/pages/admin/Analytics/utils/index.tsx:121
 msgid "Total orders"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/utils/index.tsx:82
+#: js/src/pages/admin/Analytics/utils/index.tsx:101
 msgid "Total revenue"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/utils/index.tsx:85
+#: js/src/pages/admin/Analytics/utils/index.tsx:104
 msgid ""
 "Total revenue (received amount) = Original sales (product price × quantity) "
 "- Coupon discount - Refunds + Shipping"
 msgstr ""
 
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:87
-#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:55
+#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:57
 msgid "Total sales"
 msgstr ""
 
@@ -9097,8 +9217,8 @@ msgstr ""
 #: js/src/components/product/ProductBoundCourses/index.tsx:67
 #: js/src/components/product/ProductBoundCourses/index.tsx:75
 #: js/src/components/product/ProductBoundCourses/index.tsx:79
-#: js/src/components/user/AvlCoursesList/index.tsx:103
-#: js/src/components/user/AvlCoursesList/index.tsx:86
+#: js/src/components/user/AvlCoursesList/index.tsx:105
+#: js/src/components/user/AvlCoursesList/index.tsx:88
 #: js/src/hooks/useGCDItems.tsx:47
 msgid "Unknown course name"
 msgstr ""
@@ -9209,7 +9329,7 @@ msgstr ""
 msgid "Video player"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:193
+#: js/src/pages/admin/Analytics/Filter/index.tsx:202
 msgid "View bundles"
 msgstr ""
 
@@ -9218,12 +9338,16 @@ msgstr ""
 msgid "View details"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:376
+#: js/src/pages/admin/Courses/Edit/index.tsx:342
 msgid "View Sales Page"
 msgstr ""
 
-#: js/src/pages/admin/Analytics/Filter/index.tsx:158
+#: js/src/pages/admin/Analytics/Filter/index.tsx:167
 msgid "View specific courses/products"
+msgstr ""
+
+#: js/src/pages/admin/Students/index.tsx:13
+msgid "View students, grant or remove course access, and update expiry dates."
 msgstr ""
 
 #: js/src/pages/admin/Emails/List/index.tsx:19
@@ -9253,7 +9377,7 @@ msgstr ""
 msgid "Visibility"
 msgstr ""
 
-#: js/src/components/product/ProductAction/ToggleVisibility/index.tsx:38
+#: js/src/components/product/ProductAction/ToggleVisibility/index.tsx:47
 msgid "visible"
 msgstr ""
 
@@ -9418,6 +9542,11 @@ msgstr ""
 #: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/ProductPriceFields/Subscription.tsx:40
 #: js/src/pages/admin/Settings/AutoGrant/index.tsx:37
 msgid "Year"
+msgstr ""
+
+#: js/src/pages/admin/Analytics/hooks/useRevenue.tsx:164
+#. %s: 西元年份
+msgid "Year %s"
 msgstr ""
 
 #: js/src/pages/admin/Analytics/utils/index.tsx:41
@@ -9628,6 +9757,12 @@ msgstr ""
 #: js/src/pages/admin/AccessPasses/hooks/useLabels.tsx:111
 msgctxt "access pass status"
 msgid "Active"
+msgstr ""
+
+#: js/src/pages/admin/Analytics/ViewType/DefaultView.tsx:120
+#: js/src/pages/admin/Analytics/ViewType/LoadingCard.tsx:17
+msgctxt "analytics card total prefix"
+msgid "Total"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/StatusTag.tsx:25

@@ -1,4 +1,5 @@
 import { InboxOutlined } from '@ant-design/icons'
+import { __ } from '@wordpress/i18n'
 import { Upload as AntdUpload, UploadProps } from 'antd'
 import React from 'react'
 
@@ -14,8 +15,12 @@ export const Upload: React.FC<{
 					<p className="ant-upload-drag-icon">
 						<InboxOutlined />
 					</p>
-					<p className="ant-upload-text">點擊或拖曳文件到這裡上傳</p>
-					<p className="ant-upload-hint">僅支持 video/mp4 類型 文件</p>
+					<p className="ant-upload-text">
+						{__('Click or drag a file here to upload', 'power-course')}
+					</p>
+					<p className="ant-upload-hint">
+						{__('Only video/mp4 files are supported', 'power-course')}
+					</p>
 				</Dragger>
 			</div>
 		</>

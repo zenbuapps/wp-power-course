@@ -197,7 +197,7 @@ if ( $is_external ) {
 
 	printf(
 	/*html*/'
-<div class="p-4 md:hidden tw-fixed bottom-0 left-0 right-0 w-full bg-white border-t border-gray-200 z-50%1$s">
+<div class="p-4 md:hidden tw-fixed bottom-0 left-0 right-0 w-full bg-white border-t border-solid border-x-0 border-b-0 border-gray-200 z-50%1$s">
 	<div class="container mx-auto flex items-center justify-between gap-4">
 		%2$s
 		%3$s
@@ -258,7 +258,7 @@ if ( $is_external ) {
 
 	printf(
 	/*html*/'
-<div class="p-4 md:hidden tw-fixed bottom-0 left-0 right-0 w-full bg-white border-t border-gray-200 z-50%1$s">
+<div class="p-4 md:hidden tw-fixed bottom-0 left-0 right-0 w-full bg-white border-t border-solid border-x-0 border-b-0 border-gray-200 z-50%1$s">
 	<div class="container mx-auto flex items-center justify-between gap-4">
 		%2$s
 		%3$s

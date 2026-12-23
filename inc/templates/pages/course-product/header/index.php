@@ -39,7 +39,7 @@ if ( !is_array( $teacher_ids ) ) {
 }
 
 ?>
-<div class="flex gap-12 flex-col md:flex-row mb-20">
+<div class="flex gap-12 flex-col md:flex-row mb-6 md:mb-20">
 	<div id="courses-product__feature-video" class="w-full md:w-[55%] px-0 z-40">
 		<?php Plugin::load_template( 'course-product/header/feature-video' ); ?>
 	</div>
@@ -65,7 +65,8 @@ if ( !is_array( $teacher_ids ) ) {
 		</h1>
 
 		<?php
-		echo '<div class="flex gap-2 items-center mb-[10px] flex-wrap">';
+		// 庫存 / 銷量 / 徽章列：全部沒有內容時不輸出空 div，避免標題下方多留 10px（Issue #366）
+		ob_start();
 		Plugin::load_template(
 			'stock',
 			[
@@ -91,7 +92,11 @@ if ( !is_array( $teacher_ids ) ) {
 		if ( $show_join ) {
 			Plugin::load_template( 'badge/join' );
 		}
-		echo '</div>';
+		$meta_row_html = trim( (string) ob_get_clean() );
+		if ( '' !== $meta_row_html ) {
+			// 子模板已各自跳脫輸出
+			echo '<div class="flex gap-2 items-center mb-[10px] flex-wrap">' . $meta_row_html . '</div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+		}
 
 
 		Plugin::load_template(

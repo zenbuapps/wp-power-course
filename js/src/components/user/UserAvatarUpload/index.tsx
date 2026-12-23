@@ -1,4 +1,5 @@
 import { PlusOutlined, EyeOutlined, CloseOutlined } from '@ant-design/icons'
+import { __ } from '@wordpress/i18n'
 import { Form, Input, Image } from 'antd'
 import { defaultImage } from 'antd-toolkit'
 import { MediaLibraryModal, useMediaLibraryModal } from 'antd-toolkit/wp'
@@ -55,7 +56,7 @@ export const UserAvatarUpload = () => {
 				>
 					<PlusOutlined className="text-gray-500 group-hover:text-blue-500 transition-all duration-300" />
 					<p className="text-xs text-gray-400 m-0 mt-1">
-						建議尺寸
+						{__('Recommended size', 'power-course')}
 						<br />
 						400x400
 					</p>

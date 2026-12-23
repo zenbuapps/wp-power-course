@@ -351,20 +351,14 @@ test.describe('課程通行證管理', () => {
       const row = page.locator('.ant-table-row').filter({ hasText: 'E2E 停用測試通行證' }).first()
       await expect(row).toBeVisible({ timeout: 10_000 })
 
-      // 點擊停用按鈕（StopOutlined icon button）
-      // 注意：需前端補 data-testid="disable-pass-btn" 以提高穩定性（見報告）
-      const disableBtn = row.locator('[data-testid="disable-pass-btn"], button').filter({ has: page.locator('.anticon-stop') }).first()
-      if (await disableBtn.isVisible({ timeout: 3_000 }).catch(() => false)) {
-        await disableBtn.click()
-      } else {
-        // 備用：依 Tooltip title 找
-        await row.locator('button[type="button"]').nth(1).click()
-      }
+      // 停用收在列操作欄的「⋯」選單內（#344），點選單項目後跳確認框
+      await row.locator('.pc-row-actions .anticon-ellipsis').click()
+      await page.locator('.ant-dropdown:visible .ant-dropdown-menu-item').filter({ has: page.locator('.anticon-stop') }).click()
 
-      // Popconfirm 出現後點擊確認
-      const popconfirmOk = page.locator('.ant-popconfirm .ant-btn-primary').first()
-      await expect(popconfirmOk).toBeVisible({ timeout: 5_000 })
-      await popconfirmOk.click()
+      // 確認框出現後點擊確認
+      const confirmOk = page.locator('.ant-modal-confirm .ant-btn-primary').first()
+      await expect(confirmOk).toBeVisible({ timeout: 5_000 })
+      await confirmOk.click()
 
       // 等待成功訊息
       await waitForMessage(page, 'success')
@@ -392,15 +386,9 @@ test.describe('課程通行證管理', () => {
       const row = page.locator('.ant-table-row').filter({ hasText: 'E2E 刪除測試通行證' }).first()
       await expect(row).toBeVisible({ timeout: 10_000 })
 
-      // 點擊刪除按鈕（DeleteOutlined icon）
-      // 注意：需前端補 data-testid="delete-pass-btn"（見報告）
-      const deleteBtn = row.locator('[data-testid="delete-pass-btn"], button').filter({ has: page.locator('.anticon-delete') }).first()
-      if (await deleteBtn.isVisible({ timeout: 3_000 }).catch(() => false)) {
-        await deleteBtn.click()
-      } else {
-        // 備用：每列最後一個操作按鈕通常是刪除
-        await row.locator('button[type="button"]').last().click()
-      }
+      // 刪除收在列操作欄的「⋯」選單內（#344），紅字項目，點了開刪除確認 Modal
+      await row.locator('.pc-row-actions .anticon-ellipsis').click()
+      await page.locator('.ant-dropdown:visible .ant-dropdown-menu-item-danger').filter({ has: page.locator('.anticon-delete') }).click()
 
       // DeletePassModal 應出現
       const modal = page.locator('.ant-modal')
@@ -518,12 +506,9 @@ test.describe('課程通行證管理', () => {
       const row = page.locator('.ant-table-row').filter({ hasText: 'E2E 影響計數測試通行證' }).first()
       await expect(row).toBeVisible({ timeout: 10_000 })
 
-      const deleteBtn = row.locator('[data-testid="delete-pass-btn"], button').filter({ has: page.locator('.anticon-delete') }).first()
-      if (await deleteBtn.isVisible({ timeout: 3_000 }).catch(() => false)) {
-        await deleteBtn.click()
-      } else {
-        await row.locator('button[type="button"]').last().click()
-      }
+      // 刪除收在列操作欄的「⋯」選單內（#344），紅字項目，點了開刪除確認 Modal
+      await row.locator('.pc-row-actions .anticon-ellipsis').click()
+      await page.locator('.ant-dropdown:visible .ant-dropdown-menu-item-danger').filter({ has: page.locator('.anticon-delete') }).click()
 
       const modal = page.locator('.ant-modal')
       await expect(modal).toBeVisible({ timeout: 10_000 })

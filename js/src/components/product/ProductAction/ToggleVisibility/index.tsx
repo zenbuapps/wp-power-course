@@ -7,9 +7,10 @@ import { FC } from 'react'
 
 import { TCourseBaseRecord } from '@/pages/admin/Courses/List/types'
 
-const ToggleVisibility: FC<{
-	record: TCourseBaseRecord
-}> = ({ record }) => {
+/**
+ * 切換商品目錄可見度（ToggleVisibility 與列操作欄的「⋯」選單共用）
+ */
+export const useToggleVisibility = (record: TCourseBaseRecord) => {
 	const { catalog_visibility = 'visible', id } = record
 	const isVisible = catalog_visibility !== 'hidden'
 
@@ -29,6 +30,14 @@ const ToggleVisibility: FC<{
 			},
 		})
 	}
+
+	return { isVisible, handleToggle, isLoading }
+}
+
+const ToggleVisibility: FC<{
+	record: TCourseBaseRecord
+}> = ({ record }) => {
+	const { isVisible, handleToggle, isLoading } = useToggleVisibility(record)
 
 	return (
 		<Tooltip

@@ -1,17 +1,7 @@
-import { PlusOutlined, DownOutlined } from '@ant-design/icons'
 import { useTable } from '@refinedev/antd'
-import { HttpError, useCreate } from '@refinedev/core'
+import { HttpError } from '@refinedev/core'
 import { __ } from '@wordpress/i18n'
-import {
-	Table,
-	FormInstance,
-	Spin,
-	Button,
-	TableProps,
-	Card,
-	Dropdown,
-	MenuProps,
-} from 'antd'
+import { Table, FormInstance, Spin, TableProps, Card } from 'antd'
 import { useRowSelection } from 'antd-toolkit'
 import { FilterTags } from 'antd-toolkit/refine'
 import { memo } from 'react'
@@ -47,6 +37,14 @@ const Main = () => {
 		},
 		filters: {
 			initial: getInitialFilters(initialFilteredValues),
+			// Issue #364：課程列表固定只查課程商品（篩選卡不再顯示「是否為課程商品」）
+			permanent: [
+				{
+					field: 'is_course',
+					operator: 'eq',
+					value: 'yes',
+				},
+			],
 		},
 	})
 
@@ -64,72 +62,6 @@ const Main = () => {
 		})
 
 	const columns = useColumns()
-
-	const { mutate: create, isLoading: isCreating } = useCreate({
-		resource: 'courses',
-		dataProviderName: 'power-course',
-		invalidates: ['list'],
-		meta: {
-			headers: { 'Content-Type': 'multipart/form-data;' },
-		},
-	})
-
-	/** 建立站內課程 */
-	const createInternalCourse = () => {
-		create({
-			values: {
-				name: __('New course', 'power-course'),
-				is_external: false,
-				// 站內課程預設為虛擬商品（線上課程無需物流）
-				virtual: 'yes',
-			},
-		})
-	}
-
-	/** 建立外部平台課程（product_url 先填預設值，待使用者進入編輯頁修改） */
-	const createExternalCourse = () => {
-		create({
-			values: {
-				name: __('New external platform course', 'power-course'),
-				is_external: true,
-				product_url: 'https://example.com',
-			},
-		})
-	}
-
-	/** 新增課程下拉選單（Issue #235：每個選項顯示永久可見的 description 文字） */
-	const createMenuItems: MenuProps['items'] = [
-		{
-			key: 'internal',
-			label: (
-				<div className="py-1">
-					<div>{__('In-site course', 'power-course')}</div>
-					<div className="text-xs text-gray-400">
-						{__(
-							'Courses watched directly on this site, with chapter/video/student management.',
-							'power-course'
-						)}
-					</div>
-				</div>
-			),
-			onClick: createInternalCourse,
-		},
-		{
-			key: 'external',
-			label: (
-				<div className="py-1">
-					<div>{__('External platform course', 'power-course')}</div>
-					<div className="text-xs text-gray-400">
-						{__(
-							'Redirects to courses on other platforms (e.g., Hahow, Udemy); only the sales page is shown on this site.',
-							'power-course'
-						)}
-					</div>
-				</div>
-			),
-			onClick: createExternalCourse,
-		},
-	]
 
 	return (
 		<Spin spinning={tableProps?.loading as boolean}>
@@ -156,12 +88,7 @@ const Main = () => {
 				</div>
 			</Card>
 			<Card>
-				<div className="mb-4 flex justify-between">
-					<Dropdown menu={{ items: createMenuItems }} disabled={isCreating}>
-						<Button loading={isCreating} type="primary" icon={<PlusOutlined />}>
-							{__('Add course', 'power-course')} <DownOutlined />
-						</Button>
-					</Dropdown>
+				<div className="mb-4 flex justify-end">
 					<DeleteButton
 						selectedRowKeys={selectedRowKeys}
 						setSelectedRowKeys={setSelectedRowKeys}
