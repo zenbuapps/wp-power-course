@@ -64,7 +64,8 @@ const useColumns = (params?: TUseColumnsParams) => {
 		{
 			title: grantedCoursesTitle,
 			dataIndex: 'avl_courses',
-			width: 240,
+			// Issue #353：課程資訊改為可換行後，給這欄較大的比例
+			width: 400,
 			render: (_avl_courses, record) => (
 				<AvlCoursesList
 					record={record}

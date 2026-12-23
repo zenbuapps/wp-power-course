@@ -218,6 +218,8 @@ const Main = () => {
 					}}
 					rowSelection={rowSelection}
 					columns={columns}
+					// Issue #354：比照課程列表設定 scroll.x，欄位不被壓扁，改為橫捲
+					scroll={{ x: 1650 }}
 				/>
 			</Card>
 		</Spin>
