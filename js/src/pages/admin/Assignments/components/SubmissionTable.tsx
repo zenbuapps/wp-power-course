@@ -6,6 +6,7 @@
  *
  * 刻意不設定 `scroll` 與欄位 `ellipsis`：rc-table 只要偵測到水平捲動或 ellipsis
  * 就會在 tbody 多插一列 `.ant-table-measure-row`，讓「列數」的語意變得不可靠。
+ * 窄螢幕改由外層 div 的 overflow-x-auto 水平捲動，不會插入 measure row（#342）。
  */
 import { __ } from '@wordpress/i18n'
 import { Empty, Table } from 'antd'
@@ -32,7 +33,7 @@ const SubmissionTableComponent = ({
 	const columns = useColumns(onSelect)
 
 	return (
-		<div className="pc-assignment-submission-table">
+		<div className="pc-assignment-submission-table overflow-x-auto">
 			<Table<TSubmissionRecord>
 				rowKey="id"
 				columns={columns}

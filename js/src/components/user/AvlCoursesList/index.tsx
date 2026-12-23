@@ -70,11 +70,13 @@ export const AvlCoursesList: FC<{
 					total_chapters_count,
 					finished_chapters_count,
 				}) => (
+					// Issue #353：原本是固定六欄 grid（最小約 788px），會把整張學員表撐出橫捲；
+					// 改成課程名一行、其餘資訊 flex-wrap，欄位變窄時自動換行
 					<div
 						key={course_id}
-						className="grid grid-cols-[minmax(10rem,_1fr)_6rem_4rem_12rem_6rem_10rem] gap-1 my-1"
+						className="flex flex-wrap items-center gap-x-3 gap-y-1 my-1"
 					>
-						<div>
+						<div className="w-full min-w-0">
 							<Text
 								className="cursor-pointer"
 								ellipsis={{
@@ -104,7 +106,7 @@ export const AvlCoursesList: FC<{
 							</Text>
 						</div>
 
-						<div className="text-center">
+						<div>
 							<Button
 								className="text-xs"
 								color="primary"
@@ -128,18 +130,18 @@ export const AvlCoursesList: FC<{
 							</Button>
 						</div>
 
-						<div className="text-center">
+						<div>
 							<WatchStatusTag expireDate={expire_date} />
 						</div>
 
-						<div className="text-left">
+						<div className="text-xs">
 							{getWatchStatusTagTooltip(expire_date)}
 						</div>
-						<div>
+						<div className="w-24">
 							<Progress percent={progress} size="small" showInfo={false} />
 						</div>
 
-						<div className="text-xs flex items-center justify-between">
+						<div className="text-xs flex items-center gap-x-2">
 							<span>{progress}%</span>
 							<span>
 								{sprintf(

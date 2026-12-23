@@ -37,6 +37,14 @@ const Main = () => {
 		},
 		filters: {
 			initial: getInitialFilters(initialFilteredValues),
+			// Issue #364：課程列表固定只查課程商品（篩選卡不再顯示「是否為課程商品」）
+			permanent: [
+				{
+					field: 'is_course',
+					operator: 'eq',
+					value: 'yes',
+				},
+			],
 		},
 	})
 

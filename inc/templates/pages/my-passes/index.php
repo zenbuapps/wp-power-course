@@ -38,7 +38,7 @@ $expiring_count = count(
 
 if ( $expiring_count > 0 ) {
 	printf(
-		/*html*/'<div class="pc-access-passes__notice bg-orange-50 border border-orange-200 text-orange-700 rounded-lg px-4 py-3 mb-4 text-sm">%s</div>',
+		/*html*/'<div class="pc-access-passes__notice bg-orange-50 border border-solid border-orange-200 text-orange-700 rounded-lg px-4 py-3 mb-4 text-sm">%s</div>',
 		sprintf(
 			/* translators: %d: 即將到期的通行證張數 */
 			esc_html(
