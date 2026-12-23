@@ -8,7 +8,13 @@ import { memo } from 'react'
 
 import { useRevenueContext } from '@/pages/admin/Analytics/hooks'
 import { TTotals } from '@/pages/admin/Analytics/types'
-import { cards, tickFilter } from '@/pages/admin/Analytics/utils'
+import {
+	cards,
+	tickFilter,
+	getXLabelFormatter,
+	isCrossYear,
+	integerTickFilter,
+} from '@/pages/admin/Analytics/utils'
 import LoadingCard from '@/pages/admin/Analytics/ViewType/LoadingCard'
 
 const Default = () => {
@@ -31,9 +37,9 @@ const Default = () => {
 			shapeField: 'square',
 			sizeField: 1,
 		},
+		// Issue #365：離散的期間資料用直線段，平滑曲線會在資料點之間畫出不存在的弧線
 		style: {
 			lineWidth: 2,
-			shape: 'smooth',
 		},
 		axis: {
 			y: {
@@ -44,7 +50,8 @@ const Default = () => {
 
 			x: {
 				tickFilter,
-				labelFilter: tickFilter,
+				labelAutoRotate: false,
+				labelFormatter: getXLabelFormatter(isCrossYear(intervals)),
 			},
 		},
 	}
@@ -131,6 +138,17 @@ const Default = () => {
 						>
 							<Line
 								{...config}
+								{...('integer' in card && card.integer
+									? {
+											axis: {
+												...config.axis,
+												y: {
+													...(config.axis as { y?: object })?.y,
+													tickFilter: integerTickFilter,
+												},
+											},
+										}
+									: {})}
 								yField={card.slug}
 								height={300}
 								tooltip={{

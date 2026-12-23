@@ -45,16 +45,21 @@ export const ProductName = <T extends TBaseRecord>({
 						/>
 					</div>
 				)}
-				<div className="flex-1">
+				<div className="flex-1 min-w-0">
 					<p
 						className="mb-1 text-primary hover:text-primary/70 cursor-pointer"
 						onClick={onClick ? onClick : undefined}
 					>
 						{renderHTML(label ? label : name)}
 					</p>
-					<div className="flex text-[0.675rem] text-gray-400">
-						<span className="pr-3">{`ID: ${id}`}</span>
-						{sku && <span className="pr-3">{`SKU: ${sku}`}</span>}
+					{/* Issue #354：ID / SKU 維持單行，過長以省略號顯示，完整內容放 title */}
+					<div className="flex text-[0.675rem] text-gray-400 min-w-0">
+						<span className="pr-3 whitespace-nowrap">{`ID: ${id}`}</span>
+						{sku && (
+							<span className="pr-3 truncate" title={`SKU: ${sku}`}>
+								{`SKU: ${sku}`}
+							</span>
+						)}
 					</div>
 				</div>
 			</div>
