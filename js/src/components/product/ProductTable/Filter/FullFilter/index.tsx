@@ -70,7 +70,7 @@ const FullFilter: FC<{
 				layout="vertical"
 				initialValues={{
 					...initialFilteredValues,
-					is_course: isCourse ? 'yes' : '',
+					is_course: '',
 				}}
 				className="antd-form-sm"
 			>
@@ -82,15 +82,16 @@ const FullFilter: FC<{
 						/>
 					</Item>
 
-					<BooleanRadioButton
-						formItemProps={{
-							name: ['is_course'],
-							label: keyLabelMapper('is_course'),
-						}}
-						radioGroupProps={{
-							disabled: isCourse,
-						}}
-					/>
+					{/* Issue #364：課程列表永遠只列課程，這格對使用者沒有作用，不顯示；
+					    is_course 改由課程列表 useTable 的 permanent filter 固定帶上 */}
+					{!isCourse && (
+						<BooleanRadioButton
+							formItemProps={{
+								name: ['is_course'],
+								label: keyLabelMapper('is_course'),
+							}}
+						/>
+					)}
 
 					<Item
 						name={['product_category_id']}

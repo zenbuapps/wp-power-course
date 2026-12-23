@@ -122,7 +122,9 @@ $chapter->post_title ? $chapter->post_title : $product->get_title(),
 			'type'     => $is_this_chapter_finished ? 'secondary' : 'accent',
 			'children' => $is_this_chapter_finished ? esc_html__( 'Completed', 'power-course' ) : esc_html__( 'Incomplete', 'power-course' ),
 			'size'     => 'sm',
-			'class'    => 'text-white text-xs',
+			// 深色字：白字疊 accent / secondary 只有 2.9:1 / 3.6:1，daisyUI 的 secondary-content 也偏白；
+			// 用 text-gray-900 讓「未完成」「已完成」兩種底色都 ≥ 4.5:1（Issue #359）
+			'class'    => 'text-gray-900 text-xs',
 			'attr'     => ' id="classroom-chapter_title-badge" ',
 		],
 		false

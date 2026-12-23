@@ -1,11 +1,15 @@
 /**
  * 作業批改頁（Issue #131 P7）
  *
- * 管理員跨課程管理所有學員作業繳交：課程分頁 → 統計卡 → 狀態篩選 → 繳交列表 → 詳情批改。
+ * 管理員跨課程管理所有學員作業繳交：頁首（匯出 / 匯入）→ 課程分頁 → 統計卡 → 狀態頁籤 → 繳交列表 → 詳情批改。
  * 對應 specs/ui/作業批改頁.md 與 specs/features/assignment/ 的批改頁 8 個 feature。
  */
+import { List } from '@refinedev/antd'
+import { __ } from '@wordpress/i18n'
 import { Card, Spin } from 'antd'
 import { useCallback, useMemo, useState } from 'react'
+
+import { PageTitle } from '@/components/general'
 
 import {
 	CourseTabs,
@@ -148,7 +152,31 @@ const Assignments = () => {
 	}, [])
 
 	return (
-		<>
+		<List
+			title={
+				<PageTitle
+					title={__('Assignment grading', 'power-course')}
+					description={__(
+						'Review student submissions across courses, grade them and reply to questions.',
+						'power-course'
+					)}
+				/>
+			}
+			headerButtons={() => (
+				<div className="flex flex-wrap items-center gap-2">
+					<ExportButtons
+						courseId={courseId}
+						status={status}
+						assignmentOptions={assignmentOptions}
+					/>
+					{/* 列表、統計與課程分頁由 useImportGradingCsv 在成功時重新取得，這裡只保存結果 */}
+					<ImportButton
+						onStart={handleImportStart}
+						onImported={setImportSummary}
+					/>
+				</div>
+			)}
+		>
 			{/*
 			  課程分頁與統計卡各自打一支 API，兩者都沒拿到資料前整塊掛 Spin：
 			  課程分頁少一個課程、統計卡先顯示舊範圍的數字，都會讓人看到錯的資訊。
@@ -165,21 +193,12 @@ const Assignments = () => {
 			</Card>
 
 			<Card className="mt-4">
-				<div className="mb-4 flex flex-wrap items-center justify-between gap-4">
-					<StatusFilter value={status} onChange={handleStatusChange} />
-					<div className="flex flex-wrap items-center gap-2">
-						<ExportButtons
-							courseId={courseId}
-							status={status}
-							assignmentOptions={assignmentOptions}
-						/>
-						{/* 列表、統計與課程分頁由 useImportGradingCsv 在成功時重新取得，這裡只保存結果 */}
-						<ImportButton
-							onStart={handleImportStart}
-							onImported={setImportSummary}
-						/>
-					</div>
-				</div>
+				{/* 筆數取自統計；統計重新取得期間不顯示筆數，避免看到別的課程範圍的數字 */}
+				<StatusFilter
+					value={status}
+					onChange={handleStatusChange}
+					stats={isStatsFetching ? null : stats}
+				/>
 
 				{importSummary && (
 					<ImportResult
@@ -205,7 +224,7 @@ const Assignments = () => {
 				onClose={() => setSelected(null)}
 				onGraded={handleGraded}
 			/>
-		</>
+		</List>
 	)
 }
 

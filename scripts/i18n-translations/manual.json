@@ -3911,6 +3911,18 @@
 		"context": "inc/templates/pages/classroom/sider.php:64"
 	},
 	{
+		"msgid": "Open menu",
+		"msgstr_zh_TW": "開啟選單",
+		"msgstr_ja": "メニューを開く",
+		"context": "js/src/components/layout/layout.tsx"
+	},
+	{
+		"msgid": "Close menu",
+		"msgstr_zh_TW": "關閉選單",
+		"msgstr_ja": "メニューを閉じる",
+		"context": "js/src/components/layout/layout.tsx"
+	},
+	{
 		"msgid": "Go to classroom",
 		"msgstr_zh_TW": "前往教室",
 		"msgstr_ja": "教室へ移動",
@@ -4991,6 +5003,36 @@
 		"context": "js/src/components/product/ProductAction/index.tsx:22"
 	},
 	{
+		"msgid": "Sales page",
+		"msgstr_zh_TW": "銷售頁",
+		"msgstr_ja": "販売ページ",
+		"context": "js/src/components/product/ProductAction/index.tsx"
+	},
+	{
+		"msgid": "Classroom",
+		"msgstr_zh_TW": "教室",
+		"msgstr_ja": "教室",
+		"context": "js/src/components/product/ProductAction/index.tsx"
+	},
+	{
+		"msgid": "Hide from catalog",
+		"msgstr_zh_TW": "在商品目錄隱藏",
+		"msgstr_ja": "カタログで非表示",
+		"context": "js/src/components/product/ProductAction/index.tsx"
+	},
+	{
+		"msgid": "Show in catalog",
+		"msgstr_zh_TW": "在商品目錄顯示",
+		"msgstr_ja": "カタログに表示",
+		"context": "js/src/components/product/ProductAction/index.tsx"
+	},
+	{
+		"msgid": "More actions",
+		"msgstr_zh_TW": "更多操作",
+		"msgstr_ja": "その他の操作",
+		"context": "js/src/components/general/RowActions/index.tsx"
+	},
+	{
 		"msgid": "Duplicate email",
 		"msgstr_zh_TW": "複製信件",
 		"msgstr_ja": "メールを複製",
@@ -5451,6 +5493,12 @@
 		"msgstr_zh_TW": "一般設定",
 		"msgstr_ja": "一般設定",
 		"context": "js/src/pages/admin/Settings/index.tsx:28"
+	},
+	{
+		"msgid": "Site-wide options for courses, the classroom, auto-grant and AI.",
+		"msgstr_zh_TW": "全站的課程、教室、自動授權與 AI 相關設定。",
+		"msgstr_ja": "コース・教室・自動付与・AI に関するサイト全体の設定です。",
+		"context": "js/src/pages/admin/Settings/index.tsx"
 	},
 	{
 		"msgid": "Go to Course",
@@ -6965,9 +7013,9 @@
 		"context": "js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:246"
 	},
 	{
-		"msgid": "Showing %1$s ~ %2$s of %3$s, total %4$s %5$s",
-		"msgstr_zh_TW": "顯示第 %1$s ~ %2$s 筆，共 %3$s 筆，總計 %4$s %5$s",
-		"msgstr_ja": "%3$s 件中 %1$s ～ %2$s を表示、合計 %4$s %5$s",
+		"msgid": "Showing %1$s ~ %2$s of %3$s %4$s",
+		"msgstr_zh_TW": "顯示第 %1$s ~ %2$s 筆，共 %3$s 筆",
+		"msgstr_ja": "全 %3$s 件中 %1$s ～ %2$s 件を表示",
 		"context": "js/src/components/product/ProductTable/utils/index.ts:92"
 	},
 	{
@@ -7053,6 +7101,12 @@
 		"msgstr_zh_TW": "堆疊比較",
 		"msgstr_ja": "積み上げ比較",
 		"context": "js/src/pages/admin/Analytics/Filter/index.tsx:257"
+	},
+	{
+		"msgid": "Chart view",
+		"msgstr_zh_TW": "圖表檢視方式",
+		"msgstr_ja": "グラフの表示方法",
+		"context": "js/src/pages/admin/Analytics/Filter/index.tsx"
 	},
 	{
 		"msgid": "Start date",
@@ -10158,6 +10212,30 @@
 		"msgstr_ja": "アクセスパスを追加"
 	},
 	{
+		"msgid": "Create and manage courses, their chapters, prices and students.",
+		"msgstr_zh_TW": "建立與管理課程，以及課程的章節、價格與學員。",
+		"msgstr_ja": "コースを作成・管理し、チャプター・価格・受講生を設定します。",
+		"context": "js/src/pages/admin/Courses/List/index.tsx"
+	},
+	{
+		"msgid": "View students, grant or remove course access, and update expiry dates.",
+		"msgstr_zh_TW": "查看學員、開通或移除課程權限，並調整到期日。",
+		"msgstr_ja": "受講生を確認し、コースの受講権限の付与・削除や有効期限の変更を行います。",
+		"context": "js/src/pages/admin/Students/index.tsx"
+	},
+	{
+		"msgid": "Manage which users are instructors and the courses they teach.",
+		"msgstr_zh_TW": "管理哪些使用者是講師，以及他們負責的課程。",
+		"msgstr_ja": "講師となるユーザーと担当コースを管理します。",
+		"context": "js/src/pages/admin/Teachers/index.tsx"
+	},
+	{
+		"msgid": "Sell one pass that unlocks a group of courses, and manage who holds it.",
+		"msgstr_zh_TW": "用一張通行證開通一組課程，並管理持有的學員。",
+		"msgstr_ja": "1 枚のパスで複数のコースを解放し、保有者を管理します。",
+		"context": "js/src/pages/admin/AccessPasses/List/index.tsx"
+	},
+	{
 		"msgid": "Edit access pass",
 		"msgstr_zh_TW": "編輯課程通行證",
 		"msgstr_ja": "アクセスパスを編集"
@@ -11282,6 +11360,12 @@
 		"context": "js/src/pages/admin/Assignments"
 	},
 	{
+		"msgid": "Review student submissions across courses, grade them and reply to questions.",
+		"msgstr_zh_TW": "跨課程查看學員繳交的作業、批改並回覆學員的提問。",
+		"msgstr_ja": "コースをまたいで受講生の提出物を確認し、採点や質問への返信を行います。",
+		"context": "js/src/pages/admin/Assignments/index.tsx"
+	},
+	{
 		"msgid": "Pass rate",
 		"msgstr_zh_TW": "通過率",
 		"msgstr_ja": "合格率",
@@ -12248,5 +12332,113 @@
 		"msgstr_zh_TW": "下載 release 打包檔",
 		"msgstr_ja": "リリースパッケージをダウンロード",
 		"context": "plugin.php"
+	},
+	{
+		"msgid": "List",
+		"msgstr_zh_TW": "列表",
+		"msgstr_ja": "一覧",
+		"context": "js/src/utils/i18nProvider.ts"
+	},
+	{
+		"msgid": "Add email",
+		"msgstr_zh_TW": "新增 Email",
+		"msgstr_ja": "メールを追加",
+		"context": "js/src/pages/admin/Emails/List/Table/index.tsx"
+	},
+	{
+		"msgid": "Click or drag a file here to upload",
+		"msgstr_zh_TW": "點擊或拖曳檔案到這裡上傳",
+		"msgstr_ja": "クリックまたはファイルをここにドラッグしてアップロード",
+		"context": "js/src/components/general/Upload/index.tsx"
+	},
+	{
+		"msgid": "Only video/mp4 files are supported",
+		"msgstr_zh_TW": "僅支援 video/mp4 格式的檔案",
+		"msgstr_ja": "video/mp4 形式のファイルのみ対応しています",
+		"context": "js/src/components/general/Upload/index.tsx"
+	},
+	{
+		"msgid": "Copied %s",
+		"msgstr_zh_TW": "已複製 %s",
+		"msgstr_ja": "%s をコピーしました",
+		"context": "js/src/components/emails/SendCondition/Variables.tsx"
+	},
+	{
+		"msgid": "%1$s total: %2$s %3$s",
+		"msgstr_zh_TW": "%1$s年共 %2$s %3$s",
+		"msgstr_ja": "%1$s年 合計 %2$s %3$s",
+		"context": "js/src/pages/admin/Analytics/ViewType/DefaultView.tsx"
+	},
+	{
+		"msgid": "Total",
+		"msgctxt": "analytics card total prefix",
+		"msgstr_zh_TW": "共",
+		"msgstr_ja": "合計",
+		"context": "js/src/pages/admin/Analytics/ViewType/DefaultView.tsx"
+	},
+	{
+		"msgid": "Year %s",
+		"msgstr_zh_TW": "%s年",
+		"msgstr_ja": "%s年",
+		"context": "js/src/pages/admin/Analytics/hooks/useRevenue.tsx"
+	},
+	{
+		"msgid": "Recommended size",
+		"msgstr_zh_TW": "建議尺寸",
+		"msgstr_ja": "推奨サイズ",
+		"context": "js/src/components/user/UserAvatarUpload/index.tsx"
+	},
+	{
+		"msgid": "Included user IDs: %s",
+		"msgstr_zh_TW": "包含用戶 id: %s",
+		"msgstr_ja": "含まれるユーザー ID：%s",
+		"context": "js/src/components/user/UserTable/SelectedUser/index.tsx"
+	},
+	{
+		"msgid": "%d user selected",
+		"msgid_plural": "%d users selected",
+		"msgstr_zh_TW": [
+			"已選擇 %d 個用戶"
+		],
+		"msgstr_ja": [
+			"%d 人のユーザーを選択中"
+		],
+		"context": "js/src/components/user/UserTable/SelectedUser/index.tsx"
+	},
+	{
+		"msgid": "Show selected users",
+		"msgstr_zh_TW": "顯示已選用戶",
+		"msgstr_ja": "選択したユーザーを表示",
+		"context": "js/src/components/user/UserTable/SelectedUser/index.tsx"
+	},
+	{
+		"msgid": "Something went wrong: course not found",
+		"msgstr_zh_TW": "出錯了！找不到課程",
+		"msgstr_ja": "エラー：コースが見つかりません",
+		"context": "js/src/components/user/UserWatchLimit/index.tsx"
+	},
+	{
+		"msgid": "Product attributes not selected",
+		"msgstr_zh_TW": "未選擇商品屬性",
+		"msgstr_ja": "商品属性が選択されていません",
+		"context": "js/src/components/product/ProductVariationsSelector/index.tsx"
+	},
+	{
+		"msgid": "Product attributes selected",
+		"msgstr_zh_TW": "已選擇商品屬性",
+		"msgstr_ja": "商品属性を選択済み",
+		"context": "js/src/components/product/ProductVariationsSelector/index.tsx"
+	},
+	{
+		"msgid": "MCP settings saved",
+		"msgstr_zh_TW": "MCP 設定已儲存",
+		"msgstr_ja": "MCP 設定を保存しました",
+		"context": "js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx"
+	},
+	{
+		"msgid": "Failed to save, please try again later",
+		"msgstr_zh_TW": "儲存失敗，請稍後再試",
+		"msgstr_ja": "保存に失敗しました。しばらくしてから再度お試しください",
+		"context": "js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx"
 	}
 ]

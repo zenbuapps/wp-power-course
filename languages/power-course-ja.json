@@ -1,5 +1,5 @@
 {
-	"translation-revision-date": "2026-12-19T04:42:35.562Z",
+	"translation-revision-date": "2026-12-23T05:48:53.777Z",
 	"generator": "power-course/i18n-make-json",
 	"domain": "messages",
 	"locale_data": {
@@ -2895,6 +2895,9 @@
 			"%1$s h %2$s m %3$s s": [
 				"%1$s 時間 %2$s 分 %3$s 秒"
 			],
+			"%1$s total: %2$s %3$s": [
+				"%1$s年 合計 %2$s %3$s"
+			],
 			"%d course(s)": [
 				"%d 個のコース"
 			],
@@ -2909,6 +2912,9 @@
 			],
 			"%d term(s)": [
 				"%d 個のターム"
+			],
+			"%d user selected": [
+				"%d 人のユーザーを選択中"
 			],
 			"%s category": [
 				"%s カテゴリー"
@@ -2984,6 +2990,9 @@
 			],
 			"Add current course %s": [
 				"現在のコース %s を追加"
+			],
+			"Add email": [
+				"メールを追加"
 			],
 			"Add instructor": [
 				"講師を追加"
@@ -3291,6 +3300,9 @@
 			"Chapters and courses are saved separately. Please remember to save after editing.": [
 				"チャプターとコースは別途保存されます。編集後は保存することを忘れないでください。"
 			],
+			"Chart view": [
+				"グラフの表示方法"
+			],
 			"Checkout draft": [
 				"チェックアウトの下書き"
 			],
@@ -3299,6 +3311,9 @@
 			],
 			"Choose which elements stick to the top on mobile. Sticking only the tabs leaves more vertical space for the content.": [
 				"モバイルで画面上部に固定表示する要素を選択します。タブのみを固定すると、コンテンツにより多くの縦のスペースを確保できます。"
+			],
+			"Classroom": [
+				"教室"
 			],
 			"Classroom Settings": [
 				"教室設定"
@@ -3314,6 +3329,12 @@
 			],
 			"Click \"Stream\" > your video library > \"Security\" > \"DRM\"": [
 				"「Stream」> 動画ライブラリ >「Security」>「DRM」をクリック"
+			],
+			"Click or drag a file here to upload": [
+				"クリックまたはファイルをここにドラッグしてアップロード"
+			],
+			"Close menu": [
+				"メニューを閉じる"
 			],
 			"Collapse": [
 				"折りたたむ"
@@ -3365,6 +3386,9 @@
 			],
 			"Confirm to remove instructor role for %d teachers": [
 				"%d 名の講師の講師ロールを削除することを確認"
+			],
+			"Copied %s": [
+				"%s をコピーしました"
 			],
 			"Coupon amount": [
 				"クーポン金額"
@@ -3449,6 +3473,9 @@
 			],
 			"Cover": [
 				"カバー"
+			],
+			"Create and manage courses, their chapters, prices and students.": [
+				"コースを作成・管理し、チャプター・価格・受講生を設定します。"
 			],
 			"Create instructor": [
 				"講師を作成"
@@ -3807,6 +3834,9 @@
 			"Failed to save sort order": [
 				"並び順の保存に失敗しました"
 			],
+			"Failed to save, please try again later": [
+				"保存に失敗しました。しばらくしてから再度お試しください"
+			],
 			"Failed to schedule email": [
 				"メールのスケジュールに失敗しました"
 			],
@@ -3978,6 +4008,9 @@
 			"Hide filters": [
 				"フィルターを非表示"
 			],
+			"Hide from catalog": [
+				"カタログで非表示"
+			],
 			"Hide My Courses menu in My Account": [
 				"マイアカウントの「マイコース」メニューを非表示にする"
 			],
@@ -4043,6 +4076,9 @@
 			],
 			"Include specific users": [
 				"特定のユーザーを含める"
+			],
+			"Included user IDs: %s": [
+				"含まれるユーザー ID：%s"
 			],
 			"Instructor": [
 				"講師"
@@ -4140,6 +4176,9 @@
 			"Linked Product": [
 				"リンク済み商品"
 			],
+			"List": [
+				"一覧"
+			],
 			"Live preview": [
 				"ライブプレビュー"
 			],
@@ -4167,6 +4206,9 @@
 			"Manage stock": [
 				"在庫管理"
 			],
+			"Manage which users are instructors and the courses they teach.": [
+				"講師となるユーザーと担当コースを管理します。"
+			],
 			"Mark as finished": [
 				"完了としてマーク"
 			],
@@ -4178,6 +4220,9 @@
 			],
 			"Maximum selectable range is 1 year": [
 				"選択可能な最大範囲は1年です"
+			],
+			"MCP settings saved": [
+				"MCP 設定を保存しました"
 			],
 			"Me": [
 				"自分"
@@ -4214,6 +4259,9 @@
 			],
 			"Month to date": [
 				"今月"
+			],
+			"More actions": [
+				"その他の操作"
 			],
 			"More filter conditions": [
 				"その他のフィルター条件"
@@ -4359,6 +4407,9 @@
 			"Only takes effect when you have set the course stock quantity": [
 				"コースの在庫数を設定している場合のみ有効"
 			],
+			"Only video/mp4 files are supported": [
+				"video/mp4 形式のファイルのみ対応しています"
+			],
 			"OO units remaining": [
 				"残りOO個"
 			],
@@ -4377,11 +4428,8 @@
 			"Open Classroom": [
 				"教室を開く"
 			],
-			"Open course classroom": [
-				"コース教室を開く"
-			],
-			"Open course sales page": [
-				"コース販売ページを開く"
+			"Open menu": [
+				"メニューを開く"
 			],
 			"or": [
 				"または"
@@ -4557,6 +4605,12 @@
 			"Product": [
 				"商品"
 			],
+			"Product attributes not selected": [
+				"商品属性が選択されていません"
+			],
+			"Product attributes selected": [
+				"商品属性を選択済み"
+			],
 			"Product categories / Tags": [
 				"商品カテゴリー / タグ"
 			],
@@ -4629,6 +4683,9 @@
 			"Recent orders": [
 				"最近の注文"
 			],
+			"Recommended size": [
+				"推奨サイズ"
+			],
 			"Recurrence": [
 				"繰り返し"
 			],
@@ -4689,6 +4746,9 @@
 			"Reset": [
 				"リセット"
 			],
+			"Review student submissions across courses, grade them and reply to questions.": [
+				"コースをまたいで受講生の提出物を確認し、採点や質問への返信を行います。"
+			],
 			"Revoke this access pass?": [
 				"このアクセスパスを取り消しますか？"
 			],
@@ -4727,6 +4787,9 @@
 			],
 			"Sales cards": [
 				"販売カード"
+			],
+			"Sales page": [
+				"販売ページ"
 			],
 			"Sales URL": [
 				"販売URL"
@@ -4848,6 +4911,9 @@
 			"Select users to send": [
 				"送信するユーザーを選択"
 			],
+			"Sell one pass that unlocks a group of courses, and manage who holds it.": [
+				"1 枚のパスで複数のコースを解放し、保有者を管理します。"
+			],
 			"Send immediately": [
 				"今すぐ送信"
 			],
@@ -4932,6 +4998,9 @@
 			"Show course students": [
 				"コース受講生を表示"
 			],
+			"Show in catalog": [
+				"カタログに表示"
+			],
 			"Show introduction": [
 				"紹介を表示"
 			],
@@ -4950,14 +5019,17 @@
 			"Show reviews": [
 				"レビューを表示"
 			],
+			"Show selected users": [
+				"選択したユーザーを表示"
+			],
 			"Show user course reviews": [
 				"ユーザーのコースレビューを表示"
 			],
 			"Show watch time": [
 				"視聴時間を表示"
 			],
-			"Showing %1$s ~ %2$s of %3$s, total %4$s %5$s": [
-				"%3$s 件中 %1$s ～ %2$s を表示、合計 %4$s %5$s"
+			"Showing %1$s ~ %2$s of %3$s %4$s": [
+				"全 %3$s 件中 %1$s ～ %2$s 件を表示"
 			],
 			"Shows the student's name, email, etc. on the video. Set the content in \"Watermark text\" below.": [
 				"動画に受講生の名前・メールなどを表示します。内容は下の「ウォーターマークテキスト」で設定します。"
@@ -4974,6 +5046,9 @@
 			"Simple subscription": [
 				"シンプルサブスクリプション"
 			],
+			"Site-wide options for courses, the classroom, auto-grant and AI.": [
+				"コース・教室・自動付与・AI に関するサイト全体の設定です。"
+			],
 			"SKU": [
 				"SKU"
 			],
@@ -4985,6 +5060,9 @@
 			],
 			"Sold OO units": [
 				"OO個販売"
+			],
+			"Something went wrong: course not found": [
+				"エラー：コースが見つかりません"
 			],
 			"Sort by": [
 				"並び替え"
@@ -5355,6 +5433,9 @@
 			"View specific courses/products": [
 				"特定のコース／商品を表示"
 			],
+			"View students, grant or remove course access, and update expiry dates.": [
+				"受講生を確認し、コースの受講権限の付与・削除や有効期限の変更を行います。"
+			],
 			"View WooCommerce scheduled actions": [
 				"WooCommerce のスケジュール済みアクションを表示"
 			],
@@ -5462,6 +5543,9 @@
 			],
 			"Year": [
 				"年"
+			],
+			"Year %s": [
+				"%s年"
 			],
 			"Year to date": [
 				"年初から今日まで"
@@ -5573,6 +5657,9 @@
 			],
 			"access pass status\u0004Active": [
 				"有効"
+			],
+			"analytics card total prefix\u0004Total": [
+				"合計"
 			],
 			"assignment attachment kind\u0004Archive": [
 				"圧縮ファイル"

@@ -6,6 +6,7 @@ import { Button, Card, Form, Table, TableProps } from 'antd'
 import { FilterTags } from 'antd-toolkit/refine'
 import { useCallback, useMemo, useState } from 'react'
 
+import { PageTitle } from '@/components/general'
 import {
 	getDefaultPaginationProps,
 	defaultTableProps,
@@ -128,8 +129,24 @@ const AccessPassesList = () => {
 
 	return (
 		<List
-			title={__('Access passes', 'power-course')}
-			headerButtons={() => null}
+			title={
+				<PageTitle
+					title={__('Access passes', 'power-course')}
+					description={__(
+						'Sell one pass that unlocks a group of courses, and manage who holds it.',
+						'power-course'
+					)}
+				/>
+			}
+			headerButtons={() => (
+				<Button
+					type="primary"
+					icon={<PlusOutlined />}
+					onClick={() => create('access-passes')}
+				>
+					{__('Add access pass', 'power-course')}
+				</Button>
+			)}
 		>
 			<Card title={__('Filter', 'power-course')} className="mb-4">
 				<Filter form={form} onFilter={handleFilter} />
@@ -142,15 +159,6 @@ const AccessPassesList = () => {
 				</div>
 			</Card>
 			<Card>
-				<div className="mb-4">
-					<Button
-						type="primary"
-						icon={<PlusOutlined />}
-						onClick={() => create('access-passes')}
-					>
-						{__('Add access pass', 'power-course')}
-					</Button>
-				</div>
 				<Table
 					{...(defaultTableProps as unknown as TableProps<TAccessPassRecord>)}
 					{...tableProps}
