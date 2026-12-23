@@ -1,3 +1,4 @@
+import { __ } from '@wordpress/i18n'
 import { Form } from 'antd'
 import { DateTime } from 'antd-toolkit'
 import { FC } from 'react'
@@ -13,7 +14,8 @@ export const UserWatchLimit: FC<{
 
 	const currentCourse = avl_courses?.find((course) => course?.id === watchId)
 
-	if (!currentCourse) return <>出錯了！找不到課程</>
+	if (!currentCourse)
+		return <>{__('Something went wrong: course not found', 'power-course')}</>
 
 	const expireDate = currentCourse?.expire_date
 		? Number(currentCourse?.expire_date) * 1000 // 換成毫秒

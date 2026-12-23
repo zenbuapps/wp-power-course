@@ -44,13 +44,17 @@ foreach ($teacher_ids as $key => $teacher_id) {
 	$teacher           = \get_user_by('id', (string) $teacher_id);
 	$teacher_name_list .= ( $teacher instanceof \WP_User ) ? \esc_html($teacher->display_name) . $connect : $connect;
 }
-$teacher_name = count($teacher_ids) > 0
+// 沒有講師時不輸出講師段落，避免卡片中段留一行空白（Issue #351）
+$teacher_html = count($teacher_ids) > 0
 ? sprintf(
-		/* translators: %s: 講師名稱列表（可多位，中間以 & 連接） */
-		\esc_html__('by %s', 'power-course'),
-		$teacher_name_list
+		'<p class="pc-course-card__teachers">%s</p>',
+		sprintf(
+			/* translators: %s: 講師名稱列表（可多位，中間以 & 連接） */
+			\esc_html__('by %s', 'power-course'),
+			$teacher_name_list
+		)
 	)
-: '&nbsp;';
+: '';
 
 $current_user_id = get_current_user_id();
 
@@ -102,7 +106,7 @@ if (! $cta_href) {
 printf(
 	/*html*/
 	'
-<div class="pc-course-card">
+<div class="pc-course-card flex flex-col h-full">
 	<a href="%1$s">
 		<div class="pc-course-card__image-wrap group">
 			%2$s
@@ -110,10 +114,11 @@ printf(
 	  </div>
   </a>
 	<a href="%1$s">
-		<h3 class="pc-course-card__name">%4$s</h3>
+		<h3 class="pc-course-card__name" style="height:auto;">%4$s</h3>
 	</a>
-	<p class="pc-course-card__teachers">%5$s</p>
-	<div>%6$s</div>
+	%5$s
+	<div class="grow"></div>
+	<div class="grid gap-1">%6$s</div>
 	<div class="flex gap-2 items-center">
 		<span class="text-gray-400 text-xs text-nowrap">%8$s</span>
 		<span class="text-primary text-xs text-nowrap font-bold">%7$s</span>
@@ -124,7 +129,7 @@ printf(
 	$badge_html,
 	$product_image_url,
 	\esc_html($name),
-	$teacher_name,
+	$teacher_html,
 	Plugin::load_template(
 		'progress/vertical',
 		[

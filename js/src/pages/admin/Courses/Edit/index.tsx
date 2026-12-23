@@ -1,6 +1,15 @@
 import { Edit, useForm } from '@refinedev/antd'
 import { __ } from '@wordpress/i18n'
-import { Tabs, TabsProps, Form, Switch, Button, Tooltip, FormProps } from 'antd'
+import {
+	Tabs,
+	TabsProps,
+	Form,
+	Switch,
+	Button,
+	Tooltip,
+	FormProps,
+	Space,
+} from 'antd'
 import { formatDateRangeData } from 'antd-toolkit'
 import { TImage } from 'antd-toolkit/wp'
 import { memo, useMemo, useState } from 'react'
@@ -290,7 +299,50 @@ export const CoursesEdit = () => {
 								)}
 							</div>
 						}
-						headerButtons={() => null}
+						// Issue #357：外部連結按鈕放頁首右側，頁籤列只放頁籤，避免頁籤被收進「⋯」
+						headerButtons={() => (
+							<Space wrap>
+								<Button
+									type="default"
+									href={record?.edit_url}
+									target="_blank"
+									rel="noreferrer"
+								>
+									{__('Open Classic Product Editor', 'power-course')}
+								</Button>
+								{!isExternal && (
+									<Tooltip
+										title={
+											record?.classroom_link
+												? undefined
+												: __(
+														'This course has no chapters yet, the classroom is unavailable.',
+														'power-course'
+													)
+										}
+									>
+										<Button
+											href={record?.classroom_link}
+											target="_blank"
+											rel="noreferrer"
+											type="default"
+											disabled={!record?.classroom_link}
+										>
+											{__('Open Classroom', 'power-course')}
+										</Button>
+									</Tooltip>
+								)}
+
+								<Button
+									href={`${SITE_URL}/${COURSE_PERMALINK_STRUCTURE}/${record?.slug}`}
+									target="_blank"
+									rel="noreferrer"
+									type="default"
+								>
+									{__('View Sales Page', 'power-course')}
+								</Button>
+							</Space>
+						)}
 						saveButtonProps={{
 							...saveButtonProps,
 							children: __('Save', 'power-course'),
@@ -331,52 +383,6 @@ export const CoursesEdit = () => {
 							activeKey={activeKey}
 							onChange={(key) => setActiveKey(key)}
 							items={items}
-							tabBarExtraContent={
-								<>
-									<Button
-										className="ml-4"
-										type="default"
-										href={record?.edit_url}
-										target="_blank"
-										rel="noreferrer"
-									>
-										{__('Open Classic Product Editor', 'power-course')}
-									</Button>
-									{!isExternal && (
-										<Tooltip
-											title={
-												record?.classroom_link
-													? undefined
-													: __(
-															'This course has no chapters yet, the classroom is unavailable.',
-															'power-course'
-														)
-											}
-										>
-											<Button
-												href={record?.classroom_link}
-												target="_blank"
-												rel="noreferrer"
-												className="ml-4"
-												type="default"
-												disabled={!record?.classroom_link}
-											>
-												{__('Open Classroom', 'power-course')}
-											</Button>
-										</Tooltip>
-									)}
-
-									<Button
-										href={`${SITE_URL}/${COURSE_PERMALINK_STRUCTURE}/${record?.slug}`}
-										target="_blank"
-										rel="noreferrer"
-										className="ml-4"
-										type="default"
-									>
-										{__('View Sales Page', 'power-course')}
-									</Button>
-								</>
-							}
 						/>
 					</Edit>
 				</RecordContext.Provider>

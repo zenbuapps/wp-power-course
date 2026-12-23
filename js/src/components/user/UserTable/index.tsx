@@ -367,7 +367,7 @@ const UserTableComponent = ({
 							/>
 						</div>
 
-						<div className="mt-4 flex gap-x-6 justify-between">
+						<div className="mt-4 flex flex-wrap gap-x-6 gap-y-4 justify-between">
 							<div>
 								{/* eslint-disable-next-line jsx-a11y/label-has-associated-control */}
 								<label className="tw-block mb-2">
@@ -399,7 +399,7 @@ const UserTableComponent = ({
 									<GcdItemsTags />
 								</div>
 							)}
-							<div className="flex gap-x-4 self-end">
+							<div className="flex flex-wrap gap-x-4 gap-y-2 self-end">
 								{/* F5/Q6：匯出 CSV（含 billing/shipping 個資）按鈕僅 Administrator 可見 */}
 								<RoleGate capability="admin">
 									<Button
