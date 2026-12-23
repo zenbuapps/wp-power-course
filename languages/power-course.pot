@@ -2,13 +2,13 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Power Course 1.8.26\n"
+"Project-Id-Version: Power Course 1.8.28\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugins/power-course\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"POT-Creation-Date: 2026-12-19T04:42:34.204Z\n"
+"POT-Creation-Date: 2026-12-23T04:26:55.410Z\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: J7 <j7.dev.gg@gmail.com>\n"
 "Language-Team: J7 <j7.dev.gg@gmail.com>\n"
@@ -2460,6 +2460,7 @@ msgstr ""
 #: inc/classes/Api/User.php:123
 #: inc/classes/Api/User.php:151
 #: inc/classes/Resources/AccessPass/Core/Api.php:572
+#: inc/classes/Resources/Chapter/Core/ContentGuard.php:107
 #: inc/classes/Resources/Student/Core/Api.php:87
 msgid "Sorry, you are not allowed to do that."
 msgstr ""
@@ -5709,6 +5710,10 @@ msgstr ""
 msgid "Click \"Stream\" > your video library > \"Security\" > \"DRM\""
 msgstr ""
 
+#: js/src/components/layout/layout.tsx:43
+msgid "Close menu"
+msgstr ""
+
 #: inc/assets/src/events/announcementToggle.ts:86
 #: inc/assets/src/events/toggleContent.ts:19
 msgid "Collapse"
@@ -6158,7 +6163,7 @@ msgstr ""
 msgid "Display price"
 msgstr ""
 
-#: js/src/components/layout/sider.tsx:174
+#: js/src/components/layout/sider.tsx:165
 msgid "Documentation"
 msgstr ""
 
@@ -7592,6 +7597,10 @@ msgstr ""
 
 #: js/src/components/product/ProductAction/index.tsx:45
 msgid "Open course sales page"
+msgstr ""
+
+#: js/src/components/layout/layout.tsx:44
+msgid "Open menu"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/Filter/index.tsx:96

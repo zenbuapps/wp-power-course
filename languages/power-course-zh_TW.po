@@ -2347,6 +2347,7 @@ msgstr "您尚未登入"
 #: inc/classes/Api/User.php:123
 #: inc/classes/Api/User.php:151
 #: inc/classes/Resources/AccessPass/Core/Api.php:572
+#: inc/classes/Resources/Chapter/Core/ContentGuard.php:107
 #: inc/classes/Resources/Student/Core/Api.php:87
 msgid "Sorry, you are not allowed to do that."
 msgstr "抱歉，您沒有執行此操作的權限"
@@ -5534,6 +5535,10 @@ msgstr "清除選取"
 msgid "Click \"Stream\" > your video library > \"Security\" > \"DRM\""
 msgstr "點「Stream」> 你的影片庫 >「Security」>「DRM」"
 
+#: js/src/components/layout/layout.tsx:43
+msgid "Close menu"
+msgstr "關閉選單"
+
 #: inc/assets/src/events/announcementToggle.ts:86
 #: inc/assets/src/events/toggleContent.ts:19
 msgid "Collapse"
@@ -5970,7 +5975,7 @@ msgstr "顯示數量"
 msgid "Display price"
 msgstr "顯示價格"
 
-#: js/src/components/layout/sider.tsx:174
+#: js/src/components/layout/sider.tsx:165
 msgid "Documentation"
 msgstr "說明文件"
 
@@ -7364,6 +7369,10 @@ msgstr "開啟課程教室"
 #: js/src/components/product/ProductAction/index.tsx:45
 msgid "Open course sales page"
 msgstr "開啟課程銷售頁"
+
+#: js/src/components/layout/layout.tsx:44
+msgid "Open menu"
+msgstr "開啟選單"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/Filter/index.tsx:96
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/utils/index.tsx:55

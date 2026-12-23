@@ -2347,6 +2347,7 @@ msgstr "現在ログインしていません。"
 #: inc/classes/Api/User.php:123
 #: inc/classes/Api/User.php:151
 #: inc/classes/Resources/AccessPass/Core/Api.php:572
+#: inc/classes/Resources/Chapter/Core/ContentGuard.php:107
 #: inc/classes/Resources/Student/Core/Api.php:87
 msgid "Sorry, you are not allowed to do that."
 msgstr "申し訳ありませんが、その操作は許可されていません。"
@@ -5534,6 +5535,10 @@ msgstr "選択をクリア"
 msgid "Click \"Stream\" > your video library > \"Security\" > \"DRM\""
 msgstr "「Stream」> 動画ライブラリ >「Security」>「DRM」をクリック"
 
+#: js/src/components/layout/layout.tsx:43
+msgid "Close menu"
+msgstr "メニューを閉じる"
+
 #: inc/assets/src/events/announcementToggle.ts:86
 #: inc/assets/src/events/toggleContent.ts:19
 msgid "Collapse"
@@ -5970,7 +5975,7 @@ msgstr "表示数"
 msgid "Display price"
 msgstr "表示価格"
 
-#: js/src/components/layout/sider.tsx:174
+#: js/src/components/layout/sider.tsx:165
 msgid "Documentation"
 msgstr "ドキュメント"
 
@@ -7364,6 +7369,10 @@ msgstr "コース教室を開く"
 #: js/src/components/product/ProductAction/index.tsx:45
 msgid "Open course sales page"
 msgstr "コース販売ページを開く"
+
+#: js/src/components/layout/layout.tsx:44
+msgid "Open menu"
+msgstr "メニューを開く"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/Filter/index.tsx:96
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/utils/index.tsx:55
