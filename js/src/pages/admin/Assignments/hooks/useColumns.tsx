@@ -17,6 +17,9 @@ import {
 	getStatusLabel,
 } from '../utils'
 
+/** 欄位沒有資料時的顯示（與「附件」欄一致） */
+const EMPTY_CELL = <span className="text-gray-300">-</span>
+
 /**
  * 取得批改列表欄位
  *
@@ -30,20 +33,47 @@ const useColumns = (
 			{
 				title: __('Student', 'power-course'),
 				dataIndex: 'customer_name',
-				render: (_value: string | null, record: TSubmissionRecord) => (
-					<div>
-						<div>{record.customer_name}</div>
-						<div className="text-xs text-gray-400">{record.customer_email}</div>
-					</div>
-				),
+				render: (_value: string | null, record: TSubmissionRecord) => {
+					// 學員帳號被刪除時後端 LEFT JOIN 不到 wp_users，姓名與 Email 皆為 null（#380）
+					if (!record.customer_name && !record.customer_email) {
+						return (
+							<span className="text-gray-400">
+								{__('(Deleted user)', 'power-course')}
+							</span>
+						)
+					}
+
+					return (
+						<div>
+							<div>{record.customer_name || EMPTY_CELL}</div>
+							<div className="text-xs text-gray-400">
+								{record.customer_email}
+							</div>
+						</div>
+					)
+				},
 			},
 			{
 				title: __('Course', 'power-course'),
 				dataIndex: 'course_title',
+				render: (_value: string | null, record: TSubmissionRecord) => {
+					// 課程商品被刪除時 course_id 與 course_title 皆為 null（#380）
+					if (!record.course_id) {
+						return (
+							<span className="text-gray-400">
+								{__('(Deleted course)', 'power-course')}
+							</span>
+						)
+					}
+
+					return record.course_title || EMPTY_CELL
+				},
 			},
 			{
 				title: __('Assignment', 'power-course'),
 				dataIndex: 'assignment_title',
+				render: (_value: string | null, record: TSubmissionRecord) =>
+					record.assignment_title || EMPTY_CELL,
 			},
 			{
 				title: __('Submitted at', 'power-course'),

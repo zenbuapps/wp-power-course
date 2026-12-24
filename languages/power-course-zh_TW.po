@@ -52,7 +52,7 @@ msgstr "課程管理 | %s"
 #: js/src/hooks/useEditorDrawer.tsx:18
 #: js/src/hooks/useEditorDrawer.tsx:31
 #: js/src/pages/admin/Analytics/Filter/index.tsx:191
-#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:41
+#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:57
 #: js/src/pages/admin/Courses/List/Table/index.tsx:107
 #: js/src/pages/admin/Settings/AutoGrant/index.tsx:73
 msgid "Course"
@@ -3031,7 +3031,7 @@ msgid "Assignments"
 msgstr "作業"
 
 #: inc/classes/Resources/Assignment/Core/CPT.php:42
-#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:45
+#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:73
 msgid "Assignment"
 msgstr "作業"
 
@@ -4527,8 +4527,8 @@ msgid "Confirm purchase"
 msgstr "確認購買"
 
 #: inc/templates/course-product-entry.php:101
-#: inc/templates/pages/classroom/body.php:189
-#: inc/templates/pages/classroom/body.php:190
+#: inc/templates/pages/classroom/body.php:202
+#: inc/templates/pages/classroom/body.php:203
 #: inc/assets/src/events/linearViewing.ts:75
 msgid "Close"
 msgstr "關閉"
@@ -4543,15 +4543,15 @@ msgstr "您尚未購買此課程，無法存取"
 msgid "Course has not started yet. It will begin on %1$s"
 msgstr "課程尚未開始，將於 %1$s 開始"
 
-#: inc/templates/pages/classroom/body.php:68
+#: inc/templates/pages/classroom/body.php:81
 msgid "Menu"
 msgstr "選單"
 
-#: inc/templates/pages/classroom/body.php:75
+#: inc/templates/pages/classroom/body.php:88
 msgid "Admin preview mode"
 msgstr "管理員預覽模式"
 
-#: inc/templates/pages/classroom/body.php:164
+#: inc/templates/pages/classroom/body.php:177
 #. translators: 1: 最後修改時間
 #, php-format
 msgid "Last modified: %1$s"
@@ -4757,6 +4757,15 @@ msgstr "：預設情況下，課程的存取期間將會跟隨此銷售方案中
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:209
 msgid ": You may leave this course unlinked. If this course is not linked, course access will not be granted automatically, and it can be used as an add-on product"
 msgstr "：您可以選擇不連結此課程。若此課程未連結，將不會自動授予課程存取權，可作為附加商品使用"
+
+#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:64
+msgid "(Deleted course)"
+msgstr "（已刪除的課程）"
+
+#: js/src/pages/admin/Assignments/components/StudentOverview.tsx:32
+#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:41
+msgid "(Deleted user)"
+msgstr "（已刪除的使用者）"
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:109
 #. 1: 成功筆數, 2: 失敗筆數
@@ -5219,7 +5228,7 @@ msgid "Attached products"
 msgstr "已掛載商品數"
 
 #: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:73
-#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:62
+#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:92
 msgid "Attachments"
 msgstr "附件"
 
@@ -5585,7 +5594,7 @@ msgstr "收合討論"
 msgid "Columns"
 msgstr "欄位"
 
-#: inc/assets/src/events/comment/components/CommentItem.ts:185
+#: inc/assets/src/events/comment/components/CommentItem.ts:187
 msgid "Comment hidden"
 msgstr "評論已隱藏"
 
@@ -5982,7 +5991,7 @@ msgstr "刪除時會一併移除子小節"
 msgid "Descending (DESC)"
 msgstr "降冪 (DESC)"
 
-#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:102
+#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:132
 msgid "Details"
 msgstr "詳情"
 
@@ -6008,7 +6017,7 @@ msgstr "確定停用此課程通行證？"
 msgid "Disabled"
 msgstr "已停用"
 
-#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:90
+#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:120
 msgid "Discussion"
 msgstr "討論"
 
@@ -6695,7 +6704,7 @@ msgstr "您已儲存了嗎？"
 msgid "hidden"
 msgstr "隱藏"
 
-#: inc/assets/src/events/comment/components/CommentItem.ts:190
+#: inc/assets/src/events/comment/components/CommentItem.ts:192
 msgid "Hide"
 msgstr "隱藏"
 
@@ -7164,7 +7173,7 @@ msgstr "下移"
 msgid "Move this announcement to trash?"
 msgstr "確定要將這則公告移到垃圾桶嗎？"
 
-#: inc/assets/src/events/comment/components/CommentItem.ts:191
+#: inc/assets/src/events/comment/components/CommentItem.ts:193
 msgid "Move to trash"
 msgstr "移至垃圾桶"
 
@@ -7912,7 +7921,7 @@ msgstr "已註冊 %s"
 
 #: js/src/components/teacher/TeacherTable/hooks/useColumns.tsx:74
 #: js/src/components/user/UserTable/hooks/useColumns.tsx:84
-#: js/src/pages/admin/Assignments/components/StudentOverview.tsx:33
+#: js/src/pages/admin/Assignments/components/StudentOverview.tsx:42
 #: js/src/pages/admin/Teachers/Edit/Detail/index.tsx:75
 #: js/src/pages/admin/Teachers/Edit/Detail/index.tsx:76
 msgid "Registered at"
@@ -7978,7 +7987,7 @@ msgstr "可修復"
 msgid "Replay chapter"
 msgstr "重看本章"
 
-#: inc/assets/src/events/comment/components/CommentItem.ts:189
+#: inc/assets/src/events/comment/components/CommentItem.ts:191
 msgid "Reply"
 msgstr "回覆"
 
@@ -8345,7 +8354,7 @@ msgstr "簡短描述"
 msgid "Shortcodes"
 msgstr "短代碼"
 
-#: inc/assets/src/events/comment/components/CommentItem.ts:190
+#: inc/assets/src/events/comment/components/CommentItem.ts:192
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:100
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:126
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:156
@@ -8562,7 +8571,7 @@ msgstr "縣市"
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:97
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:94
 #: js/src/pages/admin/AccessPasses/List/index.tsx:102
-#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:53
+#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:83
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:144
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:67
 #: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:32
@@ -8616,7 +8625,7 @@ msgstr "全店門檻 (%s)"
 #: js/src/components/user/UserTable/hooks/useColumns.tsx:59
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:242
 #: js/src/pages/admin/Assignments/components/SubmissionThread.tsx:61
-#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:31
+#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:34
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:267
 msgid "Student"
 msgstr "學員"
@@ -8657,7 +8666,7 @@ msgstr "繳交內容"
 msgid "Submission details"
 msgstr "繳交詳情"
 
-#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:49
+#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:79
 msgid "Submitted at"
 msgstr "繳交時間"
 
@@ -9068,7 +9077,7 @@ msgstr "影片播放器"
 msgid "View bundles"
 msgstr "查看銷售方案"
 
-#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:106
+#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:136
 #: js/src/pages/admin/Emails/List/JsonHealth/index.tsx:42
 msgid "View details"
 msgstr "查看詳情"
@@ -9519,31 +9528,31 @@ msgctxt "assignment grading time unit"
 msgid "sec"
 msgstr "秒"
 
-#: js/src/pages/admin/Assignments/components/StudentOverview.tsx:71
+#: js/src/pages/admin/Assignments/components/StudentOverview.tsx:80
 #. 1: 已完成章節數, 2: 章節總數, 3: 完成百分比（含 % 符號）
 msgctxt "assignment student overview"
 msgid "Completed %1$s / %2$s chapters (%3$s)"
 msgstr "已完成 %1$s / %2$s 章節（%3$s）"
 
-#: js/src/pages/admin/Assignments/components/StudentOverview.tsx:62
+#: js/src/pages/admin/Assignments/components/StudentOverview.tsx:71
 #. %s: 未通過筆數
 msgctxt "assignment student overview"
 msgid "Failed: %s"
 msgstr "未通過：%s"
 
-#: js/src/pages/admin/Assignments/components/StudentOverview.tsx:55
+#: js/src/pages/admin/Assignments/components/StudentOverview.tsx:64
 #. %s: 已通過筆數
 msgctxt "assignment student overview"
 msgid "Passed: %s"
 msgstr "已通過：%s"
 
-#: js/src/pages/admin/Assignments/components/StudentOverview.tsx:48
+#: js/src/pages/admin/Assignments/components/StudentOverview.tsx:57
 #. %s: 待批改筆數
 msgctxt "assignment student overview"
 msgid "Pending: %s"
 msgstr "待批改：%s"
 
-#: js/src/pages/admin/Assignments/components/StudentOverview.tsx:41
+#: js/src/pages/admin/Assignments/components/StudentOverview.tsx:50
 #. %s: 已繳交筆數
 msgctxt "assignment student overview"
 msgid "Submitted: %s"
