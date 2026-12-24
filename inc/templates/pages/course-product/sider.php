@@ -27,6 +27,19 @@ if ( ! ( $product instanceof \WC_Product ) ) {
 // 檢查 enable_bundles_sticky
 $enable_bundles_sticky = $product->get_meta( 'enable_bundles_sticky' ) === 'yes';
 
+// md（Powerhouse 斷點 810px）以下右欄排到主欄下方，左右內距要跟主欄（px-4，16px）一致，購買卡才會與標題、頁籤對齊；
+// md 以上維持 px-2。樣式寫在這裡而不是加 Tailwind class：class 由 Powerhouse 的 CSS 提供，新 class 需要 Powerhouse 重建。
+// 選擇器加 #tw（前台 <html id="tw">）是為了蓋過 Powerhouse 的 `#tw .px-2`
+?>
+<style>
+	@media (max-width: 809.98px) {
+		#tw #course-pricing {
+			padding-left: 1rem;
+			padding-right: 1rem;
+		}
+	}
+</style>
+<?php
 printf(
 /*html*/'<div id="course-pricing" class="w-full md:!w-[24rem] flex flex-col gap-6 px-2 %s">
 ',

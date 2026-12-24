@@ -48,12 +48,13 @@ foreach ($children as $child) {
 		);
 }
 
+// 頭像外層加 z-0 建立自己的 stacking context，避免 img 的 z-20 蓋過吸頂影片（z-[15]）
 printf(
 /*html*/'
 <div class="%1$s">
 	<div class="flex gap-4">
 		<div class="w-10">
-			<div class="size-10 rounded-full overflow-hidden relative">
+			<div class="size-10 rounded-full overflow-hidden relative z-0">
 				<img src="%2$s" class="w-full h-full object-cover relative z-20" loading="lazy" decoding="async">
 				<div class="absolute top-0 left-0 w-full h-full bg-gray-400 animate-pulse z-10"></div>
 			</div>
