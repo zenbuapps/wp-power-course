@@ -26,8 +26,17 @@ const StudentOverviewComponent = ({ overview }: TStudentOverviewProps) => {
 				{__('Student overview', 'power-course')}
 			</div>
 
-			<div>{user.name}</div>
-			<div className="text-gray-500">{user.email}</div>
+			{/* 學員帳號被刪除時後端回傳的 name / email 皆為 null（#380） */}
+			{!user.name && !user.email ? (
+				<div className="text-gray-400">
+					{__('(Deleted user)', 'power-course')}
+				</div>
+			) : (
+				<>
+					<div>{user.name || <span className="text-gray-300">-</span>}</div>
+					<div className="text-gray-500">{user.email}</div>
+				</>
+			)}
 			{!!user.registered_at && (
 				<div className="text-gray-500">
 					{`${__('Registered at', 'power-course')} ${user.registered_at}`}
