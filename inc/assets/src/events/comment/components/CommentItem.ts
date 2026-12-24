@@ -170,10 +170,12 @@ export class CommentItem {
 		const comment_type = this.appInstance.comment_type
 		const can_reply = !(comment_type === 'review' && user_role === 'user')
 
+		// 頭像外層加 z-0 建立自己的 stacking context，
+		// 讓 img 的 z-20／骨架的 z-10 只在頭像內比較，不會蓋過吸頂影片（z-[15]）
 		this.$element.html(/*html*/ `
 			<div class="relative p-6 mt-2 rounded ${bgColor} ${this._props.comment_approved === '0' ? 'border-2 border-dashed border-base-300' : ''} ${is_trash ? 'border-2 border-dashed border-error' : ''}">
 				<div class="flex gap-4">
-					<div class="size-10 rounded-full overflow-hidden relative">
+					<div class="size-10 rounded-full overflow-hidden relative z-0">
 						<img src="${user.avatar_url}" loading="lazy" class="w-full h-full object-cover relative z-20">
 						<div class="absolute top-0 left-0 w-full h-full bg-base-300 animate-pulse z-10"></div>
 					</div>

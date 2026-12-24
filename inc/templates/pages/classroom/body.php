@@ -41,6 +41,19 @@ $video_info = \get_post_meta( $chapter_id, 'chapter_video', true );
 $next_post_id  = ChapterUtils::get_next_post_id( $chapter_id );
 $next_post_url = $next_post_id ? ( \get_permalink( $next_post_id ) ?: '' ) : '';
 
+// lg（Powerhouse 斷點 1080px）以下，標題列的「前往下一個章節／標記為完成」操作列是 fixed 貼在畫面底部，
+// 內容區底部要預留操作列高度（含 iOS safe-area），否則最後一行「最後修改」會被蓋住；
+// lg 以上操作列改回 relative，不額外留白。
+// 樣式刻意寫在這裡而不是加 Tailwind class：class 由 Powerhouse 的 CSS 提供，新 class 需要 Powerhouse 重建（同 classroom/sider.php）
+?>
+<style>
+	@media (max-width: 1079.98px) {
+		#pc-classroom-body {
+			padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px));
+		}
+	}
+</style>
+<?php
 echo '<div id="pc-classroom-body" class="w-full bg-base-100 lg:pl-[25rem]">';
 
 Plugin::load_template(
