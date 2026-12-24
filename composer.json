@@ -33,14 +33,15 @@
 	"config": {
 		"allow-plugins": {
 			"dealerdirect/phpcodesniffer-composer-installer": true,
-			"phpstan/extension-installer": true
+			"phpstan/extension-installer": true,
+			"automattic/jetpack-autoloader": false
 		}
 	},
 	"require": {
 		"kucrut/vite-for-wp": "^0.8",
 		"j7-dev/wp-plugin-trait": "^0.2.23",
 		"wordpress/abilities-api": "^0.4",
-		"wordpress/mcp-adapter": "^0.4"
+		"wordpress/mcp-adapter": "^0.7.4"
 	},
 	"require-dev": {
 		"squizlabs/php_codesniffer": "@stable",
