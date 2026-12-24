@@ -74,6 +74,7 @@ final class Bootstrap {
 		\add_action( 'admin_init', [ AbstractTable::class, 'maybe_upgrade' ] );
 
 		// 初始化 MCP Adapter singleton（自動掛 rest_api_init / init hooks）
+		// 0.7+ 以內附函式庫載入時的 deprecation notice 由 McpServer::maybe_define_adapter_version_constant() 預先避免
 		if ( class_exists( \WP\MCP\Core\McpAdapter::class ) ) {
 			\WP\MCP\Core\McpAdapter::instance();
 		}

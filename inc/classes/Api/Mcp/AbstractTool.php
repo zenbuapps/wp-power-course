@@ -261,8 +261,10 @@ abstract class AbstractTool {
 				// 走正規化後的 slug，與 Server::register_categories() 註冊的 slug 對齊（Issue #259）
 				'category'            => $this->get_category_slug(),
 				'input_schema'        => $this->get_input_schema(),
-				'execute_callback'    => function ( array $input ): mixed {
-					return $this->run( $input );
+				// 不對 $input 宣告 array 型別：無參數呼叫時 Abilities API 可能傳 null（mcp-adapter 0.6+ 才會補成空陣列），
+				// 型別宣告會讓 PHP 在綁定參數當下丟 TypeError
+				'execute_callback'    => function ( $input = [] ): mixed {
+					return $this->run( is_array( $input ) ? $input : [] );
 				},
 				'permission_callback' => function (): bool {
 					return $this->permission_callback();

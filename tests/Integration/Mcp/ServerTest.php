@@ -149,4 +149,38 @@ class ServerTest extends IntegrationTestCase {
 
 		$this->assertTrue( true, 'bootstrap() 已安全略過非物件參數' );
 	}
+
+	/**
+	 * 迴歸測試：內附的 mcp-adapter 必須 >= 0.7.2
+	 *
+	 * WooCommerce 11.4 的 McpAdapterVersionNotice 會讀 `McpAdapter::VERSION`，
+	 * 低於 0.7.2 就在後台顯示「Power Course 載入的是 0.4.1 版」警告。
+	 *
+	 * @group smoke
+	 */
+	public function test_bundled_adapter_version_is_at_least_0_7_2(): void {
+		$this->assertTrue( Server::is_own_adapter_loaded(), '測試環境載入的 McpAdapter 應來自 Power Course 的 vendor/' );
+		$this->assertTrue(
+			version_compare( Server::get_loaded_adapter_version(), '0.7.2', '>=' ),
+			'內附 mcp-adapter 版本應 >= 0.7.2，實際為 ' . Server::get_loaded_adapter_version()
+		);
+	}
+
+	/**
+	 * 迴歸測試：adapter init 前必須已定義 WP_MCP_VERSION
+	 *
+	 * 否則 mcp-adapter 0.7+ 會丟 bundled-library deprecation notice，
+	 * WP_DEBUG_DISPLAY 站的 REST 回應會被 notice 污染。
+	 *
+	 * @group edge
+	 */
+	public function test_adapter_version_constant_defined_before_adapter_init(): void {
+		$this->assertSame( 1, has_action( 'rest_api_init', [ Server::class, 'maybe_define_adapter_version_constant' ] ) );
+		$this->assertSame( 1, has_action( 'init', [ Server::class, 'maybe_define_adapter_version_constant' ] ) );
+
+		Server::maybe_define_adapter_version_constant();
+
+		$this->assertTrue( defined( 'WP_MCP_VERSION' ), 'WP_MCP_VERSION 應已定義' );
+		$this->assertSame( Server::get_loaded_adapter_version(), constant( 'WP_MCP_VERSION' ) );
+	}
 }

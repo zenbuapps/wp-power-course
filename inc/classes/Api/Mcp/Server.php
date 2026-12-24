@@ -63,6 +63,11 @@ final class Server {
 		add_action( 'wp_abilities_api_init', [ $this, 'register_abilities' ] );
 		add_action( 'mcp_adapter_init', [ $this, 'bootstrap' ] );
 
+		// mcp-adapter >= 0.7 以內附函式庫方式載入時，init 會丟一則 deprecation notice；
+		// 在 adapter init（rest_api_init:15 / WP-CLI 的 init:20）之前補上版本常數，避免 notice 污染 REST JSON
+		add_action( 'rest_api_init', [ __CLASS__, 'maybe_define_adapter_version_constant' ], 1 );
+		add_action( 'init', [ __CLASS__, 'maybe_define_adapter_version_constant' ], 1 );
+
 		// Bearer Token 認證：讓外部 MCP client 可透過 Token 存取 REST API
 		new BearerAuth();
 	}
@@ -161,6 +166,39 @@ final class Server {
 
 		$enabled_tools = $this->filter_registered_abilities( $this->get_enabled_tools() );
 
+		/*
+		* 多個外掛各自內附不同版本 mcp-adapter 時（未 scope、共用 `WP\MCP` namespace），
+		* 實際載入的類別可能來自別人的舊版副本、甚至新舊混雜。
+		* `mcp_adapter_init` 在 rest_api_init 觸發，這裡若拋出例外會讓整站 REST API 500，
+		* 所以建立 server 失敗只記 log、不往外拋：最多是「Power Course 的 MCP 不可用」。
+		*/
+		try {
+			$this->create_server( $adapter, $enabled_tools );
+		} catch ( \Throwable $th ) {
+			if ( defined( 'WP_DEBUG' ) && WP_DEBUG ) {
+				error_log( // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log -- 僅 WP_DEBUG 下輸出，供開發者診斷 adapter 版本衝突
+					sprintf(
+						'[power-course][MCP] 建立 MCP server 失敗（載入的 mcp-adapter 版本：%1$s）：%2$s',
+						self::get_loaded_adapter_version(),
+						$th->getMessage()
+					)
+				);
+			}
+		}
+	}
+
+	/**
+	 * 呼叫 adapter 建立 power-course-mcp server
+	 *
+	 * `create_server()` 的簽名自 mcp-adapter 0.3 起未變（0.7.x 仍相同），
+	 * 故別的外掛先載入較舊 / 較新的 adapter 時也能共用同一段呼叫。
+	 *
+	 * @param McpAdapter $adapter       MCP Adapter 實例
+	 * @param string[]   $enabled_tools 已啟用且已註冊的 ability 名稱
+	 * @phpstan-param list<string> $enabled_tools
+	 * @return void
+	 */
+	private function create_server( McpAdapter $adapter, array $enabled_tools ): void {
 		$adapter->create_server(
 			self::SERVER_ID,
 			self::ROUTE_NAMESPACE,
@@ -175,6 +213,62 @@ final class Server {
 			[],               // resources
 			[]                // prompts
 		);
+	}
+
+	/**
+	 * 內附 adapter 時預先定義 `WP_MCP_VERSION`，避免 mcp-adapter 0.7+ 的 bundled-library deprecation notice
+	 *
+	 * 自 mcp-adapter 0.7.0 起，`McpAdapter::init()` 若發現沒有 `WP_MCP_VERSION` 常數
+	 * （代表沒裝官方 MCP Adapter 外掛），會先呼叫 `_deprecated_function()`，再自己
+	 * `define( 'WP_MCP_VERSION', self::VERSION )`。Power Course 刻意內附 adapter
+	 * （不要求站長另裝外掛），這則提示對站長沒有可行動的意義，卻會：
+	 * 1. 在 WP_DEBUG_DISPLAY 開啟時把 notice 印進 REST 回應，讓前端 JSON 解析失敗；
+	 * 2. 讓 PHPUnit 把「第一個觸發 rest_api_init 的測試」判為 unexpected deprecation。
+	 *
+	 * 這裡只做 adapter 自己下一行也會做的事（定義同值常數），差別只在不丟 notice。守門條件：
+	 * - 常數已存在（官方外掛已啟用、或 adapter 已 init）→ 不動；
+	 * - 實際載入的 McpAdapter 不是 Power Course vendor 那份 → 不動，不替別的外掛遮掩。
+	 *
+	 * 官方外掛在載入外掛檔時（遠早於 init / rest_api_init）就會定義此常數，不會與這裡重複定義。
+	 *
+	 * @return void
+	 */
+	public static function maybe_define_adapter_version_constant(): void {
+		if ( defined( 'WP_MCP_VERSION' ) || ! self::is_own_adapter_loaded() ) {
+			return;
+		}
+		define( 'WP_MCP_VERSION', self::get_loaded_adapter_version() );
+	}
+
+	/**
+	 * 目前載入的 `WP\MCP\Core\McpAdapter` 是否來自 Power Course 自己的 vendor/
+	 *
+	 * @return bool
+	 */
+	public static function is_own_adapter_loaded(): bool {
+		if ( ! class_exists( McpAdapter::class, false ) ) {
+			return false;
+		}
+
+		$file = ( new \ReflectionClass( McpAdapter::class ) )->getFileName();
+		if ( ! is_string( $file ) ) {
+			return false;
+		}
+
+		$vendor_dir = \wp_normalize_path( dirname( __DIR__, 4 ) . '/vendor/' );
+		return str_starts_with( \wp_normalize_path( $file ), $vendor_dir );
+	}
+
+	/**
+	 * 取得目前實際載入的 mcp-adapter 版本（可能是其他外掛的副本）
+	 *
+	 * @return string 版本字串；未載入或舊版無常數時回傳 'unknown'
+	 */
+	public static function get_loaded_adapter_version(): string {
+		if ( ! class_exists( McpAdapter::class ) || ! defined( McpAdapter::class . '::VERSION' ) ) {
+			return 'unknown';
+		}
+		return McpAdapter::VERSION;
 	}
 
 	/**
@@ -216,11 +310,11 @@ final class Server {
 	 * WP_DEBUG 開啟時仍會寫一行彙總，讓開發者看得到問題、正式站則保持安靜。
 	 *
 	 * @param string[] $ability_names 待檢查的 ability 名稱清單。
-	 * @return string[] 實際已註冊的 ability 名稱清單。
+	 * @return list<string> 實際已註冊的 ability 名稱清單。
 	 */
 	private function filter_registered_abilities( array $ability_names ): array {
 		if ( ! function_exists( 'wp_get_ability' ) ) {
-			return $ability_names;
+			return array_values( $ability_names );
 		}
 
 		$registered = [];
