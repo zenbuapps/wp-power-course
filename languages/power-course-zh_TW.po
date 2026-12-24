@@ -2946,7 +2946,7 @@ msgstr "公告已還原"
 #: inc/classes/Resources/Announcement/Core/CPT.php:52
 #: inc/classes/Resources/Announcement/Core/CPT.php:59
 #: inc/templates/pages/course-product/announcement.php:58
-#: js/src/pages/admin/Courses/Edit/index.tsx:235
+#: js/src/pages/admin/Courses/Edit/index.tsx:236
 msgid "Announcements"
 msgstr "課程公告"
 
@@ -4518,7 +4518,7 @@ msgstr "您仍要購買嗎？"
 #: js/src/pages/admin/Emails/List/JsonHealth/Item/index.tsx:81
 #: js/src/pages/admin/Settings/Ai/Tokens/CreateTokenModal.tsx:66
 #: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:42
-#: js/src/pages/admin/Teachers/Edit/index.tsx:113
+#: js/src/pages/admin/Teachers/Edit/index.tsx:118
 msgid "Cancel"
 msgstr "取消"
 
@@ -4654,7 +4654,7 @@ msgid "Watch time"
 msgstr "觀看時間"
 
 #: inc/templates/pages/course-product/body.php:121
-#: js/src/pages/admin/Courses/Edit/index.tsx:247
+#: js/src/pages/admin/Courses/Edit/index.tsx:248
 #: js/src/pages/admin/Students/index.tsx:13
 #: js/src/resources/index.tsx:47
 msgid "Students"
@@ -4889,7 +4889,7 @@ msgstr "%s 上傳成功，處理完成後將以 Email 通知管理員"
 msgid "※ A mistyped date (e.g. 2025.1.1) means forever, and imports cannot be undone. Test with 2–3 rows first."
 msgstr "※ 日期打錯（如 2025.1.1）會變成永久可看，且匯入無法復原，請先用 2～3 筆試。"
 
-#: js/src/pages/admin/Settings/General/index.tsx:275
+#: js/src/pages/admin/Settings/General/index.tsx:285
 msgid "※ Do this for every library with course videos. Menu names may differ; follow the Bunny dashboard."
 msgstr "※ 每個放課程影片的影片庫都要關；選單名稱以 Bunny 後台為準。"
 
@@ -5131,7 +5131,7 @@ msgstr "發生錯誤"
 msgid "An error occurred. Please try again later"
 msgstr "發生錯誤，請稍後再試"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:253
+#: js/src/pages/admin/Courses/Edit/index.tsx:254
 #: js/src/resources/index.tsx:97
 msgid "Analytics"
 msgstr "分析"
@@ -5260,13 +5260,10 @@ msgstr "可使用至 %s"
 msgid "Available variables"
 msgstr "可用變數"
 
-#: js/src/pages/admin/Settings/General/index.tsx:191
-msgid ""
-"Available variables: {display_name} {email} {ip} {username} {post_title}. Also supports \\\n"
-" for line breaks."
-msgstr ""
-"可用變數：{display_name} {email} {ip} {username} {post_title}。也支援 \\\n"
-" 換行。"
+#: js/src/pages/admin/Settings/General/index.tsx:194
+#. %s: 換行符號 \n
+msgid "Available variables: {display_name} {email} {ip} {username} {post_title}. Also supports %s for line breaks."
+msgstr "可用變數：{display_name} {email} {ip} {username} {post_title}。也支援 %s 換行。"
 
 #: js/src/pages/admin/Settings/General/index.tsx:119
 msgid "Available variables: {display_name} {email} {ip} {username} {post_title}. Also supports <br /> for line breaks."
@@ -5413,7 +5410,7 @@ msgstr "銷售方案類型"
 msgid "Bundle Type Display Text"
 msgstr "銷售方案類型顯示文字"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:213
+#: js/src/pages/admin/Courses/Edit/index.tsx:214
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:388
 msgid "Bundles"
 msgstr "銷售方案"
@@ -5446,7 +5443,7 @@ msgstr "依季"
 msgid "By week"
 msgstr "依週"
 
-#: js/src/pages/admin/Settings/General/index.tsx:241
+#: js/src/pages/admin/Settings/General/index.tsx:251
 msgid "Can't see the video watermark?"
 msgstr "看不到影片浮水印？"
 
@@ -5500,7 +5497,7 @@ msgstr "直接修改密碼"
 msgid "Changes here take effect immediately, no save required"
 msgstr "此處變更會立即生效，無須儲存"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:222
+#: js/src/pages/admin/Courses/Edit/index.tsx:223
 msgid "Chapter management"
 msgstr "章節管理"
 
@@ -5563,7 +5560,7 @@ msgstr "Claude Code（JSON）"
 msgid "Clear selection"
 msgstr "清除選取"
 
-#: js/src/pages/admin/Settings/General/index.tsx:267
+#: js/src/pages/admin/Settings/General/index.tsx:277
 msgid "Click \"Stream\" > your video library > \"Security\" > \"DRM\""
 msgstr "點「Stream」> 你的影片庫 >「Security」>「DRM」"
 
@@ -5749,7 +5746,7 @@ msgstr "課程封面圖片"
 msgid "Course Cover Video"
 msgstr "課程封面影片"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:201
+#: js/src/pages/admin/Courses/Edit/index.tsx:202
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:173
 msgid "Course Description"
 msgstr "課程描述"
@@ -5789,7 +5786,7 @@ msgstr "課程名稱"
 msgid "Course pricing"
 msgstr "課程定價"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:207
+#: js/src/pages/admin/Courses/Edit/index.tsx:208
 msgid "Course Pricing"
 msgstr "課程定價"
 
@@ -5928,7 +5925,7 @@ msgid "day"
 msgstr "天"
 
 #: js/src/pages/admin/Settings/General/index.tsx:140
-#: js/src/pages/admin/Settings/General/index.tsx:212
+#: js/src/pages/admin/Settings/General/index.tsx:222
 msgid "Default"
 msgstr "預設"
 
@@ -6041,7 +6038,7 @@ msgid "Downloadable"
 msgstr "可下載"
 
 #: js/src/components/chapters/Edit.tsx:91
-#: js/src/pages/admin/Courses/Edit/index.tsx:371
+#: js/src/pages/admin/Courses/Edit/index.tsx:372
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:184
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:126
 #: js/src/utils/constants.ts:20
@@ -6049,7 +6046,7 @@ msgstr "可下載"
 msgid "Draft"
 msgstr "草稿"
 
-#: js/src/pages/admin/Settings/General/index.tsx:244
+#: js/src/pages/admin/Settings/General/index.tsx:254
 msgid "DRM on a Bunny video library blocks the watermark. Turn it off:"
 msgstr "Bunny 影片庫開了 DRM 會擋住浮水印，請關掉："
 
@@ -6086,7 +6083,7 @@ msgstr "時長"
 msgid "e.g. Claude Code — my laptop"
 msgstr "例如：Claude Code — 我的筆電"
 
-#: js/src/pages/admin/Settings/General/index.tsx:236
+#: js/src/pages/admin/Settings/General/index.tsx:246
 msgid "e.g., courses"
 msgstr "例如：courses"
 
@@ -6114,7 +6111,7 @@ msgid "Edit student"
 msgstr "編輯學員"
 
 #: js/src/components/user/StudentEditModal/index.tsx:228
-#: js/src/pages/admin/Teachers/Edit/index.tsx:106
+#: js/src/pages/admin/Teachers/Edit/index.tsx:111
 msgid "Edit user"
 msgstr "編輯用戶"
 
@@ -6326,11 +6323,11 @@ msgstr "匯出學員為 CSV"
 msgid "Export students CSV"
 msgstr "匯出學員 CSV"
 
-#: js/src/pages/admin/Settings/General/index.tsx:223
+#: js/src/pages/admin/Settings/General/index.tsx:233
 msgid "Extend course sales page permalink settings"
 msgstr "延伸課程銷售頁固定網址設定"
 
-#: js/src/pages/admin/Settings/General/index.tsx:227
+#: js/src/pages/admin/Settings/General/index.tsx:237
 msgid "Extend the permalink structure of the course sales page"
 msgstr "延伸課程銷售頁的固定網址結構"
 
@@ -6557,7 +6554,7 @@ msgstr "跟隨訂閱 #%s"
 msgid "Follows subscription #123; stops when it ends"
 msgstr "跟著訂閱 #123，停訂就不能看"
 
-#: js/src/pages/admin/Settings/General/index.tsx:231
+#: js/src/pages/admin/Settings/General/index.tsx:241
 msgid "For example, if you enter 'courses', users visiting courses/{slug} can also see the course sales page."
 msgstr "例如：若您輸入「courses」，使用者拜訪 courses/{slug} 也能看到該課程銷售頁。"
 
@@ -6614,7 +6611,7 @@ msgstr "一般"
 msgid "General settings"
 msgstr "一般設定"
 
-#: js/src/pages/admin/Teachers/Edit/index.tsx:135
+#: js/src/pages/admin/Teachers/Edit/index.tsx:140
 msgid "Go to classic user edit page"
 msgstr "前往傳統用戶編輯介面"
 
@@ -7034,7 +7031,7 @@ msgstr "載入 Token 中…"
 msgid "Loading..."
 msgstr "載入中..."
 
-#: js/src/pages/admin/Settings/General/index.tsx:252
+#: js/src/pages/admin/Settings/General/index.tsx:262
 msgid "Log in to <a>dash.bunny.net</a>"
 msgstr "登入 <a>dash.bunny.net</a>"
 
@@ -7313,7 +7310,7 @@ msgstr "尚無評論"
 msgid "No student data under current filter conditions"
 msgstr "目前篩選條件下無學員資料"
 
-#: js/src/pages/admin/Assignments/components/SubmissionTable.tsx:46
+#: js/src/pages/admin/Assignments/components/SubmissionTable.tsx:57
 msgid "No submissions"
 msgstr "尚無繳交紀錄"
 
@@ -7445,11 +7442,11 @@ msgstr "糟糕，發生錯誤，請再試一次"
 msgid "Open Bunny media library"
 msgstr "開啟 Bunny 媒體庫"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:311
+#: js/src/pages/admin/Courses/Edit/index.tsx:312
 msgid "Open Classic Product Editor"
 msgstr "開啟傳統商品編輯器"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:331
+#: js/src/pages/admin/Courses/Edit/index.tsx:332
 msgid "Open Classroom"
 msgstr "開啟教室"
 
@@ -7483,7 +7480,7 @@ msgstr "訂單總額"
 msgid "Other fields"
 msgstr "其他欄位"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:241
+#: js/src/pages/admin/Courses/Edit/index.tsx:242
 msgid "Other Settings"
 msgstr "其他設定"
 
@@ -7835,7 +7832,7 @@ msgstr "發佈起始時間"
 msgid "Publish Time"
 msgstr "發布時間"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:370
+#: js/src/pages/admin/Courses/Edit/index.tsx:371
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:183
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:119
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:125
@@ -7862,7 +7859,7 @@ msgstr "購買限制"
 msgid "Purchase note"
 msgstr "購買備註"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:228
+#: js/src/pages/admin/Courses/Edit/index.tsx:229
 msgid "Q&A Settings"
 msgstr "問與答設定"
 
@@ -8103,10 +8100,10 @@ msgstr "銷售量（前 80%）"
 #: js/src/components/user/StudentEditModal/index.tsx:219
 #: js/src/hooks/useUserFormDrawer.tsx:171
 #: js/src/pages/admin/AccessPasses/Edit/index.tsx:123
-#: js/src/pages/admin/Courses/Edit/index.tsx:348
+#: js/src/pages/admin/Courses/Edit/index.tsx:349
 #: js/src/pages/admin/Settings/Ai/index.tsx:110
 #: js/src/pages/admin/Settings/index.tsx:104
-#: js/src/pages/admin/Teachers/Edit/index.tsx:93
+#: js/src/pages/admin/Teachers/Edit/index.tsx:98
 msgid "Save"
 msgstr "儲存"
 
@@ -8780,7 +8777,7 @@ msgstr "此章節尚未解鎖"
 msgid "This course has no chapters and cannot enter the classroom"
 msgstr "此課程沒有任何章節，無法進入教室"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:318
+#: js/src/pages/admin/Courses/Edit/index.tsx:319
 msgid "This course has no chapters yet, the classroom is unavailable."
 msgstr "此課程尚無章節，無法進入教室。"
 
@@ -8917,7 +8914,7 @@ msgstr "觸發時機"
 msgid "Trigger timing is required"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:272
+#: js/src/pages/admin/Settings/General/index.tsx:282
 msgid "Turn off \"MediaCage Basic DRM\""
 msgstr "關掉「MediaCage Basic DRM」"
 
@@ -9005,13 +9002,10 @@ msgstr "上傳 CSV 檔案（請先備份資料庫）"
 msgid "URL slug"
 msgstr "URL slug"
 
-#: js/src/pages/admin/Settings/General/index.tsx:195
-msgid ""
-"Use \\\n"
-" for line breaks, not <br />"
-msgstr ""
-"請使用 \\\n"
-" 換行，不要用 <br />"
+#: js/src/pages/admin/Settings/General/index.tsx:202
+#. 1: 換行符號 \n，2: HTML 換行標籤 <br />
+msgid "Use %1$s for line breaks, not %2$s"
+msgstr "請使用 %1$s 換行，不要用 %2$s"
 
 #: js/src/pages/admin/Settings/General/index.tsx:123
 msgid "Use <br /> for line breaks"
@@ -9029,7 +9023,7 @@ msgstr "用戶在課程上的留言與評論將會被刪除"
 msgid "User data"
 msgstr "用戶資料"
 
-#: js/src/pages/admin/Teachers/Edit/index.tsx:74
+#: js/src/pages/admin/Teachers/Edit/index.tsx:76
 msgid "User is not an instructor"
 msgstr "此用戶不是講師"
 
@@ -9079,7 +9073,7 @@ msgstr "查看銷售方案"
 msgid "View details"
 msgstr "查看詳情"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:342
+#: js/src/pages/admin/Courses/Edit/index.tsx:343
 msgid "View Sales Page"
 msgstr "查看銷售頁"
 
@@ -9139,7 +9133,7 @@ msgid "Watch time limit updated successfully"
 msgstr "觀看時間限制更新成功"
 
 #: js/src/pages/admin/Settings/General/index.tsx:133
-#: js/src/pages/admin/Settings/General/index.tsx:205
+#: js/src/pages/admin/Settings/General/index.tsx:215
 msgid "Watermark color"
 msgstr "浮水印顏色"
 
@@ -9149,7 +9143,7 @@ msgid "Watermark count"
 msgstr "浮水印數量"
 
 #: js/src/pages/admin/Settings/General/index.tsx:118
-#: js/src/pages/admin/Settings/General/index.tsx:190
+#: js/src/pages/admin/Settings/General/index.tsx:191
 msgid "Watermark text"
 msgstr "浮水印文字"
 

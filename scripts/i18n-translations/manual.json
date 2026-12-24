@@ -272,17 +272,6 @@
 		"msgstr_ja": "チャプターを更新しました"
 	},
 	{
-		"_comment": "=== PHP: 郵件 / 設定面板提示 ===",
-		"msgid": "Use \\\\n for line breaks, not <br />",
-		"msgstr_zh_TW": "使用 \\\\n 換行，不要用 <br />",
-		"msgstr_ja": "改行には <br /> ではなく \\\\n を使用してください"
-	},
-	{
-		"msgid": "Available variables: {display_name} {email} {ip} {username} {post_title}. Also supports \\\\n for line breaks.",
-		"msgstr_zh_TW": "可用變數：{display_name} {email} {ip} {username} {post_title}。也支援 \\\\n 換行。",
-		"msgstr_ja": "利用可能な変数：{display_name} {email} {ip} {username} {post_title}。改行には \\\\n も使用できます。"
-	},
-	{
 		"_comment": "=== JS: inc/assets/src/events/watermarkPDF.ts ===",
 		"msgid": "This PDF is still being processed. Please wait a few seconds and try again. If the download still fails, please contact the administrator",
 		"msgstr_zh_TW": "此 PDF 仍在處理中，請稍候幾秒後再試，若仍無法下載請聯繫管理員",
@@ -4331,12 +4320,6 @@
 		"context": "js/src/components/emails/SendCondition/index.tsx:49"
 	},
 	{
-		"msgid": "Available variables: {display_name} {email} {ip} {username} {post_title}. Also supports \\\n for line breaks.",
-		"msgstr_zh_TW": "可用變數：{display_name} {email} {ip} {username} {post_title}。也支援 \\\n 換行。",
-		"msgstr_ja": "利用可能な変数：{display_name} {email} {ip} {username} {post_title}。改行には \\\n もサポートしています。",
-		"context": "js/src/pages/admin/Settings/General/index.tsx:175"
-	},
-	{
 		"msgid": "Available variables: {display_name} {email} {ip} {username} {post_title}. Also supports <br /> for line breaks.",
 		"msgstr_zh_TW": "可用變數：{display_name} {email} {ip} {username} {post_title}。也支援 <br /> 換行。",
 		"msgstr_ja": "利用可能な変数：{display_name} {email} {ip} {username} {post_title}。改行には <br /> もサポートしています。",
@@ -7463,10 +7446,16 @@
 		"context": "js/src/components/chapters/Edit.tsx:117"
 	},
 	{
-		"msgid": "Use \\\n for line breaks, not <br />",
-		"msgstr_zh_TW": "請使用 \\\n 換行，不要用 <br />",
-		"msgstr_ja": "改行には <br /> ではなく \\\n を使用してください",
-		"context": "js/src/pages/admin/Settings/General/index.tsx:179"
+		"msgid": "Use %1$s for line breaks, not %2$s",
+		"msgstr_zh_TW": "請使用 %1$s 換行，不要用 %2$s",
+		"msgstr_ja": "改行には %2$s ではなく %1$s を使用してください",
+		"context": "js/src/pages/admin/Settings/General/index.tsx"
+	},
+	{
+		"msgid": "Available variables: {display_name} {email} {ip} {username} {post_title}. Also supports %s for line breaks.",
+		"msgstr_zh_TW": "可用變數：{display_name} {email} {ip} {username} {post_title}。也支援 %s 換行。",
+		"msgstr_ja": "利用可能な変数：{display_name} {email} {ip} {username} {post_title}。改行には %s もサポートしています。",
+		"context": "js/src/pages/admin/Settings/General/index.tsx"
 	},
 	{
 		"msgid": "Use <br /> for line breaks",
