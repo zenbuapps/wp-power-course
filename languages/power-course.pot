@@ -8,7 +8,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"POT-Creation-Date: 2026-12-23T06:02:42.248Z\n"
+"POT-Creation-Date: 2026-12-24T03:54:29.732Z\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: J7 <j7.dev.gg@gmail.com>\n"
 "Language-Team: J7 <j7.dev.gg@gmail.com>\n"
@@ -3058,7 +3058,7 @@ msgstr ""
 #: inc/classes/Resources/Announcement/Core/CPT.php:52
 #: inc/classes/Resources/Announcement/Core/CPT.php:59
 #: inc/templates/pages/course-product/announcement.php:58
-#: js/src/pages/admin/Courses/Edit/index.tsx:235
+#: js/src/pages/admin/Courses/Edit/index.tsx:236
 msgid "Announcements"
 msgstr ""
 
@@ -4655,7 +4655,7 @@ msgstr ""
 #: js/src/pages/admin/Emails/List/JsonHealth/Item/index.tsx:81
 #: js/src/pages/admin/Settings/Ai/Tokens/CreateTokenModal.tsx:66
 #: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:42
-#: js/src/pages/admin/Teachers/Edit/index.tsx:113
+#: js/src/pages/admin/Teachers/Edit/index.tsx:118
 msgid "Cancel"
 msgstr ""
 
@@ -4791,7 +4791,7 @@ msgid "Watch time"
 msgstr ""
 
 #: inc/templates/pages/course-product/body.php:121
-#: js/src/pages/admin/Courses/Edit/index.tsx:247
+#: js/src/pages/admin/Courses/Edit/index.tsx:248
 #: js/src/pages/admin/Students/index.tsx:13
 #: js/src/resources/index.tsx:47
 msgid "Students"
@@ -5045,7 +5045,7 @@ msgid ""
 "undone. Test with 2–3 rows first."
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:275
+#: js/src/pages/admin/Settings/General/index.tsx:285
 msgid ""
 "※ Do this for every library with course videos. Menu names may differ; "
 "follow the Bunny dashboard."
@@ -5297,7 +5297,7 @@ msgstr ""
 msgid "An error occurred. Please try again later"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:253
+#: js/src/pages/admin/Courses/Edit/index.tsx:254
 #: js/src/resources/index.tsx:97
 msgid "Analytics"
 msgstr ""
@@ -5426,11 +5426,11 @@ msgstr ""
 msgid "Available variables"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:191
+#: js/src/pages/admin/Settings/General/index.tsx:194
+#. %s: 換行符號 \n
 msgid ""
 "Available variables: {display_name} {email} {ip} {username} {post_title}. "
-"Also supports \\n"
-" for line breaks."
+"Also supports %s for line breaks."
 msgstr ""
 
 #: js/src/pages/admin/Settings/General/index.tsx:119
@@ -5582,7 +5582,7 @@ msgstr ""
 msgid "Bundle Type Display Text"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:213
+#: js/src/pages/admin/Courses/Edit/index.tsx:214
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:388
 msgid "Bundles"
 msgstr ""
@@ -5615,7 +5615,7 @@ msgstr ""
 msgid "By week"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:241
+#: js/src/pages/admin/Settings/General/index.tsx:251
 msgid "Can't see the video watermark?"
 msgstr ""
 
@@ -5671,7 +5671,7 @@ msgstr ""
 msgid "Changes here take effect immediately, no save required"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:222
+#: js/src/pages/admin/Courses/Edit/index.tsx:223
 msgid "Chapter management"
 msgstr ""
 
@@ -5740,7 +5740,7 @@ msgstr ""
 msgid "Clear selection"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:267
+#: js/src/pages/admin/Settings/General/index.tsx:277
 msgid "Click \"Stream\" > your video library > \"Security\" > \"DRM\""
 msgstr ""
 
@@ -5930,7 +5930,7 @@ msgstr ""
 msgid "Course Cover Video"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:201
+#: js/src/pages/admin/Courses/Edit/index.tsx:202
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:173
 msgid "Course Description"
 msgstr ""
@@ -5970,7 +5970,7 @@ msgstr ""
 msgid "Course pricing"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:207
+#: js/src/pages/admin/Courses/Edit/index.tsx:208
 msgid "Course Pricing"
 msgstr ""
 
@@ -6116,7 +6116,7 @@ msgid "day"
 msgstr ""
 
 #: js/src/pages/admin/Settings/General/index.tsx:140
-#: js/src/pages/admin/Settings/General/index.tsx:212
+#: js/src/pages/admin/Settings/General/index.tsx:222
 msgid "Default"
 msgstr ""
 
@@ -6231,7 +6231,7 @@ msgid "Downloadable"
 msgstr ""
 
 #: js/src/components/chapters/Edit.tsx:91
-#: js/src/pages/admin/Courses/Edit/index.tsx:371
+#: js/src/pages/admin/Courses/Edit/index.tsx:372
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:184
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:126
 #: js/src/utils/constants.ts:20
@@ -6239,7 +6239,7 @@ msgstr ""
 msgid "Draft"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:244
+#: js/src/pages/admin/Settings/General/index.tsx:254
 msgid "DRM on a Bunny video library blocks the watermark. Turn it off:"
 msgstr ""
 
@@ -6276,7 +6276,7 @@ msgstr ""
 msgid "e.g. Claude Code — my laptop"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:236
+#: js/src/pages/admin/Settings/General/index.tsx:246
 msgid "e.g., courses"
 msgstr ""
 
@@ -6304,7 +6304,7 @@ msgid "Edit student"
 msgstr ""
 
 #: js/src/components/user/StudentEditModal/index.tsx:228
-#: js/src/pages/admin/Teachers/Edit/index.tsx:106
+#: js/src/pages/admin/Teachers/Edit/index.tsx:111
 msgid "Edit user"
 msgstr ""
 
@@ -6520,11 +6520,11 @@ msgstr ""
 msgid "Export students CSV"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:223
+#: js/src/pages/admin/Settings/General/index.tsx:233
 msgid "Extend course sales page permalink settings"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:227
+#: js/src/pages/admin/Settings/General/index.tsx:237
 msgid "Extend the permalink structure of the course sales page"
 msgstr ""
 
@@ -6755,7 +6755,7 @@ msgstr ""
 msgid "Follows subscription #123; stops when it ends"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:231
+#: js/src/pages/admin/Settings/General/index.tsx:241
 msgid ""
 "For example, if you enter 'courses', users visiting courses/{slug} can also "
 "see the course sales page."
@@ -6825,7 +6825,7 @@ msgstr ""
 msgid "General settings"
 msgstr ""
 
-#: js/src/pages/admin/Teachers/Edit/index.tsx:135
+#: js/src/pages/admin/Teachers/Edit/index.tsx:140
 msgid "Go to classic user edit page"
 msgstr ""
 
@@ -7257,7 +7257,7 @@ msgstr ""
 msgid "Loading..."
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:252
+#: js/src/pages/admin/Settings/General/index.tsx:262
 msgid "Log in to <a>dash.bunny.net</a>"
 msgstr ""
 
@@ -7542,7 +7542,7 @@ msgstr ""
 msgid "No student data under current filter conditions"
 msgstr ""
 
-#: js/src/pages/admin/Assignments/components/SubmissionTable.tsx:46
+#: js/src/pages/admin/Assignments/components/SubmissionTable.tsx:57
 msgid "No submissions"
 msgstr ""
 
@@ -7676,11 +7676,11 @@ msgstr ""
 msgid "Open Bunny media library"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:311
+#: js/src/pages/admin/Courses/Edit/index.tsx:312
 msgid "Open Classic Product Editor"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:331
+#: js/src/pages/admin/Courses/Edit/index.tsx:332
 msgid "Open Classroom"
 msgstr ""
 
@@ -7714,7 +7714,7 @@ msgstr ""
 msgid "Other fields"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:241
+#: js/src/pages/admin/Courses/Edit/index.tsx:242
 msgid "Other Settings"
 msgstr ""
 
@@ -8066,7 +8066,7 @@ msgstr ""
 msgid "Publish Time"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:370
+#: js/src/pages/admin/Courses/Edit/index.tsx:371
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:183
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:119
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:125
@@ -8093,7 +8093,7 @@ msgstr ""
 msgid "Purchase note"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:228
+#: js/src/pages/admin/Courses/Edit/index.tsx:229
 msgid "Q&A Settings"
 msgstr ""
 
@@ -8340,10 +8340,10 @@ msgstr ""
 #: js/src/components/user/StudentEditModal/index.tsx:219
 #: js/src/hooks/useUserFormDrawer.tsx:171
 #: js/src/pages/admin/AccessPasses/Edit/index.tsx:123
-#: js/src/pages/admin/Courses/Edit/index.tsx:348
+#: js/src/pages/admin/Courses/Edit/index.tsx:349
 #: js/src/pages/admin/Settings/Ai/index.tsx:110
 #: js/src/pages/admin/Settings/index.tsx:104
-#: js/src/pages/admin/Teachers/Edit/index.tsx:93
+#: js/src/pages/admin/Teachers/Edit/index.tsx:98
 msgid "Save"
 msgstr ""
 
@@ -9038,7 +9038,7 @@ msgstr ""
 msgid "This course has no chapters and cannot enter the classroom"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:318
+#: js/src/pages/admin/Courses/Edit/index.tsx:319
 msgid "This course has no chapters yet, the classroom is unavailable."
 msgstr ""
 
@@ -9189,7 +9189,7 @@ msgstr ""
 msgid "Trigger timing is required"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:272
+#: js/src/pages/admin/Settings/General/index.tsx:282
 msgid "Turn off \"MediaCage Basic DRM\""
 msgstr ""
 
@@ -9281,10 +9281,9 @@ msgstr ""
 msgid "URL slug"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:195
-msgid ""
-"Use \\n"
-" for line breaks, not <br />"
+#: js/src/pages/admin/Settings/General/index.tsx:202
+#. 1: 換行符號 \n，2: HTML 換行標籤 <br />
+msgid "Use %1$s for line breaks, not %2$s"
 msgstr ""
 
 #: js/src/pages/admin/Settings/General/index.tsx:123
@@ -9303,7 +9302,7 @@ msgstr ""
 msgid "User data"
 msgstr ""
 
-#: js/src/pages/admin/Teachers/Edit/index.tsx:74
+#: js/src/pages/admin/Teachers/Edit/index.tsx:76
 msgid "User is not an instructor"
 msgstr ""
 
@@ -9355,7 +9354,7 @@ msgstr ""
 msgid "View details"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:342
+#: js/src/pages/admin/Courses/Edit/index.tsx:343
 msgid "View Sales Page"
 msgstr ""
 
@@ -9415,7 +9414,7 @@ msgid "Watch time limit updated successfully"
 msgstr ""
 
 #: js/src/pages/admin/Settings/General/index.tsx:133
-#: js/src/pages/admin/Settings/General/index.tsx:205
+#: js/src/pages/admin/Settings/General/index.tsx:215
 msgid "Watermark color"
 msgstr ""
 
@@ -9425,7 +9424,7 @@ msgid "Watermark count"
 msgstr ""
 
 #: js/src/pages/admin/Settings/General/index.tsx:118
-#: js/src/pages/admin/Settings/General/index.tsx:190
+#: js/src/pages/admin/Settings/General/index.tsx:191
 msgid "Watermark text"
 msgstr ""
 

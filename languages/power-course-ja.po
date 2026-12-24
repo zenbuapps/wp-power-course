@@ -2946,7 +2946,7 @@ msgstr ""
 #: inc/classes/Resources/Announcement/Core/CPT.php:52
 #: inc/classes/Resources/Announcement/Core/CPT.php:59
 #: inc/templates/pages/course-product/announcement.php:58
-#: js/src/pages/admin/Courses/Edit/index.tsx:235
+#: js/src/pages/admin/Courses/Edit/index.tsx:236
 msgid "Announcements"
 msgstr ""
 
@@ -4518,7 +4518,7 @@ msgstr "それでも購入しますか？"
 #: js/src/pages/admin/Emails/List/JsonHealth/Item/index.tsx:81
 #: js/src/pages/admin/Settings/Ai/Tokens/CreateTokenModal.tsx:66
 #: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:42
-#: js/src/pages/admin/Teachers/Edit/index.tsx:113
+#: js/src/pages/admin/Teachers/Edit/index.tsx:118
 msgid "Cancel"
 msgstr "キャンセル"
 
@@ -4654,7 +4654,7 @@ msgid "Watch time"
 msgstr "視聴時間"
 
 #: inc/templates/pages/course-product/body.php:121
-#: js/src/pages/admin/Courses/Edit/index.tsx:247
+#: js/src/pages/admin/Courses/Edit/index.tsx:248
 #: js/src/pages/admin/Students/index.tsx:13
 #: js/src/resources/index.tsx:47
 msgid "Students"
@@ -4889,7 +4889,7 @@ msgstr "%s を正常にアップロードしました。処理が完了したら
 msgid "※ A mistyped date (e.g. 2025.1.1) means forever, and imports cannot be undone. Test with 2–3 rows first."
 msgstr "※ 日付の入力ミス（例：2025.1.1）は無期限になり、インポートは元に戻せません。まず 2～3 行で試してください。"
 
-#: js/src/pages/admin/Settings/General/index.tsx:275
+#: js/src/pages/admin/Settings/General/index.tsx:285
 msgid "※ Do this for every library with course videos. Menu names may differ; follow the Bunny dashboard."
 msgstr "※ コース動画のあるライブラリすべてで行ってください。メニュー名は Bunny ダッシュボードに従ってください。"
 
@@ -5131,7 +5131,7 @@ msgstr "エラーが発生しました"
 msgid "An error occurred. Please try again later"
 msgstr "エラーが発生しました。後でもう一度お試しください"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:253
+#: js/src/pages/admin/Courses/Edit/index.tsx:254
 #: js/src/resources/index.tsx:97
 msgid "Analytics"
 msgstr "分析"
@@ -5260,13 +5260,10 @@ msgstr "%s まで利用可能"
 msgid "Available variables"
 msgstr "利用可能な変数"
 
-#: js/src/pages/admin/Settings/General/index.tsx:191
-msgid ""
-"Available variables: {display_name} {email} {ip} {username} {post_title}. Also supports \\\n"
-" for line breaks."
-msgstr ""
-"利用可能な変数：{display_name} {email} {ip} {username} {post_title}。改行には \\\n"
-" もサポートしています。"
+#: js/src/pages/admin/Settings/General/index.tsx:194
+#. %s: 換行符號 \n
+msgid "Available variables: {display_name} {email} {ip} {username} {post_title}. Also supports %s for line breaks."
+msgstr "利用可能な変数：{display_name} {email} {ip} {username} {post_title}。改行には %s もサポートしています。"
 
 #: js/src/pages/admin/Settings/General/index.tsx:119
 msgid "Available variables: {display_name} {email} {ip} {username} {post_title}. Also supports <br /> for line breaks."
@@ -5413,7 +5410,7 @@ msgstr "バンドルタイプ"
 msgid "Bundle Type Display Text"
 msgstr "バンドルタイプ表示テキスト"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:213
+#: js/src/pages/admin/Courses/Edit/index.tsx:214
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:388
 msgid "Bundles"
 msgstr "バンドル"
@@ -5446,7 +5443,7 @@ msgstr "四半期別"
 msgid "By week"
 msgstr "週別"
 
-#: js/src/pages/admin/Settings/General/index.tsx:241
+#: js/src/pages/admin/Settings/General/index.tsx:251
 msgid "Can't see the video watermark?"
 msgstr "動画のウォーターマークが表示されませんか？"
 
@@ -5500,7 +5497,7 @@ msgstr "パスワードを直接変更"
 msgid "Changes here take effect immediately, no save required"
 msgstr "ここでの変更はすぐに反映され、保存は不要です"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:222
+#: js/src/pages/admin/Courses/Edit/index.tsx:223
 msgid "Chapter management"
 msgstr "チャプター管理"
 
@@ -5563,7 +5560,7 @@ msgstr ""
 msgid "Clear selection"
 msgstr "選択をクリア"
 
-#: js/src/pages/admin/Settings/General/index.tsx:267
+#: js/src/pages/admin/Settings/General/index.tsx:277
 msgid "Click \"Stream\" > your video library > \"Security\" > \"DRM\""
 msgstr "「Stream」> 動画ライブラリ >「Security」>「DRM」をクリック"
 
@@ -5749,7 +5746,7 @@ msgstr "コースカバー画像"
 msgid "Course Cover Video"
 msgstr "コースカバー動画"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:201
+#: js/src/pages/admin/Courses/Edit/index.tsx:202
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:173
 msgid "Course Description"
 msgstr "コース説明"
@@ -5789,7 +5786,7 @@ msgstr "コース名"
 msgid "Course pricing"
 msgstr "コース価格設定"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:207
+#: js/src/pages/admin/Courses/Edit/index.tsx:208
 msgid "Course Pricing"
 msgstr "コース価格設定"
 
@@ -5928,7 +5925,7 @@ msgid "day"
 msgstr "日"
 
 #: js/src/pages/admin/Settings/General/index.tsx:140
-#: js/src/pages/admin/Settings/General/index.tsx:212
+#: js/src/pages/admin/Settings/General/index.tsx:222
 msgid "Default"
 msgstr "デフォルト"
 
@@ -6041,7 +6038,7 @@ msgid "Downloadable"
 msgstr "ダウンロード可能"
 
 #: js/src/components/chapters/Edit.tsx:91
-#: js/src/pages/admin/Courses/Edit/index.tsx:371
+#: js/src/pages/admin/Courses/Edit/index.tsx:372
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:184
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:126
 #: js/src/utils/constants.ts:20
@@ -6049,7 +6046,7 @@ msgstr "ダウンロード可能"
 msgid "Draft"
 msgstr "下書き"
 
-#: js/src/pages/admin/Settings/General/index.tsx:244
+#: js/src/pages/admin/Settings/General/index.tsx:254
 msgid "DRM on a Bunny video library blocks the watermark. Turn it off:"
 msgstr "Bunny の動画ライブラリで DRM が有効だとウォーターマークが表示されません。無効にしてください："
 
@@ -6086,7 +6083,7 @@ msgstr "再生時間"
 msgid "e.g. Claude Code — my laptop"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:236
+#: js/src/pages/admin/Settings/General/index.tsx:246
 msgid "e.g., courses"
 msgstr "例：courses"
 
@@ -6114,7 +6111,7 @@ msgid "Edit student"
 msgstr ""
 
 #: js/src/components/user/StudentEditModal/index.tsx:228
-#: js/src/pages/admin/Teachers/Edit/index.tsx:106
+#: js/src/pages/admin/Teachers/Edit/index.tsx:111
 msgid "Edit user"
 msgstr "ユーザーを編集"
 
@@ -6326,11 +6323,11 @@ msgstr "受講生をCSVとしてエクスポート"
 msgid "Export students CSV"
 msgstr "受講生CSVをエクスポート"
 
-#: js/src/pages/admin/Settings/General/index.tsx:223
+#: js/src/pages/admin/Settings/General/index.tsx:233
 msgid "Extend course sales page permalink settings"
 msgstr "コース販売ページのパーマリンク設定を拡張"
 
-#: js/src/pages/admin/Settings/General/index.tsx:227
+#: js/src/pages/admin/Settings/General/index.tsx:237
 msgid "Extend the permalink structure of the course sales page"
 msgstr "コース販売ページのパーマリンク構造を拡張"
 
@@ -6557,7 +6554,7 @@ msgstr "サブスクリプション #%s に従う"
 msgid "Follows subscription #123; stops when it ends"
 msgstr "サブスクリプション #123 に連動し、終了すると視聴できなくなります"
 
-#: js/src/pages/admin/Settings/General/index.tsx:231
+#: js/src/pages/admin/Settings/General/index.tsx:241
 msgid "For example, if you enter 'courses', users visiting courses/{slug} can also see the course sales page."
 msgstr "例えば「courses」と入力すると、ユーザーは courses/{slug} にアクセスしてもコース販売ページを閲覧できます。"
 
@@ -6614,7 +6611,7 @@ msgstr "一般"
 msgid "General settings"
 msgstr "一般設定"
 
-#: js/src/pages/admin/Teachers/Edit/index.tsx:135
+#: js/src/pages/admin/Teachers/Edit/index.tsx:140
 msgid "Go to classic user edit page"
 msgstr "クラシックなユーザー編集ページへ移動"
 
@@ -7034,7 +7031,7 @@ msgstr ""
 msgid "Loading..."
 msgstr "読み込み中..."
 
-#: js/src/pages/admin/Settings/General/index.tsx:252
+#: js/src/pages/admin/Settings/General/index.tsx:262
 msgid "Log in to <a>dash.bunny.net</a>"
 msgstr "<a>dash.bunny.net</a> にログイン"
 
@@ -7313,7 +7310,7 @@ msgstr "まだレビューがありません"
 msgid "No student data under current filter conditions"
 msgstr "現在のフィルター条件では受講生データがありません"
 
-#: js/src/pages/admin/Assignments/components/SubmissionTable.tsx:46
+#: js/src/pages/admin/Assignments/components/SubmissionTable.tsx:57
 msgid "No submissions"
 msgstr "提出記録はありません"
 
@@ -7445,11 +7442,11 @@ msgstr "エラーが発生しました。もう一度お試しください"
 msgid "Open Bunny media library"
 msgstr "Bunnyメディアライブラリを開く"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:311
+#: js/src/pages/admin/Courses/Edit/index.tsx:312
 msgid "Open Classic Product Editor"
 msgstr "クラシック商品エディタを開く"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:331
+#: js/src/pages/admin/Courses/Edit/index.tsx:332
 msgid "Open Classroom"
 msgstr "教室を開く"
 
@@ -7483,7 +7480,7 @@ msgstr "注文合計"
 msgid "Other fields"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:241
+#: js/src/pages/admin/Courses/Edit/index.tsx:242
 msgid "Other Settings"
 msgstr "その他の設定"
 
@@ -7835,7 +7832,7 @@ msgstr ""
 msgid "Publish Time"
 msgstr "公開時刻"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:370
+#: js/src/pages/admin/Courses/Edit/index.tsx:371
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:183
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:119
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:125
@@ -7862,7 +7859,7 @@ msgstr "購入制限"
 msgid "Purchase note"
 msgstr "購入メモ"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:228
+#: js/src/pages/admin/Courses/Edit/index.tsx:229
 msgid "Q&A Settings"
 msgstr "Q&A設定"
 
@@ -8103,10 +8100,10 @@ msgstr "販売数（上位80%）"
 #: js/src/components/user/StudentEditModal/index.tsx:219
 #: js/src/hooks/useUserFormDrawer.tsx:171
 #: js/src/pages/admin/AccessPasses/Edit/index.tsx:123
-#: js/src/pages/admin/Courses/Edit/index.tsx:348
+#: js/src/pages/admin/Courses/Edit/index.tsx:349
 #: js/src/pages/admin/Settings/Ai/index.tsx:110
 #: js/src/pages/admin/Settings/index.tsx:104
-#: js/src/pages/admin/Teachers/Edit/index.tsx:93
+#: js/src/pages/admin/Teachers/Edit/index.tsx:98
 msgid "Save"
 msgstr "保存"
 
@@ -8780,7 +8777,7 @@ msgstr "このチャプターはまだ解放されていません"
 msgid "This course has no chapters and cannot enter the classroom"
 msgstr "このコースにはチャプターがないため、教室に入れません"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:318
+#: js/src/pages/admin/Courses/Edit/index.tsx:319
 msgid "This course has no chapters yet, the classroom is unavailable."
 msgstr "このコースにはまだチャプターがないため、教室は利用できません。"
 
@@ -8917,7 +8914,7 @@ msgstr "トリガータイミング"
 msgid "Trigger timing is required"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:272
+#: js/src/pages/admin/Settings/General/index.tsx:282
 msgid "Turn off \"MediaCage Basic DRM\""
 msgstr "「MediaCage Basic DRM」をオフにする"
 
@@ -9005,13 +9002,10 @@ msgstr "CSV ファイルをアップロード（先にデータベースをバ�
 msgid "URL slug"
 msgstr "URL スラッグ"
 
-#: js/src/pages/admin/Settings/General/index.tsx:195
-msgid ""
-"Use \\\n"
-" for line breaks, not <br />"
-msgstr ""
-"改行には <br /> ではなく \\\n"
-" を使用してください"
+#: js/src/pages/admin/Settings/General/index.tsx:202
+#. 1: 換行符號 \n，2: HTML 換行標籤 <br />
+msgid "Use %1$s for line breaks, not %2$s"
+msgstr "改行には %2$s ではなく %1$s を使用してください"
 
 #: js/src/pages/admin/Settings/General/index.tsx:123
 msgid "Use <br /> for line breaks"
@@ -9029,7 +9023,7 @@ msgstr "コースに対するユーザーのコメントとレビューが削除
 msgid "User data"
 msgstr ""
 
-#: js/src/pages/admin/Teachers/Edit/index.tsx:74
+#: js/src/pages/admin/Teachers/Edit/index.tsx:76
 msgid "User is not an instructor"
 msgstr "ユーザーは講師ではありません"
 
@@ -9079,7 +9073,7 @@ msgstr "バンドルを表示"
 msgid "View details"
 msgstr "詳細を見る"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:342
+#: js/src/pages/admin/Courses/Edit/index.tsx:343
 msgid "View Sales Page"
 msgstr "セールスページを表示"
 
@@ -9139,7 +9133,7 @@ msgid "Watch time limit updated successfully"
 msgstr "視聴時間制限を更新しました"
 
 #: js/src/pages/admin/Settings/General/index.tsx:133
-#: js/src/pages/admin/Settings/General/index.tsx:205
+#: js/src/pages/admin/Settings/General/index.tsx:215
 msgid "Watermark color"
 msgstr "ウォーターマーク色"
 
@@ -9149,7 +9143,7 @@ msgid "Watermark count"
 msgstr "ウォーターマーク数"
 
 #: js/src/pages/admin/Settings/General/index.tsx:118
-#: js/src/pages/admin/Settings/General/index.tsx:190
+#: js/src/pages/admin/Settings/General/index.tsx:191
 msgid "Watermark text"
 msgstr "ウォーターマークテキスト"
 
