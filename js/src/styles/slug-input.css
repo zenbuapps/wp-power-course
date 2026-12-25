@@ -1,0 +1,34 @@
+/*
+ * 銷售頁網址欄位的手機版面（#405）
+ *
+ * 576px 以下網域前綴會佔滿整列，網址代稱輸入框只剩 24px。
+ * 窄螢幕把前綴移到輸入框上方獨佔一行，輸入框與複製鈕留在下一行。
+ */
+@media (max-width: 575.98px) {
+	.pc-slug-input.ant-input-group-wrapper .ant-input-group {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) auto;
+	}
+
+	.pc-slug-input.ant-input-group-wrapper .ant-input-group > .ant-input-group-addon:first-child {
+		grid-column: 1 / -1;
+		width: auto;
+		padding: 0 0 4px;
+		border: 0;
+		background: transparent;
+		text-align: left;
+		white-space: normal;
+		overflow-wrap: anywhere;
+	}
+
+	.pc-slug-input.ant-input-group-wrapper .ant-input-group > .ant-input {
+		border-start-start-radius: 6px;
+		border-end-start-radius: 6px;
+	}
+
+	.pc-slug-input.ant-input-group-wrapper .ant-input-group > .ant-input-group-addon:last-child {
+		display: flex;
+		align-items: center;
+		width: auto;
+	}
+}

@@ -14,6 +14,8 @@ import 'antd-toolkit/style.css'
 import '@/styles/blocknote-placeholder-fix.css'
 // 編輯頁頁籤黏著位置要讓出窄螢幕選單列（#343）
 import '@/styles/sticky-tabs-offset.css'
+import '@/styles/course-edit-header.css'
+import '@/styles/slug-input.css'
 
 import {
 	APP1_SELECTOR,

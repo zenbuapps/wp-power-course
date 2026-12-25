@@ -178,6 +178,8 @@ const AccessPassesList = () => {
 					}}
 					columns={columns}
 					rowKey={(record) => record.id.toString()}
+					// Issue #402：比照課程存取綁定列表（#354）設 scroll.x，窄螢幕改為橫捲，欄位不被壓扁
+					scroll={{ x: 1000 }}
 				/>
 			</Card>
 			<DeletePassModal

@@ -160,11 +160,12 @@ const Main = () => {
 			</Card>
 			<Card>
 				<Form layout="vertical" form={form}>
-					<div className="grid grid-cols-4 gap-x-6">
+					{/* Issue #403：xl 以下「觀看時長」獨佔一行，四顆選項才放得下文字 */}
+					<div className="grid grid-cols-1 xl:grid-cols-4 gap-x-6">
 						<div>
 							<WatchLimit />
 						</div>
-						<div className="col-span-3">
+						<div className="xl:col-span-3">
 							<div className="mb-4">
 								<BindCourses
 									product_ids={selectedRowKeys as string[]}
