@@ -8,7 +8,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"POT-Creation-Date: 2026-12-24T04:40:43.015Z\n"
+"POT-Creation-Date: 2026-12-26T00:27:56.270Z\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: J7 <j7.dev.gg@gmail.com>\n"
 "Language-Team: J7 <j7.dev.gg@gmail.com>\n"
@@ -4426,7 +4426,7 @@ msgid "New courses added to this scope are covered automatically."
 msgstr ""
 
 #: inc/templates/components/card/access-pass.php:183
-#: inc/templates/components/card/available.php:141
+#: inc/templates/components/card/available.php:162
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:255
 msgid "Watch period"
 msgstr ""
@@ -4454,6 +4454,12 @@ msgstr ""
 #. translators: %s: 講師名稱列表（可多位，中間以 & 連接）
 #, php-format
 msgid "by %s"
+msgstr ""
+
+#: inc/templates/components/card/available.php:114
+#. translators: %s: 上次觀看的章節名稱
+#, php-format
+msgid "Continue learning: %s"
 msgstr ""
 
 #: inc/templates/components/card/bundle-product.php:189

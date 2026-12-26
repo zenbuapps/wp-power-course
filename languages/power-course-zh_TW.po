@@ -4296,7 +4296,7 @@ msgid "New courses added to this scope are covered automatically."
 msgstr "日後新增且落在此範圍的課程會自動涵蓋。"
 
 #: inc/templates/components/card/access-pass.php:183
-#: inc/templates/components/card/available.php:141
+#: inc/templates/components/card/available.php:162
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:255
 msgid "Watch period"
 msgstr "觀看期限"
@@ -4324,6 +4324,12 @@ msgstr "%s 取得"
 #, php-format
 msgid "by %s"
 msgstr "由 %s"
+
+#: inc/templates/components/card/available.php:114
+#. translators: %s: 上次觀看的章節名稱
+#, php-format
+msgid "Continue learning: %s"
+msgstr "繼續上課：%s"
 
 #: inc/templates/components/card/bundle-product.php:189
 #: inc/templates/components/card/subscription-product.php:80

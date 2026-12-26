@@ -43,6 +43,20 @@ Feature: 我的帳戶課程頁
       And 內容載入自 templates/my-account template
       And 顯示 Alice 擁有的課程列表
 
+  # ========== 繼續上課（Issue #419） ==========
+
+  Rule: 有上次觀看紀錄的課程卡片顯示「繼續上課：{章節名稱}」
+
+    Example: 有觀看紀錄
+      Given Alice 在課程 100 上次觀看的章節為「第二章」且已發佈
+      When Alice 進入 /my-account/courses/
+      Then 課程 100 的卡片顯示「繼續上課：第二章」，過長時單行截斷
+      And 卡片所有連結維持導向「第二章」
+
+    Example: 沒有觀看紀錄、章節已刪除或未發佈
+      When Alice 進入 /my-account/courses/
+      Then 卡片不顯示「繼續上課」這一行，其餘維持原樣
+
   # ========== Menu 排序 ==========
 
   Rule: 「我的課程」插入在 menu 的第 2 位（第 1 位之後）

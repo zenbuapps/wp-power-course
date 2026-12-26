@@ -103,6 +103,26 @@ if (! $cta_href) {
 	$cta_href = (string) CourseUtils::get_classroom_permalink($product_id);
 }
 
+// 有上次觀看紀錄時，告訴學員點卡片會回到哪個章節（Issue #419）。
+// $chapter_title 只在 last_chapter_id 有值時才存在；章節已刪除 / 未發佈時
+// get_course_progress_info() 已回 null，這裡自然不輸出。
+$continue_title = \trim( \wp_strip_all_tags( (string) ( $chapter_title ?? '' ) ) );
+$continue_html  = '';
+if ( '' !== $continue_title ) {
+	$continue_label = sprintf(
+		/* translators: %s: 上次觀看的章節名稱 */
+		\__( 'Continue learning: %s', 'power-course' ),
+		$continue_title
+	);
+	// 單行截斷，完整名稱放在 title，避免長章節名把同一排卡片撐高
+	$continue_html = sprintf(
+		/*html*/'<a href="%1$s" class="pc-course-card__continue block truncate text-xs text-base-content mt-1 mb-2" title="%2$s">%3$s</a>',
+		\esc_url( $cta_href ),
+		\esc_attr( $continue_label ),
+		\esc_html( $continue_label )
+	);
+}
+
 printf(
 	/*html*/
 	'
@@ -118,6 +138,7 @@ printf(
 	</a>
 	%5$s
 	<div class="grow"></div>
+	%9$s
 	<div class="grid gap-1">%6$s</div>
 	<div class="flex gap-2 items-center">
 		<span class="text-gray-400 text-xs text-nowrap">%8$s</span>
@@ -139,5 +160,5 @@ printf(
 	),
 	\esc_html($expire_date_label),
 	\esc_html__('Watch period', 'power-course'),
-	\esc_url($cta_href)
+	$continue_html
 );
