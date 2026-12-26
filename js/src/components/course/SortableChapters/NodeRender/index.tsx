@@ -73,21 +73,22 @@ const NodeRender: FC<{
 	const showPlaceholder = node?.children?.length === 0
 	return (
 		<div
-			className={`grid grid-cols-[1fr_3rem_7rem_4rem] gap-4 justify-start items-center ${isSelectedChapter ? 'bg-[#e6f4ff]' : ''}`}
+			// 欄位排列見 styles/course-list-rows.css（手機改兩行，Issue #414）
+			className={`pc-chapter-row ${isSelectedChapter ? 'bg-[#e6f4ff]' : ''}`}
 		>
-			<div className="flex items-center overflow-hidden">
-				{showPlaceholder && <div className="size-[28px]"></div>}
+			<div className="pc-chapter-row__name">
+				{showPlaceholder && <div className="pc-chapter-row__spacer"></div>}
 				<Checkbox className="mr-2" onChange={handleCheck} checked={isChecked} />
 				<ChapterName record={record} setSelectedChapter={setSelectedChapter} />
 			</div>
-			<div className="text-xs text-gray-400">
+			<div className="pc-chapter-row__meta text-xs text-gray-400">
 				{getPostStatus(record?.status || '')?.label}
 			</div>
-			<div>
+			<div className="pc-chapter-row__meta">
 				<SecondToStr second={record?.chapter_length} />
 			</div>
 
-			<div className="flex gap-2">
+			<div className="pc-chapter-row__actions flex gap-2">
 				<DuplicateButton
 					id={record?.id}
 					invalidateProps={{

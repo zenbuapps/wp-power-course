@@ -30,11 +30,9 @@ const ListItem = ({
 
 	return (
 		<div
-			className="grid gap-x-2 w-full pl-2"
+			className="pc-bundle-row w-full pl-2"
 			style={{
-				// 此元件獨有的 arbitrary 值改為 inline，避免依賴 Powerhouse tailwind build
-				// 掃描後才生成 css（power-course 本身不出 css）。標準工具類仍走 className。
-				gridTemplateColumns: 'minmax(0,1fr) 4rem 3rem 2rem 6rem 4rem',
+				// 欄位排列見 styles/course-list-rows.css（手機改兩行，Issue #414）
 				borderRadius: '0.25rem',
 				backgroundColor:
 					id === selectedProduct?.id ? '#e6f4ff' : 'rgba(0,0,0,0.02)',
@@ -47,7 +45,7 @@ const ListItem = ({
 				/>
 			</div> */}
 
-			<div className="self-center min-w-0">
+			<div className="pc-bundle-row__name self-center min-w-0">
 				<ProductName
 					record={record as any}
 					onClick={() => setSelectedProduct(record)}
@@ -88,11 +86,11 @@ const ListItem = ({
 				<ProductTotalSales record={record} />
 			</div>
 
-			<div className="self-center whitespace-normal">
+			<div className="pc-bundle-row__price self-center whitespace-normal">
 				<ProductPrice record={record} />
 			</div>
 
-			<div className="self-center flex gap-x-2">
+			<div className="pc-bundle-row__actions self-center flex gap-x-2">
 				<DuplicateButton
 					id={id}
 					invalidateProps={{ resource: 'bundle_products' }}
