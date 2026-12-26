@@ -43,12 +43,23 @@ $url           = \add_query_arg(
 			$checkout_url
 		);
 
+// Issue #268：課程關閉「前台顯示金額」時，price 模板不輸出，連外層間距一起拿掉
+$price_html       = (string) Plugin::load_template(
+	'price',
+	[
+		'product' => $product,
+	],
+	false
+);
+$price_block_html = '' === \trim( $price_html ) ? '' : sprintf( /*html*/'<div class="mt-8">%s</div>', $price_html );
+$card_class       = CourseUtils::is_price_visible( $product ) ? '' : ' pc-product-card--no-price';
+
 printf(
 /*html*/'
-<div class="w-full bg-base-100 shadow-lg rounded p-6">
+<div class="w-full bg-base-100 shadow-lg rounded p-6%10$s">
 	<h6 class="text-base text-base-content font-semibold text-center">%9$s</h6>
 	%1$s
-	<div class="mt-8">%2$s</div>
+	%2$s
 	%3$s
 	%4$s
 	%5$s
@@ -57,13 +68,7 @@ printf(
 </div>
 ',
 Plugin::load_template( 'divider', null, false ),
-Plugin::load_template(
-	'price',
-	[
-		'product' => $product,
-	],
-	false
-),
+$price_block_html,
 Plugin::load_template(
 	'customer_amount',
 	[
@@ -111,5 +116,6 @@ Plugin::load_template(
 	],
 	false
 ),
-\esc_html__( 'Buy single lesson', 'power-course' )
+\esc_html__( 'Buy single lesson', 'power-course' ),
+$card_class
 );

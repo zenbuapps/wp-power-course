@@ -321,6 +321,8 @@ final class Course extends ApiBase {
 			'enable_comment'                => (string) $product->get_meta( 'enable_comment' ) ?: 'yes',
 			'enable_linear_viewing'         => (string) $product->get_meta( 'enable_linear_viewing' ) ?: 'no',
 			'hide_single_course'            => (string) $product->get_meta( 'hide_single_course' ) ?: 'no',
+			// Issue #268：前台是否顯示金額，未設定視同顯示
+			'show_course_price'             => (string) $product->get_meta( 'show_course_price' ) ?: 'yes',
 			'enable_bundles_sticky'         => (string) $product->get_meta( 'enable_bundles_sticky' ) ?: 'no',
 			'enable_mobile_fixed_cta'       => (string) $product->get_meta( 'enable_mobile_fixed_cta' ) ?: 'no',
 			'show_mobile_fixed_cta_price'   => (string) $product->get_meta( 'show_mobile_fixed_cta_price' ) ?: 'yes',

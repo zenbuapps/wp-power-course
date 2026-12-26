@@ -59,7 +59,13 @@ $url                      = \add_query_arg(
 	$checkout_url
 );
 
-echo '<div class="w-full bg-base-100 shadow-lg rounded">';
+// Issue #268：方案跟隨所屬課程的「前台顯示金額」開關
+$is_price_visible = CourseUtils::is_price_visible( $product );
+
+printf(
+	/*html*/'<div class="w-full bg-base-100 shadow-lg rounded%s">',
+	$is_price_visible ? '' : ' pc-product-card--no-price'
+);
 
 if ($image_url) {
 	printf(
@@ -99,8 +105,9 @@ foreach ( $pbp_product_ids as $pbp_product_id ) :
 	Plugin::load_template(
 		'course-product/list',
 		[
-			'product'  => $pbp_product,
-			'quantity' => $pbp_qty,
+			'product'    => $pbp_product,
+			'quantity'   => $pbp_qty,
+			'show_price' => $is_price_visible,
 		]
 		);
 	echo '</div>';
@@ -169,6 +176,12 @@ echo '</div>';
 
 if ('subscription' === $product->get_type()) {
 	$product_meta_data = Subscription::get_meta_data_label( $product );
+	if ( ! $is_price_visible ) {
+		// 「首次開通費」這項含金額，其餘（扣款期數、試用）照常顯示
+		$product_meta_data = array_values(
+			array_filter( $product_meta_data, fn( $meta_data ) => ! \str_contains( (string) $meta_data, 'woocommerce-Price-amount' ) )
+		);
+	}
 	echo '<div class="grid grid-cols-2 gap-y-1.5 mt-2">';
 	foreach ($product_meta_data as $key => $meta_data) {
 		printf(
