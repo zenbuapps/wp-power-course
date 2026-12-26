@@ -279,10 +279,15 @@ export const CoursesEdit = () => {
 						resource="courses"
 						dataProviderName="power-course"
 						title={
-							<div className="inline-flex items-center flex-wrap">
-								<span>
-									{record?.name}{' '}
-									<span className="text-gray-400 text-xs">#{record?.id}</span>
+							<div className="pc-course-edit-title">
+								<span
+									className="pc-course-edit-title__name"
+									title={record?.name}
+								>
+									{record?.name}
+								</span>
+								<span className="ml-1 text-gray-400 text-xs">
+									#{record?.id}
 								</span>
 								{record?.id && (
 									<TypeSwitcher
@@ -300,6 +305,8 @@ export const CoursesEdit = () => {
 								)}
 							</div>
 						}
+						// Issue #404：頁首維持一行，樣式見 styles/course-edit-header.css
+						headerProps={{ className: 'pc-course-edit-header' }}
 						// Issue #357：外部連結按鈕放頁首右側，頁籤列只放頁籤，避免頁籤被收進「⋯」
 						headerButtons={() => (
 							<Space wrap>

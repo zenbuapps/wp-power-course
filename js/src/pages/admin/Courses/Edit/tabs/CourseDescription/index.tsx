@@ -108,6 +108,7 @@ const CourseDescriptionComponent = ({
 
 				<Item name={['slug']} label={__('Sales URL', 'power-course')}>
 					<Input
+						className="pc-slug-input"
 						addonBefore={productUrl}
 						addonAfter={<CopyText text={`${productUrl}${course?.slug}`} />}
 					/>

@@ -1,0 +1,46 @@
+/*
+ * 課程編輯頁頁首維持一行（#404）
+ *
+ * antd PageHeader 的標題區與按鈕區預設都會被壓縮，1100／1024 寬時按鈕區被壓到放不下三顆，
+ * 「查看銷售頁」掉到第二行。這裡改成按鈕區不壓縮，空間不足時由課程名稱以省略號截斷。
+ *
+ * 標題區不用 Tailwind 的 flex 類別：Powerhouse 的 utility 帶 #tw 前綴，specificity 會蓋過這裡。
+ *
+ * PageHeader 自身寬度 < 768px 時會加上 -compact（整排按鈕移到標題下方），那個版面維持原樣。
+ */
+.pc-course-edit-title {
+	display: inline-flex;
+	flex-wrap: wrap;
+	align-items: center;
+	max-width: 100%;
+}
+
+.pc-course-edit-title__name {
+	max-width: 100%;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.pc-course-edit-header:not(.ant-page-header-compact) .ant-page-header-heading-extra {
+	flex-shrink: 0;
+}
+
+.pc-course-edit-header:not(.ant-page-header-compact) .ant-page-header-heading-left,
+.pc-course-edit-header:not(.ant-page-header-compact) .ant-page-header-heading-title {
+	min-width: 0;
+}
+
+.pc-course-edit-header:not(.ant-page-header-compact) .pc-course-edit-title {
+	display: flex;
+	flex-wrap: nowrap;
+}
+
+.pc-course-edit-header:not(.ant-page-header-compact) .pc-course-edit-title > * {
+	flex-shrink: 0;
+}
+
+.pc-course-edit-header:not(.ant-page-header-compact) .pc-course-edit-title > .pc-course-edit-title__name {
+	flex-shrink: 1;
+	min-width: 0;
+}

@@ -27,7 +27,7 @@ const Filter = ({ formProps }: { formProps: FormProps }) => {
 	return (
 		<div className="mb-2">
 			<Form {...formProps} layout="vertical">
-				<div className="grid grid-cols-2 md:grid-cols-3 2xl:grid-cols-5 gap-x-4">
+				<div className="grid grid-cols-1 sm:grid-cols-3 gap-x-4">
 					<Item name="search" label={__('Keyword search', 'power-course')}>
 						<Input
 							placeholder={__(
@@ -40,7 +40,6 @@ const Filter = ({ formProps }: { formProps: FormProps }) => {
 					<Item
 						name="avl_course_ids"
 						label={__('Granted specific courses', 'power-course')}
-						className="col-span-2"
 					>
 						<Select {...courseSelectProps} />
 					</Item>
@@ -48,7 +47,6 @@ const Filter = ({ formProps }: { formProps: FormProps }) => {
 					<Item
 						name="include"
 						label={__('Include specific users', 'power-course')}
-						className="col-span-2"
 					>
 						<Select
 							mode="tags"
@@ -63,7 +61,7 @@ const Filter = ({ formProps }: { formProps: FormProps }) => {
 						/>
 					</Item> */}
 				</div>
-				<div className="grid grid-cols-2 md:grid-cols-3 2xl:grid-cols-4 gap-x-4">
+				<div className="grid grid-cols-2 sm:grid-cols-3 gap-x-4">
 					<Button
 						htmlType="submit"
 						type="primary"

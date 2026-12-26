@@ -26,7 +26,7 @@ const useColumns = ({
 	const { edit } = useNavigation()
 	const { getScopeLabel, getLimitLabel, getStatusLabel } = useLabels()
 
-	return [
+	const columns: TableProps<TAccessPassRecord>['columns'] = [
 		{
 			title: __('Access pass name', 'power-course'),
 			dataIndex: 'name',
@@ -118,6 +118,12 @@ const useColumns = ({
 			),
 		},
 	]
+
+	// Issue #402：表頭一律單行，不讓「已掛載商品數」被擠成一字一行
+	return columns.map((column) => ({
+		...column,
+		onHeaderCell: () => ({ style: { whiteSpace: 'nowrap' } }),
+	}))
 }
 
 export default useColumns
