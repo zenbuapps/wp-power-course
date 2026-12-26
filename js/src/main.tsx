@@ -15,6 +15,7 @@ import '@/styles/blocknote-placeholder-fix.css'
 import '@/styles/course-bundles-layout.css'
 import '@/styles/course-list-rows.css'
 import '@/styles/access-pass-form.css'
+import '@/styles/email-send-condition.css'
 // 編輯頁頁籤黏著位置要讓出窄螢幕選單列（#343）
 import '@/styles/sticky-tabs-offset.css'
 

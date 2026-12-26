@@ -1,0 +1,52 @@
+/*
+ * 信件編輯「設定發送時機」＋「可用變數」（#416）
+ *
+ * 1280px 以上才分兩欄：1100px 寬且側欄展開時內容區只有約 800px，放不下。
+ * 1280–1439px 右欄縮成 24rem，選「完成章節時」多一個欄位時，「選擇課程」才不會被擠到標籤折行。
+ */
+.pc-send-condition {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	column-gap: 1rem;
+}
+
+@media (min-width: 1280px) {
+	.pc-send-condition {
+		grid-template-columns: minmax(0, 1fr) 24rem;
+	}
+}
+
+@media (min-width: 1440px) {
+	.pc-send-condition {
+		grid-template-columns: minmax(0, 1fr) 32rem;
+	}
+}
+
+/*
+ * 手機：觸發時機／選擇課程／觸發條件上下排列，各占滿一行。
+ * !important 用來蓋過 Tailwind 寬度類別（Powerhouse 帶 #tw 前綴）與 antd Compact 的接合樣式。
+ */
+@media (max-width: 767.98px) {
+	.pc-send-condition__fields {
+		flex-direction: column;
+	}
+
+	.pc-send-condition__fields > .ant-form-item {
+		flex: none !important;
+		width: 100% !important;
+	}
+
+	/* 帶說明文字的欄位 antd 會把下邊距歸零，上下排列時要跟下一欄隔開 */
+	.pc-send-condition__fields > .ant-form-item.ant-form-item-with-help {
+		margin-bottom: 1rem;
+	}
+
+	.pc-send-condition__fields .ant-select {
+		margin-inline-end: 0 !important;
+	}
+
+	.pc-send-condition__fields .ant-select-selector,
+	.pc-send-condition__fields .ant-input-number {
+		border-radius: 6px !important;
+	}
+}

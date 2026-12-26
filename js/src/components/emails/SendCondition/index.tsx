@@ -39,7 +39,7 @@ export const SendCondition = ({ email_ids }: { email_ids: string[] }) => {
 	})
 
 	return (
-		<div className="grid grid-cols-1 lg:grid-cols-[1fr_32rem] gap-x-4">
+		<div className="pc-send-condition">
 			<div>
 				{/* 手動發信開關在 Powerhouse，未開啟時分頁被隱藏，提示站長去哪裡開（Issue #301） */}
 				{!isLoading && !enable_manual_send_email && (
