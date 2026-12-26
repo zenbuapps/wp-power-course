@@ -5,6 +5,7 @@ declare ( strict_types=1 );
 namespace J7\PowerCourse\Utils;
 
 use J7\PowerCourse\Admin\Product as AdminProduct;
+use J7\PowerCourse\BundleProduct\Helper as BundleHelper;
 use J7\PowerCourse\Resources\Chapter\Core\CPT as ChapterCPT;
 use J7\PowerCourse\Resources\Course\MetaCRUD as AVLCourseMeta;
 use J7\PowerCourse\Resources\Chapter\Model\Chapter;
@@ -61,6 +62,29 @@ abstract class Course {
 	 */
 	public static function is_single_course_hidden( \WC_Product $course ): bool {
 		return 'yes' === ( $course->get_meta( 'hide_single_course' ) ?: 'no' );
+	}
+
+	/**
+	 * 前台是否顯示此商品的金額（Issue #268）
+	 *
+	 * 讀課程的 show_course_price，只有明確設為 no 才隱藏；未設定視同顯示，既有課程行為不變。
+	 * 銷售方案沒有自己的開關，跟隨所屬課程——否則課程頁關掉金額後，側欄方案卡片仍會標價。
+	 *
+	 * 純顯示判斷，不得用來決定能不能購買。
+	 *
+	 * @param \WC_Product $product 課程商品、銷售方案或一般商品
+	 *
+	 * @return bool 非課程、也不屬於任何課程的商品一律為 true
+	 */
+	public static function is_price_visible( \WC_Product $product ): bool {
+		$helper = BundleHelper::instance( $product );
+		$course = $helper?->is_bundle_product ? ( $helper->get_course_product() ?? $product ) : $product;
+
+		if ( ! self::is_course_product( $course ) ) {
+			return true;
+		}
+
+		return 'no' !== $course->get_meta( 'show_course_price' );
 	}
 
 	/**

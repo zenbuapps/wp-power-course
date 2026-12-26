@@ -4,10 +4,12 @@
  */
 
 use J7\PowerCourse\Utils\Base;
+use J7\PowerCourse\Utils\Course as CourseUtils;
 
 $default_args = [
-	'product'  => $GLOBALS['course'] ?? null,
-	'quantity' => 1,
+	'product'    => $GLOBALS['course'] ?? null,
+	'quantity'   => 1,
+	'show_price' => true, // 外層卡片是否顯示金額（Issue #268）
 ];
 
 /**
@@ -17,8 +19,9 @@ $default_args = [
 $args = wp_parse_args( $args, $default_args );
 
 [
-	'product'  => $product,
-	'quantity' => $quantity,
+	'product'    => $product,
+	'quantity'   => $quantity,
+	'show_price' => $show_price,
 ] = $args;
 
 if ( ! ( $product instanceof \WC_Product ) ) {
@@ -33,7 +36,10 @@ $product_name = $product->get_name();
 
 $product_image_url = Base::get_image_url_by_product( $product );
 
-$regular_price_html = \wc_price( $regular_price );
+// 外層卡片隱藏金額，或這個商品本身就是隱藏金額的課程時，不輸出原價
+$regular_price_html = $show_price && CourseUtils::is_price_visible( $product )
+? sprintf( /*html*/'<del class="tw-block text-xs text-gray-600">%s</del>', \wc_price( $regular_price ) )
+: '';
 
 // 數量標示（含 N=1 也顯示）
 $qty_html = sprintf( ' <span class="text-primary font-bold">&#215;%d</span>', (int) $quantity );
@@ -46,7 +52,7 @@ printf(
 	</div>
 	<div>
 		<h6 class="text-sm font-semibold mb-1">%2$s%4$s</h6>
-		<del class="tw-block text-xs text-gray-600">%3$s</del>
+		%3$s
 	</div>
 </div>',
 	$product_image_url,

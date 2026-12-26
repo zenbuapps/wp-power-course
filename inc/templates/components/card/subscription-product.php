@@ -4,6 +4,7 @@
  */
 
 use J7\PowerCourse\Plugin;
+use J7\PowerCourse\Utils\Course as CourseUtils;
 
 $default_args = [
 	'product' => null, // BundleProduct
@@ -32,7 +33,11 @@ $bundle_type_label = $product->get_meta( 'bundle_type_label' );
 $is_on_sale      = $product->is_on_sale();
 $date_on_sale_to = $product->get_date_on_sale_to()?->date('Y/m/d H:i');
 
-echo '<div class="w-full bg-base-100 shadow-lg rounded p-6">';
+// Issue #268：隱藏金額時補標記 class（金額本身由 price 模板決定不輸出）
+printf(
+	/*html*/'<div class="w-full bg-base-100 shadow-lg rounded p-6%s">',
+	CourseUtils::is_price_visible( $product ) ? '' : ' pc-product-card--no-price'
+);
 printf(
 /*html*/'
   <p class="text-xs text-center mb-1 text-error">%1$s</p>

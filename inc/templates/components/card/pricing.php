@@ -6,6 +6,7 @@
 use J7\PowerCourse\Plugin;
 use J7\PowerCourse\Utils\Base;
 use J7\PowerCourse\Resources\Chapter\Utils\Utils as ChapterUtils;
+use J7\PowerCourse\Utils\Course as CourseUtils;
 use J7\PowerCourse\Utils\User as UserUtils;
 use J7\Powerhouse\Domains\Product\Utils\CRUD;
 
@@ -103,9 +104,19 @@ if ( $is_external ) {
 	);
 }
 
+// 金額（Issue #268：隱藏時整個容器不輸出，因為它有固定高度，只清內容會留一塊空白）
+// 隱藏時仍要呼叫 CRUD::get_price_html()：它會在特價到期後把 _price 刷新回原價
+$price_html       = CRUD::get_price_html( $product );
+$price_block_html = '';
+$card_class       = ' pc-course-card--no-price';
+if ( CourseUtils::is_price_visible( $product ) ) {
+	$price_block_html = sprintf( /*html*/'<div class="pc-course-card__price h-[2.5rem] md:h-8">%s</div>', $price_html );
+	$card_class       = '';
+}
+
 printf(
 /*html*/ '
-<div class="pc-course-card">
+<div class="pc-course-card%10$s">
 	<a href="%1$s">
 		<div class="pc-course-card__image-wrap pc-course-card__image-wrap-product group mb-0 relative">
 			<img class="pc-course-card__image group-hover:scale-105 duration-500 transition ease-in-out" src="%2$s" alt="%3$s"  loading="lazy" decoding="async">
@@ -117,7 +128,7 @@ printf(
 		<h3 class="pc-course-card__name">%3$s</h3>
 	</a>
 	<p class="pc-course-card__teachers !mb-1 md:!mb-4">%5$s</p>
-	<div class="pc-course-card__price h-[2.5rem] md:h-8">%6$s</div>
+	%6$s
 	<div class="flex gap-2 items-center justify-between border-y border-x-0 border-solid border-gray-300 py-2 mt-2">
 		<div class="text-base-content text-xs font-semibold flex items-center gap-1 [&_svg]:size-3.5 [&_svg_path]:stroke-gray-400">%7$s</div>
 		<div class="text-base-content text-xs font-semibold flex items-center gap-1 [&_svg]:size-3.5 [&_svg]:fill-gray-400">%8$s</div>
@@ -129,8 +140,9 @@ printf(
 	$name,
 	$tags_html,
 	$teacher_name,
-	CRUD::get_price_html( $product ),
+	$price_block_html,
 	$course_length_html,
 	$total_student_html,
 	$external_icon_html,
+	$card_class,
 );

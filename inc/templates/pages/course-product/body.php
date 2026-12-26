@@ -174,7 +174,8 @@ if (!$enable_mobile_fixed_cta) {
 }
 
 // Issue #266：站長可選擇手機 CTA 是否顯示價格；未設定視同顯示，維持既有行為
-$show_mobile_fixed_cta_price = $product->get_meta( 'show_mobile_fixed_cta_price' ) !== 'no';
+// Issue #268：課程層級的「前台顯示金額」關閉時一併蓋過
+$show_mobile_fixed_cta_price = CourseUtils::is_price_visible( $product ) && $product->get_meta( 'show_mobile_fixed_cta_price' ) !== 'no';
 
 // 添加固定在底部的mobile元素
 $price_html = CRUD::get_price_html( $product );

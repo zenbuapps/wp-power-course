@@ -186,6 +186,11 @@ async function fillClassicCheckout(
 	await page.fill('#billing_address_1', data.address || '')
 	await page.fill('#billing_city', data.city || '')
 	await page.fill('#billing_postcode', data.postcode || '')
+	// 帳號沒存過地址時，台灣的「縣 / 市」（文字欄位）為必填
+	const stateInput = page.locator('input#billing_state')
+	if (await stateInput.isVisible().catch(() => false)) {
+		await stateInput.fill(data.city || '')
+	}
 	await page.fill('#billing_phone', data.phone || '')
 	await page.fill('#billing_email', data.email || '')
 

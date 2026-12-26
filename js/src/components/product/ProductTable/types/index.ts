@@ -116,6 +116,11 @@ export type TProductRecord = {
 	bundle_type_label: string
 	/** @deprecated Issue #185 移除，保留向下相容 */
 	exclude_main_course: 'yes' | 'no' | ''
+	/**
+	 * 前台是否顯示金額（Issue #268）。
+	 * 'no' 時銷售頁、課程列表與手機固定 CTA 都不顯示金額；未設定視為 'yes' 以維持既有行為。
+	 */
+	show_course_price: 'yes' | 'no' | ''
 	enable_bundles_sticky: 'yes' | 'no' | ''
 	enable_mobile_fixed_cta: 'yes' | 'no' | ''
 	/**

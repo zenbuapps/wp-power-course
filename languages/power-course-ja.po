@@ -87,40 +87,40 @@ msgstr "コメントを削除しました"
 msgid "Guest"
 msgstr "ゲスト"
 
-#: inc/classes/Api/Course.php:578
+#: inc/classes/Api/Course.php:580
 #: inc/classes/Api/Product.php:805
 msgid "Added successfully"
 msgstr "追加しました"
 
-#: inc/classes/Api/Course.php:688
+#: inc/classes/Api/Course.php:690
 msgid "Switch target type only supports simple or external."
 msgstr "切り替え対象タイプは simple または external のみサポートしています"
 
-#: inc/classes/Api/Course.php:829
-#: inc/classes/Api/Course.php:1005
+#: inc/classes/Api/Course.php:831
+#: inc/classes/Api/Course.php:1007
 msgid "product_url is required for external courses"
 msgstr "外部コースには product_url が必須です"
 
-#: inc/classes/Api/Course.php:844
-#: inc/templates/components/card/single-product-external.php:29
-#: inc/templates/pages/course-product/body.php:195
+#: inc/classes/Api/Course.php:846
+#: inc/templates/components/card/single-product-external.php:30
+#: inc/templates/pages/course-product/body.php:196
 msgid "Visit course"
 msgstr "コースを見る"
 
-#: inc/classes/Api/Course.php:1014
+#: inc/classes/Api/Course.php:1016
 msgid "product_url must start with http:// or https://"
 msgstr "product_url は http:// または https:// で始まる必要があります"
 
-#: inc/classes/Api/Course.php:1023
+#: inc/classes/Api/Course.php:1025
 msgid "product_url format is invalid, please provide a complete URL"
 msgstr "product_url の形式が無効です。完全な URL を指定してください"
 
-#: inc/classes/Api/Course.php:1106
-#: inc/classes/Api/Course.php:1116
+#: inc/classes/Api/Course.php:1108
+#: inc/classes/Api/Course.php:1118
 msgid "trial_videos must be an array"
 msgstr ""
 
-#: inc/classes/Api/Course.php:1126
+#: inc/classes/Api/Course.php:1128
 #: js/src/components/formItem/TrialVideosList/index.tsx:101
 #. translators: %d: 試看影片數量上限
 #. %d: 試看影片數量上限
@@ -128,27 +128,27 @@ msgstr ""
 msgid "At most %d trial videos can be added"
 msgstr ""
 
-#: inc/classes/Api/Course.php:1138
+#: inc/classes/Api/Course.php:1140
 msgid "Each trial video must be an object"
 msgstr ""
 
-#: inc/classes/Api/Course.php:1145
+#: inc/classes/Api/Course.php:1147
 msgid "Each trial video must contain \"type\" field"
 msgstr ""
 
-#: inc/classes/Api/Course.php:1207
+#: inc/classes/Api/Course.php:1209
 #: inc/classes/Api/Product.php:359
 #: inc/classes/PowerEmail/Resources/Email/Api.php:393
 #: inc/classes/Resources/Chapter/Core/Api.php:272
 msgid "Updated successfully"
 msgstr "更新しました"
 
-#: inc/classes/Api/Course.php:1239
+#: inc/classes/Api/Course.php:1241
 msgid "Failed to delete course data"
 msgstr "コースデータの削除に失敗しました"
 
-#: inc/classes/Api/Course.php:1246
-#: inc/classes/Api/Course.php:1278
+#: inc/classes/Api/Course.php:1248
+#: inc/classes/Api/Course.php:1280
 #: inc/classes/Api/Product.php:1035
 #: inc/classes/PowerEmail/Resources/Email/Api.php:569
 #: inc/classes/PowerEmail/Resources/Email/Api.php:592
@@ -157,7 +157,7 @@ msgstr "コースデータの削除に失敗しました"
 msgid "Deleted successfully"
 msgstr "削除しました"
 
-#: inc/classes/Api/Course.php:1266
+#: inc/classes/Api/Course.php:1268
 #: inc/classes/Api/Product.php:1023
 msgid "Failed to delete, please provide ID"
 msgstr "削除に失敗しました。ID を指定してください"
@@ -4059,35 +4059,35 @@ msgstr "このコースをまだ購入していないため、レビューでき
 msgid "You have already reviewed this course, cannot review again"
 msgstr "このコースはすでにレビュー済みのため、再度レビューできません"
 
-#: inc/classes/Utils/Course.php:52
+#: inc/classes/Utils/Course.php:53
 #: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:149
 #: js/src/pages/admin/Settings/Appearance/index.tsx:84
 msgid "Enroll now"
 msgstr "今すぐ申し込む"
 
-#: inc/classes/Utils/Course.php:659
+#: inc/classes/Utils/Course.php:683
 #. translators: %s: 訂閱編號
 #, php-format
 msgid "Subscription #%s has expired"
 msgstr "サブスクリプション #%s は期限切れです"
 
-#: inc/classes/Utils/Course.php:664
+#: inc/classes/Utils/Course.php:688
 #. translators: %s: 訂閱編號
 #, php-format
 msgid "Follows subscription #%s"
 msgstr "サブスクリプション #%s に従う"
 
-#: inc/classes/Utils/Course.php:672
+#: inc/classes/Utils/Course.php:696
 #. translators: %s: 到期時間
 #, php-format
 msgid "Your course access expired on %s"
 msgstr "コースへのアクセス権は %s に期限切れになりました"
 
-#: inc/classes/Utils/Course.php:678
+#: inc/classes/Utils/Course.php:702
 msgid "No expiration"
 msgstr "期限なし"
 
-#: inc/classes/Utils/Course.php:683
+#: inc/classes/Utils/Course.php:707
 #: js/src/components/product/ProductBoundCourses/index.tsx:45
 #. translators: %s: 到期時間
 #. %s: 到期時間（YYYY/MM/DD HH:mm）
@@ -4095,16 +4095,16 @@ msgstr "期限なし"
 msgid "Until %s"
 msgstr "%s まで"
 
-#: inc/classes/Utils/Course.php:706
+#: inc/classes/Utils/Course.php:730
 msgid "Not purchased"
 msgstr "未購入"
 
-#: inc/classes/Utils/Course.php:713
+#: inc/classes/Utils/Course.php:737
 #: inc/templates/pages/my-account/index.php:19
 msgid "Not started"
 msgstr "未開始"
 
-#: inc/classes/Utils/Course.php:720
+#: inc/classes/Utils/Course.php:744
 #: inc/templates/components/card/access-pass.php:48
 #: inc/templates/components/card/access-pass.php:81
 #: js/src/components/general/WatchStatusTag/index.tsx:29
@@ -4113,7 +4113,7 @@ msgstr "未開始"
 msgid "Expired"
 msgstr "期限切れ"
 
-#: inc/classes/Utils/Course.php:726
+#: inc/classes/Utils/Course.php:750
 msgid "Available"
 msgstr "利用可能"
 
@@ -4319,7 +4319,7 @@ msgid "Granted on %s"
 msgstr "%s に取得"
 
 #: inc/templates/components/card/available.php:53
-#: inc/templates/components/card/pricing.php:47
+#: inc/templates/components/card/pricing.php:48
 #. translators: %s: 講師名稱列表（可多位，中間以 & 連接）
 #, php-format
 msgid "by %s"
@@ -4331,20 +4331,20 @@ msgstr "%s 著"
 msgid "Continue learning: %s"
 msgstr "学習を続ける：%s"
 
-#: inc/templates/components/card/bundle-product.php:189
-#: inc/templates/components/card/subscription-product.php:80
+#: inc/templates/components/card/bundle-product.php:202
+#: inc/templates/components/card/subscription-product.php:85
 #. translators: %s: 優惠結束日期時間
 #, php-format
 msgid "Limited-time offer until %s"
 msgstr "%s までの期間限定オファー"
 
-#: inc/templates/components/card/pricing.php:75
+#: inc/templates/components/card/pricing.php:76
 #. translators: 1: 小時數, 2: 分鐘數
 #, php-format
 msgid "%1$d hr %2$d min"
 msgstr "%1$d 時間 %2$d 分"
 
-#: inc/templates/components/card/pricing.php:101
+#: inc/templates/components/card/pricing.php:102
 #: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/index.tsx:112
 #: js/src/pages/admin/Courses/List/CreateCourseButton/index.tsx:66
 msgid "External platform course"
@@ -4359,7 +4359,7 @@ msgstr "今すぐ購入"
 msgid "Free course"
 msgstr "無料コース"
 
-#: inc/templates/components/card/single-product-sale.php:114
+#: inc/templates/components/card/single-product-sale.php:119
 msgid "Buy single lesson"
 msgstr "単一レッスンを購入"
 
@@ -4373,13 +4373,13 @@ msgstr "日"
 
 #: inc/templates/components/countdown/index.php:10
 #: js/src/components/emails/SendCondition/Condition.tsx:362
-#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:206
+#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:218
 msgid "Hour"
 msgstr "時"
 
 #: inc/templates/components/countdown/index.php:10
 #: js/src/components/emails/SendCondition/Condition.tsx:366
-#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:213
+#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:225
 msgid "Minute"
 msgstr "分"
 
@@ -4387,17 +4387,17 @@ msgstr "分"
 msgid "Second"
 msgstr "秒"
 
-#: inc/templates/components/countdown/sales.php:41
+#: inc/templates/components/countdown/sales.php:50
 #. translators: %s: 折扣數字
 #, php-format
 msgid "%s off"
 msgstr "%s オフ"
 
-#: inc/templates/components/countdown/sales.php:44
+#: inc/templates/components/countdown/sales.php:53
 msgid "Free"
 msgstr "無料"
 
-#: inc/templates/components/countdown/sales.php:59
+#: inc/templates/components/countdown/sales.php:68
 msgid "Remaining"
 msgstr "残り"
 
@@ -4628,14 +4628,14 @@ msgid "All chapters published"
 msgstr "すべてのチャプターが公開済み"
 
 #: inc/templates/pages/course-product/body.php:88
-#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:194
+#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:206
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:111
 msgid "Course start time"
 msgstr "コース開始時間"
 
 #: inc/templates/pages/course-product/body.php:94
 #: js/src/components/chapters/Edit.tsx:149
-#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:200
+#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:212
 msgid "Course duration"
 msgstr "コース時間"
 
@@ -4670,7 +4670,7 @@ msgstr "受講生"
 msgid "Course information"
 msgstr "コース情報"
 
-#: inc/templates/pages/course-product/body.php:255
+#: inc/templates/pages/course-product/body.php:256
 msgid "Enrollment unavailable"
 msgstr "受講申込停止中"
 
@@ -4756,11 +4756,11 @@ msgstr "プラグインがリリースパッケージではなく GitHub のソ�
 msgid "Download the release package"
 msgstr "リリースパッケージをダウンロード"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:216
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:224
 msgid ": By default, the course access duration will be tied to the subscription product in this bundle. Please make sure the access duration is already saved"
 msgstr "：デフォルトでは、コースのアクセス期間はこのバンドル内のサブスクリプション商品に紐付けられます。アクセス期間がすでに保存されていることを確認してください"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:209
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:217
 msgid ": You may leave this course unlinked. If this course is not linked, course access will not be granted automatically, and it can be used as an add-on product"
 msgstr "：このコースはリンクしないままにすることもできます。リンクされていない場合、コースアクセスは自動的に付与されず、追加商品として使用できます"
 
@@ -5180,7 +5180,7 @@ msgstr "これらのユーザーからコースアクセスを削除してもよ
 msgid "Are you sure to unbind courses from these products?"
 msgstr "これらの商品からコースの紐付けを解除してもよろしいですか？"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/ListItem/index.tsx:105
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/ListItem/index.tsx:103
 msgid "Are you sure you want to delete this bundle?"
 msgstr "このバンドルを削除してもよろしいですか？"
 
@@ -5349,7 +5349,7 @@ msgid "Billing info"
 msgstr ""
 
 #: js/src/components/product/BindCourses/index.tsx:73
-#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:171
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:172
 msgid "Bind other courses"
 msgstr "他のコースを紐付け"
 
@@ -5374,7 +5374,7 @@ msgstr "紐付けされたコース"
 msgid "Brand"
 msgstr "ブランド"
 
-#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:178
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:179
 msgid "Bulk actions"
 msgstr "一括アクション"
 
@@ -5384,7 +5384,7 @@ msgstr "一括アクション"
 msgid "Bundle"
 msgstr "バンドル"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:208
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:216
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/utils/index.tsx:11
 msgid "Bundle deal"
 msgstr "バンドル取引"
@@ -5430,11 +5430,11 @@ msgstr "バンドルタイプ表示テキスト"
 msgid "Bundles"
 msgstr "バンドル"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:222
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:230
 msgid "Bundles are products themselves. You can go to"
 msgstr "バンドルはそれ自体が商品です。次の場所へ移動できます"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:175
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:183
 msgid "Bundles are saved separately. Remember to save after editing"
 msgstr "バンドルは別途保存されます。編集後は保存することを忘れないでください"
 
@@ -5583,7 +5583,7 @@ msgstr "「Stream」> 動画ライブラリ >「Security」>「DRM」をクリ�
 msgid "Click or drag a file here to upload"
 msgstr "クリックまたはファイルをここにドラッグしてアップロード"
 
-#: js/src/components/layout/layout.tsx:46
+#: js/src/components/layout/layout.tsx:47
 msgid "Close menu"
 msgstr "メニューを閉じる"
 
@@ -5741,7 +5741,7 @@ msgstr "クーポン数"
 msgid "Course access binding"
 msgstr "コースアクセスバインド"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:228
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:236
 msgid "Course Access Binding"
 msgstr "コースアクセスバインド"
 
@@ -5753,16 +5753,16 @@ msgstr "コースアクセストリガー"
 msgid "Course chapters will also be deleted"
 msgstr "コースのチャプターも削除されます"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:230
+#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:231
 msgid "Course Cover Image"
 msgstr "コースカバー画像"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:277
+#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:278
 msgid "Course Cover Video"
 msgstr "コースカバー動画"
 
 #: js/src/pages/admin/Courses/Edit/index.tsx:202
-#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:173
+#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:174
 msgid "Course Description"
 msgstr "コース説明"
 
@@ -5770,7 +5770,7 @@ msgstr "コース説明"
 msgid "Course Details"
 msgstr "コース詳細"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:282
+#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:283
 msgid "Course Free Preview Videos"
 msgstr ""
 
@@ -5793,7 +5793,7 @@ msgstr "コース一覧"
 msgid "Course material PDF watermark settings"
 msgstr "コース教材PDFウォーターマーク設定"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:178
+#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:179
 msgid "Course Name"
 msgstr "コース名"
 
@@ -5876,7 +5876,7 @@ msgstr ""
 msgid "Creating token…"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:314
+#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:315
 msgid "CTA Button Text"
 msgstr "CTAボタンテキスト"
 
@@ -5952,12 +5952,12 @@ msgstr "デフォルト 12"
 msgid "Default 3"
 msgstr "デフォルト 3"
 
-#: js/src/components/course/SortableChapters/NodeRender/index.tsx:102
+#: js/src/components/course/SortableChapters/NodeRender/index.tsx:103
 #: js/src/components/general/PopconfirmDelete/index.tsx:53
 #: js/src/components/general/PopconfirmDelete/index.tsx:68
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:64
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:233
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/ListItem/index.tsx:103
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/ListItem/index.tsx:101
 #: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:30
 #: js/src/pages/admin/Emails/List/Table/DeleteButton/index.tsx:64
 msgid "Delete"
@@ -5989,7 +5989,7 @@ msgstr "コースを削除すると以下に影響します："
 msgid "Deleting it will revoke access for users who purchased through this pass."
 msgstr "削除すると、このパス経由で購入したユーザーのアクセス権が取り消されます。"
 
-#: js/src/components/course/SortableChapters/NodeRender/index.tsx:104
+#: js/src/components/course/SortableChapters/NodeRender/index.tsx:105
 msgid "Deleting will remove child lessons as well"
 msgstr "削除すると子レッスンも削除されます"
 
@@ -6053,9 +6053,9 @@ msgid "Downloadable"
 msgstr "ダウンロード可能"
 
 #: js/src/components/chapters/Edit.tsx:91
-#: js/src/pages/admin/Courses/Edit/index.tsx:372
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:184
-#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:126
+#: js/src/pages/admin/Courses/Edit/index.tsx:379
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:192
+#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:127
 #: js/src/utils/constants.ts:20
 #: js/src/utils/functions/post.tsx:12
 msgid "Draft"
@@ -6074,11 +6074,11 @@ msgstr "締切日時"
 msgid "Duplicate"
 msgstr "複製"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/ListItem/index.tsx:99
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/ListItem/index.tsx:97
 msgid "Duplicate bundle"
 msgstr "バンドルを複製"
 
-#: js/src/components/course/SortableChapters/NodeRender/index.tsx:97
+#: js/src/components/course/SortableChapters/NodeRender/index.tsx:98
 msgid "Duplicate chapter/lesson"
 msgstr "チャプター/レッスンを複製"
 
@@ -6130,7 +6130,7 @@ msgstr ""
 msgid "Edit user"
 msgstr "ユーザーを編集"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:157
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:148
 #. %s: 銷售方案名稱
 msgid "Edit: %s"
 msgstr "編集： %s"
@@ -6245,7 +6245,7 @@ msgid "Enter this"
 msgstr "入力する値"
 
 #: js/src/components/teacher/TeacherTable/Filter/index.tsx:95
-#: js/src/components/user/UserTable/Filter/index.tsx:55
+#: js/src/components/user/UserTable/Filter/index.tsx:53
 msgid "Enter user ID"
 msgstr "ユーザーIDを入力"
 
@@ -6346,11 +6346,11 @@ msgstr "コース販売ページのパーマリンク設定を拡張"
 msgid "Extend the permalink structure of the course sales page"
 msgstr "コース販売ページのパーマリンク構造を拡張"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:291
+#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:292
 msgid "External Link Settings"
 msgstr "外部リンク設定"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:295
+#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:296
 msgid "External Link URL"
 msgstr "外部リンクURL"
 
@@ -6358,7 +6358,7 @@ msgstr "外部リンクURL"
 msgid "External Link URL and CTA button text will be hidden but not deleted (auto-restored when switching back)."
 msgstr "外部リンク URL と CTA ボタンテキストは非表示になりますが削除されません（元に戻すと自動的に復元されます）"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:299
+#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:300
 msgid "External Link URL is required"
 msgstr "外部リンクURLは必須です"
 
@@ -6529,7 +6529,7 @@ msgstr "サンプルファイルに入力し、CSV で保存します。"
 #: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:207
 #: js/src/components/teacher/TeacherTable/Filter/index.tsx:108
 #: js/src/components/teacher/TeacherTable/index.tsx:148
-#: js/src/components/user/UserTable/Filter/index.tsx:73
+#: js/src/components/user/UserTable/Filter/index.tsx:71
 #: js/src/components/user/UserTable/index.tsx:364
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:131
 #: js/src/pages/admin/AccessPasses/List/index.tsx:151
@@ -6630,7 +6630,7 @@ msgstr "一般設定"
 msgid "Go to classic user edit page"
 msgstr "クラシックなユーザー編集ページへ移動"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:317
+#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:318
 msgid "Go to Course"
 msgstr "コースへ移動"
 
@@ -6738,7 +6738,7 @@ msgstr "マイアカウントの「マイコース」メニューを非表示に
 msgid "Hide single course purchase"
 msgstr "単一コース購入を非表示"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:142
+#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:143
 msgid "Hide this course in the storefront listing"
 msgstr "ストアフロントの一覧でこのコースを非表示にする"
 
@@ -6836,7 +6836,7 @@ msgstr "サイト内コース：本サイトで直接視聴するコース。チ
 
 #: js/src/components/teacher/TeacherTable/Filter/index.tsx:90
 #: js/src/components/teacher/TeacherTable/utils/index.tsx:20
-#: js/src/components/user/UserTable/Filter/index.tsx:50
+#: js/src/components/user/UserTable/Filter/index.tsx:49
 msgid "Include specific users"
 msgstr "特定のユーザーを含める"
 
@@ -6860,7 +6860,7 @@ msgstr "講師の説明"
 msgid "Instructor information"
 msgstr "講師情報"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:325
+#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:326
 msgid "Instructor Information"
 msgstr "講師情報"
 
@@ -7197,8 +7197,8 @@ msgstr "定期的に位置が変わるため、切り取りにくくなります
 #: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:180
 #: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:187
 #: js/src/components/product/ProductTable/Filter/TermSelector/index.tsx:77
-#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:189
-#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:200
+#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:190
+#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:201
 #: js/src/pages/admin/Shortcodes/General/Courses.tsx:190
 #: js/src/pages/admin/Shortcodes/General/Courses.tsx:201
 msgid "Multiple selection"
@@ -7369,7 +7369,7 @@ msgstr "コースサイトを公開する準備ができていませんか？マ
 msgid "Not virtual product"
 msgstr "バーチャル商品ではない"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:204
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:212
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/index.tsx:25
 msgid "Notes"
 msgstr "メモ"
@@ -7457,15 +7457,15 @@ msgstr "エラーが発生しました。もう一度お試しください"
 msgid "Open Bunny media library"
 msgstr "Bunnyメディアライブラリを開く"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:312
+#: js/src/pages/admin/Courses/Edit/index.tsx:319
 msgid "Open Classic Product Editor"
 msgstr "クラシック商品エディタを開く"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:332
+#: js/src/pages/admin/Courses/Edit/index.tsx:339
 msgid "Open Classroom"
 msgstr "教室を開く"
 
-#: js/src/components/layout/layout.tsx:47
+#: js/src/components/layout/layout.tsx:48
 msgid "Open menu"
 msgstr "メニューを開く"
 
@@ -7602,7 +7602,7 @@ msgstr "%s 動画URLを入力してください"
 msgid "Please enter a valid %1$s video URL, e.g.: %2$s"
 msgstr "有効な %1$s 動画URLを入力してください。例：%2$s"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:303
+#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:304
 msgid "Please enter a valid URL (must start with http:// or https://)"
 msgstr "有効なURLを入力してください（http:// または https:// で始まる必要があります）"
 
@@ -7810,7 +7810,7 @@ msgstr "商品タイプ"
 msgid "Product variation"
 msgstr "商品バリエーション"
 
-#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:216
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:217
 msgid "Products"
 msgstr "商品"
 
@@ -7843,14 +7843,14 @@ msgstr ""
 msgid "Publish start time"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:158
+#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:159
 msgid "Publish Time"
 msgstr "公開時刻"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:371
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:183
-#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:119
-#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:125
+#: js/src/pages/admin/Courses/Edit/index.tsx:378
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:191
+#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:120
+#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:126
 #: js/src/utils/constants.ts:18
 #: js/src/utils/functions/post.tsx:17
 msgid "Published"
@@ -8003,7 +8003,7 @@ msgstr "コメントの承認を必須にする"
 
 #: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:215
 #: js/src/components/teacher/TeacherTable/Filter/index.tsx:119
-#: js/src/components/user/UserTable/Filter/index.tsx:84
+#: js/src/components/user/UserTable/Filter/index.tsx:82
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:139
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/Filter/index.tsx:170
 msgid "Reset"
@@ -8115,7 +8115,7 @@ msgstr "販売数（上位80%）"
 #: js/src/components/user/StudentEditModal/index.tsx:219
 #: js/src/hooks/useUserFormDrawer.tsx:171
 #: js/src/pages/admin/AccessPasses/Edit/index.tsx:123
-#: js/src/pages/admin/Courses/Edit/index.tsx:349
+#: js/src/pages/admin/Courses/Edit/index.tsx:356
 #: js/src/pages/admin/Settings/Ai/index.tsx:110
 #: js/src/pages/admin/Settings/index.tsx:104
 #: js/src/pages/admin/Teachers/Edit/index.tsx:98
@@ -8126,7 +8126,7 @@ msgstr "保存"
 msgid "Save as draft"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:165
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:171
 msgid "Save bundle"
 msgstr "バンドルを保存"
 
@@ -8235,7 +8235,7 @@ msgstr "チャプターを選択"
 msgid "Select course"
 msgstr "コースを選択"
 
-#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:201
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:202
 msgid "Select courses"
 msgstr "コースを選択"
 
@@ -8352,7 +8352,7 @@ msgstr ""
 msgid "Shop page"
 msgstr "ショップページ"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:208
+#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:209
 msgid "Short Description"
 msgstr "簡易説明"
 
@@ -8433,6 +8433,10 @@ msgstr "チャプター数を表示"
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:441
 msgid "Show price in mobile CTA"
 msgstr "モバイルCTAに価格を表示"
+
+#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:187
+msgid "Show price on the storefront"
+msgstr "フロントに価格を表示"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:327
 msgid "Show Q&A"
@@ -8677,7 +8681,7 @@ msgid "Submitted at"
 msgstr "提出日時"
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:237
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:215
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:223
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/utils/index.tsx:25
 msgid "Subscription"
 msgstr "サブスクリプション"
@@ -8792,7 +8796,7 @@ msgstr "このチャプターはまだ解放されていません"
 msgid "This course has no chapters and cannot enter the classroom"
 msgstr "このコースにはチャプターがないため、教室に入れません"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:319
+#: js/src/pages/admin/Courses/Edit/index.tsx:326
 msgid "This course has no chapters yet, the classroom is unavailable."
 msgstr "このコースにはまだチャプターがないため、教室は利用できません。"
 
@@ -8839,7 +8843,7 @@ msgstr "この商品は #%1$s の %2$s バンドルです"
 msgid "This scope is dynamic and includes courses added in the future."
 msgstr "この範囲は動的で、今後追加されるコースも含みます。"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:164
+#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:165
 msgid "This time controls the course order in the list"
 msgstr "この時刻はリスト内のコースの並び順に影響します"
 
@@ -8851,7 +8855,7 @@ msgstr ""
 msgid "Time interval"
 msgstr "時間間隔"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:230
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:238
 msgid "to further adjust course access and viewing duration"
 msgstr "コースのアクセス権と視聴期間をさらに調整するには"
 
@@ -9088,7 +9092,7 @@ msgstr "バンドルを表示"
 msgid "View details"
 msgstr "詳細を見る"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:343
+#: js/src/pages/admin/Courses/Edit/index.tsx:350
 msgid "View Sales Page"
 msgstr "セールスページを表示"
 
@@ -9139,7 +9143,7 @@ msgstr "特定の受講生にこのメールを送りたいですか？"
 msgid "Watch duration"
 msgstr "視聴時間"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:188
+#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:200
 msgid "Watch time limit"
 msgstr "視聴時間制限"
 
@@ -9206,6 +9210,10 @@ msgstr "コース公開時"
 msgid "When disabled, each student receives this email at most once per enrollment period; re-granting access after revocation starts a new round."
 msgstr "無効にすると、各受講者は同一の登録期間中にこのメールを最大1回のみ受信します。アクセス権を取り消した後に再付与すると、新しいラウンドとして扱われます。"
 
+#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:188
+msgid "When disabled, prices are hidden on the course sales page (including its bundles), course lists and the fixed mobile CTA. Enrollment and checkout still work as usual, and the price is shown in the cart and at checkout."
+msgstr "オフにすると、コース販売ページ（このコースの販売プランを含む）、コース一覧、モバイル固定 CTA に価格が表示されません。申し込みと決済には影響せず、カートと決済ページには価格が表示されます。"
+
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:442
 msgid "When disabled, the fixed mobile CTA hides the price and the enroll button expands to full width. Useful when bundles have different prices and the course price would mislead customers."
 msgstr "オフにすると、モバイルの固定CTAに価格を表示せず、申込ボタンが全幅に広がります。バンドルの価格がコース本体と異なり、コース価格が誤解を招く場合に便利です。"
@@ -9238,7 +9246,7 @@ msgstr "有効にすると、受講生はチャプターを順番に完了する
 msgid "When enabled, the video and tabs will stick to the top on mobile when scrolling down the course sales page. This may cover a fixed header."
 msgstr "有効にすると、コースセールスページをモバイルで下にスクロールしたときに、動画とタブが上部に固定されます。これは固定ヘッダーを覆う場合があります。"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:148
+#: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:149
 msgid "When enabled, this course is hidden from the storefront listing but remains accessible via its direct URL. This differs from a draft, which is unpublished and not accessible at all."
 msgstr "有効にすると、このコースはストアフロントの一覧に表示されませんが、直接URLからはアクセスできます。これは未公開でまったくアクセスできない「下書き」とは異なります。"
 

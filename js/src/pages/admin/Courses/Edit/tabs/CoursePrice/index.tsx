@@ -180,6 +180,18 @@ const CoursePriceComponent = ({ formProps }: { formProps: FormProps }) => {
 							/>
 						</div>
 					)}
+					{/* Issue #268：純顯示開關，站內與外部課程都適用；只藏金額，不影響購買 */}
+					<FiSwitch
+						formItemProps={{
+							name: ['show_course_price'],
+							label: __('Show price on the storefront', 'power-course'),
+							tooltip: __(
+								'When disabled, prices are hidden on the course sales page (including its bundles), course lists and the fixed mobile CTA. Enrollment and checkout still work as usual, and the price is shown in the cart and at checkout.',
+								'power-course'
+							),
+							initialValue: 'yes',
+						}}
+					/>
 				</div>
 
 				{/* 外部課程隱藏觀看期限、開課時間、課程時長 */}

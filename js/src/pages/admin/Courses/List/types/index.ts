@@ -97,6 +97,8 @@ export type TCourseRecord = TCourseBaseRecord &
 		teacher_ids: string[]
 		enable_comment: 'yes' | 'no' | ''
 		hide_single_course: 'yes' | 'no' | ''
+		/** Issue #268：前台是否顯示金額，未設定視為 'yes' */
+		show_course_price: 'yes' | 'no' | ''
 		extra_student_count: number
 		/** 前台顯示用額外銷量（Issue #269），前台顯示 = total_sales + 此值 */
 		extra_sales_count: number
