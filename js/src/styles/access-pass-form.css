@@ -1,0 +1,17 @@
+/*
+ * 課程通行證表單「範圍」「存取期間」兩欄（#415）
+ *
+ * 手機改單欄，否則選項按鈕只剩 38–50px，文字擠成直排並蓋住下方欄位。
+ * 不用 md:grid-cols-2：Powerhouse 的 md 是 810px，768px 平板會變成單欄。
+ */
+.pc-access-pass-columns {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	column-gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+	.pc-access-pass-columns {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
