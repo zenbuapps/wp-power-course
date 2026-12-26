@@ -21,6 +21,8 @@ Feature: 逐課「前台顯示金額」開關
       And 手機固定 CTA 不顯示金額，即使 show_mobile_fixed_cta_price 為 "yes"
       And WooCommerce 商店頁、商品區塊、[products] 不顯示金額
       And 結構化資料不帶 offers
+      And 由價格自動算出的折數 / 免費標籤不輸出，沒有特價倒數時連容器都不輸出
+      And 店家自填的方案標籤（bundle_type_label）照常顯示
       And 外層容器帶 --no-price 標記 class
 
     Example: 後台與結帳照常顯示

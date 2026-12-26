@@ -4,6 +4,7 @@
  */
 
 use J7\PowerCourse\Plugin;
+use J7\PowerCourse\Utils\Course as CourseUtils;
 
 $default_args = [
 	'product' => $GLOBALS['course'] ?? null,
@@ -32,9 +33,17 @@ if ($sale_price && $is_on_sale) {
 	$discount = 0;
 }
 
+$is_in_sale_period = $from <= time() && time() < $to; // 折扣進行期間
+$is_price_visible  = CourseUtils::is_price_visible( $product );
+
+// Issue #268：隱藏金額時，由價格自動算出的折數 / 免費標籤一併隱藏；沒有倒數可顯示就整個容器不輸出
+if ( ! $is_price_visible && ! $is_in_sale_period ) {
+	return;
+}
+
 echo '<div class="mt-1">';
 echo '<div class="flex gap-2 items-center text-sm">';
-if ('' !== $sale_price && $regular_price && $is_on_sale) { // 沒有折扣價就不顯示 或 沒有一般價就不顯示
+if ($is_price_visible && '' !== $sale_price && $regular_price && $is_on_sale) { // 沒有折扣價就不顯示 或 沒有一般價就不顯示
 	$discount_text = $sale_price
 	? sprintf(
 			/* translators: %s: 折扣數字 */
@@ -50,7 +59,7 @@ if ('' !== $sale_price && $regular_price && $is_on_sale) { // 沒有折扣價就
 	);
 }
 
-if ($from <= time() && time() < $to ) { // 折扣進行期間
+if ($is_in_sale_period) {
 	printf(
 	/*html*/'
 		%1$s

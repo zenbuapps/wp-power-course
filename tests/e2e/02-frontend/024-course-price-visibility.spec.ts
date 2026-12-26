@@ -14,8 +14,15 @@ import { completeCheckout } from '../helpers/wc-checkout'
 
 /** 不會與 ID、時間等其他數字撞到的金額 */
 const COURSE_PRICE = '7391'
+const COURSE_SALE_PRICE = '4952' // 7391 → 4952，自動折數為 67 折
 const BUNDLE_PRICE = '6283'
-const AMOUNT = /7,?391|6,?283/
+const BUNDLE_SALE_PRICE = '3157' // 約 50%，方案卡片沒有自動折數
+// 前後不得是數字或小數點，避免撞到 SVG 路徑（例如 14.4952）
+const AMOUNT = /(?<![\d.])(7,?391|4,?952|6,?283|3,?157)(?!\d)/
+/** 店家自填的方案標籤，內容像折數也必須保留 */
+const BUNDLE_LABEL = '早鳥 8 折'
+/** 折數標籤（countdown/sales 模板），以樣式 class 定位才不受語系影響 */
+const DISCOUNT_BADGE = '.bg-red-100.text-red-500'
 
 const switchOf = (page: Page) =>
 	page
@@ -39,6 +46,7 @@ test.describe('逐課「前台顯示金額」開關', () => {
 			await api.updateCourse(courseId, {
 				type: 'simple',
 				regular_price: COURSE_PRICE,
+				sale_price: COURSE_SALE_PRICE,
 				enable_mobile_fixed_cta: 'yes',
 			})
 			courseUrl = await api.getCourseUrl(courseId)
@@ -48,6 +56,8 @@ test.describe('逐課「前台顯示金額」開關', () => {
 				bundle_type: 'single_course',
 				status: 'publish',
 				regular_price: BUNDLE_PRICE,
+				sale_price: BUNDLE_SALE_PRICE,
+				bundle_type_label: BUNDLE_LABEL,
 				link_course_ids: [courseId],
 			})
 			bundleId = Number((resp.data as { data?: { id?: string } })?.data?.id)
@@ -82,6 +92,9 @@ test.describe('逐課「前台顯示金額」開關', () => {
 		await page.goto(courseUrl, { waitUntil: 'domcontentloaded' })
 		await expect(page.locator('#course-pricing')).toContainText('7,391')
 		await expect(page.locator('#course-pricing')).toContainText('6,283')
+		await expect(page.locator(DISCOUNT_BADGE)).toHaveCount(1)
+		await expect(page.locator(DISCOUNT_BADGE)).toContainText('67')
+		await expect(page.locator('#course-pricing')).toContainText(BUNDLE_LABEL)
 		expect(await listCardHtml(page)).toContain('7,391')
 	})
 
@@ -119,6 +132,9 @@ test.describe('逐課「前台顯示金額」開關', () => {
 			// 整頁原始碼（含 JSON-LD）都不得出現金額
 			expect(await page.content(), `${width}px`).not.toMatch(AMOUNT)
 			await expect(page.locator('.pc-price-html')).toHaveCount(0)
+			// 自動算出的折數一併隱藏，店家自填的方案標籤保留
+			await expect(page.locator(DISCOUNT_BADGE)).toHaveCount(0)
+			await expect(page.locator('#course-pricing')).toContainText(BUNDLE_LABEL)
 			await expect(
 				page.locator(`#course-pricing a[href*="add-to-cart=${courseId}"]`),
 			).toBeVisible()
@@ -150,6 +166,6 @@ test.describe('逐課「前台顯示金額」開關', () => {
 	test('關閉後仍可完成下單，訂單金額正確', async ({ page }) => {
 		await completeCheckout(page, courseId)
 		await expect(page).toHaveURL(/order-received/)
-		await expect(page.locator('body')).toContainText('7,391')
+		await expect(page.locator('body')).toContainText('4,952')
 	})
 })

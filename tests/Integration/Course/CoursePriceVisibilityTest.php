@@ -215,6 +215,104 @@ class CoursePriceVisibilityTest extends TestCase {
 	}
 
 	/**
+	 * 設定特價（7391 → 4952，自動折數為 67）
+	 *
+	 * @param int  $id        商品 ID
+	 * @param bool $scheduled 是否有特價期限（會顯示倒數）
+	 * @param string $sale    特價
+	 * @return \WC_Product
+	 */
+	private function put_on_sale( int $id, bool $scheduled = false, string $sale = '4952' ): \WC_Product {
+		\update_post_meta( $id, '_sale_price', $sale );
+		\update_post_meta( $id, '_price', $sale );
+		if ( $scheduled ) {
+			\update_post_meta( $id, '_sale_price_dates_from', time() - 3600 );
+			\update_post_meta( $id, '_sale_price_dates_to', time() + DAY_IN_SECONDS );
+		}
+		return $this->reload( $id );
+	}
+
+	/** @var string 折數標籤的樣式 class（只有這個標籤使用） */
+	private const DISCOUNT_BADGE = 'bg-red-100 text-red-500';
+
+	/**
+	 * @test
+	 * @group happy
+	 */
+	public function test_顯示金額時折數標籤維持原樣(): void {
+		foreach ( [ null, 'yes' ] as $show ) {
+			$html = $this->render( 'card/single-product', $this->put_on_sale( $this->make_course( $show )->get_id() ) );
+			$this->assertStringContainsString( self::DISCOUNT_BADGE, $html );
+			$this->assertMatchesRegularExpression( '/font-bold">67 [^<]+<\/span>/', $html );
+			$this->assertStringContainsString( '4,952', $html );
+		}
+	}
+
+	/**
+	 * @test
+	 * @group happy
+	 * @dataProvider provide_sale_prices
+	 *
+	 * @param string $sale 特價（'0' 時標籤為「免費」）
+	 */
+	public function test_關閉時自動算出的折數標籤與容器都不輸出( string $sale ): void {
+		$course = $this->put_on_sale( $this->make_course( 'no' )->get_id(), false, $sale );
+		$html   = $this->render( 'card/single-product', $course );
+
+		$this->assert_no_amount( $html, '特價中的單堂購買卡' );
+		$this->assertStringNotContainsString( self::DISCOUNT_BADGE, $html );
+		$this->assertSame( '', \trim( $this->render( 'countdown/sales', $course ) ), '沒有倒數時整個容器都不得輸出' );
+		$this->assertStringContainsString( 'add-to-cart=' . $course->get_id(), $html );
+
+		// 免費課程卡片共用同一個標籤
+		\update_post_meta( $course->get_id(), 'is_free', 'yes' );
+		$this->assertStringNotContainsString( self::DISCOUNT_BADGE, $this->render( 'card/single-product', $this->reload( $course->get_id() ) ) );
+	}
+
+	/**
+	 * @return array<string, array{string}>
+	 */
+	public function provide_sale_prices(): array {
+		return [
+			'67 折'  => [ '4952' ],
+			'特價 0' => [ '0' ],
+		];
+	}
+
+	/**
+	 * @test
+	 * @group edge
+	 */
+	public function test_關閉時特價倒數仍保留只拿掉折數(): void {
+		$course = $this->put_on_sale( $this->make_course( 'no' )->get_id(), true );
+		$html   = $this->render( 'countdown/sales', $course );
+
+		$this->assertStringContainsString( \esc_html__( 'Remaining', 'power-course' ), $html );
+		$this->assertStringNotContainsString( self::DISCOUNT_BADGE, $html );
+	}
+
+	/**
+	 * 方案卡片沒有自動折數；bundle_type_label 是店家自填文字，內容寫折數也要保留
+	 *
+	 * @test
+	 * @group edge
+	 */
+	public function test_關閉時方案沒有自動折數且店家自填標籤保留(): void {
+		$course = $this->put_on_sale( $this->make_course( 'no' )->get_id() );
+		$bundle = $this->make_bundle( $course->get_id() );
+		\update_post_meta( $bundle->get_id(), 'bundle_type_label', '早鳥 8 折' );
+		\update_post_meta( $bundle->get_id(), '_sale_price', '4209' );
+		\update_post_meta( $bundle->get_id(), '_price', '4209' );
+		$html = $this->render( 'card/bundle-product', $this->reload( $bundle->get_id() ) );
+
+		$this->assert_no_amount( $html, '特價中的方案卡片' );
+		$this->assertStringNotContainsString( '4,209', $html );
+		$this->assertStringNotContainsString( self::DISCOUNT_BADGE, $html );
+		$this->assertStringNotContainsString( '67', \wp_strip_all_tags( $html ) );
+		$this->assertStringContainsString( '早鳥 8 折', $html );
+	}
+
+	/**
 	 * 別門課的方案包含「隱藏金額的課程」時，方案價照常顯示，只藏那門課的原價
 	 *
 	 * @test
