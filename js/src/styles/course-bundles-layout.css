@@ -1,0 +1,22 @@
+/*
+ * 課程編輯「銷售方案」頁籤：清單＋編輯面板兩欄（#413）
+ *
+ * 原本的 3fr 2fr 以內容寬度為下限，方案名稱一長就把右欄撐出卡片、左欄擠到 0。
+ * 改用 minmax(0, …) 讓兩欄維持固定比例。
+ * 不用 Tailwind arbitrary class：CSS 由 Powerhouse 產出，新的 class 不會生效。
+ */
+.pc-course-bundles {
+	padding: 1.5rem;
+}
+
+.pc-course-bundles-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: 1.5rem;
+}
+
+@media (min-width: 1280px) {
+	.pc-course-bundles-grid {
+		grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+	}
+}

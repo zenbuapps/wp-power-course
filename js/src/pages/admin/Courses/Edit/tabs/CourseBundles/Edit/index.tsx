@@ -142,6 +142,13 @@ const EditBundleComponent = ({
 	if (!theCourse) {
 		return null
 	}
+
+	const editTitle = sprintf(
+		/* translators: %s: 銷售方案名稱 */
+		__('Edit: %s', 'power-course'),
+		name
+	)
+
 	return (
 		<Edit
 			resource="bundle_products"
@@ -151,13 +158,12 @@ const EditBundleComponent = ({
 			goBack={null}
 			headerButtons={() => null}
 			title={
-				<div className="pl-4">
-					{sprintf(
-						/* translators: %s: 銷售方案名稱 */
-						__('Edit: %s', 'power-course'),
-						name
-					)}{' '}
-					<span className="text-gray-400 text-xs">#{id}</span>
+				// Issue #413：名稱過長時以省略號截斷，滑過顯示完整名稱；方案 ID 保持可見
+				<div className="pl-4 flex items-baseline">
+					<span className="truncate" title={editTitle}>
+						{editTitle}
+					</span>
+					<span className="ml-1 shrink-0 text-gray-400 text-xs">#{id}</span>
 				</div>
 			}
 			saveButtonProps={{
@@ -168,6 +174,8 @@ const EditBundleComponent = ({
 				disabled: !isProductsInitialized,
 				onClick: handleOnFinish,
 			}}
+			// 右欄較窄時底列會換成兩行，左側也要留白才不會貼到面板邊緣（Refine 預設只留右側）
+			footerButtonProps={{ style: { float: 'right', margin: '0 24px' } }}
 			footerButtons={({ defaultButtons }) => (
 				<>
 					<div className="text-red-500 font-bold mr-8">

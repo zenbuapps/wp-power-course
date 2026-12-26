@@ -123,13 +123,13 @@ const CourseBundlesComponent = () => {
 
 	return (
 		<>
-			<div className="gap-6 p-6">
+			<div className="pc-course-bundles">
 				<div className="mb-8">
 					<Button type="primary" onClick={handleCreate} loading={isCreating}>
 						{__('Add', 'power-course')}
 					</Button>
 				</div>
-				<div className="grid grid-cols-1 xl:grid-cols-[3fr_2fr] gap-6">
+				<div className="pc-course-bundles-grid">
 					{isLoading && <LoadingItems />}
 					{!isLoading && (
 						<SortableList<TBundleProductRecord>
