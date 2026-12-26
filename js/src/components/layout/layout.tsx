@@ -15,7 +15,8 @@ import { ThemedSiderV2 as DefaultSider } from './sider'
 /**
  * 手機 / 平板（< lg，側欄收成抽屜時）的頁首列。
  * 側欄開關放在這裡：關閉時顯示 ☰、開啟時同一顆變 ✕；
- * z-index 高於 Drawer 遮罩，抽屜開著時仍點得到（Issue #346）。
+ * 側欄抽屜開著時 z-index 高於 Drawer 遮罩，☰ / ✕ 仍點得到（Issue #346）；
+ * 平常低於 Drawer（1000），內容抽屜打開時標題與 ✕ 才不會被本列蓋住（Issue #412）。
  */
 const MobileHeader: React.FC = () => {
 	const { token } = theme.useToken()
@@ -28,7 +29,7 @@ const MobileHeader: React.FC = () => {
 			style={{
 				position: 'sticky',
 				top: 0,
-				zIndex: 1001,
+				zIndex: mobileSiderOpen ? 1001 : 999,
 				height: MOBILE_HEADER_HEIGHT,
 				display: 'flex',
 				alignItems: 'center',

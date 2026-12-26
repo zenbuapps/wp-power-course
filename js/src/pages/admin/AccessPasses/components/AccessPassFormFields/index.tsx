@@ -10,7 +10,7 @@ const { Item } = Form
 /**
  * 課程權限包表單欄位（Create / Edit 共用）
  *
- * 結構：名稱（必填，全寬）→ 下方以兩欄 grid 並排：
+ * 結構：名稱（必填，全寬）→ 下方以兩欄 grid 並排（手機改單欄，Issue #415）：
  * 左欄範圍設定（ScopeFields，依 scope_type 動態切換）、
  * 右欄期限設定（WatchLimit，依 limit_type 動態切換 unlimited/fixed/assigned/follow_subscription）。
  *
@@ -39,7 +39,7 @@ const AccessPassFormFieldsComponent = () => {
 				<Input allowClear />
 			</Item>
 
-			<div className="grid grid-cols-2 gap-x-6">
+			<div className="pc-access-pass-columns">
 				<div>
 					<Divider orientation="left" orientationMargin={0}>
 						{__('Scope', 'power-course')}

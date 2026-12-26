@@ -1,0 +1,126 @@
+/*
+ * 課程編輯「銷售方案」「章節管理」列表的每一列（#414）
+ *
+ * 768px 以上：單行 grid。
+ * 手機：兩行——第一行名稱與操作鈕，第二行類型、狀態、價格／時長等次要資訊。
+ * 單行時次要欄位都是固定寬度，手機上名稱欄會被扣到 0px。
+ *
+ * 欄位排列不用 Tailwind 類別：Powerhouse 的 utility 帶 #tw 前綴，specificity 會蓋過這裡。
+ */
+.pc-bundle-row {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 4rem 3rem 2rem 6rem 4rem;
+	column-gap: 0.5rem;
+}
+
+.pc-chapter-row {
+	display: grid;
+	grid-template-columns: 1fr 3rem 7rem 4rem;
+	gap: 1rem;
+	justify-content: start;
+	align-items: center;
+}
+
+.pc-chapter-row__name {
+	display: flex;
+	align-items: center;
+	overflow: hidden;
+}
+
+/* 沒有子章節的列沒有展開箭頭，補上同寬空白讓勾選框對齊 */
+.pc-chapter-row__spacer {
+	width: 28px;
+	height: 28px;
+}
+
+@media (max-width: 767.98px) {
+	/* 外層卡片本身已有留白，手機不再多留一層，寬度讓給名稱 */
+	.pc-course-bundles {
+		padding: 0;
+	}
+
+	/* 編輯面板的分隔標題預設不換行，手機會把整頁撐出水平捲軸 */
+	.pc-course-bundles .ant-divider-with-text {
+		white-space: normal;
+	}
+
+	/* SortableList 把每列內容固定為 24px 高，兩行會跟下一列重疊 */
+	.ant-item-content:has(.pc-bundle-row) {
+		height: auto;
+	}
+
+	.pc-bundle-row {
+		grid-template-columns: auto auto auto minmax(0, 1fr) auto;
+		row-gap: 0.25rem;
+	}
+
+	.pc-bundle-row > * {
+		grid-row: 2;
+	}
+
+	.pc-bundle-row > .pc-bundle-row__name {
+		grid-area: 1 / 1 / auto / -2;
+	}
+
+	.pc-bundle-row > .pc-bundle-row__actions {
+		grid-area: 1 / -2 / auto / -1;
+	}
+
+	.pc-bundle-row > .pc-bundle-row__price {
+		grid-column: 4 / -1;
+	}
+
+	.pc-chapter-row {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0;
+	}
+
+	/* 佔滿整行的空元素，讓後面的次要資訊換到第二行 */
+	.pc-chapter-row::before {
+		content: '';
+		order: 3;
+		flex-basis: 100%;
+	}
+
+	/* 名稱欄拆開：勾選框與名稱留在第一行，ID 移到第二行 */
+	.pc-chapter-row__name {
+		display: contents;
+	}
+
+	.pc-chapter-row__name > * {
+		order: 1;
+	}
+
+	/* 手機省下對齊用的空白，最深一層的名稱才放得下 */
+	.pc-chapter-row__name > .pc-chapter-row__spacer {
+		display: none;
+	}
+
+	.pc-chapter-row__name > p {
+		flex: 1 1 0;
+		min-width: 0;
+	}
+
+	.pc-chapter-row__name > p,
+	.pc-chapter-row__name > p > * {
+		overflow: hidden;
+		text-overflow: ellipsis;
+		white-space: nowrap;
+	}
+
+	.pc-chapter-row__actions {
+		order: 2;
+	}
+
+	.pc-chapter-row__name > p + div {
+		order: 4;
+		/* 蓋過 ChapterName 的 ml-2（#tw 前綴） */
+		margin-left: 0 !important;
+	}
+
+	.pc-chapter-row__meta {
+		order: 5;
+		margin-right: 0.75rem;
+	}
+}

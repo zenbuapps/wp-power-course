@@ -12,6 +12,10 @@ import ReactDOM from 'react-dom/client'
 import 'antd-toolkit/style.css'
 // 覆蓋修正：空塊 placeholder 定位（須在 antd-toolkit/style.css 之後載入）。
 import '@/styles/blocknote-placeholder-fix.css'
+import '@/styles/course-bundles-layout.css'
+import '@/styles/course-list-rows.css'
+import '@/styles/access-pass-form.css'
+import '@/styles/email-send-condition.css'
 // 編輯頁頁籤黏著位置要讓出窄螢幕選單列（#343）
 import '@/styles/sticky-tabs-offset.css'
 import '@/styles/course-edit-header.css'

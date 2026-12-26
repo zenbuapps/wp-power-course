@@ -157,7 +157,7 @@ const Condition = ({ email_ids: _email_ids }: { email_ids: string[] }) => {
 
 	return (
 		<>
-			<Space.Compact block>
+			<Space.Compact block className="pc-send-condition__fields">
 				{/*
 				  trigger_at 存成空字串等於「這封信永遠不會被排程」——
 				  At::schedule_email() 是以 meta_value = {slug} 查信，空值永遠命中不了，
