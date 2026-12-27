@@ -174,6 +174,8 @@ const TeacherTableComponent = () => {
 					className="mt-4"
 					columns={columns}
 					rowSelection={rowSelection}
+					// Issue #425：窄螢幕改為表格內水平捲動，不壓縮欄寬
+					scroll={{ x: 1050 }}
 					pagination={{
 						...tableProps.pagination,
 						...getDefaultPaginationProps({

@@ -90,7 +90,11 @@ const useColumns = (params?: TUseColumnsParams) => {
 		},
 	]
 
-	return columns
+	// Issue #425：表頭一律單行，不讓窄螢幕擠成一字一行（比照 #402）
+	return columns.map((column) => ({
+		...column,
+		onHeaderCell: () => ({ style: { whiteSpace: 'nowrap' as const } }),
+	}))
 }
 
 export default useColumns
