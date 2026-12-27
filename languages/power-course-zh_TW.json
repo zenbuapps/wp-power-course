@@ -1,5 +1,5 @@
 {
-	"translation-revision-date": "2026-12-27T04:23:53.561Z",
+	"translation-revision-date": "2026-12-28T12:01:38.530Z",
 	"generator": "power-course/i18n-make-json",
 	"domain": "messages",
 	"locale_data": {
@@ -3159,6 +3159,12 @@
 			"Access pass \"%s\" disabled": [
 				"已停用課程通行證「%s」"
 			],
+			"Access pass added": [
+				"課程通行證已新增"
+			],
+			"Access pass saved": [
+				"課程通行證已儲存"
+			],
 			"Access period": [
 				"存取期間"
 			],
@@ -3456,8 +3462,14 @@
 			"Bundle": [
 				"銷售方案"
 			],
+			"Bundle added": [
+				"銷售方案已新增"
+			],
 			"Bundle deal": [
 				"銷售方案優惠"
+			],
+			"Bundle deleted": [
+				"銷售方案已刪除"
 			],
 			"Bundle Description": [
 				"銷售方案描述"
@@ -3479,6 +3491,9 @@
 			],
 			"Bundle Sale Price": [
 				"銷售方案特價"
+			],
+			"Bundle saved": [
+				"銷售方案已儲存"
 			],
 			"Bundle Type": [
 				"銷售方案類型"
@@ -3551,6 +3566,9 @@
 			],
 			"Chapter not yet unlocked": [
 				"章節尚未解鎖"
+			],
+			"Chapter saved": [
+				"章節已儲存"
 			],
 			"Chapters %s deleted successfully": [
 				"章節 %s 已成功刪除"
@@ -3714,6 +3732,9 @@
 			"Course access trigger": [
 				"課程存取觸發條件"
 			],
+			"Course added": [
+				"課程已新增"
+			],
 			"Course chapters will also be deleted": [
 				"課程的章節也會一併刪除"
 			],
@@ -3761,6 +3782,9 @@
 			],
 			"Course sales page": [
 				"課程銷售頁"
+			],
+			"Course saved": [
+				"課程已儲存"
 			],
 			"Course type": [
 				"課程類型"
@@ -3981,6 +4005,9 @@
 			"Email": [
 				"Email"
 			],
+			"Email added": [
+				"信件已新增"
+			],
 			"Email content is invalid. Save aborted to prevent overwriting existing content.": [
 				"Email 內容不合法，已中止儲存以避免覆寫既有內容。"
 			],
@@ -3992,6 +4019,9 @@
 			],
 			"Email not found": [
 				"找不到信件"
+			],
+			"Email saved": [
+				"信件已儲存"
 			],
 			"Email scheduled successfully": [
 				"信件已成功排程"
@@ -4140,6 +4170,30 @@
 			"Failed": [
 				"失敗"
 			],
+			"Failed to add": [
+				"新增失敗"
+			],
+			"Failed to add access pass": [
+				"新增課程通行證失敗"
+			],
+			"Failed to add bundle": [
+				"新增銷售方案失敗"
+			],
+			"Failed to add chapter": [
+				"新增章節失敗"
+			],
+			"Failed to add course": [
+				"新增課程失敗"
+			],
+			"Failed to add email": [
+				"新增信件失敗"
+			],
+			"Failed to add instructor": [
+				"新增講師失敗"
+			],
+			"Failed to add note": [
+				"新增備註失敗"
+			],
 			"Failed to add student": [
 				"新增學員失敗"
 			],
@@ -4161,11 +4215,23 @@
 			"Failed to create token, please try again": [
 				"建立 Token 失敗，請稍後再試"
 			],
+			"Failed to delete": [
+				"刪除失敗"
+			],
 			"Failed to delete access pass": [
 				"刪除課程通行證失敗"
 			],
+			"Failed to delete bundle": [
+				"刪除銷售方案失敗"
+			],
+			"Failed to delete note": [
+				"刪除備註失敗"
+			],
 			"Failed to delete subtitle": [
 				"刪除字幕失敗"
+			],
+			"Failed to delete video": [
+				"刪除影片失敗"
 			],
 			"Failed to disable access pass": [
 				"停用課程通行證失敗"
@@ -4199,6 +4265,27 @@
 			],
 			"Failed to save": [
 				"儲存失敗"
+			],
+			"Failed to save access pass": [
+				"儲存課程通行證失敗"
+			],
+			"Failed to save bundle": [
+				"儲存銷售方案失敗"
+			],
+			"Failed to save chapter": [
+				"儲存章節失敗"
+			],
+			"Failed to save course": [
+				"儲存課程失敗"
+			],
+			"Failed to save email": [
+				"儲存信件失敗"
+			],
+			"Failed to save instructor": [
+				"儲存講師失敗"
+			],
+			"Failed to save product": [
+				"儲存商品失敗"
 			],
 			"Failed to save sort order": [
 				"儲存排序失敗"
@@ -4476,6 +4563,9 @@
 			"Instructor": [
 				"講師"
 			],
+			"Instructor added": [
+				"講師已新增"
+			],
 			"Instructor description": [
 				"講師描述"
 			],
@@ -4484,6 +4574,9 @@
 			],
 			"Instructor Information": [
 				"講師資訊"
+			],
+			"Instructor saved": [
+				"講師已儲存"
 			],
 			"Instructors": [
 				"講師"
@@ -4656,6 +4749,12 @@
 			"Meaning": [
 				"意思"
 			],
+			"Media file deleted": [
+				"媒體檔案已刪除"
+			],
+			"Media file saved": [
+				"媒體檔案已儲存"
+			],
 			"Media library": [
 				"媒體庫"
 			],
@@ -4824,6 +4923,12 @@
 			"Not virtual product": [
 				"非虛擬商品"
 			],
+			"Note added": [
+				"備註已新增"
+			],
+			"Note deleted": [
+				"備註已刪除"
+			],
 			"Notes": [
 				"備註"
 			],
@@ -4892,6 +4997,9 @@
 			],
 			"Open menu": [
 				"開啟選單"
+			],
+			"Operation failed": [
+				"操作失敗"
 			],
 			"Operator": [
 				"運算子"
@@ -5117,6 +5225,9 @@
 			],
 			"Product name": [
 				"商品名稱"
+			],
+			"Product saved": [
+				"商品已儲存"
 			],
 			"Product tag": [
 				"商品標籤"
@@ -5987,6 +6098,9 @@
 			],
 			"Video and tabs": [
 				"影片與分頁"
+			],
+			"Video deleted": [
+				"影片已刪除"
 			],
 			"Video only": [
 				"只吸附影片"

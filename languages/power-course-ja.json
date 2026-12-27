@@ -1,5 +1,5 @@
 {
-	"translation-revision-date": "2026-12-27T04:23:53.508Z",
+	"translation-revision-date": "2026-12-28T12:01:38.484Z",
 	"generator": "power-course/i18n-make-json",
 	"domain": "messages",
 	"locale_data": {
@@ -176,6 +176,9 @@
 			],
 			"id is required and must be a positive integer.": [
 				"id は必須で、正の整数である必要があります。"
+			],
+			"Failed to delete announcement": [
+				"お知らせの削除に失敗しました"
 			],
 			"Get announcement": [
 				"お知らせを取得"
@@ -2970,6 +2973,12 @@
 			"Access pass \"%s\" disabled": [
 				"アクセスパス「%s」を無効化しました"
 			],
+			"Access pass added": [
+				"アクセスパスを追加しました"
+			],
+			"Access pass saved": [
+				"アクセスパスを保存しました"
+			],
 			"Access period": [
 				"アクセス期間"
 			],
@@ -3207,8 +3216,14 @@
 			"Bundle": [
 				"バンドル"
 			],
+			"Bundle added": [
+				"バンドルを追加しました"
+			],
 			"Bundle deal": [
 				"バンドル取引"
+			],
+			"Bundle deleted": [
+				"バンドルを削除しました"
 			],
 			"Bundle Description": [
 				"バンドル説明"
@@ -3230,6 +3245,9 @@
 			],
 			"Bundle Sale Price": [
 				"バンドルセール価格"
+			],
+			"Bundle saved": [
+				"バンドルを保存しました"
 			],
 			"Bundle Type": [
 				"バンドルタイプ"
@@ -3299,6 +3317,9 @@
 			],
 			"Chapter not yet unlocked": [
 				"チャプターはまだアンロックされていません"
+			],
+			"Chapter saved": [
+				"チャプターを保存しました"
 			],
 			"Chapters %s deleted successfully": [
 				"チャプター %s が正常に削除されました"
@@ -3411,6 +3432,9 @@
 			"Course access trigger": [
 				"コースアクセストリガー"
 			],
+			"Course added": [
+				"コースを追加しました"
+			],
 			"Course chapters will also be deleted": [
 				"コースのチャプターも削除されます"
 			],
@@ -3455,6 +3479,9 @@
 			],
 			"Course sales page": [
 				"コース販売ページ"
+			],
+			"Course saved": [
+				"コースを保存しました"
 			],
 			"Course type": [
 				"コースタイプ"
@@ -3642,6 +3669,9 @@
 			"Email": [
 				"メール"
 			],
+			"Email added": [
+				"メールを追加しました"
+			],
 			"Email content is invalid. Save aborted to prevent overwriting existing content.": [
 				"メールコンテンツが不正です。既存コンテンツの上書きを防ぐため保存を中止しました。"
 			],
@@ -3653,6 +3683,9 @@
 			],
 			"Email not found": [
 				"メールが見つかりません"
+			],
+			"Email saved": [
+				"メールを保存しました"
 			],
 			"Email scheduled successfully": [
 				"メールが正常にスケジュールされました"
@@ -3789,6 +3822,30 @@
 			"Failed": [
 				"失敗"
 			],
+			"Failed to add": [
+				"追加に失敗しました"
+			],
+			"Failed to add access pass": [
+				"アクセスパスの追加に失敗しました"
+			],
+			"Failed to add bundle": [
+				"バンドルの追加に失敗しました"
+			],
+			"Failed to add chapter": [
+				"チャプターの追加に失敗しました"
+			],
+			"Failed to add course": [
+				"コースの追加に失敗しました"
+			],
+			"Failed to add email": [
+				"メールの追加に失敗しました"
+			],
+			"Failed to add instructor": [
+				"講師の追加に失敗しました"
+			],
+			"Failed to add note": [
+				"メモの追加に失敗しました"
+			],
 			"Failed to add student": [
 				"受講生の追加に失敗しました"
 			],
@@ -3804,11 +3861,26 @@
 			"Failed to check email templates for unparsable content": [
 				"メールテンプレートの内容を確認できませんでした"
 			],
+			"Failed to create announcement": [
+				"お知らせの作成に失敗しました"
+			],
+			"Failed to delete": [
+				"削除に失敗しました"
+			],
 			"Failed to delete access pass": [
 				"アクセスパスの削除に失敗しました"
 			],
+			"Failed to delete bundle": [
+				"バンドルの削除に失敗しました"
+			],
+			"Failed to delete note": [
+				"メモの削除に失敗しました"
+			],
 			"Failed to delete subtitle": [
 				"字幕の削除に失敗しました"
+			],
+			"Failed to delete video": [
+				"動画の削除に失敗しました"
 			],
 			"Failed to disable access pass": [
 				"アクセスパスの無効化に失敗しました"
@@ -3837,6 +3909,27 @@
 			"Failed to save": [
 				"保存に失敗しました"
 			],
+			"Failed to save access pass": [
+				"アクセスパスの保存に失敗しました"
+			],
+			"Failed to save bundle": [
+				"バンドルの保存に失敗しました"
+			],
+			"Failed to save chapter": [
+				"チャプターの保存に失敗しました"
+			],
+			"Failed to save course": [
+				"コースの保存に失敗しました"
+			],
+			"Failed to save email": [
+				"メールの保存に失敗しました"
+			],
+			"Failed to save instructor": [
+				"講師の保存に失敗しました"
+			],
+			"Failed to save product": [
+				"商品の保存に失敗しました"
+			],
 			"Failed to save sort order": [
 				"並び順の保存に失敗しました"
 			],
@@ -3860,6 +3953,9 @@
 			],
 			"Failed to unbind": [
 				"バインド解除に失敗しました"
+			],
+			"Failed to update announcement": [
+				"お知らせの更新に失敗しました"
 			],
 			"Failed to update watch time limit": [
 				"視聴時間制限の更新に失敗しました"
@@ -4089,6 +4185,9 @@
 			"Instructor": [
 				"講師"
 			],
+			"Instructor added": [
+				"講師を追加しました"
+			],
 			"Instructor description": [
 				"講師の説明"
 			],
@@ -4097,6 +4196,9 @@
 			],
 			"Instructor Information": [
 				"講師情報"
+			],
+			"Instructor saved": [
+				"講師を保存しました"
 			],
 			"Instructors": [
 				"講師"
@@ -4236,6 +4338,12 @@
 			"Meaning": [
 				"意味"
 			],
+			"Media file deleted": [
+				"メディアファイルを削除しました"
+			],
+			"Media file saved": [
+				"メディアファイルを保存しました"
+			],
 			"Media library": [
 				"メディアライブラリ"
 			],
@@ -4374,6 +4482,12 @@
 			"Not virtual product": [
 				"バーチャル商品ではない"
 			],
+			"Note added": [
+				"メモを追加しました"
+			],
+			"Note deleted": [
+				"メモを削除しました"
+			],
 			"Notes": [
 				"メモ"
 			],
@@ -4436,6 +4550,9 @@
 			],
 			"Open menu": [
 				"メニューを開く"
+			],
+			"Operation failed": [
+				"操作に失敗しました"
 			],
 			"or": [
 				"または"
@@ -4640,6 +4757,9 @@
 			],
 			"Product name": [
 				"商品名"
+			],
+			"Product saved": [
+				"商品を保存しました"
 			],
 			"Product tag": [
 				"商品タグ"
@@ -5426,6 +5546,9 @@
 			],
 			"Video and tabs": [
 				"動画とタブ"
+			],
+			"Video deleted": [
+				"動画を削除しました"
 			],
 			"Video only": [
 				"動画のみ"
