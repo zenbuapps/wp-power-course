@@ -5309,14 +5309,9 @@ msgstr "基本情報"
 msgid "Batch actions"
 msgstr "一括操作"
 
-#: js/src/components/course/SortableChapters/index.tsx:240
+#: js/src/components/course/SortableChapters/index.tsx:334
 msgid "Batch delete"
 msgstr "一括削除"
-
-#: js/src/components/course/SortableChapters/index.tsx:237
-#. %s: 選取的章節數量
-msgid "Batch delete (%s)"
-msgstr "一括削除 (%s)"
 
 #: js/src/components/product/UpdateBoundCourses/index.tsx:42
 #: js/src/components/user/ModifyCourseExpireDate/index.tsx:40
@@ -5520,6 +5515,11 @@ msgstr "チャプター管理"
 msgid "Chapter not yet unlocked"
 msgstr "チャプターはまだアンロックされていません"
 
+#: js/src/components/course/SortableChapters/index.tsx:352
+#. %s: 以逗號分隔的章節 ID 列表，例如 "#12, #34"
+msgid "Chapters %s deleted successfully"
+msgstr "チャプター %s が正常に削除されました"
+
 #: js/src/components/chapters/Edit.tsx:82
 msgid "Chapters and courses are saved separately. Please remember to save after editing."
 msgstr "チャプターとコースは別途保存されます。編集後は保存することを忘れないでください。"
@@ -5568,7 +5568,6 @@ msgstr ""
 msgid "Claude Code (JSON)"
 msgstr ""
 
-#: js/src/components/course/SortableChapters/index.tsx:209
 #: js/src/components/general/FloatingBatchBar/index.tsx:77
 #: js/src/components/general/FloatingBatchBar/index.tsx:82
 #: js/src/components/user/UserTable/SelectedUser/index.tsx:38
@@ -6272,7 +6271,7 @@ msgstr "エクスポート予定のレコード数は約 %s 件です。エク�
 msgid "Every"
 msgstr "毎"
 
-#: js/src/components/course/SortableChapters/index.tsx:295
+#: js/src/components/course/SortableChapters/index.tsx:273
 msgid "Exceeded max depth, operation failed"
 msgstr "最大深度を超えました、操作に失敗しました"
 
@@ -6457,7 +6456,7 @@ msgid "Failed to save"
 msgstr "保存に失敗しました"
 
 #: js/src/components/chapters/Assignments/hooks/index.ts:150
-#: js/src/components/course/SortableChapters/index.tsx:163
+#: js/src/components/course/SortableChapters/index.tsx:183
 msgid "Failed to save sort order"
 msgstr "並び順の保存に失敗しました"
 
@@ -6742,7 +6741,7 @@ msgstr "単一コース購入を非表示"
 msgid "Hide this course in the storefront listing"
 msgstr "ストアフロントの一覧でこのコースを非表示にする"
 
-#: js/src/components/course/SortableChapters/index.tsx:197
+#: js/src/components/course/SortableChapters/index.tsx:216
 msgid "Hold the ⋮⋮ handle and drag to nest it as a sub-chapter"
 msgstr "⋮⋮ 記号を押したままドラッグするとサブチャプターになります"
 
@@ -6864,7 +6863,7 @@ msgstr "講師情報"
 msgid "Instructor Information"
 msgstr "講師情報"
 
-#: js/src/components/teacher/TeacherTable/index.tsx:180
+#: js/src/components/teacher/TeacherTable/index.tsx:182
 #: js/src/pages/admin/Teachers/index.tsx:12
 #: js/src/resources/index.tsx:39
 msgid "Instructors"
@@ -7445,6 +7444,7 @@ msgstr "video/mp4 形式のファイルのみ対応しています"
 msgid "OO units remaining"
 msgstr "残りOO個"
 
+#: js/src/components/course/SortableChapters/index.tsx:316
 #: js/src/pages/admin/Emails/List/Table/DeleteButton/index.tsx:36
 msgid "Oops, something went wrong, please try again"
 msgstr "エラーが発生しました。もう一度お試しください"
@@ -8147,7 +8147,7 @@ msgid "Saved successfully"
 msgstr "保存しました"
 
 #: js/src/components/chapters/Assignments/hooks/index.ts:131
-#: js/src/components/course/SortableChapters/index.tsx:139
+#: js/src/components/course/SortableChapters/index.tsx:157
 msgid "Saving sort order..."
 msgstr "並び順を保存中..."
 
@@ -8530,7 +8530,7 @@ msgid "Sort order saved"
 msgstr "並び順を保存しました"
 
 #: js/src/components/chapters/Assignments/hooks/index.ts:144
-#: js/src/components/course/SortableChapters/index.tsx:155
+#: js/src/components/course/SortableChapters/index.tsx:175
 msgid "Sort order saved successfully"
 msgstr "並び順を保存しました"
 

@@ -5309,14 +5309,9 @@ msgstr "基本資料"
 msgid "Batch actions"
 msgstr "批次操作"
 
-#: js/src/components/course/SortableChapters/index.tsx:240
+#: js/src/components/course/SortableChapters/index.tsx:334
 msgid "Batch delete"
 msgstr "批次刪除"
-
-#: js/src/components/course/SortableChapters/index.tsx:237
-#. %s: 選取的章節數量
-msgid "Batch delete (%s)"
-msgstr "批次刪除 (%s)"
 
 #: js/src/components/product/UpdateBoundCourses/index.tsx:42
 #: js/src/components/user/ModifyCourseExpireDate/index.tsx:40
@@ -5520,6 +5515,11 @@ msgstr "章節管理"
 msgid "Chapter not yet unlocked"
 msgstr "章節尚未解鎖"
 
+#: js/src/components/course/SortableChapters/index.tsx:352
+#. %s: 以逗號分隔的章節 ID 列表，例如 "#12, #34"
+msgid "Chapters %s deleted successfully"
+msgstr "章節 %s 已成功刪除"
+
 #: js/src/components/chapters/Edit.tsx:82
 msgid "Chapters and courses are saved separately. Please remember to save after editing."
 msgstr "章節與課程是分開儲存的，編輯後請記得儲存。"
@@ -5568,7 +5568,6 @@ msgstr "Claude Code（CLI）"
 msgid "Claude Code (JSON)"
 msgstr "Claude Code（JSON）"
 
-#: js/src/components/course/SortableChapters/index.tsx:209
 #: js/src/components/general/FloatingBatchBar/index.tsx:77
 #: js/src/components/general/FloatingBatchBar/index.tsx:82
 #: js/src/components/user/UserTable/SelectedUser/index.tsx:38
@@ -6272,7 +6271,7 @@ msgstr "預估將匯出 %s 筆紀錄，確認匯出？"
 msgid "Every"
 msgstr "每"
 
-#: js/src/components/course/SortableChapters/index.tsx:295
+#: js/src/components/course/SortableChapters/index.tsx:273
 msgid "Exceeded max depth, operation failed"
 msgstr "已超過最大層級，操作失敗"
 
@@ -6457,7 +6456,7 @@ msgid "Failed to save"
 msgstr "儲存失敗"
 
 #: js/src/components/chapters/Assignments/hooks/index.ts:150
-#: js/src/components/course/SortableChapters/index.tsx:163
+#: js/src/components/course/SortableChapters/index.tsx:183
 msgid "Failed to save sort order"
 msgstr "儲存排序失敗"
 
@@ -6742,7 +6741,7 @@ msgstr "隱藏單一課程購買"
 msgid "Hide this course in the storefront listing"
 msgstr "在前台列表中隱藏此課程"
 
-#: js/src/components/course/SortableChapters/index.tsx:197
+#: js/src/components/course/SortableChapters/index.tsx:216
 msgid "Hold the ⋮⋮ handle and drag to nest it as a sub-chapter"
 msgstr "可以按住 ⋮⋮ 符號拖曳變成子母章節"
 
@@ -6864,7 +6863,7 @@ msgstr "講師資料"
 msgid "Instructor Information"
 msgstr "講師資訊"
 
-#: js/src/components/teacher/TeacherTable/index.tsx:180
+#: js/src/components/teacher/TeacherTable/index.tsx:182
 #: js/src/pages/admin/Teachers/index.tsx:12
 #: js/src/resources/index.tsx:39
 msgid "Instructors"
@@ -7445,6 +7444,7 @@ msgstr "僅支援 video/mp4 格式的檔案"
 msgid "OO units remaining"
 msgstr "剩餘 OO 件"
 
+#: js/src/components/course/SortableChapters/index.tsx:316
 #: js/src/pages/admin/Emails/List/Table/DeleteButton/index.tsx:36
 msgid "Oops, something went wrong, please try again"
 msgstr "糟糕，發生錯誤，請再試一次"
@@ -8147,7 +8147,7 @@ msgid "Saved successfully"
 msgstr "儲存成功"
 
 #: js/src/components/chapters/Assignments/hooks/index.ts:131
-#: js/src/components/course/SortableChapters/index.tsx:139
+#: js/src/components/course/SortableChapters/index.tsx:157
 msgid "Saving sort order..."
 msgstr "儲存排序中..."
 
@@ -8530,7 +8530,7 @@ msgid "Sort order saved"
 msgstr "已儲存排序"
 
 #: js/src/components/chapters/Assignments/hooks/index.ts:144
-#: js/src/components/course/SortableChapters/index.tsx:155
+#: js/src/components/course/SortableChapters/index.tsx:175
 msgid "Sort order saved successfully"
 msgstr "排序順序已成功儲存"
 

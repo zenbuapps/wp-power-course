@@ -1,3 +1,4 @@
+import { DeleteOutlined } from '@ant-design/icons'
 import { SortableTree, TreeData } from '@ant-design/pro-editor'
 import {
 	useCustomMutation,
@@ -9,13 +10,13 @@ import {
 	useParsed,
 } from '@refinedev/core'
 import { __, sprintf } from '@wordpress/i18n'
-import { message, Button, Typography } from 'antd'
+import { message, Typography } from 'antd'
 import { cn } from 'antd-toolkit'
 import { isEqual as _isEqual } from 'lodash-es'
 import { useState, useEffect, memo } from 'react'
 
 import { ChapterEdit } from '@/components/chapters'
-import { PopconfirmDelete } from '@/components/general'
+import { FloatingBatchBar, PopconfirmDelete } from '@/components/general'
 import { TChapterRecord } from '@/pages/admin/Courses/List/types'
 
 import AddChapters from './AddChapters'
@@ -38,7 +39,14 @@ const LoadingChapters = () => (
 	</div>
 )
 
-const SortableChaptersComponent = () => {
+type TSortableChaptersProps = {
+	/** 所在頁籤是否為目前開啟的頁籤，false 時收起浮動批次列 */
+	isActive?: boolean
+}
+
+const SortableChaptersComponent = ({
+	isActive = true,
+}: TSortableChaptersProps) => {
 	const { id: courseId } = useParsed()
 	const {
 		data: chaptersData,
@@ -123,6 +131,10 @@ const SortableChaptersComponent = () => {
 			setSelectedChapter(
 				flattenChapters.find((c) => c.id === selectedChapter?.id) || null
 			)
+
+			// Issue #426：已刪除的章節不再算進勾選，否則浮動批次列會殘留
+			const existingIds = getAllNodeIds(chapterTree)
+			setSelectedIds((prev) => prev.filter((id) => existingIds.includes(id)))
 		}
 	}, [isListFetching])
 
@@ -133,6 +145,12 @@ const SortableChaptersComponent = () => {
 		const to_tree = treeToParams(data, String(courseId))
 		const isEqual = _isEqual(from_tree, to_tree)
 		if (isEqual) return
+
+		// 單筆刪除章節也走排序 API：從樹上消失的節點就是這次刪除的章節
+		const toIds = to_tree.map(({ id }) => id)
+		const deletedIds = from_tree
+			.map(({ id }) => id)
+			.filter((id) => !toIds.includes(id))
 
 		// 這個儲存只存新增，不存章節的細部資料
 		message.loading({
@@ -152,7 +170,9 @@ const SortableChaptersComponent = () => {
 			{
 				onSuccess: () => {
 					message.success({
-						content: __('Sort order saved successfully', 'power-course'),
+						content: deletedIds.length
+							? getDeletedMessage(deletedIds)
+							: __('Sort order saved successfully', 'power-course'),
 						key: 'chapter-sorting',
 					})
 				},
@@ -190,56 +210,14 @@ const SortableChaptersComponent = () => {
 
 	return (
 		<>
-			<div className="mb-8 flex gap-x-4 justify-between items-center">
-				<div className="flex flex-col gap-y-1">
-					<AddChapters records={chapters} />
-					<Text type="secondary" className="text-xs">
-						{__(
-							'Hold the ⋮⋮ handle and drag to nest it as a sub-chapter',
-							'power-course'
-						)}
-					</Text>
-				</div>
-				<Button
-					type="default"
-					className="relative top-1"
-					disabled={!selectedIds.length}
-					onClick={() => setSelectedIds([])}
-				>
-					{__('Clear selection', 'power-course')}
-				</Button>
-				<PopconfirmDelete
-					popconfirmProps={{
-						onConfirm: () =>
-							deleteMany(
-								{
-									resource: 'chapters',
-									dataProviderName: 'power-course',
-									ids: selectedIds,
-									mutationMode: 'optimistic',
-								},
-								{
-									onSuccess: () => {
-										setSelectedIds([])
-									},
-								}
-							),
-					}}
-					buttonProps={{
-						type: 'primary',
-						danger: true,
-						className: 'relative top-1',
-						loading: isDeleteManyLoading,
-						disabled: !selectedIds.length,
-						children: selectedIds.length
-							? sprintf(
-									// translators: %s: 選取的章節數量
-									__('Batch delete (%s)', 'power-course'),
-									selectedIds.length
-								)
-							: __('Batch delete', 'power-course'),
-					}}
-				/>
+			<div className="mb-8 flex flex-col gap-y-1">
+				<AddChapters records={chapters} />
+				<Text type="secondary" className="text-xs">
+					{__(
+						'Hold the ⋮⋮ handle and drag to nest it as a sub-chapter',
+						'power-course'
+					)}
+				</Text>
 			</div>
 			{/*
 			  @ant-design/pro-editor 預設拖曳 handle opacity: 0、hover 才顯示，
@@ -308,11 +286,73 @@ const SortableChaptersComponent = () => {
 					<ChapterEdit key={selectedChapter.id} record={selectedChapter} />
 				)}
 			</div>
+
+			{/*
+			  Issue #426：勾選後才浮出的批次列（同課程列表 #347）。
+			  批次列 portal 到 body，而 antd Tabs 切走後不會卸載本元件，
+			  所以離開「章節管理」頁籤時要一併收起，勾選狀態仍保留。
+			*/}
+			<FloatingBatchBar
+				selectedCount={isActive ? selectedIds.length : 0}
+				onClear={() => setSelectedIds([])}
+			>
+				<PopconfirmDelete
+					type="button"
+					popconfirmProps={{
+						onConfirm: () =>
+							deleteMany(
+								{
+									resource: 'chapters',
+									dataProviderName: 'power-course',
+									ids: selectedIds,
+									mutationMode: 'optimistic',
+									successNotification: (_data, ids) => ({
+										message: getDeletedMessage(ids ?? []),
+										type: 'success',
+									}),
+									errorNotification: (error) => ({
+										message:
+											error?.message ||
+											__(
+												'Oops, something went wrong, please try again',
+												'power-course'
+											),
+										type: 'error',
+									}),
+								},
+								{
+									onSuccess: () => {
+										setSelectedIds([])
+									},
+								}
+							),
+					}}
+					buttonProps={{
+						type: 'default',
+						icon: <DeleteOutlined />,
+						loading: isDeleteManyLoading,
+						children: __('Batch delete', 'power-course'),
+					}}
+				/>
+			</FloatingBatchBar>
 		</>
 	)
 }
 
 export const SortableChapters = memo(SortableChaptersComponent)
+
+/**
+ * 章節刪除成功的訊息
+ * @param ids 已刪除的章節 id
+ * @return 訊息文字
+ */
+function getDeletedMessage(ids: (string | number)[]) {
+	return sprintf(
+		// translators: %s: 以逗號分隔的章節 ID 列表，例如 "#12, #34"
+		__('Chapters %s deleted successfully', 'power-course'),
+		ids.map((id) => `#${id}`).join(', ')
+	)
+}
 
 /**
  * 取得所有展開的 ids
@@ -328,6 +368,18 @@ function getOpenedNodeIds(treeData: TreeData<TChapterRecord>) {
 		return acc
 	}, [] as string[])
 	return ids
+}
+
+/**
+ * 遞迴取得所有節點的 id
+ * @param treeData 樹狀結構
+ * @return 所有節點的 id
+ */
+function getAllNodeIds(treeData: TreeData<TChapterRecord>): string[] {
+	return treeData.flatMap((node) => [
+		String(node.id),
+		...getAllNodeIds(node.children ?? []),
+	])
 }
 
 /**
