@@ -140,6 +140,9 @@ export function appendAttachmentLink(
 	link.href = `${restUrl}assignment-attachments/${attachmentId}/download?_wpnonce=${encodeURIComponent(
 		nonce,
 	)}`
+	// 長檔名要在卡片內換行（#423），樣式需與 card.php 的附件連結一致
+	link.style.maxWidth = '100%'
+	link.style.overflowWrap = 'anywhere'
 	// 檔名是使用者輸入，只能用 textContent
 	link.textContent = fileName
 	list.appendChild(link)

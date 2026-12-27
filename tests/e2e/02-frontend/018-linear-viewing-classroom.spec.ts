@@ -230,6 +230,15 @@ test.describe.serial('教室前台線性觀看', () => {
 		const toast = page.locator('.pc-toast')
 		await expect(toast).toBeVisible({ timeout: 5_000 })
 
+		// Issue #422：提示只包住文字，不可撐滿畫面高度；✕ 與文字同一行
+		const toastBox = await toast.boundingBox()
+		expect(toastBox?.height ?? 0).toBeLessThanOrEqual(90)
+		const textBox = await toast.locator('span').boundingBox()
+		const closeBox = await toast.locator('.pc-toast-close').boundingBox()
+		expect(closeBox?.x ?? 0).toBeGreaterThanOrEqual(
+			(textBox?.x ?? 0) + (textBox?.width ?? 0),
+		)
+
 		// toast 5 秒後自動消失
 		await expect(toast).not.toBeVisible({ timeout: 8_000 })
 	})

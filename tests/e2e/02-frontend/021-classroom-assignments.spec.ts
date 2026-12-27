@@ -327,6 +327,17 @@ test.describe('教室作業區塊（Issue #131 P8）－主課程情境', () => {
 				'上傳後應只顯示檔名',
 			).toBeVisible({ timeout: 10_000 })
 
+			// Issue #423：長檔名要能在卡片內換行（這裡是 JS 產生的連結）
+			await expect(
+				card.locator('.pc-assignment-card__attachment-link').first(),
+			).toHaveCSS('overflow-wrap', 'anywhere')
+
+			// Issue #424：輸入框至少四行高，不受佈景主題的固定高度影響
+			const inputBox = await card
+				.locator('.pc-assignment-card__text-input')
+				.boundingBox()
+			expect(inputBox?.height ?? 0).toBeGreaterThanOrEqual(100)
+
 			await card.locator('.pc-assignment-card__text-input').fill('E2E學員心得：截圖如附件')
 
 			const submitBtn = card.locator('.pc-assignment-card__submit-btn')
@@ -396,6 +407,8 @@ test.describe('教室作業區塊（Issue #131 P8）－主課程情境', () => {
 				.locator('.pc-assignment-card__attachment-link')
 				.getByText(ATTACHMENT_NAME)
 			await expect(attachmentLink, '應顯示可點擊下載的附件連結').toBeVisible({ timeout: 10_000 })
+			// Issue #423：PHP 範本輸出的連結同樣要能換行
+			await expect(attachmentLink).toHaveCSS('overflow-wrap', 'anywhere')
 
 			const downloadPromise = page.waitForEvent('download', { timeout: 15_000 })
 			await attachmentLink.click()

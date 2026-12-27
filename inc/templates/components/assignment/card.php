@@ -171,6 +171,7 @@ printf(
 echo /*html*/'</div>';
 
 // ── 已上傳附件（只顯示檔名，點擊經驗權後串流下載，DEC-09） ──
+// 長檔名要在卡片內換行（#423）；樣式需與 render.ts 的 appendAttachmentLink() 一致
 echo /*html*/'<div class="pc-assignment-card__attachments flex flex-col items-start gap-y-1 mb-3">';
 foreach ( $attachment_refs as $attachment_ref ) {
 	if ( ! is_array( $attachment_ref ) ) {
@@ -181,7 +182,7 @@ foreach ( $attachment_refs as $attachment_ref ) {
 		continue;
 	}
 	printf(
-		/*html*/'<a class="pc-assignment-card__attachment-link text-sm underline" data-attachment-id="%1$s" href="%2$s">%3$s</a>',
+		/*html*/'<a class="pc-assignment-card__attachment-link text-sm underline" style="max-width:100%%;overflow-wrap:anywhere" data-attachment-id="%1$s" href="%2$s">%3$s</a>',
 		esc_attr( (string) $attachment_id ),
 		esc_url(
 			add_query_arg(
@@ -207,8 +208,9 @@ if ( $show_form ) {
 	}
 
 	if ( $allow_text ) {
+		// 佈景主題常對 textarea 設固定高度，會讓 rows 失效，所以高度以 inline style 指定（#424）
 		printf(
-			/*html*/'<textarea class="pc-assignment-card__text-input w-full p-2 rounded-box border border-solid" style="border-color:rgba(0,0,0,0.2)" rows="4" placeholder="%1$s"%2$s>%3$s</textarea>',
+			/*html*/'<textarea class="pc-assignment-card__text-input w-full p-2 rounded-box border border-solid" style="border-color:rgba(0,0,0,0.2);box-sizing:border-box;height:auto;min-height:7.25rem;max-width:100%%;resize:vertical" rows="4" placeholder="%1$s"%2$s>%3$s</textarea>',
 			esc_attr__( 'Enter your submission', 'power-course' ),
 			$is_disabled ? ' disabled' : '',
 			esc_textarea( $text_body )

@@ -16,16 +16,23 @@
 	cursor: not-allowed;
 }
 
-/* Toast 提示 */
+/* Toast 提示（與 daisyUI 的 .pc-toast 同名，需蓋掉它的 bottom / flex-direction / white-space，Issue #422） */
 .pc-toast {
 	position: fixed;
 	top: 1rem;
+	right: auto;
+	bottom: auto;
 	left: 50%;
 	transform: translateX(-50%);
 	z-index: 9999;
+	box-sizing: border-box;
+	width: max-content;
+	max-width: calc(100% - 2rem);
 	padding: 0.75rem 1.5rem;
 	border-radius: 0.5rem;
 	display: flex;
+	flex-direction: row;
+	white-space: normal;
 	align-items: center;
 	gap: 0.5rem;
 	box-shadow: 0 4px 12px rgba(0,0,0,0.15);
