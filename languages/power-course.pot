@@ -8,7 +8,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"POT-Creation-Date: 2026-12-26T13:13:26.226Z\n"
+"POT-Creation-Date: 2026-12-27T04:23:51.533Z\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: J7 <j7.dev.gg@gmail.com>\n"
 "Language-Team: J7 <j7.dev.gg@gmail.com>\n"
@@ -5479,13 +5479,8 @@ msgstr ""
 msgid "Batch actions"
 msgstr ""
 
-#: js/src/components/course/SortableChapters/index.tsx:240
+#: js/src/components/course/SortableChapters/index.tsx:334
 msgid "Batch delete"
-msgstr ""
-
-#: js/src/components/course/SortableChapters/index.tsx:237
-#. %s: 選取的章節數量
-msgid "Batch delete (%s)"
 msgstr ""
 
 #: js/src/components/product/UpdateBoundCourses/index.tsx:42
@@ -5694,6 +5689,11 @@ msgstr ""
 msgid "Chapter not yet unlocked"
 msgstr ""
 
+#: js/src/components/course/SortableChapters/index.tsx:352
+#. %s: 以逗號分隔的章節 ID 列表，例如 "#12, #34"
+msgid "Chapters %s deleted successfully"
+msgstr ""
+
 #: js/src/components/chapters/Edit.tsx:82
 msgid ""
 "Chapters and courses are saved separately. Please remember to save after "
@@ -5748,7 +5748,6 @@ msgstr ""
 msgid "Claude Code (JSON)"
 msgstr ""
 
-#: js/src/components/course/SortableChapters/index.tsx:209
 #: js/src/components/general/FloatingBatchBar/index.tsx:77
 #: js/src/components/general/FloatingBatchBar/index.tsx:82
 #: js/src/components/user/UserTable/SelectedUser/index.tsx:38
@@ -6469,7 +6468,7 @@ msgstr ""
 msgid "Every"
 msgstr ""
 
-#: js/src/components/course/SortableChapters/index.tsx:295
+#: js/src/components/course/SortableChapters/index.tsx:273
 msgid "Exceeded max depth, operation failed"
 msgstr ""
 
@@ -6658,7 +6657,7 @@ msgid "Failed to save"
 msgstr ""
 
 #: js/src/components/chapters/Assignments/hooks/index.ts:150
-#: js/src/components/course/SortableChapters/index.tsx:163
+#: js/src/components/course/SortableChapters/index.tsx:183
 msgid "Failed to save sort order"
 msgstr ""
 
@@ -6956,7 +6955,7 @@ msgstr ""
 msgid "Hide this course in the storefront listing"
 msgstr ""
 
-#: js/src/components/course/SortableChapters/index.tsx:197
+#: js/src/components/course/SortableChapters/index.tsx:216
 msgid "Hold the ⋮⋮ handle and drag to nest it as a sub-chapter"
 msgstr ""
 
@@ -7086,7 +7085,7 @@ msgstr ""
 msgid "Instructor Information"
 msgstr ""
 
-#: js/src/components/teacher/TeacherTable/index.tsx:180
+#: js/src/components/teacher/TeacherTable/index.tsx:182
 #: js/src/pages/admin/Teachers/index.tsx:12
 #: js/src/resources/index.tsx:39
 msgid "Instructors"
@@ -7679,6 +7678,7 @@ msgstr ""
 msgid "OO units remaining"
 msgstr ""
 
+#: js/src/components/course/SortableChapters/index.tsx:316
 #: js/src/pages/admin/Emails/List/Table/DeleteButton/index.tsx:36
 msgid "Oops, something went wrong, please try again"
 msgstr ""
@@ -8387,7 +8387,7 @@ msgid "Saved successfully"
 msgstr ""
 
 #: js/src/components/chapters/Assignments/hooks/index.ts:131
-#: js/src/components/course/SortableChapters/index.tsx:139
+#: js/src/components/course/SortableChapters/index.tsx:157
 msgid "Saving sort order..."
 msgstr ""
 
@@ -8775,7 +8775,7 @@ msgid "Sort order saved"
 msgstr ""
 
 #: js/src/components/chapters/Assignments/hooks/index.ts:144
-#: js/src/components/course/SortableChapters/index.tsx:155
+#: js/src/components/course/SortableChapters/index.tsx:175
 msgid "Sort order saved successfully"
 msgstr ""
 

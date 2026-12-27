@@ -9,7 +9,7 @@ import {
 	useDeleteMany,
 	useParsed,
 } from '@refinedev/core'
-import { __ } from '@wordpress/i18n'
+import { __, sprintf } from '@wordpress/i18n'
 import { message, Typography } from 'antd'
 import { cn } from 'antd-toolkit'
 import { isEqual as _isEqual } from 'lodash-es'
@@ -146,6 +146,12 @@ const SortableChaptersComponent = ({
 		const isEqual = _isEqual(from_tree, to_tree)
 		if (isEqual) return
 
+		// 單筆刪除章節也走排序 API：從樹上消失的節點就是這次刪除的章節
+		const toIds = to_tree.map(({ id }) => id)
+		const deletedIds = from_tree
+			.map(({ id }) => id)
+			.filter((id) => !toIds.includes(id))
+
 		// 這個儲存只存新增，不存章節的細部資料
 		message.loading({
 			content: __('Saving sort order...', 'power-course'),
@@ -164,7 +170,9 @@ const SortableChaptersComponent = ({
 			{
 				onSuccess: () => {
 					message.success({
-						content: __('Sort order saved successfully', 'power-course'),
+						content: deletedIds.length
+							? getDeletedMessage(deletedIds)
+							: __('Sort order saved successfully', 'power-course'),
 						key: 'chapter-sorting',
 					})
 				},
@@ -298,6 +306,19 @@ const SortableChaptersComponent = ({
 									dataProviderName: 'power-course',
 									ids: selectedIds,
 									mutationMode: 'optimistic',
+									successNotification: (_data, ids) => ({
+										message: getDeletedMessage(ids ?? []),
+										type: 'success',
+									}),
+									errorNotification: (error) => ({
+										message:
+											error?.message ||
+											__(
+												'Oops, something went wrong, please try again',
+												'power-course'
+											),
+										type: 'error',
+									}),
 								},
 								{
 									onSuccess: () => {
@@ -319,6 +340,19 @@ const SortableChaptersComponent = ({
 }
 
 export const SortableChapters = memo(SortableChaptersComponent)
+
+/**
+ * 章節刪除成功的訊息
+ * @param ids 已刪除的章節 id
+ * @return 訊息文字
+ */
+function getDeletedMessage(ids: (string | number)[]) {
+	return sprintf(
+		// translators: %s: 以逗號分隔的章節 ID 列表，例如 "#12, #34"
+		__('Chapters %s deleted successfully', 'power-course'),
+		ids.map((id) => `#${id}`).join(', ')
+	)
+}
 
 /**
  * 取得所有展開的 ids
