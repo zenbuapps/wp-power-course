@@ -446,26 +446,31 @@ final class Api extends ApiBase {
 		$body_params = WP::sanitize_text_field_deep( $body_params, false );
 
 		/** @var array<string> $ids */
-		$ids = (array) $body_params['ids'];
+		$ids = (array) ( $body_params['ids'] ?? [] );
 
 		try {
-			$results        = PowerhouseBase::batch_process(
+			// batch_process 回傳的是統計陣列（total / success / failed / failed_items），不是逐筆結果，
+			// 所以失敗的 ID 由 callback 自行收集，不從回傳值推算
+			$failed_ids = [];
+			PowerhouseBase::batch_process(
 				$ids,
-				static function ( int $id ) {
+				static function ( int $id ) use ( &$failed_ids ) {
 					// 因為 wp_trash_post 有 hook 會遞規刪除子文章，所以這邊要先檢查狀態
 					// 不然刪除已經為 trash 的文章，會 return false，誤報為刪除失敗
-					$status = \get_post_status( (int) $id );
+					$status = \get_post_status( $id );
 					if ( $status === 'trash' ) {
 						return true;
 					}
-					return \wp_trash_post( (int) $id );
+					$trashed = (bool) \wp_trash_post( $id );
+					if ( ! $trashed ) {
+						$failed_ids[] = $id;
+					}
+					return $trashed;
 				}
 			);
-			$failed_results = array_filter($results, static fn ( $result ) => !$result);
 
-			if ($failed_results) {
-				$failed_result_indexes = array_keys($failed_results);
-				$failed_ids            = array_map(static fn ( $index ) => $ids[ $index ], $failed_result_indexes);
+			// 沒有指定任何章節時維持回傳 400
+			if ( ! $ids || $failed_ids ) {
 				throw new \Exception(__('Failed to delete chapter data', 'power-course') . ' ids:' . implode(', ', $failed_ids));
 			}
 
