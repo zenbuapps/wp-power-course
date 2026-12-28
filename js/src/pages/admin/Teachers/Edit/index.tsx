@@ -4,7 +4,6 @@ import { useParsed, useNavigation, useNotification } from '@refinedev/core'
 import { __ } from '@wordpress/i18n'
 import { Form, Button, Space } from 'antd'
 import { NameId } from 'antd-toolkit'
-import { notificationProps } from 'antd-toolkit/refine'
 import { memo, useEffect, useMemo, useState } from 'react'
 
 import { TTeacherDetails } from '@/components/teacher/types'
@@ -37,7 +36,6 @@ const EditComponent = () => {
 			resource: 'users',
 			id,
 			redirect: false,
-			...notificationProps,
 			queryMeta: {
 				variables: {
 					meta_keys: ['is_teacher'],

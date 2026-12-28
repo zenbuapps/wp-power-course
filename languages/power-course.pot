@@ -2,13 +2,13 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Power Course 1.8.28\n"
+"Project-Id-Version: Power Course 1.8.29\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugins/power-course\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"POT-Creation-Date: 2026-12-27T04:23:51.533Z\n"
+"POT-Creation-Date: 2026-12-28T12:01:36.849Z\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: J7 <j7.dev.gg@gmail.com>\n"
 "Language-Team: J7 <j7.dev.gg@gmail.com>\n"
@@ -90,6 +90,7 @@ msgstr ""
 
 #: inc/classes/Api/Course.php:580
 #: inc/classes/Api/Product.php:805
+#: js/src/utils/notificationMessages.ts:82
 msgid "Added successfully"
 msgstr ""
 
@@ -154,7 +155,8 @@ msgstr ""
 #: inc/classes/PowerEmail/Resources/Email/Api.php:569
 #: inc/classes/PowerEmail/Resources/Email/Api.php:592
 #: inc/classes/Resources/Chapter/Core/Api.php:297
-#: inc/classes/Resources/Chapter/Core/Api.php:475
+#: inc/classes/Resources/Chapter/Core/Api.php:480
+#: js/src/utils/notificationMessages.ts:86
 msgid "Deleted successfully"
 msgstr ""
 
@@ -392,6 +394,7 @@ msgstr ""
 #: inc/classes/Api/Mcp/Tools/Announcement/AnnouncementDeleteTool.php:139
 #: inc/classes/Resources/Announcement/Core/Api.php:185
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:113
+#: js/src/utils/notificationMessages.ts:71
 msgid "Failed to delete announcement"
 msgstr ""
 
@@ -3409,7 +3412,7 @@ msgstr ""
 msgid "Failed to mark lesson \"%s\" as unfinished"
 msgstr ""
 
-#: inc/classes/Resources/Chapter/Core/Api.php:469
+#: inc/classes/Resources/Chapter/Core/Api.php:474
 msgid "Failed to delete chapter data"
 msgstr ""
 
@@ -3429,7 +3432,7 @@ msgstr ""
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:47
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:198
 #: js/src/pages/admin/Emails/Edit/index.tsx:99
-#: js/src/utils/i18nProvider.ts:16
+#: js/src/utils/i18nProvider.ts:19
 msgid "Edit"
 msgstr ""
 
@@ -3440,7 +3443,7 @@ msgstr ""
 #: inc/classes/Resources/Chapter/Core/CPT.php:32
 #: inc/classes/Resources/Chapter/Core/CPT.php:33
 #: js/src/pages/admin/Settings/Ai/Tokens/RevealTokenButton.tsx:39
-#: js/src/utils/i18nProvider.ts:17
+#: js/src/utils/i18nProvider.ts:20
 msgid "View"
 msgstr ""
 
@@ -4295,7 +4298,7 @@ msgstr ""
 msgid "Teacher feedback"
 msgstr ""
 
-#: inc/templates/components/assignment/card.php:212
+#: inc/templates/components/assignment/card.php:214
 msgid "Enter your submission"
 msgstr ""
 
@@ -4661,7 +4664,7 @@ msgstr ""
 #: js/src/pages/admin/Emails/List/JsonHealth/Item/index.tsx:81
 #: js/src/pages/admin/Settings/Ai/Tokens/CreateTokenModal.tsx:66
 #: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:42
-#: js/src/pages/admin/Teachers/Edit/index.tsx:118
+#: js/src/pages/admin/Teachers/Edit/index.tsx:116
 msgid "Cancel"
 msgstr ""
 
@@ -4672,7 +4675,7 @@ msgstr ""
 #: inc/templates/course-product-entry.php:101
 #: inc/templates/pages/classroom/body.php:202
 #: inc/templates/pages/classroom/body.php:203
-#: inc/assets/src/events/linearViewing.ts:75
+#: inc/assets/src/events/linearViewing.ts:77
 msgid "Close"
 msgstr ""
 
@@ -5099,6 +5102,14 @@ msgstr ""
 #: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:39
 #. %s: 通行證名稱
 msgid "Access pass \"%s\" disabled"
+msgstr ""
+
+#: js/src/utils/notificationMessages.ts:44
+msgid "Access pass added"
+msgstr ""
+
+#: js/src/utils/notificationMessages.ts:46
+msgid "Access pass saved"
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/components/AccessPassFormFields/index.tsx:52
@@ -5551,9 +5562,17 @@ msgstr ""
 msgid "Bundle"
 msgstr ""
 
+#: js/src/utils/notificationMessages.ts:32
+msgid "Bundle added"
+msgstr ""
+
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:216
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/utils/index.tsx:11
 msgid "Bundle deal"
+msgstr ""
+
+#: js/src/utils/notificationMessages.ts:36
+msgid "Bundle deleted"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:318
@@ -5582,6 +5601,10 @@ msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/ProductPriceFields/index.tsx:60
 msgid "Bundle Sale Price"
+msgstr ""
+
+#: js/src/utils/notificationMessages.ts:34
+msgid "Bundle saved"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:284
@@ -5687,6 +5710,10 @@ msgstr ""
 
 #: inc/assets/src/events/linearViewing.ts:44
 msgid "Chapter not yet unlocked"
+msgstr ""
+
+#: js/src/utils/notificationMessages.ts:28
+msgid "Chapter saved"
 msgstr ""
 
 #: js/src/components/course/SortableChapters/index.tsx:352
@@ -5932,6 +5959,10 @@ msgstr ""
 msgid "Course access trigger"
 msgstr ""
 
+#: js/src/utils/notificationMessages.ts:21
+msgid "Course added"
+msgstr ""
+
 #: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:110
 msgid "Course chapters will also be deleted"
 msgstr ""
@@ -6000,6 +6031,10 @@ msgstr ""
 msgid "Course sales page"
 msgstr ""
 
+#: js/src/utils/notificationMessages.ts:23
+msgid "Course saved"
+msgstr ""
+
 #: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/index.tsx:124
 msgid "Course type"
 msgstr ""
@@ -6039,7 +6074,7 @@ msgstr ""
 
 #: js/src/pages/admin/AccessPasses/Create/index.tsx:73
 #: js/src/pages/admin/Settings/Ai/Tokens/CreateTokenModal.tsx:65
-#: js/src/utils/i18nProvider.ts:15
+#: js/src/utils/i18nProvider.ts:18
 msgid "Create"
 msgstr ""
 
@@ -6262,7 +6297,7 @@ msgid "Due date"
 msgstr ""
 
 #: js/src/components/general/DuplicateButton/index.tsx:57
-#: js/src/utils/i18nProvider.ts:18
+#: js/src/utils/i18nProvider.ts:21
 msgid "Duplicate"
 msgstr ""
 
@@ -6318,7 +6353,7 @@ msgid "Edit student"
 msgstr ""
 
 #: js/src/components/user/StudentEditModal/index.tsx:228
-#: js/src/pages/admin/Teachers/Edit/index.tsx:111
+#: js/src/pages/admin/Teachers/Edit/index.tsx:109
 msgid "Edit user"
 msgstr ""
 
@@ -6338,6 +6373,10 @@ msgstr ""
 msgid "Email"
 msgstr ""
 
+#: js/src/utils/notificationMessages.ts:50
+msgid "Email added"
+msgstr ""
+
 #: js/src/pages/admin/Emails/Edit/index.tsx:51
 msgid ""
 "Email content is invalid. Save aborted to prevent overwriting existing "
@@ -6355,6 +6394,10 @@ msgstr ""
 
 #: js/src/pages/admin/Emails/Edit/index.tsx:38
 msgid "Email not found"
+msgstr ""
+
+#: js/src/utils/notificationMessages.ts:52
+msgid "Email saved"
 msgstr ""
 
 #: js/src/components/emails/SendCondition/Specific.tsx:91
@@ -6574,6 +6617,38 @@ msgstr ""
 msgid "Failed"
 msgstr ""
 
+#: js/src/utils/notificationMessages.ts:83
+msgid "Failed to add"
+msgstr ""
+
+#: js/src/utils/notificationMessages.ts:45
+msgid "Failed to add access pass"
+msgstr ""
+
+#: js/src/utils/notificationMessages.ts:33
+msgid "Failed to add bundle"
+msgstr ""
+
+#: js/src/utils/notificationMessages.ts:27
+msgid "Failed to add chapter"
+msgstr ""
+
+#: js/src/utils/notificationMessages.ts:22
+msgid "Failed to add course"
+msgstr ""
+
+#: js/src/utils/notificationMessages.ts:51
+msgid "Failed to add email"
+msgstr ""
+
+#: js/src/utils/notificationMessages.ts:58
+msgid "Failed to add instructor"
+msgstr ""
+
+#: js/src/utils/notificationMessages.ts:64
+msgid "Failed to add note"
+msgstr ""
+
 #: js/src/components/user/GrantCourseAccess/index.tsx:62
 msgid "Failed to add student"
 msgstr ""
@@ -6596,6 +6671,7 @@ msgid "Failed to check email templates for unparsable content"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:195
+#: js/src/utils/notificationMessages.ts:69
 msgid "Failed to create announcement"
 msgstr ""
 
@@ -6603,12 +6679,28 @@ msgstr ""
 msgid "Failed to create token, please try again"
 msgstr ""
 
+#: js/src/utils/notificationMessages.ts:87
+msgid "Failed to delete"
+msgstr ""
+
 #: js/src/pages/admin/AccessPasses/components/DeletePassModal/index.tsx:55
 msgid "Failed to delete access pass"
 msgstr ""
 
+#: js/src/utils/notificationMessages.ts:37
+msgid "Failed to delete bundle"
+msgstr ""
+
+#: js/src/utils/notificationMessages.ts:66
+msgid "Failed to delete note"
+msgstr ""
+
 #: js/src/components/formItem/VideoInput/hooks/useSubtitles.tsx:129
 msgid "Failed to delete subtitle"
+msgstr ""
+
+#: js/src/utils/notificationMessages.ts:76
+msgid "Failed to delete video"
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:45
@@ -6653,7 +6745,36 @@ msgid "Failed to revoke token, please try again"
 msgstr ""
 
 #: js/src/pages/admin/Settings/hooks/useSave.tsx:41
+#: js/src/utils/notificationMessages.ts:85
 msgid "Failed to save"
+msgstr ""
+
+#: js/src/utils/notificationMessages.ts:47
+msgid "Failed to save access pass"
+msgstr ""
+
+#: js/src/utils/notificationMessages.ts:35
+msgid "Failed to save bundle"
+msgstr ""
+
+#: js/src/utils/notificationMessages.ts:29
+msgid "Failed to save chapter"
+msgstr ""
+
+#: js/src/utils/notificationMessages.ts:24
+msgid "Failed to save course"
+msgstr ""
+
+#: js/src/utils/notificationMessages.ts:53
+msgid "Failed to save email"
+msgstr ""
+
+#: js/src/utils/notificationMessages.ts:60
+msgid "Failed to save instructor"
+msgstr ""
+
+#: js/src/utils/notificationMessages.ts:41
+msgid "Failed to save product"
 msgstr ""
 
 #: js/src/components/chapters/Assignments/hooks/index.ts:150
@@ -6690,6 +6811,7 @@ msgid "Failed to unbind"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:173
+#: js/src/utils/notificationMessages.ts:70
 msgid "Failed to update announcement"
 msgstr ""
 
@@ -6839,7 +6961,7 @@ msgstr ""
 msgid "General settings"
 msgstr ""
 
-#: js/src/pages/admin/Teachers/Edit/index.tsx:140
+#: js/src/pages/admin/Teachers/Edit/index.tsx:138
 msgid "Go to classic user edit page"
 msgstr ""
 
@@ -7073,6 +7195,10 @@ msgstr ""
 msgid "Instructor"
 msgstr ""
 
+#: js/src/utils/notificationMessages.ts:57
+msgid "Instructor added"
+msgstr ""
+
 #: js/src/components/user/UserDrawer/index.tsx:70
 msgid "Instructor description"
 msgstr ""
@@ -7083,6 +7209,10 @@ msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:326
 msgid "Instructor Information"
+msgstr ""
+
+#: js/src/utils/notificationMessages.ts:59
+msgid "Instructor saved"
 msgstr ""
 
 #: js/src/components/teacher/TeacherTable/index.tsx:182
@@ -7243,7 +7373,7 @@ msgstr ""
 msgid "Linked Product"
 msgstr ""
 
-#: js/src/utils/i18nProvider.ts:14
+#: js/src/utils/i18nProvider.ts:17
 msgid "List"
 msgstr ""
 
@@ -7335,6 +7465,15 @@ msgstr ""
 
 #: js/src/components/user/UserTable/CsvUpload/index.tsx:82
 msgid "Meaning"
+msgstr ""
+
+#: js/src/utils/notificationMessages.ts:133
+#: js/src/utils/notificationMessages.ts:134
+msgid "Media file deleted"
+msgstr ""
+
+#: js/src/utils/notificationMessages.ts:132
+msgid "Media file saved"
 msgstr ""
 
 #: js/src/resources/index.tsx:114
@@ -7602,6 +7741,14 @@ msgstr ""
 msgid "Not virtual product"
 msgstr ""
 
+#: js/src/utils/notificationMessages.ts:63
+msgid "Note added"
+msgstr ""
+
+#: js/src/utils/notificationMessages.ts:65
+msgid "Note deleted"
+msgstr ""
+
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:212
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/index.tsx:25
 msgid "Notes"
@@ -7701,6 +7848,10 @@ msgstr ""
 
 #: js/src/components/layout/layout.tsx:48
 msgid "Open menu"
+msgstr ""
+
+#: js/src/utils/notificationMessages.ts:104
+msgid "Operation failed"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/Filter/index.tsx:96
@@ -7822,7 +7973,7 @@ msgstr ""
 msgid "Please check if any fields are incomplete"
 msgstr ""
 
-#: inc/assets/src/events/linearViewing.ts:74
+#: inc/assets/src/events/linearViewing.ts:76
 msgid "Please complete the previous chapters before viewing this content"
 msgstr ""
 
@@ -8029,6 +8180,10 @@ msgstr ""
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:43
 #: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:26
 msgid "Product name"
+msgstr ""
+
+#: js/src/utils/notificationMessages.ts:40
+msgid "Product saved"
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/components/ScopeFields/index.tsx:97
@@ -8358,7 +8513,7 @@ msgstr ""
 #: js/src/pages/admin/Courses/Edit/index.tsx:356
 #: js/src/pages/admin/Settings/Ai/index.tsx:110
 #: js/src/pages/admin/Settings/index.tsx:104
-#: js/src/pages/admin/Teachers/Edit/index.tsx:98
+#: js/src/pages/admin/Teachers/Edit/index.tsx:96
 msgid "Save"
 msgstr ""
 
@@ -8383,6 +8538,7 @@ msgid "Save grading result"
 msgstr ""
 
 #: js/src/pages/admin/Settings/hooks/useSave.tsx:27
+#: js/src/utils/notificationMessages.ts:84
 msgid "Saved successfully"
 msgstr ""
 
@@ -9321,7 +9477,7 @@ msgstr ""
 msgid "User data"
 msgstr ""
 
-#: js/src/pages/admin/Teachers/Edit/index.tsx:76
+#: js/src/pages/admin/Teachers/Edit/index.tsx:74
 msgid "User is not an instructor"
 msgstr ""
 
@@ -9353,6 +9509,10 @@ msgstr ""
 
 #: js/src/pages/admin/Settings/Appearance/index.tsx:50
 msgid "Video and tabs"
+msgstr ""
+
+#: js/src/utils/notificationMessages.ts:75
+msgid "Video deleted"
 msgstr ""
 
 #: js/src/pages/admin/Settings/Appearance/index.tsx:52
@@ -9757,12 +9917,12 @@ msgctxt "assignment"
 msgid "Overdue"
 msgstr ""
 
-#: inc/templates/components/assignment/card.php:233
+#: inc/templates/components/assignment/card.php:235
 msgctxt "assignment submission"
 msgid "Submit"
 msgstr ""
 
-#: inc/templates/components/assignment/card.php:234
+#: inc/templates/components/assignment/card.php:236
 #: inc/assets/src/events/assignments/render.ts:73
 msgctxt "assignment submission"
 msgid "Resubmit"

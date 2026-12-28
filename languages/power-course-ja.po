@@ -89,6 +89,7 @@ msgstr "ゲスト"
 
 #: inc/classes/Api/Course.php:580
 #: inc/classes/Api/Product.php:805
+#: js/src/utils/notificationMessages.ts:82
 msgid "Added successfully"
 msgstr "追加しました"
 
@@ -153,7 +154,8 @@ msgstr "コースデータの削除に失敗しました"
 #: inc/classes/PowerEmail/Resources/Email/Api.php:569
 #: inc/classes/PowerEmail/Resources/Email/Api.php:592
 #: inc/classes/Resources/Chapter/Core/Api.php:297
-#: inc/classes/Resources/Chapter/Core/Api.php:475
+#: inc/classes/Resources/Chapter/Core/Api.php:480
+#: js/src/utils/notificationMessages.ts:86
 msgid "Deleted successfully"
 msgstr "削除しました"
 
@@ -379,8 +381,9 @@ msgstr "id は必須で、正の整数である必要があります。"
 #: inc/classes/Api/Mcp/Tools/Announcement/AnnouncementDeleteTool.php:139
 #: inc/classes/Resources/Announcement/Core/Api.php:185
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:113
+#: js/src/utils/notificationMessages.ts:71
 msgid "Failed to delete announcement"
-msgstr ""
+msgstr "お知らせの削除に失敗しました"
 
 #: inc/classes/Api/Mcp/Tools/Announcement/AnnouncementGetTool.php:33
 msgid "Get announcement"
@@ -3290,7 +3293,7 @@ msgstr "レッスン「%s」を未完了としてマークしました"
 msgid "Failed to mark lesson \"%s\" as unfinished"
 msgstr "レッスン「%s」の未完了マークに失敗しました"
 
-#: inc/classes/Resources/Chapter/Core/Api.php:469
+#: inc/classes/Resources/Chapter/Core/Api.php:474
 msgid "Failed to delete chapter data"
 msgstr "チャプターデータの削除に失敗しました"
 
@@ -3310,7 +3313,7 @@ msgstr "新しい項目を追加"
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:47
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:198
 #: js/src/pages/admin/Emails/Edit/index.tsx:99
-#: js/src/utils/i18nProvider.ts:16
+#: js/src/utils/i18nProvider.ts:19
 msgid "Edit"
 msgstr "編集"
 
@@ -3321,7 +3324,7 @@ msgstr "新規"
 #: inc/classes/Resources/Chapter/Core/CPT.php:32
 #: inc/classes/Resources/Chapter/Core/CPT.php:33
 #: js/src/pages/admin/Settings/Ai/Tokens/RevealTokenButton.tsx:39
-#: js/src/utils/i18nProvider.ts:17
+#: js/src/utils/i18nProvider.ts:20
 msgid "View"
 msgstr "表示"
 
@@ -4168,7 +4171,7 @@ msgstr "最大 %s 件"
 msgid "Teacher feedback"
 msgstr "講師フィードバック"
 
-#: inc/templates/components/assignment/card.php:212
+#: inc/templates/components/assignment/card.php:214
 msgid "Enter your submission"
 msgstr "課題内容を入力してください"
 
@@ -4524,7 +4527,7 @@ msgstr "それでも購入しますか？"
 #: js/src/pages/admin/Emails/List/JsonHealth/Item/index.tsx:81
 #: js/src/pages/admin/Settings/Ai/Tokens/CreateTokenModal.tsx:66
 #: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:42
-#: js/src/pages/admin/Teachers/Edit/index.tsx:118
+#: js/src/pages/admin/Teachers/Edit/index.tsx:116
 msgid "Cancel"
 msgstr "キャンセル"
 
@@ -4535,7 +4538,7 @@ msgstr "購入を確認"
 #: inc/templates/course-product-entry.php:101
 #: inc/templates/pages/classroom/body.php:202
 #: inc/templates/pages/classroom/body.php:203
-#: inc/assets/src/events/linearViewing.ts:75
+#: inc/assets/src/events/linearViewing.ts:77
 msgid "Close"
 msgstr "閉じる"
 
@@ -4942,6 +4945,14 @@ msgstr "アクセスパス「%s」を削除しました"
 #. %s: 通行證名稱
 msgid "Access pass \"%s\" disabled"
 msgstr "アクセスパス「%s」を無効化しました"
+
+#: js/src/utils/notificationMessages.ts:44
+msgid "Access pass added"
+msgstr "アクセスパスを追加しました"
+
+#: js/src/utils/notificationMessages.ts:46
+msgid "Access pass saved"
+msgstr "アクセスパスを保存しました"
 
 #: js/src/pages/admin/AccessPasses/components/AccessPassFormFields/index.tsx:52
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:115
@@ -5379,10 +5390,18 @@ msgstr "一括アクション"
 msgid "Bundle"
 msgstr "バンドル"
 
+#: js/src/utils/notificationMessages.ts:32
+msgid "Bundle added"
+msgstr "バンドルを追加しました"
+
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:216
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/utils/index.tsx:11
 msgid "Bundle deal"
 msgstr "バンドル取引"
+
+#: js/src/utils/notificationMessages.ts:36
+msgid "Bundle deleted"
+msgstr "バンドルを削除しました"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:318
 msgid "Bundle Description"
@@ -5411,6 +5430,10 @@ msgstr "バンドル通常価格"
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/ProductPriceFields/index.tsx:60
 msgid "Bundle Sale Price"
 msgstr "バンドルセール価格"
+
+#: js/src/utils/notificationMessages.ts:34
+msgid "Bundle saved"
+msgstr "バンドルを保存しました"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:284
 msgid "Bundle Type"
@@ -5514,6 +5537,10 @@ msgstr "チャプター管理"
 #: inc/assets/src/events/linearViewing.ts:44
 msgid "Chapter not yet unlocked"
 msgstr "チャプターはまだアンロックされていません"
+
+#: js/src/utils/notificationMessages.ts:28
+msgid "Chapter saved"
+msgstr "チャプターを保存しました"
 
 #: js/src/components/course/SortableChapters/index.tsx:352
 #. %s: 以逗號分隔的章節 ID 列表，例如 "#12, #34"
@@ -5748,6 +5775,10 @@ msgstr "コースアクセスバインド"
 msgid "Course access trigger"
 msgstr "コースアクセストリガー"
 
+#: js/src/utils/notificationMessages.ts:21
+msgid "Course added"
+msgstr "コースを追加しました"
+
 #: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:110
 msgid "Course chapters will also be deleted"
 msgstr "コースのチャプターも削除されます"
@@ -5816,6 +5847,10 @@ msgstr "コース公開"
 msgid "Course sales page"
 msgstr "コース販売ページ"
 
+#: js/src/utils/notificationMessages.ts:23
+msgid "Course saved"
+msgstr "コースを保存しました"
+
 #: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/index.tsx:124
 msgid "Course type"
 msgstr "コースタイプ"
@@ -5851,7 +5886,7 @@ msgstr "カバー"
 
 #: js/src/pages/admin/AccessPasses/Create/index.tsx:73
 #: js/src/pages/admin/Settings/Ai/Tokens/CreateTokenModal.tsx:65
-#: js/src/utils/i18nProvider.ts:15
+#: js/src/utils/i18nProvider.ts:18
 msgid "Create"
 msgstr ""
 
@@ -6069,7 +6104,7 @@ msgid "Due date"
 msgstr "締切日時"
 
 #: js/src/components/general/DuplicateButton/index.tsx:57
-#: js/src/utils/i18nProvider.ts:18
+#: js/src/utils/i18nProvider.ts:21
 msgid "Duplicate"
 msgstr "複製"
 
@@ -6125,7 +6160,7 @@ msgid "Edit student"
 msgstr ""
 
 #: js/src/components/user/StudentEditModal/index.tsx:228
-#: js/src/pages/admin/Teachers/Edit/index.tsx:111
+#: js/src/pages/admin/Teachers/Edit/index.tsx:109
 msgid "Edit user"
 msgstr "ユーザーを編集"
 
@@ -6145,6 +6180,10 @@ msgstr "%s を編集中"
 msgid "Email"
 msgstr "メール"
 
+#: js/src/utils/notificationMessages.ts:50
+msgid "Email added"
+msgstr "メールを追加しました"
+
 #: js/src/pages/admin/Emails/Edit/index.tsx:51
 msgid "Email content is invalid. Save aborted to prevent overwriting existing content."
 msgstr "メールコンテンツが不正です。既存コンテンツの上書きを防ぐため保存を中止しました。"
@@ -6161,6 +6200,10 @@ msgstr "メール名"
 #: js/src/pages/admin/Emails/Edit/index.tsx:38
 msgid "Email not found"
 msgstr "メールが見つかりません"
+
+#: js/src/utils/notificationMessages.ts:52
+msgid "Email saved"
+msgstr "メールを保存しました"
 
 #: js/src/components/emails/SendCondition/Specific.tsx:91
 msgid "Email scheduled successfully"
@@ -6373,6 +6416,38 @@ msgstr "外部商品"
 msgid "Failed"
 msgstr "失敗"
 
+#: js/src/utils/notificationMessages.ts:83
+msgid "Failed to add"
+msgstr "追加に失敗しました"
+
+#: js/src/utils/notificationMessages.ts:45
+msgid "Failed to add access pass"
+msgstr "アクセスパスの追加に失敗しました"
+
+#: js/src/utils/notificationMessages.ts:33
+msgid "Failed to add bundle"
+msgstr "バンドルの追加に失敗しました"
+
+#: js/src/utils/notificationMessages.ts:27
+msgid "Failed to add chapter"
+msgstr "チャプターの追加に失敗しました"
+
+#: js/src/utils/notificationMessages.ts:22
+msgid "Failed to add course"
+msgstr "コースの追加に失敗しました"
+
+#: js/src/utils/notificationMessages.ts:51
+msgid "Failed to add email"
+msgstr "メールの追加に失敗しました"
+
+#: js/src/utils/notificationMessages.ts:58
+msgid "Failed to add instructor"
+msgstr "講師の追加に失敗しました"
+
+#: js/src/utils/notificationMessages.ts:64
+msgid "Failed to add note"
+msgstr "メモの追加に失敗しました"
+
 #: js/src/components/user/GrantCourseAccess/index.tsx:62
 msgid "Failed to add student"
 msgstr "受講生の追加に失敗しました"
@@ -6395,20 +6470,37 @@ msgid "Failed to check email templates for unparsable content"
 msgstr "メールテンプレートの内容を確認できませんでした"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:195
+#: js/src/utils/notificationMessages.ts:69
 msgid "Failed to create announcement"
-msgstr ""
+msgstr "お知らせの作成に失敗しました"
 
 #: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:106
 msgid "Failed to create token, please try again"
 msgstr ""
 
+#: js/src/utils/notificationMessages.ts:87
+msgid "Failed to delete"
+msgstr "削除に失敗しました"
+
 #: js/src/pages/admin/AccessPasses/components/DeletePassModal/index.tsx:55
 msgid "Failed to delete access pass"
 msgstr "アクセスパスの削除に失敗しました"
 
+#: js/src/utils/notificationMessages.ts:37
+msgid "Failed to delete bundle"
+msgstr "バンドルの削除に失敗しました"
+
+#: js/src/utils/notificationMessages.ts:66
+msgid "Failed to delete note"
+msgstr "メモの削除に失敗しました"
+
 #: js/src/components/formItem/VideoInput/hooks/useSubtitles.tsx:129
 msgid "Failed to delete subtitle"
 msgstr "字幕の削除に失敗しました"
+
+#: js/src/utils/notificationMessages.ts:76
+msgid "Failed to delete video"
+msgstr "動画の削除に失敗しました"
 
 #: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:45
 msgid "Failed to disable access pass"
@@ -6452,8 +6544,37 @@ msgid "Failed to revoke token, please try again"
 msgstr ""
 
 #: js/src/pages/admin/Settings/hooks/useSave.tsx:41
+#: js/src/utils/notificationMessages.ts:85
 msgid "Failed to save"
 msgstr "保存に失敗しました"
+
+#: js/src/utils/notificationMessages.ts:47
+msgid "Failed to save access pass"
+msgstr "アクセスパスの保存に失敗しました"
+
+#: js/src/utils/notificationMessages.ts:35
+msgid "Failed to save bundle"
+msgstr "バンドルの保存に失敗しました"
+
+#: js/src/utils/notificationMessages.ts:29
+msgid "Failed to save chapter"
+msgstr "チャプターの保存に失敗しました"
+
+#: js/src/utils/notificationMessages.ts:24
+msgid "Failed to save course"
+msgstr "コースの保存に失敗しました"
+
+#: js/src/utils/notificationMessages.ts:53
+msgid "Failed to save email"
+msgstr "メールの保存に失敗しました"
+
+#: js/src/utils/notificationMessages.ts:60
+msgid "Failed to save instructor"
+msgstr "講師の保存に失敗しました"
+
+#: js/src/utils/notificationMessages.ts:41
+msgid "Failed to save product"
+msgstr "商品の保存に失敗しました"
 
 #: js/src/components/chapters/Assignments/hooks/index.ts:150
 #: js/src/components/course/SortableChapters/index.tsx:183
@@ -6489,8 +6610,9 @@ msgid "Failed to unbind"
 msgstr "バインド解除に失敗しました"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:173
+#: js/src/utils/notificationMessages.ts:70
 msgid "Failed to update announcement"
-msgstr ""
+msgstr "お知らせの更新に失敗しました"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:162
 msgid "Failed to update watch time limit"
@@ -6625,7 +6747,7 @@ msgstr "一般"
 msgid "General settings"
 msgstr "一般設定"
 
-#: js/src/pages/admin/Teachers/Edit/index.tsx:140
+#: js/src/pages/admin/Teachers/Edit/index.tsx:138
 msgid "Go to classic user edit page"
 msgstr "クラシックなユーザー編集ページへ移動"
 
@@ -6851,6 +6973,10 @@ msgstr "含まれるユーザー ID：%s"
 msgid "Instructor"
 msgstr "講師"
 
+#: js/src/utils/notificationMessages.ts:57
+msgid "Instructor added"
+msgstr "講師を追加しました"
+
 #: js/src/components/user/UserDrawer/index.tsx:70
 msgid "Instructor description"
 msgstr "講師の説明"
@@ -6862,6 +6988,10 @@ msgstr "講師情報"
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:326
 msgid "Instructor Information"
 msgstr "講師情報"
+
+#: js/src/utils/notificationMessages.ts:59
+msgid "Instructor saved"
+msgstr "講師を保存しました"
 
 #: js/src/components/teacher/TeacherTable/index.tsx:182
 #: js/src/pages/admin/Teachers/index.tsx:12
@@ -7017,7 +7147,7 @@ msgstr "リンク済みコース"
 msgid "Linked Product"
 msgstr "リンク済み商品"
 
-#: js/src/utils/i18nProvider.ts:14
+#: js/src/utils/i18nProvider.ts:17
 msgid "List"
 msgstr "一覧"
 
@@ -7108,6 +7238,15 @@ msgstr "自分"
 #: js/src/components/user/UserTable/CsvUpload/index.tsx:82
 msgid "Meaning"
 msgstr "意味"
+
+#: js/src/utils/notificationMessages.ts:133
+#: js/src/utils/notificationMessages.ts:134
+msgid "Media file deleted"
+msgstr "メディアファイルを削除しました"
+
+#: js/src/utils/notificationMessages.ts:132
+msgid "Media file saved"
+msgstr "メディアファイルを保存しました"
 
 #: js/src/resources/index.tsx:114
 msgid "Media library"
@@ -7368,6 +7507,14 @@ msgstr "コースサイトを公開する準備ができていませんか？マ
 msgid "Not virtual product"
 msgstr "バーチャル商品ではない"
 
+#: js/src/utils/notificationMessages.ts:63
+msgid "Note added"
+msgstr "メモを追加しました"
+
+#: js/src/utils/notificationMessages.ts:65
+msgid "Note deleted"
+msgstr "メモを削除しました"
+
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:212
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/index.tsx:25
 msgid "Notes"
@@ -7468,6 +7615,10 @@ msgstr "教室を開く"
 #: js/src/components/layout/layout.tsx:48
 msgid "Open menu"
 msgstr "メニューを開く"
+
+#: js/src/utils/notificationMessages.ts:104
+msgid "Operation failed"
+msgstr "操作に失敗しました"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/Filter/index.tsx:96
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/utils/index.tsx:55
@@ -7588,7 +7739,7 @@ msgstr "電話番号"
 msgid "Please check if any fields are incomplete"
 msgstr "未入力の項目がないかご確認ください"
 
-#: inc/assets/src/events/linearViewing.ts:74
+#: inc/assets/src/events/linearViewing.ts:76
 msgid "Please complete the previous chapters before viewing this content"
 msgstr "このコンテンツを閲覧する前に、前のチャプターを完了してください"
 
@@ -7796,6 +7947,10 @@ msgstr "商品更新日"
 #: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:26
 msgid "Product name"
 msgstr "商品名"
+
+#: js/src/utils/notificationMessages.ts:40
+msgid "Product saved"
+msgstr "商品を保存しました"
 
 #: js/src/pages/admin/AccessPasses/components/ScopeFields/index.tsx:97
 msgid "Product tag"
@@ -8118,7 +8273,7 @@ msgstr "販売数（上位80%）"
 #: js/src/pages/admin/Courses/Edit/index.tsx:356
 #: js/src/pages/admin/Settings/Ai/index.tsx:110
 #: js/src/pages/admin/Settings/index.tsx:104
-#: js/src/pages/admin/Teachers/Edit/index.tsx:98
+#: js/src/pages/admin/Teachers/Edit/index.tsx:96
 msgid "Save"
 msgstr "保存"
 
@@ -8143,6 +8298,7 @@ msgid "Save grading result"
 msgstr "採点結果を保存"
 
 #: js/src/pages/admin/Settings/hooks/useSave.tsx:27
+#: js/src/utils/notificationMessages.ts:84
 msgid "Saved successfully"
 msgstr "保存しました"
 
@@ -9042,7 +9198,7 @@ msgstr "コースに対するユーザーのコメントとレビューが削除
 msgid "User data"
 msgstr ""
 
-#: js/src/pages/admin/Teachers/Edit/index.tsx:76
+#: js/src/pages/admin/Teachers/Edit/index.tsx:74
 msgid "User is not an instructor"
 msgstr "ユーザーは講師ではありません"
 
@@ -9073,6 +9229,10 @@ msgstr "バリエーションサブスクリプション"
 #: js/src/pages/admin/Settings/Appearance/index.tsx:50
 msgid "Video and tabs"
 msgstr "動画とタブ"
+
+#: js/src/utils/notificationMessages.ts:75
+msgid "Video deleted"
+msgstr "動画を削除しました"
 
 #: js/src/pages/admin/Settings/Appearance/index.tsx:52
 msgid "Video only"
@@ -9437,12 +9597,12 @@ msgctxt "assignment"
 msgid "Overdue"
 msgstr "期限超過"
 
-#: inc/templates/components/assignment/card.php:233
+#: inc/templates/components/assignment/card.php:235
 msgctxt "assignment submission"
 msgid "Submit"
 msgstr "提出"
 
-#: inc/templates/components/assignment/card.php:234
+#: inc/templates/components/assignment/card.php:236
 #: inc/assets/src/events/assignments/render.ts:73
 msgctxt "assignment submission"
 msgid "Resubmit"

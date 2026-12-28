@@ -9,7 +9,6 @@ import { ReactQueryDevtools } from '@tanstack/react-query-devtools'
 import { ConfigProvider } from 'antd'
 import {
 	dataProvider,
-	notificationProvider,
 	useBunny,
 	MediaLibraryNotification,
 } from 'antd-toolkit/refine'
@@ -20,7 +19,11 @@ import { PageLoading } from '@/components/general'
 import { ThemedLayoutV2, ThemedSiderV2 } from '@/components/layout'
 import { useEnv } from '@/hooks'
 import { resources } from '@/resources'
-import { ensureJsonForNonPostRequests, i18nProvider } from '@/utils'
+import {
+	ensureJsonForNonPostRequests,
+	i18nProvider,
+	notificationProvider,
+} from '@/utils'
 
 const Analytics = lazy(() => import('@/pages/admin/Analytics'))
 const CoursesList = lazy(() => import('@/pages/admin/Courses/List'))
