@@ -207,7 +207,8 @@ const StudentTable = () => {
 				/>
 			</div>
 
-			<div className="mb-4 flex justify-between gap-4">
+			{/* 手機改上下兩排，樣式見 styles/student-table.css（Issue #433） */}
+			<div className="pc-student-toolbar mb-4">
 				<Space.Compact>
 					<DatePicker
 						value={time}
@@ -226,13 +227,8 @@ const StudentTable = () => {
 						{__('Update watch time limit', 'power-course')}
 					</Button>
 				</Space.Compact>
-				<div>
-					<Button
-						color="primary"
-						variant="filled"
-						className="mr-2"
-						onClick={handleExport}
-					>
+				<div className="pc-student-toolbar__actions">
+					<Button color="primary" variant="filled" onClick={handleExport}>
 						{__('Export students CSV', 'power-course')}
 					</Button>
 					<PopconfirmDelete

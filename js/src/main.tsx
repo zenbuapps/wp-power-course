@@ -19,6 +19,9 @@ import '@/styles/email-send-condition.css'
 // 編輯頁頁籤黏著位置要讓出窄螢幕選單列（#343）
 import '@/styles/sticky-tabs-offset.css'
 import '@/styles/course-edit-header.css'
+import '@/styles/course-price.css'
+import '@/styles/student-table.css'
+import '@/styles/assignment-table.css'
 import '@/styles/slug-input.css'
 
 import {

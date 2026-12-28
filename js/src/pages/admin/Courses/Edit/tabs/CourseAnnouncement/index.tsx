@@ -4,6 +4,7 @@ import {
 	useCustomMutation,
 	useApiUrl,
 } from '@refinedev/core'
+import { useWindowSize } from '@uidotdev/usehooks'
 import { __ } from '@wordpress/i18n'
 import {
 	Button,
@@ -39,6 +40,7 @@ const VISIBLE_ANNOUNCEMENT_STATUSES = [
 ] as const
 
 export const CourseAnnouncement = () => {
+	const { width } = useWindowSize()
 	const record = useContext(RecordContext) as TCourseRecord | undefined
 	const courseId = record?.id ? Number(record.id) : 0
 
@@ -188,7 +190,8 @@ export const CourseAnnouncement = () => {
 		{
 			title: __('Actions', 'power-course'),
 			width: 220,
-			fixed: 'right',
+			// 手機（< 576）不固定：表格只剩約 270px，固定欄會把標題整個蓋住（Issue #434，比照課程列表）
+			fixed: (width || 400) >= 576 ? 'right' : undefined,
 			render: (_text, row) => {
 				const isTrashed = row.post_status === 'trash'
 				return (

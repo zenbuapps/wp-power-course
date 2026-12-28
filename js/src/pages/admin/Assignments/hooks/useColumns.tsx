@@ -5,6 +5,7 @@
  * 學員姓名與 Email、課程、作業、繳交時間、批改狀態、附件大類圖示、討論未讀徽章。
  * 排序一律由後端 `submitted_at DESC, id DESC` 決定，不提供 client-side 排序。
  */
+import { useWindowSize } from '@uidotdev/usehooks'
 import { __ } from '@wordpress/i18n'
 import { Badge, Button, Tag, type TableProps } from 'antd'
 import { useMemo } from 'react'
@@ -27,12 +28,17 @@ const EMPTY_CELL = <span className="text-gray-300">-</span>
  */
 const useColumns = (
 	onSelect: (record: TSubmissionRecord) => void
-): TableProps<TSubmissionRecord>['columns'] =>
-	useMemo(
-		() => [
+): TableProps<TSubmissionRecord>['columns'] => {
+	const { width } = useWindowSize()
+	/** 手機（< 768）：不固定「詳情」欄，並把「作業」排到「課程」前面，第一眼看得到學員與作業（#435） */
+	const isMobile = (width || 400) < 768
+
+	return useMemo(() => {
+		const columns: NonNullable<TableProps<TSubmissionRecord>['columns']> = [
 			{
 				title: __('Student', 'power-course'),
 				dataIndex: 'customer_name',
+				width: isMobile ? 130 : 180,
 				render: (_value: string | null, record: TSubmissionRecord) => {
 					// 學員帳號被刪除時後端 LEFT JOIN 不到 wp_users，姓名與 Email 皆為 null（#380）
 					if (!record.customer_name && !record.customer_email) {
@@ -56,6 +62,7 @@ const useColumns = (
 			{
 				title: __('Course', 'power-course'),
 				dataIndex: 'course_title',
+				width: 150,
 				render: (_value: string | null, record: TSubmissionRecord) => {
 					// 課程商品被刪除時 course_id 與 course_title 皆為 null（#380）
 					if (!record.course_id) {
@@ -72,16 +79,19 @@ const useColumns = (
 			{
 				title: __('Assignment', 'power-course'),
 				dataIndex: 'assignment_title',
+				// 不設寬度：其他欄固定，剩下的空間都給作業名稱
 				render: (_value: string | null, record: TSubmissionRecord) =>
 					record.assignment_title || EMPTY_CELL,
 			},
 			{
 				title: __('Submitted at', 'power-course'),
 				dataIndex: 'submitted_at',
+				width: 170,
 			},
 			{
 				title: __('Status', 'power-course'),
 				dataIndex: 'status',
+				width: 90,
 				render: (_value: string, record: TSubmissionRecord) => (
 					<Tag color={getStatusColor(record.status)}>
 						{getStatusLabel(record.status)}
@@ -91,6 +101,7 @@ const useColumns = (
 			{
 				title: __('Attachments', 'power-course'),
 				dataIndex: 'attachments',
+				width: 80,
 				render: (_value: unknown, record: TSubmissionRecord) => {
 					// 同一大類只顯示一個圖示，避免一次繳交 10 張圖把欄位撐爆
 					const kinds = Array.from(
@@ -119,6 +130,7 @@ const useColumns = (
 			{
 				title: __('Discussion', 'power-course'),
 				dataIndex: 'unread_count',
+				width: 70,
 				render: (_value: number, record: TSubmissionRecord) => (
 					<Badge
 						className="pc-assignment-discuss-badge"
@@ -131,14 +143,24 @@ const useColumns = (
 			{
 				title: __('Details', 'power-course'),
 				dataIndex: 'id',
+				width: 110,
+				// 不設 Table 的 scroll 也會套用 position: sticky，不會多插 measure row
+				fixed: isMobile ? undefined : 'right',
 				render: (_value: number, record: TSubmissionRecord) => (
 					<Button size="small" onClick={() => onSelect(record)}>
 						{__('View details', 'power-course')}
 					</Button>
 				),
 			},
-		],
-		[onSelect]
-	)
+		]
+
+		if (isMobile) {
+			const [student, course, assignment, ...rest] = columns
+			return [student, assignment, course, ...rest]
+		}
+
+		return columns
+	}, [onSelect, isMobile])
+}
 
 export default useColumns
