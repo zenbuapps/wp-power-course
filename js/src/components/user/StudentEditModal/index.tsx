@@ -14,6 +14,7 @@ import { memo, useEffect, useState } from 'react'
 
 import { RoleGate } from '@/components/RoleGate'
 import { TUserDetail, TUserInfo } from '@/components/user/types'
+import { getErrorNotification } from '@/utils'
 import { SITE_URL } from '@/utils/env'
 
 import { studentEditModalAtom } from '../UserTable/atom'
@@ -156,6 +157,10 @@ const StudentEditModalComponent: React.FC = () => {
 							'Content-Type': 'multipart/form-data;',
 						},
 					},
+					errorNotification: getErrorNotification(
+						__('Failed to save student data', 'power-course'),
+						{ key: 'student-edit' }
+					),
 				},
 				{
 					onSuccess: () => {
@@ -178,14 +183,6 @@ const StudentEditModalComponent: React.FC = () => {
 							resource: 'students',
 							dataProviderName: 'power-course',
 							invalidates: ['list'],
-						})
-					},
-					onError: (error) => {
-						message.error({
-							content:
-								(error as { message?: string })?.message ||
-								__('Modification failed', 'power-course'),
-							key: 'student-edit',
 						})
 					},
 				}

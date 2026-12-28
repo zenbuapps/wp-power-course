@@ -4,6 +4,8 @@ import { Space, DatePicker, Button, message } from 'antd'
 import { Dayjs } from 'dayjs'
 import { useState, memo } from 'react'
 
+import { getErrorNotification } from '@/utils'
+
 const ModifyCourseExpireDateComponent = ({
 	user_ids,
 	course_ids,
@@ -33,6 +35,10 @@ const ModifyCourseExpireDateComponent = ({
 						'Content-Type': 'multipart/form-data;',
 					},
 				},
+				errorNotification: getErrorNotification(
+					__('Failed to batch modify expire date', 'power-course'),
+					{ key: 'update-students' }
+				),
 			},
 			{
 				onSuccess: () => {
@@ -48,12 +54,6 @@ const ModifyCourseExpireDateComponent = ({
 						invalidates: ['list'],
 					})
 					setTime(undefined)
-				},
-				onError: () => {
-					message.error({
-						content: __('Failed to batch modify expire date', 'power-course'),
-						key: 'update-students',
-					})
 				},
 				onSettled: () => {
 					onSettled()

@@ -1,5 +1,5 @@
 {
-	"translation-revision-date": "2026-12-28T12:01:38.484Z",
+	"translation-revision-date": "2026-12-28T13:57:52.513Z",
 	"generator": "power-course/i18n-make-json",
 	"domain": "messages",
 	"locale_data": {
@@ -110,6 +110,9 @@
 			],
 			"MCP 設定已更新": [
 				"MCP 設定を更新しました"
+			],
+			"Failed to revoke token": [
+				"トークンの失効に失敗しました"
 			],
 			"您沒有權限存取 MCP 管理功能": [
 				"MCP 管理機能へのアクセス権限がありません"
@@ -1841,6 +1844,9 @@
 			],
 			"Access passes list": [
 				"アクセスパスリスト"
+			],
+			"Failed to restore announcement": [
+				"お知らせの復元に失敗しました"
 			],
 			"Failed to import CSV": [
 				"インポートに失敗しました"
@@ -3864,6 +3870,9 @@
 			"Failed to create announcement": [
 				"お知らせの作成に失敗しました"
 			],
+			"Failed to create token": [
+				"トークンの作成に失敗しました"
+			],
 			"Failed to delete": [
 				"削除に失敗しました"
 			],
@@ -3872,6 +3881,12 @@
 			],
 			"Failed to delete bundle": [
 				"バンドルの削除に失敗しました"
+			],
+			"Failed to delete chapter": [
+				"チャプターの削除に失敗しました"
+			],
+			"Failed to delete courses": [
+				"コースの削除に失敗しました"
 			],
 			"Failed to delete note": [
 				"メモの削除に失敗しました"
@@ -3893,6 +3908,9 @@
 			],
 			"Failed to load courses. Please try again.": [
 				"コースの読み込みに失敗しました。もう一度お試しください。"
+			],
+			"Failed to load token": [
+				"トークンの読み込みに失敗しました"
 			],
 			"Failed to remove instructor role": [
 				"講師ロールの削除に失敗しました"
@@ -3927,14 +3945,20 @@
 			"Failed to save instructor": [
 				"講師の保存に失敗しました"
 			],
+			"Failed to save MCP settings": [
+				"MCP 設定の保存に失敗しました"
+			],
 			"Failed to save product": [
 				"商品の保存に失敗しました"
+			],
+			"Failed to save settings": [
+				"設定の保存に失敗しました"
 			],
 			"Failed to save sort order": [
 				"並び順の保存に失敗しました"
 			],
-			"Failed to save, please try again later": [
-				"保存に失敗しました。しばらくしてから再度お試しください"
+			"Failed to save student data": [
+				"受講生情報の保存に失敗しました"
 			],
 			"Failed to schedule email": [
 				"メールのスケジュールに失敗しました"
@@ -3948,8 +3972,8 @@
 			"Failed to submit assignment": [
 				"課題の提出に失敗しました"
 			],
-			"Failed to switch course type. Please try again later.": [
-				"切り替えに失敗しました。しばらくしてから再度お試しください"
+			"Failed to switch course type": [
+				"コースタイプの切り替えに失敗しました"
 			],
 			"Failed to unbind": [
 				"バインド解除に失敗しました"
@@ -4694,6 +4718,9 @@
 			],
 			"Please try again": [
 				"もう一度お試しください"
+			],
+			"Please try again later": [
+				"しばらくしてからもう一度お試しください"
 			],
 			"Please type the confirmation text above": [
 				"上記の確認テキストを入力してください"

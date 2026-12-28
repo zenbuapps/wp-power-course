@@ -20,6 +20,7 @@ import { useContext, useMemo, useState } from 'react'
 
 import { RecordContext } from '@/pages/admin/Courses/Edit/hooks'
 import { TCourseRecord } from '@/pages/admin/Courses/List/types'
+import { getErrorNotification } from '@/utils'
 
 import { AnnouncementForm } from './AnnouncementForm'
 import { StatusTag } from './StatusTag'
@@ -98,6 +99,10 @@ export const CourseAnnouncement = () => {
 				dataProviderName: 'power-course',
 				meta: { force },
 				successNotification: false,
+				errorNotification: getErrorNotification(
+					__('Failed to delete announcement', 'power-course'),
+					{ key: 'delete-announcement' }
+				),
 			},
 			{
 				onSuccess: () => {
@@ -107,11 +112,6 @@ export const CourseAnnouncement = () => {
 							: __('Announcement moved to trash', 'power-course')
 					)
 					refetch()
-				},
-				onError: (err) => {
-					message.error(
-						err?.message || __('Failed to delete announcement', 'power-course')
-					)
 				},
 			}
 		)
@@ -124,16 +124,15 @@ export const CourseAnnouncement = () => {
 				method: 'post',
 				values: {},
 				successNotification: false,
+				errorNotification: getErrorNotification(
+					__('Failed to restore announcement', 'power-course'),
+					{ key: 'restore-announcement' }
+				),
 			},
 			{
 				onSuccess: () => {
 					message.success(__('Announcement restored', 'power-course'))
 					refetch()
-				},
-				onError: (err) => {
-					message.error(
-						err?.message || __('Failed to restore announcement', 'power-course')
-					)
 				},
 			}
 		)
