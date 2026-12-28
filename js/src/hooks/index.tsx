@@ -1,6 +1,7 @@
 export * from './useEditorDrawer'
 export * from './useUserFormDrawer'
 export * from './useCourseSelect'
+export * from './useCourseLabelRender'
 export * from './useProductSelect'
 export * from './useGCDItems'
 export * from './useEnv'

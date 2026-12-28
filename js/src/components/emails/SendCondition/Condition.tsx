@@ -15,6 +15,7 @@ import { defaultSelectProps } from 'antd-toolkit'
 import dayjs, { Dayjs } from 'dayjs'
 import React, { useEffect, useMemo } from 'react'
 
+import { useCourseLabelRender } from '@/hooks/useCourseLabelRender'
 import {
 	TCourseBaseRecord,
 	TChapterRecord,
@@ -49,18 +50,24 @@ const Condition = ({ email_ids: _email_ids }: { email_ids: string[] }) => {
 		form
 	)
 
-	const { selectProps: courseSelectProps } = useSelect<TCourseBaseRecord>({
-		resource: 'courses',
-		dataProviderName: 'power-course',
-		optionLabel: 'name',
-		optionValue: 'id',
-		onSearch: (value) => [
-			{
-				field: 's',
-				operator: 'eq',
-				value,
-			},
-		],
+	const { selectProps: courseSelectProps, query: courseQuery } =
+		useSelect<TCourseBaseRecord>({
+			resource: 'courses',
+			dataProviderName: 'power-course',
+			optionLabel: 'name',
+			optionValue: 'id',
+			onSearch: (value) => [
+				{
+					field: 's',
+					operator: 'eq',
+					value,
+				},
+			],
+		})
+
+	const courseLabelRender = useCourseLabelRender({
+		courseIds: watchCourseIds ?? [],
+		loadedCourses: courseQuery.data?.data,
 	})
 
 	// 章節清單仍透過 useSelect 抓取（含巢狀子章節），但改用 TreeSelect 渲染，
@@ -225,6 +232,7 @@ const Condition = ({ email_ids: _email_ids }: { email_ids: string[] }) => {
 						{...defaultSelectProps}
 						{...courseSelectProps}
 						tagRender={ellipsisTagRender}
+						labelRender={courseLabelRender}
 						placeholder={__(
 							'Multiple selection supported, keyword search available',
 							'power-course'
