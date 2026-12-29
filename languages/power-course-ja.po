@@ -5102,11 +5102,11 @@ msgstr "切り替え後、上記データは非表示になりますが削除さ
 msgid "After trigger condition is met"
 msgstr "トリガー条件が満たされた後"
 
-#: js/src/pages/admin/Settings/index.tsx:63
+#: js/src/pages/admin/Settings/index.tsx:68
 msgid "AI"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/index.tsx:87
+#: js/src/pages/admin/Settings/Ai/index.tsx:44
 msgid "AI permission settings"
 msgstr ""
 
@@ -5180,7 +5180,7 @@ msgstr ""
 msgid "Announcement title"
 msgstr ""
 
-#: js/src/pages/admin/Settings/index.tsx:50
+#: js/src/pages/admin/Settings/index.tsx:55
 msgid "Appearance settings"
 msgstr "外観設定"
 
@@ -5270,7 +5270,7 @@ msgstr "自動公開時刻"
 msgid "Auto online/offline schedule"
 msgstr "自動公開・非公開スケジュール"
 
-#: js/src/pages/admin/Settings/index.tsx:55
+#: js/src/pages/admin/Settings/index.tsx:60
 msgid "Auto-grant"
 msgstr "自動付与"
 
@@ -5717,7 +5717,7 @@ msgstr ""
 msgid "Contact notes"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/index.tsx:88
+#: js/src/pages/admin/Settings/Ai/index.tsx:45
 msgid "Control what AI can do via MCP tools. Read access is always allowed; modify and delete must be enabled explicitly."
 msgstr ""
 
@@ -6521,6 +6521,10 @@ msgstr "%s APIの取得に失敗しました"
 msgid "Failed to grant access pass"
 msgstr "アクセスパスの付与に失敗しました"
 
+#: js/src/pages/admin/Settings/Ai/index.tsx:55
+msgid "Failed to load AI permissions"
+msgstr "AI 権限の読み込みに失敗しました"
+
 #: inc/assets/src/events/courses/index.ts:204
 msgid "Failed to load courses. Please try again."
 msgstr "コースの読み込みに失敗しました。もう一度お試しください。"
@@ -6574,7 +6578,7 @@ msgstr "メールの保存に失敗しました"
 msgid "Failed to save instructor"
 msgstr "講師の保存に失敗しました"
 
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:70
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:79
 msgid "Failed to save MCP settings"
 msgstr "MCP 設定の保存に失敗しました"
 
@@ -6753,7 +6757,7 @@ msgstr "あいまい検索"
 msgid "General"
 msgstr "一般"
 
-#: js/src/pages/admin/Settings/index.tsx:45
+#: js/src/pages/admin/Settings/index.tsx:47
 msgid "General settings"
 msgstr "一般設定"
 
@@ -7168,6 +7172,10 @@ msgstr "一覧"
 msgid "Live preview"
 msgstr "ライブプレビュー"
 
+#: js/src/pages/admin/Settings/Ai/index.tsx:69
+msgid "Load again"
+msgstr "再読み込み"
+
 #: inc/assets/src/events/assignments/thread.ts:144
 #: js/src/pages/admin/Assignments/components/SubmissionThread.tsx:149
 msgid "Loading discussion..."
@@ -7233,11 +7241,11 @@ msgstr ""
 msgid "MCP permission control"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:81
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:90
 msgid "MCP settings saved"
 msgstr "MCP 設定を保存しました"
 
-#: js/src/pages/admin/Settings/Ai/index.tsx:121
+#: js/src/pages/admin/Settings/Ai/index.tsx:94
 msgid "MCP token management"
 msgstr ""
 
@@ -7867,7 +7875,7 @@ msgid "Please try again"
 msgstr "もう一度お試しください"
 
 #: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/hooks.ts:33
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:74
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:83
 #: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:149
 #: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:97
 msgid "Please try again later"
@@ -8290,8 +8298,7 @@ msgstr "販売数（上位80%）"
 #: js/src/hooks/useUserFormDrawer.tsx:171
 #: js/src/pages/admin/AccessPasses/Edit/index.tsx:123
 #: js/src/pages/admin/Courses/Edit/index.tsx:356
-#: js/src/pages/admin/Settings/Ai/index.tsx:110
-#: js/src/pages/admin/Settings/index.tsx:104
+#: js/src/pages/admin/Settings/index.tsx:127
 #: js/src/pages/admin/Teachers/Edit/index.tsx:96
 msgid "Save"
 msgstr "保存"
@@ -8326,7 +8333,7 @@ msgstr "保存しました"
 msgid "Saving sort order..."
 msgstr "並び順を保存中..."
 
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:60
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:69
 #: js/src/pages/admin/Settings/hooks/useSave.tsx:15
 msgid "Saving..."
 msgstr "保存中..."
@@ -8507,7 +8514,7 @@ msgid "Set the site-wide default purchase button text shown on course sales page
 msgstr "コース販売ページに表示されるサイト全体のデフォルト購入ボタンのテキストを設定します。個別のコースは編集ページでこれを上書きできます。空欄の場合はデフォルトの「今すぐ登録」が表示されます。"
 
 #: js/src/pages/admin/AccessPasses/Edit/index.tsx:135
-#: js/src/pages/admin/Settings/index.tsx:92
+#: js/src/pages/admin/Settings/index.tsx:113
 #: js/src/resources/index.tsx:89
 msgid "Settings"
 msgstr "設定"
@@ -8669,7 +8676,7 @@ msgstr "シンプルサブスクリプション"
 msgid "Site time zone is used. Future date triggers scheduled publish."
 msgstr ""
 
-#: js/src/pages/admin/Settings/index.tsx:93
+#: js/src/pages/admin/Settings/index.tsx:114
 msgid "Site-wide options for courses, the classroom, auto-grant and AI."
 msgstr "コース・教室・自動付与・AI に関するサイト全体の設定です。"
 
@@ -8924,6 +8931,10 @@ msgstr "コース一覧でコース名の横にある #番号"
 msgid "The assignment will be moved to trash. Student submissions will be kept."
 msgstr "課題はゴミ箱に移動されます。受講者の提出記録は保持されます。"
 
+#: js/src/pages/admin/Settings/Ai/index.tsx:62
+msgid "The current permissions are unknown, so they cannot be changed or saved until they are loaded."
+msgstr "現在の権限を確認できないため、読み込みに成功するまで変更・保存できません。"
+
 #: js/src/pages/admin/Emails/List/JsonHealth/Item/index.tsx:103
 msgid "The HTML used for sending was altered, so CSS may appear as text in sent emails. Open this email in the editor and save it again to regenerate the HTML."
 msgstr "送信用の HTML が変更されたため、送信メールに CSS がテキストとして表示される場合があります。このメールをエディターで開いて保存し直すと、HTML が再生成されます。"
@@ -8931,6 +8942,10 @@ msgstr "送信用の HTML が変更されたため、送信メールに CSS が�
 #: js/src/pages/admin/Emails/List/JsonHealth/Item/index.tsx:76
 msgid "The original content will be backed up first, and only the editor content will be updated."
 msgstr "元の内容を先にバックアップし、編集内容のみを更新します。"
+
+#: js/src/pages/admin/Settings/Ai/index.tsx:58
+msgid "The permissions below are from the last successful load and may be out of date."
+msgstr "以下は前回読み込みに成功した時点の権限で、最新ではない可能性があります。"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:300
 msgid "The red small text above the bundle name"
@@ -9167,7 +9182,7 @@ msgstr "不明なコース名"
 msgid "Unknown status"
 msgstr "不明なステータス"
 
-#: js/src/pages/admin/Settings/Ai/index.tsx:114
+#: js/src/pages/admin/Settings/Ai/index.tsx:88
 msgid "Unsaved changes"
 msgstr ""
 

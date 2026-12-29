@@ -8,7 +8,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"POT-Creation-Date: 2026-12-29T10:24:32.611Z\n"
+"POT-Creation-Date: 2026-12-29T14:05:13.555Z\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: J7 <j7.dev.gg@gmail.com>\n"
 "Language-Team: J7 <j7.dev.gg@gmail.com>\n"
@@ -5266,11 +5266,11 @@ msgstr ""
 msgid "After trigger condition is met"
 msgstr ""
 
-#: js/src/pages/admin/Settings/index.tsx:63
+#: js/src/pages/admin/Settings/index.tsx:68
 msgid "AI"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/index.tsx:87
+#: js/src/pages/admin/Settings/Ai/index.tsx:44
 msgid "AI permission settings"
 msgstr ""
 
@@ -5346,7 +5346,7 @@ msgstr ""
 msgid "Announcement title"
 msgstr ""
 
-#: js/src/pages/admin/Settings/index.tsx:50
+#: js/src/pages/admin/Settings/index.tsx:55
 msgid "Appearance settings"
 msgstr ""
 
@@ -5436,7 +5436,7 @@ msgstr ""
 msgid "Auto online/offline schedule"
 msgstr ""
 
-#: js/src/pages/admin/Settings/index.tsx:55
+#: js/src/pages/admin/Settings/index.tsx:60
 msgid "Auto-grant"
 msgstr ""
 
@@ -5897,7 +5897,7 @@ msgstr ""
 msgid "Contact notes"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/index.tsx:88
+#: js/src/pages/admin/Settings/Ai/index.tsx:45
 msgid ""
 "Control what AI can do via MCP tools. Read access is always allowed; modify "
 "and delete must be enabled explicitly."
@@ -6722,6 +6722,10 @@ msgstr ""
 msgid "Failed to grant access pass"
 msgstr ""
 
+#: js/src/pages/admin/Settings/Ai/index.tsx:55
+msgid "Failed to load AI permissions"
+msgstr ""
+
 #: inc/assets/src/events/courses/index.ts:204
 msgid "Failed to load courses. Please try again."
 msgstr ""
@@ -6775,7 +6779,7 @@ msgstr ""
 msgid "Failed to save instructor"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:70
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:79
 msgid "Failed to save MCP settings"
 msgstr ""
 
@@ -6967,7 +6971,7 @@ msgstr ""
 msgid "General"
 msgstr ""
 
-#: js/src/pages/admin/Settings/index.tsx:45
+#: js/src/pages/admin/Settings/index.tsx:47
 msgid "General settings"
 msgstr ""
 
@@ -7394,6 +7398,10 @@ msgstr ""
 msgid "Live preview"
 msgstr ""
 
+#: js/src/pages/admin/Settings/Ai/index.tsx:69
+msgid "Load again"
+msgstr ""
+
 #: inc/assets/src/events/assignments/thread.ts:144
 #: js/src/pages/admin/Assignments/components/SubmissionThread.tsx:149
 msgid "Loading discussion..."
@@ -7461,11 +7469,11 @@ msgstr ""
 msgid "MCP permission control"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:81
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:90
 msgid "MCP settings saved"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/index.tsx:121
+#: js/src/pages/admin/Settings/Ai/index.tsx:94
 msgid "MCP token management"
 msgstr ""
 
@@ -8101,7 +8109,7 @@ msgid "Please try again"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/hooks.ts:33
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:74
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:83
 #: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:149
 #: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:97
 msgid "Please try again later"
@@ -8530,8 +8538,7 @@ msgstr ""
 #: js/src/hooks/useUserFormDrawer.tsx:171
 #: js/src/pages/admin/AccessPasses/Edit/index.tsx:123
 #: js/src/pages/admin/Courses/Edit/index.tsx:356
-#: js/src/pages/admin/Settings/Ai/index.tsx:110
-#: js/src/pages/admin/Settings/index.tsx:104
+#: js/src/pages/admin/Settings/index.tsx:127
 #: js/src/pages/admin/Teachers/Edit/index.tsx:96
 msgid "Save"
 msgstr ""
@@ -8566,7 +8573,7 @@ msgstr ""
 msgid "Saving sort order..."
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:60
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:69
 #: js/src/pages/admin/Settings/hooks/useSave.tsx:15
 msgid "Saving..."
 msgstr ""
@@ -8750,7 +8757,7 @@ msgid ""
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/Edit/index.tsx:135
-#: js/src/pages/admin/Settings/index.tsx:92
+#: js/src/pages/admin/Settings/index.tsx:113
 #: js/src/resources/index.tsx:89
 msgid "Settings"
 msgstr ""
@@ -8914,7 +8921,7 @@ msgstr ""
 msgid "Site time zone is used. Future date triggers scheduled publish."
 msgstr ""
 
-#: js/src/pages/admin/Settings/index.tsx:93
+#: js/src/pages/admin/Settings/index.tsx:114
 msgid "Site-wide options for courses, the classroom, auto-grant and AI."
 msgstr ""
 
@@ -9171,6 +9178,12 @@ msgstr ""
 msgid "The assignment will be moved to trash. Student submissions will be kept."
 msgstr ""
 
+#: js/src/pages/admin/Settings/Ai/index.tsx:62
+msgid ""
+"The current permissions are unknown, so they cannot be changed or saved "
+"until they are loaded."
+msgstr ""
+
 #: js/src/pages/admin/Emails/List/JsonHealth/Item/index.tsx:103
 msgid ""
 "The HTML used for sending was altered, so CSS may appear as text in sent "
@@ -9182,6 +9195,12 @@ msgstr ""
 msgid ""
 "The original content will be backed up first, and only the editor content "
 "will be updated."
+msgstr ""
+
+#: js/src/pages/admin/Settings/Ai/index.tsx:58
+msgid ""
+"The permissions below are from the last successful load and may be out of "
+"date."
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:300
@@ -9446,7 +9465,7 @@ msgstr ""
 msgid "Unknown status"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/index.tsx:114
+#: js/src/pages/admin/Settings/Ai/index.tsx:88
 msgid "Unsaved changes"
 msgstr ""
 

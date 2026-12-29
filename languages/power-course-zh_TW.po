@@ -5102,11 +5102,11 @@ msgstr "切換後上述資料將被隱藏（不會刪除），可隨時切回站
 msgid "After trigger condition is met"
 msgstr "觸發條件達成後"
 
-#: js/src/pages/admin/Settings/index.tsx:63
+#: js/src/pages/admin/Settings/index.tsx:68
 msgid "AI"
 msgstr "AI"
 
-#: js/src/pages/admin/Settings/Ai/index.tsx:87
+#: js/src/pages/admin/Settings/Ai/index.tsx:44
 msgid "AI permission settings"
 msgstr "AI 權限設定"
 
@@ -5180,7 +5180,7 @@ msgstr "公告已永久刪除"
 msgid "Announcement title"
 msgstr "公告標題"
 
-#: js/src/pages/admin/Settings/index.tsx:50
+#: js/src/pages/admin/Settings/index.tsx:55
 msgid "Appearance settings"
 msgstr "外觀設定"
 
@@ -5270,7 +5270,7 @@ msgstr "自動上線時間"
 msgid "Auto online/offline schedule"
 msgstr "自動上下線排程"
 
-#: js/src/pages/admin/Settings/index.tsx:55
+#: js/src/pages/admin/Settings/index.tsx:60
 msgid "Auto-grant"
 msgstr "自動授予"
 
@@ -5717,7 +5717,7 @@ msgstr "消費數據"
 msgid "Contact notes"
 msgstr "聯絡註記"
 
-#: js/src/pages/admin/Settings/Ai/index.tsx:88
+#: js/src/pages/admin/Settings/Ai/index.tsx:45
 msgid "Control what AI can do via MCP tools. Read access is always allowed; modify and delete must be enabled explicitly."
 msgstr "控制 AI 能透過 MCP tools 執行哪些操作。讀取永遠允許；修改與刪除必須明確啟用。"
 
@@ -6521,6 +6521,10 @@ msgstr "存取 %s API 失敗"
 msgid "Failed to grant access pass"
 msgstr "發放通行證失敗"
 
+#: js/src/pages/admin/Settings/Ai/index.tsx:55
+msgid "Failed to load AI permissions"
+msgstr "AI 權限讀取失敗"
+
 #: inc/assets/src/events/courses/index.ts:204
 msgid "Failed to load courses. Please try again."
 msgstr "課程載入失敗，請再試一次。"
@@ -6574,7 +6578,7 @@ msgstr "儲存信件失敗"
 msgid "Failed to save instructor"
 msgstr "儲存講師失敗"
 
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:70
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:79
 msgid "Failed to save MCP settings"
 msgstr "儲存 MCP 設定失敗"
 
@@ -6753,7 +6757,7 @@ msgstr "模糊搜尋"
 msgid "General"
 msgstr "一般"
 
-#: js/src/pages/admin/Settings/index.tsx:45
+#: js/src/pages/admin/Settings/index.tsx:47
 msgid "General settings"
 msgstr "一般設定"
 
@@ -7168,6 +7172,10 @@ msgstr "列表"
 msgid "Live preview"
 msgstr "即時預覽"
 
+#: js/src/pages/admin/Settings/Ai/index.tsx:69
+msgid "Load again"
+msgstr "重新讀取"
+
 #: inc/assets/src/events/assignments/thread.ts:144
 #: js/src/pages/admin/Assignments/components/SubmissionThread.tsx:149
 msgid "Loading discussion..."
@@ -7233,11 +7241,11 @@ msgstr "MCP 預設為唯讀模式。開啟下方開關後，AI 才能透過 MCP 
 msgid "MCP permission control"
 msgstr "MCP 權限控制"
 
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:81
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:90
 msgid "MCP settings saved"
 msgstr "MCP 設定已儲存"
 
-#: js/src/pages/admin/Settings/Ai/index.tsx:121
+#: js/src/pages/admin/Settings/Ai/index.tsx:94
 msgid "MCP token management"
 msgstr "MCP Token 管理"
 
@@ -7867,7 +7875,7 @@ msgid "Please try again"
 msgstr "請再試一次"
 
 #: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/hooks.ts:33
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:74
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:83
 #: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:149
 #: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:97
 msgid "Please try again later"
@@ -8290,8 +8298,7 @@ msgstr "銷售量（前 80%）"
 #: js/src/hooks/useUserFormDrawer.tsx:171
 #: js/src/pages/admin/AccessPasses/Edit/index.tsx:123
 #: js/src/pages/admin/Courses/Edit/index.tsx:356
-#: js/src/pages/admin/Settings/Ai/index.tsx:110
-#: js/src/pages/admin/Settings/index.tsx:104
+#: js/src/pages/admin/Settings/index.tsx:127
 #: js/src/pages/admin/Teachers/Edit/index.tsx:96
 msgid "Save"
 msgstr "儲存"
@@ -8326,7 +8333,7 @@ msgstr "儲存成功"
 msgid "Saving sort order..."
 msgstr "儲存排序中..."
 
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:60
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:69
 #: js/src/pages/admin/Settings/hooks/useSave.tsx:15
 msgid "Saving..."
 msgstr "儲存中..."
@@ -8507,7 +8514,7 @@ msgid "Set the site-wide default purchase button text shown on course sales page
 msgstr "設定全站預設的購買按鈕文字，顯示於課程銷售頁。個別課程可於課程編輯頁覆蓋此設定。留空則顯示預設的「立即報名」。"
 
 #: js/src/pages/admin/AccessPasses/Edit/index.tsx:135
-#: js/src/pages/admin/Settings/index.tsx:92
+#: js/src/pages/admin/Settings/index.tsx:113
 #: js/src/resources/index.tsx:89
 msgid "Settings"
 msgstr "設定"
@@ -8669,7 +8676,7 @@ msgstr "簡單訂閱"
 msgid "Site time zone is used. Future date triggers scheduled publish."
 msgstr "使用站台時區。設定為未來時間將觸發預約發佈。"
 
-#: js/src/pages/admin/Settings/index.tsx:93
+#: js/src/pages/admin/Settings/index.tsx:114
 msgid "Site-wide options for courses, the classroom, auto-grant and AI."
 msgstr "全站的課程、教室、自動授權與 AI 相關設定。"
 
@@ -8924,6 +8931,10 @@ msgstr "課程列表中課程名稱旁的 #數字"
 msgid "The assignment will be moved to trash. Student submissions will be kept."
 msgstr "作業會移到垃圾桶，學員繳交紀錄會保留。"
 
+#: js/src/pages/admin/Settings/Ai/index.tsx:62
+msgid "The current permissions are unknown, so they cannot be changed or saved until they are loaded."
+msgstr "目前無法得知權限狀態，重新讀取成功後才能修改與儲存。"
+
 #: js/src/pages/admin/Emails/List/JsonHealth/Item/index.tsx:103
 msgid "The HTML used for sending was altered, so CSS may appear as text in sent emails. Open this email in the editor and save it again to regenerate the HTML."
 msgstr "寄送用的 HTML 已被更動，寄出的信可能會出現 CSS 文字。請開啟這封信的編輯器並重新儲存，即可重新產生 HTML。"
@@ -8931,6 +8942,10 @@ msgstr "寄送用的 HTML 已被更動，寄出的信可能會出現 CSS 文字�
 #: js/src/pages/admin/Emails/List/JsonHealth/Item/index.tsx:76
 msgid "The original content will be backed up first, and only the editor content will be updated."
 msgstr "會先備份原始內容，並且只更新編輯內容。"
+
+#: js/src/pages/admin/Settings/Ai/index.tsx:58
+msgid "The permissions below are from the last successful load and may be out of date."
+msgstr "下方是上次成功讀取的權限，可能不是最新狀態。"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:300
 msgid "The red small text above the bundle name"
@@ -9167,7 +9182,7 @@ msgstr "未知的課程名稱"
 msgid "Unknown status"
 msgstr "未知狀態"
 
-#: js/src/pages/admin/Settings/Ai/index.tsx:114
+#: js/src/pages/admin/Settings/Ai/index.tsx:88
 msgid "Unsaved changes"
 msgstr "有未儲存的變更"
 
