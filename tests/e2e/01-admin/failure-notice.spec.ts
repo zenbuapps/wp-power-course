@@ -499,7 +499,8 @@ const operations: TOperation[] = [
 				await popup.locator('button').last().click()
 			}
 		},
-		act: (page) => button(activeTab(page), /儲\s?存/).first().click(),
+		// 儲存鈕只剩頁首一顆（#438）
+		act: (page) => button(page, /儲\s?存/).click(),
 	},
 	{
 		name: '建立 Token',
