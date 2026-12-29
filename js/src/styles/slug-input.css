@@ -1,5 +1,5 @@
 /*
- * 銷售頁網址欄位的手機版面（#405）
+ * 銷售頁網址（#405）與章節網址（#440）欄位的手機版面
  *
  * 576px 以下網域前綴會佔滿整列，網址代稱輸入框只剩 24px。
  * 窄螢幕把前綴移到輸入框上方獨佔一行，輸入框與複製鈕留在下一行。
@@ -21,7 +21,9 @@
 		overflow-wrap: anywhere;
 	}
 
-	.pc-slug-input.ant-input-group-wrapper .ant-input-group > .ant-input {
+	/* 有 allowClear 時 antd 會多包一層 affix-wrapper */
+	.pc-slug-input.ant-input-group-wrapper .ant-input-group > .ant-input,
+	.pc-slug-input.ant-input-group-wrapper .ant-input-group > .ant-input-affix-wrapper {
 		border-start-start-radius: 6px;
 		border-end-start-radius: 6px;
 	}

@@ -60,13 +60,19 @@ const ChapterEditComponent = ({ record }: { record: TChapterRecord }) => {
 			goBack={null}
 			headerButtons={() => null}
 			title={
-				<div className="pl-4">
-					{sprintf(
-						// translators: %s: 章節名稱
-						__('Editing %s', 'power-course'),
-						name
-					)}{' '}
-					<span className="text-gray-400 text-xs">#{id}</span>
+				<div className="pl-4 flex items-baseline gap-1">
+					{/* 名稱太長時以「…」收尾，滑鼠移上去看全名；編號固定顯示（#440） */}
+					<Text
+						ellipsis={{ tooltip: name }}
+						style={{ minWidth: 0, font: 'inherit', color: 'inherit' }}
+					>
+						{sprintf(
+							// translators: %s: 章節名稱
+							__('Editing %s', 'power-course'),
+							name
+						)}
+					</Text>
+					<span className="text-gray-400 text-xs shrink-0">#{id}</span>
 				</div>
 			}
 			saveButtonProps={{
@@ -75,9 +81,18 @@ const ChapterEditComponent = ({ record }: { record: TChapterRecord }) => {
 				icon: null,
 				loading: mutation?.isLoading,
 			}}
+			footerButtonProps={{
+				// 靠右排列；放不下時提示文字自己在上面一行，開關與按鈕不拆開（#440）
+				style: {
+					display: 'flex',
+					justifyContent: 'flex-end',
+					columnGap: 40,
+					padding: '0 24px',
+				},
+			}}
 			footerButtons={({ defaultButtons }) => (
 				<>
-					<div className="text-red-500 font-bold mr-8">
+					<div className="pc-chapter-save-hint text-red-500 font-bold">
 						<ExclamationCircleFilled />{' '}
 						{__(
 							'Chapters and courses are saved separately. Please remember to save after editing.',
@@ -85,27 +100,28 @@ const ChapterEditComponent = ({ record }: { record: TChapterRecord }) => {
 						)}
 					</div>
 
-					<Switch
-						className="mr-4"
-						checkedChildren={__('Publish', 'power-course')}
-						unCheckedChildren={__('Draft', 'power-course')}
-						value={watchStatus === 'publish'}
-						onChange={(checked) => {
-							form.setFieldValue(['status'], checked ? 'publish' : 'draft')
-						}}
-					/>
-					<Space.Compact>
-						<Button
-							color="default"
-							variant="filled"
-							href={permalink}
-							target="_blank"
-							className="!inline-flex"
-						>
-							{__('Preview', 'power-course')}
-						</Button>
-						{defaultButtons}
-					</Space.Compact>
+					<Space size={24}>
+						<Switch
+							checkedChildren={__('Publish', 'power-course')}
+							unCheckedChildren={__('Draft', 'power-course')}
+							value={watchStatus === 'publish'}
+							onChange={(checked) => {
+								form.setFieldValue(['status'], checked ? 'publish' : 'draft')
+							}}
+						/>
+						<Space.Compact>
+							<Button
+								color="default"
+								variant="filled"
+								href={permalink}
+								target="_blank"
+								className="!inline-flex"
+							>
+								{__('Preview', 'power-course')}
+							</Button>
+							{defaultButtons}
+						</Space.Compact>
+					</Space>
 				</>
 			)}
 			wrapperProps={{
@@ -123,6 +139,7 @@ const ChapterEditComponent = ({ record }: { record: TChapterRecord }) => {
 
 				<Item name={['slug']} label={__('URL slug', 'power-course')}>
 					<Input
+						className="pc-slug-input"
 						allowClear
 						addonBefore={
 							<Text className="max-w-[25rem] text-left" ellipsis>

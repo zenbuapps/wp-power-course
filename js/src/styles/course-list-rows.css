@@ -124,3 +124,10 @@
 		margin-right: 0.75rem;
 	}
 }
+
+/* 章節編輯面板底部的提示文字：手機縮小一級，維持單行、少遮住表單（#440） */
+@media (max-width: 575.98px) {
+	.pc-chapter-save-hint {
+		font-size: 12px;
+	}
+}

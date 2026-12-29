@@ -103,4 +103,97 @@ test.describe('章節管理', () => {
 		await expect(rows).toHaveCount(2)
 		await expect(bar).toHaveCount(0)
 	})
+
+	// Issue #440：章節編輯面板的標題、網址欄位與底部操作列
+	for (const width of [1440, 1280, 768, 390]) {
+		test(`章節編輯面板 ${width} 寬版面`, async ({ page, browser }) => {
+			const { api, dispose } = await setupApiFromBrowser(browser)
+			const { courseId: id } = await api
+				.createCourseWithChapters('E2E #440 課程', '100', [
+					{
+						name: '從零開始建立你的第一個作品集網站並完成部署上線與網域設定的完整流程',
+						slug: 'e2e-440-chapter',
+					},
+				])
+				.finally(dispose)
+
+			try {
+				await page.setViewportSize({ width, height: 900 })
+				await navigateToAdmin(page, `/courses/edit/${id}`)
+				await waitForFormLoaded(page)
+				await clickTab(page, '章節管理')
+				await page.locator('.pc-chapter-row').getByText(/從零開始/).click()
+
+				const panel = page.locator('.pc-sortable-chapters .ant-page-header')
+				const hint = panel.locator('.pc-chapter-save-hint')
+				await expect(hint).toBeVisible()
+				const rect = async (locator: ReturnType<typeof panel.locator>) => {
+					const box = await locator.boundingBox()
+					if (!box) throw new Error('元素不可見')
+					return { ...box, right: box.x + box.width, mid: box.y + box.height / 2 }
+				}
+				const panelRect = await rect(panel)
+
+				const title = panel.locator(
+					'.ant-page-header-heading-title .ant-typography-ellipsis',
+				)
+				expect(
+					await title.evaluate(
+						(el) =>
+							el.scrollWidth > el.clientWidth &&
+							getComputedStyle(el).textOverflow === 'ellipsis',
+					),
+				).toBe(true)
+				expect(
+					(await rect(panel.locator('.ant-page-header-heading-title'))).right,
+				).toBeLessThanOrEqual(panelRect.right)
+
+				const actions = panel.locator('.ant-card-actions', {
+					has: page.locator('.pc-chapter-save-hint'),
+				})
+				const toggle = await rect(actions.locator('.ant-switch'))
+				const save = await rect(actions.locator('button.ant-btn-primary'))
+				expect(Math.abs(toggle.mid - save.mid)).toBeLessThanOrEqual(2)
+				expect(panelRect.right - save.right).toBeLessThanOrEqual(32)
+				const hintRect = await rect(hint)
+				expect(hintRect.height).toBeLessThanOrEqual(24)
+				if (width === 768) {
+					expect(Math.abs(hintRect.mid - save.mid)).toBeLessThanOrEqual(2)
+				}
+
+				const slug = panel.locator('.pc-slug-input')
+				if (width === 390) {
+					expect(
+						(await rect(slug.locator('input'))).width,
+					).toBeGreaterThanOrEqual(180)
+				}
+				expect(
+					(await rect(slug.locator('.ant-input-group-addon').last())).right,
+				).toBeLessThanOrEqual(panelRect.right)
+
+				// 功能不變：切換發布狀態後儲存，重新整理仍保留
+				const publish = actions.locator('.ant-switch')
+				const wasPublished = await publish.isChecked()
+				await publish.click()
+				const saved = page.waitForResponse(
+					(res) =>
+						/\/chapters\/\d+/.test(res.url()) &&
+						res.request().method() === 'POST',
+				)
+				await actions.locator('button.ant-btn-primary').click()
+				expect((await saved).status()).toBe(200)
+				await page.reload()
+				await waitForFormLoaded(page)
+				await clickTab(page, '章節管理')
+				await page.locator('.pc-chapter-row').getByText(/從零開始/).click()
+				await expect(publish).toBeChecked({ checked: !wasPublished })
+				await expect(
+					actions.getByRole('link', { name: /預\s*覽|Preview/ }),
+				).toHaveAttribute('href', /^http/)
+			} finally {
+				const cleanup = await setupApiFromBrowser(browser)
+				await cleanup.api.deleteCourses([id]).finally(cleanup.dispose)
+			}
+		})
+	}
 })

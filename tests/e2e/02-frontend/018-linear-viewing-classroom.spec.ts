@@ -134,6 +134,45 @@ test.describe.serial('教室前台線性觀看', () => {
 		await expect(secondChapter).toHaveClass(/pc-chapter-locked/)
 	})
 
+	// Issue #441：提示在兩張卡片下方自己一行，完成章節後不必重新整理就能往下
+	test('解鎖提示單行顯示在卡片下方，完成後消失且「下一個」可以點', async ({
+		page,
+	}) => {
+		await loginAs(page, TEST_STUDENT.username, TEST_STUDENT.password)
+		await page.goto(
+			`/classroom/${courseSlug}/${LINEAR_COURSE.chapters[0].slug}/`,
+		)
+		const next = page.locator('.pc-next-post')
+		const hint = page.locator('.pc-next-locked-hint')
+		await expect(next).toHaveAttribute('data-next-locked', 'true')
+		for (const width of [1440, 1100, 1024, 768, 390]) {
+			await page.setViewportSize({ width, height: 900 })
+			const card = await next.boundingBox()
+			const text = await hint.boundingBox()
+			expect(text?.y ?? 0).toBeGreaterThanOrEqual(
+				(card?.y ?? 0) + (card?.height ?? 999),
+			)
+			expect(text?.height ?? 99).toBeLessThanOrEqual(20)
+		}
+
+		const toggle = () =>
+			Promise.all([
+				page.waitForResponse((r) => r.url().includes('toggle-finish-chapters')),
+				page.locator('#finish-chapter__button').first().click(),
+			])
+		await toggle()
+		await expect(hint).toHaveCount(0)
+		await page.keyboard.press('Escape')
+		await next.click()
+		await page.waitForURL(`**/${LINEAR_COURSE.chapters[1].slug}/`)
+
+		// 還原，後面的測試假設第一章未完成
+		await page.goto(
+			`/classroom/${courseSlug}/${LINEAR_COURSE.chapters[0].slug}/`,
+		)
+		await toggle()
+	})
+
 	test('完成第一章 → 第二章即時解鎖', async ({ page }) => {
 		await loginAs(page, TEST_STUDENT.username, TEST_STUDENT.password)
 

@@ -18,6 +18,8 @@ $next_post_id = ChapterUtils::get_next_post_id( $post->ID );
 /** @var WP_Post|null $next_post */
 $next_post = $next_post_id ? get_post($next_post_id) : null;
 
+// 下一章是否鎖定
+$is_next_locked = false;
 
 echo '<div class="flex gap-x-2 md:gap-x-4">';
 
@@ -41,9 +43,7 @@ if ($prev_post) {
 }
 
 if ($next_post) {
-	// 判斷下一章是否鎖定
-	$is_next_locked = false;
-	$user_id        = get_current_user_id();
+	$user_id = get_current_user_id();
 	if ( $course && $user_id ) {
 		$course_id = $course->get_id();
 		if ( LinearViewing::is_enabled( $course_id ) && ! LinearViewing::is_exempt( $user_id ) ) {
@@ -60,7 +60,7 @@ if ($next_post) {
 
 	printf(
 	/*html*/'
-	<a href="%1$s" class="pc-next-post group w-full rounded-box border border-solid border-base-content/30 p-4 flex items-center gap-x-2 md:gap-x-4 relative%5$s" data-next-locked="%6$s"%7$s>
+	<a href="%1$s" class="pc-next-post group w-full rounded-box border border-solid border-base-content/30 p-4 flex items-center gap-x-2 md:gap-x-4 relative%5$s" data-next-locked="%6$s" data-next-post-id="%8$s" data-next-url="%9$s"%7$s>
 		<div class="flex-1 text-right pt-6">
 			<p class="m-0 text-sm md:text-base text-base-content group-hover:text-primary">%2$s</p>
 		</div>
@@ -74,17 +74,19 @@ if ($next_post) {
 	'', // 保留第 4 個佔位符未使用
 	$disabled_class,
 	$data_locked,
-	$disabled_attr
+	$disabled_attr,
+	\esc_attr( (string) $next_post->ID ),
+	\esc_url( get_the_permalink($next_post->ID) ) // 解鎖後由 finishChapter.ts 填回 href
 	);
-
-	// 鎖定時在按鈕下方顯示提示
-	if ( $is_next_locked ) {
-		printf(
-			'<p class="text-xs text-base-content/50 text-center mt-2">%s</p>',
-			esc_html__( 'Complete this chapter to unlock the next one', 'power-course' )
-		);
-	}
 }
 
 
 echo '</div>';
+
+// 鎖定時在兩張卡片下方顯示提示，放在 flex 容器外才不會變成第三欄（#441）
+if ( $is_next_locked ) {
+	printf(
+		'<p class="pc-next-locked-hint text-xs text-base-content/50 text-center mt-2">%s</p>',
+		esc_html__( 'Complete this chapter to unlock the next one', 'power-course' )
+	);
+}
