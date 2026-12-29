@@ -122,7 +122,7 @@ const Settings = () => {
 					htmlType={isAiTab ? 'button' : 'submit'}
 					onClick={isAiTab ? aiPermission.handleSave : undefined}
 					loading={isAiTab ? aiPermission.isSaving : isSaveLoading}
-					disabled={isAiTab ? !aiPermission.isDirty : isGetLoading}
+					disabled={isAiTab ? !aiPermission.canSave : isGetLoading}
 				>
 					{__('Save', 'power-course')}
 				</Button>

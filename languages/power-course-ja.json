@@ -1,5 +1,5 @@
 {
-	"translation-revision-date": "2026-12-28T12:01:38.484Z",
+	"translation-revision-date": "2026-12-29T04:38:51.379Z",
 	"generator": "power-course/i18n-make-json",
 	"domain": "messages",
 	"locale_data": {
@@ -3891,6 +3891,9 @@
 			"Failed to grant access pass": [
 				"アクセスパスの付与に失敗しました"
 			],
+			"Failed to load AI permissions": [
+				"AI 権限の読み込みに失敗しました"
+			],
 			"Failed to load courses. Please try again.": [
 				"コースの読み込みに失敗しました。もう一度お試しください。"
 			],
@@ -4289,6 +4292,9 @@
 			],
 			"Live preview": [
 				"ライブプレビュー"
+			],
+			"Load again": [
+				"再読み込み"
 			],
 			"Loading discussion...": [
 				"ディスカッションを読み込み中..."
@@ -5343,11 +5349,17 @@
 			"The assignment will be moved to trash. Student submissions will be kept.": [
 				"課題はゴミ箱に移動されます。受講者の提出記録は保持されます。"
 			],
+			"The current permissions are unknown, so they cannot be changed or saved until they are loaded.": [
+				"現在の権限を確認できないため、読み込みに成功するまで変更・保存できません。"
+			],
 			"The HTML used for sending was altered, so CSS may appear as text in sent emails. Open this email in the editor and save it again to regenerate the HTML.": [
 				"送信用の HTML が変更されたため、送信メールに CSS がテキストとして表示される場合があります。このメールをエディターで開いて保存し直すと、HTML が再生成されます。"
 			],
 			"The original content will be backed up first, and only the editor content will be updated.": [
 				"元の内容を先にバックアップし、編集内容のみを更新します。"
+			],
+			"The permissions below are from the last successful load and may be out of date.": [
+				"以下は前回読み込みに成功した時点の権限で、最新ではない可能性があります。"
 			],
 			"The red small text above the bundle name": [
 				"バンドル名の上に表示される赤色の小さなテキスト"

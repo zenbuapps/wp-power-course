@@ -1,5 +1,5 @@
 import { __ } from '@wordpress/i18n'
-import { Alert, Card, Spin } from 'antd'
+import { Alert, Button, Card, Spin } from 'antd'
 import { memo } from 'react'
 
 import type { TAiPermission } from './hooks/useAiPermission'
@@ -18,14 +18,17 @@ const Ai = ({ permission }: { permission: TAiPermission }) => {
 	const {
 		allowUpdate,
 		allowDelete,
-		isLoading,
+		isLoaded,
+		isFetching,
+		isLoadFailed,
 		isSaving,
 		isDirty,
+		reload,
 		handleAllowUpdateChange,
 		handleAllowDeleteChange,
 	} = permission
 
-	if (isLoading) {
+	if (!isLoaded && isFetching) {
 		return (
 			<div className="flex justify-center py-16">
 				<Spin />
@@ -45,21 +48,48 @@ const Ai = ({ permission }: { permission: TAiPermission }) => {
 				)}
 			/>
 
-			<Card>
-				<PermissionControl
-					allowUpdate={allowUpdate}
-					allowDelete={allowDelete}
-					onAllowUpdateChange={handleAllowUpdateChange}
-					onAllowDeleteChange={handleAllowDeleteChange}
-					disabled={isSaving}
+			{isLoadFailed && (
+				<Alert
+					type="error"
+					showIcon
+					message={__('Failed to load AI permissions', 'power-course')}
+					description={
+						isLoaded
+							? __(
+									'The permissions below are from the last successful load and may be out of date.',
+									'power-course'
+								)
+							: __(
+									'The current permissions are unknown, so they cannot be changed or saved until they are loaded.',
+									'power-course'
+								)
+					}
+					action={
+						<Button size="small" loading={isFetching} onClick={() => reload()}>
+							{__('Load again', 'power-course')}
+						</Button>
+					}
 				/>
+			)}
 
-				{isDirty && (
-					<div className="mt-4 text-xs text-orange-500">
-						{__('Unsaved changes', 'power-course')}
-					</div>
-				)}
-			</Card>
+			{/* 沒讀到就不顯示開關，免得把「未知」看成「停用」 */}
+			{isLoaded && (
+				<Card>
+					<PermissionControl
+						allowUpdate={allowUpdate}
+						allowDelete={allowDelete}
+						onAllowUpdateChange={handleAllowUpdateChange}
+						onAllowDeleteChange={handleAllowDeleteChange}
+						disabled={isSaving}
+					/>
+
+					{isDirty && (
+						<div className="mt-4 text-xs text-orange-500">
+							{__('Unsaved changes', 'power-course')}
+						</div>
+					)}
+				</Card>
+			)}
 
 			<Card title={__('MCP token management', 'power-course')}>
 				<TokensList />
