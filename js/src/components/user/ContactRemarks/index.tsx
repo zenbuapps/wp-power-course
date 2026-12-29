@@ -1,7 +1,15 @@
 import { DeleteButton } from '@refinedev/antd'
 import { useCreate, useInvalidate } from '@refinedev/core'
 import { __, sprintf } from '@wordpress/i18n'
-import { Badge, Button, Form, Input, Switch, Timeline } from 'antd'
+import {
+	Badge,
+	Button,
+	ConfigProvider,
+	Form,
+	Input,
+	Switch,
+	Timeline,
+} from 'antd'
 import { cn, renderHTML } from 'antd-toolkit'
 import dayjs from 'dayjs'
 import { FC } from 'react'
@@ -10,6 +18,10 @@ import { TUserContactRemark, TUserDetail } from '@/components/user/types'
 
 const { TextArea } = Input
 const { Item } = Form
+
+/** 浮層掛在觸發按鈕的父層；沒有觸發元素時退回 body */
+const getParentContainer = (trigger?: HTMLElement) =>
+	trigger?.parentElement ?? document.body
 
 /** ContactRemarks props */
 type TContactRemarksProps = {
@@ -76,28 +88,31 @@ export const ContactRemarks: FC<TContactRemarksProps> = ({
 										: added_by
 								)}
 								{canDelete && (
-									<DeleteButton
-										resource="contact-remarks"
-										dataProviderName="power-course"
-										recordItemId={commentId}
-										type="link"
-										size="small"
-										hideText
-										confirmTitle={__(
-											'Confirm delete this note?',
-											'power-course'
-										)}
-										confirmOkText={__('Confirm', 'power-course')}
-										confirmCancelText={__('Cancel', 'power-course')}
-										onSuccess={() => {
-											invalidate({
-												resource: 'users',
-												dataProviderName: 'power-course',
-												invalidates: ['detail'],
-												id: record?.id,
-											})
-										}}
-									/>
+									// 確認框放在按鈕旁，鍵盤按 Tab 才能直接移到「取消 / 確認」
+									<ConfigProvider getPopupContainer={getParentContainer}>
+										<DeleteButton
+											resource="contact-remarks"
+											dataProviderName="power-course"
+											recordItemId={commentId}
+											type="link"
+											size="small"
+											hideText
+											confirmTitle={__(
+												'Confirm delete this note?',
+												'power-course'
+											)}
+											confirmOkText={__('Confirm', 'power-course')}
+											confirmCancelText={__('Cancel', 'power-course')}
+											onSuccess={() => {
+												invalidate({
+													resource: 'users',
+													dataProviderName: 'power-course',
+													invalidates: ['detail'],
+													id: record?.id,
+												})
+											}}
+										/>
+									</ConfigProvider>
 								)}
 							</p>
 						</div>

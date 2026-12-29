@@ -1,0 +1,42 @@
+/*
+ * 課程編輯「課程定價」頁籤（#431）
+ *
+ * 手機單欄；平板兩欄，「觀看時間限制」獨占一行；1200px 以上三欄。
+ * 三欄在 1100px 時「觀看時長」每格只有 64px，文字會貼在一起，所以要到 1200px 才排三欄。
+ * 不用 Tailwind 的 md: 前綴：Powerhouse 的 md 是 810px，768px 平板會變成單欄。
+ */
+.pc-course-price {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: 1.5rem;
+}
+
+.pc-course-price__switches {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+}
+
+@media (min-width: 768px) {
+	.pc-course-price {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.pc-course-price__watch-limit {
+		grid-column: 1 / -1;
+	}
+
+	.pc-course-price__switches {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 1rem;
+	}
+}
+
+@media (min-width: 1200px) {
+	.pc-course-price {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+
+	.pc-course-price__watch-limit {
+		grid-column: auto;
+	}
+}

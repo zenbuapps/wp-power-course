@@ -18,6 +18,7 @@ import { message } from 'antd'
 import { useMemo } from 'react'
 
 import { TChapterRecord } from '@/pages/admin/Courses/List/types'
+import { getErrorNotification } from '@/utils'
 
 import { TAssignment, TAssignmentPayload } from '../types'
 
@@ -137,17 +138,15 @@ export const useAssignmentMutation = () => {
 				url: `${apiUrl}/assignments/sort`,
 				method: 'post',
 				values: { chapter_id: chapterId, ids },
+				errorNotification: getErrorNotification(
+					__('Failed to save sort order', 'power-course'),
+					{ key: SORT_MESSAGE_KEY, loadingKey: SORT_MESSAGE_KEY }
+				),
 			},
 			{
 				onSuccess: () => {
 					message.success({
 						content: __('Sort order saved successfully', 'power-course'),
-						key: SORT_MESSAGE_KEY,
-					})
-				},
-				onError: () => {
-					message.error({
-						content: __('Failed to save sort order', 'power-course'),
 						key: SORT_MESSAGE_KEY,
 					})
 				},

@@ -5,6 +5,7 @@ import { message } from 'antd'
 import { useCallback } from 'react'
 
 import { TMcpSettings } from '@/types/mcp'
+import { getErrorNotification } from '@/utils'
 
 type TSettingsResponse = {
 	code: string
@@ -74,6 +75,14 @@ export const useSaveMcpSettings = () => {
 					url: `${apiUrl}/mcp/settings`,
 					method: 'post',
 					values,
+					errorNotification: getErrorNotification(
+						__('Failed to save MCP settings', 'power-course'),
+						{
+							key: 'save-mcp-settings',
+							loadingKey: 'save-mcp-settings',
+							fallback: __('Please try again later', 'power-course'),
+						}
+					),
 				},
 				{
 					onSuccess: () => {
@@ -94,15 +103,6 @@ export const useSaveMcpSettings = () => {
 								}
 						)
 						onSuccess?.()
-					},
-					onError: () => {
-						message.error({
-							content: __(
-								'Failed to save, please try again later',
-								'power-course'
-							),
-							key: 'save-mcp-settings',
-						})
 					},
 				}
 			)

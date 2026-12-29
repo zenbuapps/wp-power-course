@@ -6,6 +6,8 @@ import { Button, Alert, Modal, Input } from 'antd'
 import { trim } from 'lodash-es'
 import { memo, useState } from 'react'
 
+import { getErrorNotification } from '@/utils'
+
 const DeleteButton = ({
 	selectedRowKeys,
 	setSelectedRowKeys,
@@ -61,15 +63,16 @@ const DeleteButton = ({
 									type: 'success',
 								}
 							},
-							errorNotification: () => {
-								return {
-									message: __(
+							errorNotification: getErrorNotification(
+								__('Failed to delete courses', 'power-course'),
+								{
+									key: 'delete-courses',
+									fallback: __(
 										'Oops, something went wrong. Please try again',
 										'power-course'
 									),
-									type: 'error',
 								}
-							},
+							),
 						},
 						{
 							onSuccess: () => {

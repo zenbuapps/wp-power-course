@@ -3,6 +3,8 @@ import { __ } from '@wordpress/i18n'
 import { FormInstance, message } from 'antd'
 import { useCallback } from 'react'
 
+import { getErrorNotification } from '@/utils'
+
 const useSave = ({ form }: { form: FormInstance }) => {
 	const apiUrl = useApiUrl('power-course')
 	const mutation = useCustomMutation()
@@ -20,6 +22,10 @@ const useSave = ({ form }: { form: FormInstance }) => {
 					url: `${apiUrl}/settings`,
 					method: 'post',
 					values,
+					errorNotification: getErrorNotification(
+						__('Failed to save settings', 'power-course'),
+						{ key: 'save', loadingKey: 'save' }
+					),
 				},
 				{
 					onSuccess: () => {
@@ -35,12 +41,6 @@ const useSave = ({ form }: { form: FormInstance }) => {
 						// invalidate({
 						// 	invalidates: ['all'],
 						// })
-					},
-					onError: () => {
-						message.error({
-							content: __('Failed to save', 'power-course'),
-							key: 'save',
-						})
 					},
 				}
 			)

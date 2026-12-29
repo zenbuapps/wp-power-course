@@ -4,6 +4,7 @@ import {
 	useCustomMutation,
 	useApiUrl,
 } from '@refinedev/core'
+import { useWindowSize } from '@uidotdev/usehooks'
 import { __ } from '@wordpress/i18n'
 import {
 	Button,
@@ -20,6 +21,7 @@ import { useContext, useMemo, useState } from 'react'
 
 import { RecordContext } from '@/pages/admin/Courses/Edit/hooks'
 import { TCourseRecord } from '@/pages/admin/Courses/List/types'
+import { getErrorNotification } from '@/utils'
 
 import { AnnouncementForm } from './AnnouncementForm'
 import { StatusTag } from './StatusTag'
@@ -39,6 +41,7 @@ const VISIBLE_ANNOUNCEMENT_STATUSES = [
 ] as const
 
 export const CourseAnnouncement = () => {
+	const { width } = useWindowSize()
 	const record = useContext(RecordContext) as TCourseRecord | undefined
 	const courseId = record?.id ? Number(record.id) : 0
 
@@ -98,6 +101,10 @@ export const CourseAnnouncement = () => {
 				dataProviderName: 'power-course',
 				meta: { force },
 				successNotification: false,
+				errorNotification: getErrorNotification(
+					__('Failed to delete announcement', 'power-course'),
+					{ key: 'delete-announcement' }
+				),
 			},
 			{
 				onSuccess: () => {
@@ -107,11 +114,6 @@ export const CourseAnnouncement = () => {
 							: __('Announcement moved to trash', 'power-course')
 					)
 					refetch()
-				},
-				onError: (err) => {
-					message.error(
-						err?.message || __('Failed to delete announcement', 'power-course')
-					)
 				},
 			}
 		)
@@ -124,16 +126,15 @@ export const CourseAnnouncement = () => {
 				method: 'post',
 				values: {},
 				successNotification: false,
+				errorNotification: getErrorNotification(
+					__('Failed to restore announcement', 'power-course'),
+					{ key: 'restore-announcement' }
+				),
 			},
 			{
 				onSuccess: () => {
 					message.success(__('Announcement restored', 'power-course'))
 					refetch()
-				},
-				onError: (err) => {
-					message.error(
-						err?.message || __('Failed to restore announcement', 'power-course')
-					)
 				},
 			}
 		)
@@ -188,7 +189,8 @@ export const CourseAnnouncement = () => {
 		{
 			title: __('Actions', 'power-course'),
 			width: 220,
-			fixed: 'right',
+			// 手機（< 576）不固定：表格只剩約 270px，固定欄會把標題整個蓋住（Issue #434，比照課程列表）
+			fixed: (width || 400) >= 576 ? 'right' : undefined,
 			render: (_text, row) => {
 				const isTrashed = row.post_status === 'trash'
 				return (

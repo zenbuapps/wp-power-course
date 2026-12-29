@@ -4,6 +4,8 @@ import { Drawer, Form, Input, Radio, DatePicker, Button, message } from 'antd'
 import dayjs, { Dayjs } from 'dayjs'
 import { useEffect, useMemo } from 'react'
 
+import { getErrorNotification } from '@/utils'
+
 import { TAnnouncement, TAnnouncementFormValues } from './types'
 
 const { Item } = Form
@@ -160,18 +162,16 @@ export const AnnouncementForm = ({
 						values: payload,
 						dataProviderName: 'power-course',
 						successNotification: false,
+						errorNotification: getErrorNotification(
+							__('Failed to update announcement', 'power-course'),
+							{ key: 'update-announcement' }
+						),
 					},
 					{
 						onSuccess: () => {
 							message.success(__('Announcement updated', 'power-course'))
 							onSaved()
 							onClose()
-						},
-						onError: (err) => {
-							message.error(
-								err?.message ||
-									__('Failed to update announcement', 'power-course')
-							)
 						},
 					}
 				)
@@ -182,18 +182,16 @@ export const AnnouncementForm = ({
 						values: { ...payload, parent_course_id: courseId },
 						dataProviderName: 'power-course',
 						successNotification: false,
+						errorNotification: getErrorNotification(
+							__('Failed to create announcement', 'power-course'),
+							{ key: 'create-announcement' }
+						),
 					},
 					{
 						onSuccess: () => {
 							message.success(__('Announcement created', 'power-course'))
 							onSaved()
 							onClose()
-						},
-						onError: (err) => {
-							message.error(
-								err?.message ||
-									__('Failed to create announcement', 'power-course')
-							)
 						},
 					}
 				)
