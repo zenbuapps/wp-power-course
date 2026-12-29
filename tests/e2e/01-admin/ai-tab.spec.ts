@@ -138,7 +138,8 @@ test.describe('AI 設定 Tab（Issue #217）', () => {
 		test('讀到之前不能操作與儲存，失敗可重新讀取，背景失敗保留原值', async ({
 			page,
 		}) => {
-			const save = page.getByRole('button', { name: /^(儲\s*存|Save)$/ })
+			// antd 的載入圖示淡出後可能仍留在 DOM，名稱會變成「loading 儲 存」，故不限定開頭
+			const save = page.getByRole('button', { name: /(儲\s*存|Save)$/ })
 			const pane = page.locator('.ant-tabs-tabpane-active')
 			const switches = pane.locator('.ant-switch')
 			const alert = pane.locator('.ant-alert-error')
@@ -195,6 +196,8 @@ test.describe('AI 設定 Tab（Issue #217）', () => {
 			await expect(switches.nth(0)).toBeChecked()
 			await expect(switches.nth(1)).toBeChecked()
 			await expect(save).toBeDisabled()
+
+			await expect(save).not.toHaveClass(/ant-btn-loading/)
 
 			// 失敗後仍可修改，送出的是畫面上的值，不是預設值
 			await switches.nth(0).click()
