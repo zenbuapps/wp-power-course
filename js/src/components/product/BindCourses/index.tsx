@@ -5,6 +5,7 @@ import { memo } from 'react'
 
 import { useCourseSelect } from '@/hooks'
 import { TCoursesLimit } from '@/pages/admin/Courses/List/types'
+import { getErrorNotification } from '@/utils'
 
 const BindCoursesComponent = ({
 	product_ids,
@@ -39,6 +40,10 @@ const BindCoursesComponent = ({
 						'Content-Type': 'multipart/form-data;',
 					},
 				},
+				errorNotification: getErrorNotification(
+					__('Failed to bind courses', 'power-course'),
+					{ key: 'bind-courses' }
+				),
 			},
 			{
 				onSuccess: () => {
@@ -51,12 +56,6 @@ const BindCoursesComponent = ({
 						resource: 'products',
 						dataProviderName: 'power-course',
 						invalidates: ['list'],
-					})
-				},
-				onError: () => {
-					message.error({
-						content: __('Failed to bind courses', 'power-course'),
-						key: 'bind-courses',
 					})
 				},
 			}

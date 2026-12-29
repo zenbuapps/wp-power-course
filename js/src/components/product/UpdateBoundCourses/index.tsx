@@ -4,6 +4,7 @@ import { Button, message, Form } from 'antd'
 import { memo } from 'react'
 
 import { TCoursesLimit } from '@/pages/admin/Courses/List/types'
+import { getErrorNotification } from '@/utils'
 
 const UpdateBoundCoursesComponent = ({
 	product_ids,
@@ -35,6 +36,10 @@ const UpdateBoundCoursesComponent = ({
 						'Content-Type': 'multipart/form-data;',
 					},
 				},
+				errorNotification: getErrorNotification(
+					__('Failed to batch modify expire date', 'power-course'),
+					{ key: 'update-bound-courses' }
+				),
 			},
 			{
 				onSuccess: () => {
@@ -49,12 +54,6 @@ const UpdateBoundCoursesComponent = ({
 						resource: 'products',
 						dataProviderName: 'power-course',
 						invalidates: ['list'],
-					})
-				},
-				onError: () => {
-					message.error({
-						content: __('Failed to batch modify expire date', 'power-course'),
-						key: 'update-bound-courses',
 					})
 				},
 				onSettled: () => {

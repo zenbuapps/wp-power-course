@@ -7,8 +7,15 @@ import { useState } from 'react'
 import { TCourseRecord } from '@/pages/admin/Courses/List/types'
 import { ellipsisTagRender } from '@/utils'
 
+import { useCourseLabelRender } from './useCourseLabelRender'
+
 type TUseCourseSelectParams = {
 	selectProps?: SelectProps
+	/**
+	 * 已選的課程 ID，用來補查不在選單內的課程名稱（Issue #432）。
+	 * 值由外層 Form 控制時傳入；省略則使用本 hook 內部的 courseIds。
+	 */
+	selectedIds?: (string | number)[]
 }
 
 export const useCourseSelect = (params?: TUseCourseSelectParams) => {
@@ -39,6 +46,12 @@ export const useCourseSelect = (params?: TUseCourseSelectParams) => {
 		value: course.id,
 	}))
 
+	const labelRender = useCourseLabelRender({
+		// 呼叫端改成單選時（如講師列表篩選），courseIds 實際上是字串或 undefined
+		courseIds: params?.selectedIds ?? [courseIds ?? []].flat(),
+		loadedCourses: query?.data?.data,
+	})
+
 	const mergedSelectProps: SelectProps = {
 		...defaultSelectProps,
 		value: courseIds,
@@ -51,6 +64,7 @@ export const useCourseSelect = (params?: TUseCourseSelectParams) => {
 		options,
 		// 限制每個已選 tag 的最大寬度，避免長課程名稱撐爆欄位（放在所有 spread 之後確保不被覆蓋）
 		tagRender: ellipsisTagRender,
+		labelRender,
 	}
 
 	return {

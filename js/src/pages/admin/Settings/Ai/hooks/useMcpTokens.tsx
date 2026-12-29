@@ -9,6 +9,7 @@ import {
 	TMcpTokenCreateResponse,
 	TMcpTokenRevealResponse,
 } from '@/types/mcp'
+import { getErrorNotification } from '@/utils'
 
 type TTokensResponse = {
 	code: string
@@ -88,6 +89,14 @@ export const useCreateMcpToken = () => {
 					url: `${apiUrl}/mcp/tokens`,
 					method: 'post',
 					values,
+					errorNotification: getErrorNotification(
+						__('Failed to create token', 'power-course'),
+						{
+							key: 'create-mcp-token',
+							loadingKey: 'create-mcp-token',
+							fallback: __('Please try again later', 'power-course'),
+						}
+					),
 				},
 				{
 					onSuccess: (response) => {
@@ -100,15 +109,6 @@ export const useCreateMcpToken = () => {
 						if (payload) {
 							onSuccess?.(payload)
 						}
-					},
-					onError: () => {
-						message.error({
-							content: __(
-								'Failed to create token, please try again',
-								'power-course'
-							),
-							key: 'create-mcp-token',
-						})
 					},
 				}
 			)
@@ -141,6 +141,14 @@ export const useRevokeMcpToken = () => {
 					url: `${apiUrl}/mcp/tokens/${id}`,
 					method: 'delete',
 					values: {},
+					errorNotification: getErrorNotification(
+						__('Failed to revoke token', 'power-course'),
+						{
+							key: `revoke-mcp-token-${id}`,
+							loadingKey: `revoke-mcp-token-${id}`,
+							fallback: __('Please try again later', 'power-course'),
+						}
+					),
 				},
 				{
 					onSuccess: () => {
@@ -150,15 +158,6 @@ export const useRevokeMcpToken = () => {
 						})
 						void queryClient.invalidateQueries([TOKEN_QUERY_KEY])
 						onSuccess?.()
-					},
-					onError: () => {
-						message.error({
-							content: __(
-								'Failed to revoke token, please try again',
-								'power-course'
-							),
-							key: `revoke-mcp-token-${id}`,
-						})
 					},
 				}
 			)
@@ -183,6 +182,13 @@ export const useRevealMcpToken = (tokenId: number) => {
 	const { refetch, isFetching } = useCustom<TTokenRevealApiResponse>({
 		url: `${apiUrl}/mcp/tokens/${tokenId}/reveal`,
 		method: 'get',
+		errorNotification: getErrorNotification(
+			__('Failed to load token', 'power-course'),
+			{
+				key: `reveal-mcp-token-${tokenId}`,
+				loadingKey: `reveal-mcp-token-${tokenId}`,
+			}
+		),
 		queryOptions: {
 			queryKey: [TOKEN_QUERY_KEY, tokenId, 'reveal'],
 			enabled: false,
@@ -201,8 +207,11 @@ export const useRevealMcpToken = (tokenId: number) => {
 				key,
 			})
 			void refetch().then((result) => {
+				// 請求失敗的通知由 errorNotification 顯示
+				if (result.isError) return
+
 				const payload = result.data?.data?.data
-				if (result.isError || !payload) {
+				if (!payload) {
 					message.error({
 						content: __('Failed to load token', 'power-course'),
 						key,

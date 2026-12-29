@@ -5,6 +5,7 @@ import { Dayjs } from 'dayjs'
 import { memo, useState } from 'react'
 
 import { useCourseSelect } from '@/hooks'
+import { getErrorNotification } from '@/utils'
 
 const GrantCourseAccessComponent = ({
 	user_ids,
@@ -39,6 +40,10 @@ const GrantCourseAccessComponent = ({
 						'Content-Type': 'multipart/form-data;',
 					},
 				},
+				errorNotification: getErrorNotification(
+					__('Failed to add student', 'power-course'),
+					{ key: 'add-students' }
+				),
 			},
 			{
 				onSuccess: () => {
@@ -56,12 +61,6 @@ const GrantCourseAccessComponent = ({
 						invalidates: ['list'],
 					})
 					onSuccess?.()
-				},
-				onError: () => {
-					message.error({
-						content: __('Failed to add student', 'power-course'),
-						key: 'add-students',
-					})
 				},
 			}
 		)

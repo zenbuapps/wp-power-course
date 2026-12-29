@@ -6,7 +6,7 @@ import {
 	useOne,
 } from '@refinedev/core'
 import { __ } from '@wordpress/i18n'
-import { Button, Form, message, Space, Spin } from 'antd'
+import { Button, ConfigProvider, Form, message, Space, Spin } from 'antd'
 import { SimpleModal } from 'antd-toolkit'
 import { UserName } from 'antd-toolkit/wp'
 import { useAtom } from 'jotai'
@@ -14,12 +14,19 @@ import { memo, useEffect, useState } from 'react'
 
 import { RoleGate } from '@/components/RoleGate'
 import { TUserDetail, TUserInfo } from '@/components/user/types'
+import { getErrorNotification } from '@/utils'
 import { SITE_URL } from '@/utils/env'
 
 import { studentEditModalAtom } from '../UserTable/atom'
 
 import { Detail } from './Detail'
 import { IsEditingContext, RecordContext } from './hooks'
+
+/**
+ * SimpleModal 的 z-index 固定為 2000，antd 浮層（確認框、下拉選單、日曆）預設約 1050～1070
+ * 且掛在 body，會被視窗蓋住。只在視窗內把浮層基準墊高到同一層之上。
+ */
+const POPUP_THEME = { token: { zIndexPopupBase: 2000 } }
 
 /** 表單值型別：扁平基本欄位 + 巢狀 billing/shipping + other_meta_data 陣列 */
 type TFormValues = {
@@ -156,6 +163,10 @@ const StudentEditModalComponent: React.FC = () => {
 							'Content-Type': 'multipart/form-data;',
 						},
 					},
+					errorNotification: getErrorNotification(
+						__('Failed to save student data', 'power-course'),
+						{ key: 'student-edit' }
+					),
 				},
 				{
 					onSuccess: () => {
@@ -180,99 +191,93 @@ const StudentEditModalComponent: React.FC = () => {
 							invalidates: ['list'],
 						})
 					},
-					onError: (error) => {
-						message.error({
-							content:
-								(error as { message?: string })?.message ||
-								__('Modification failed', 'power-course'),
-							key: 'student-edit',
-						})
-					},
 				}
 			)
 		})
 	}
 
 	return (
-		<SimpleModal
-			width={1600}
-			className="student-edit-modal"
-			opacity={open ? 1 : 0}
-			pointerEvents={open ? 'auto' : 'none'}
-			destroyOnHidden
-			onCancel={handleClose}
-			title={
-				<div className="flex items-baseline gap-2">
-					<span>{__('Edit student', 'power-course')}</span>
-					{!!user_id && (
-						<span className="text-gray-400 text-xs">#{user_id}</span>
-					)}
-				</div>
-			}
-			footer={
-				isEditing ? (
-					<Space.Compact>
-						<Button onClick={handleCancelEdit}>
-							{__('Cancel', 'power-course')}
+		<ConfigProvider theme={POPUP_THEME}>
+			<SimpleModal
+				width={1600}
+				className="student-edit-modal"
+				opacity={open ? 1 : 0}
+				pointerEvents={open ? 'auto' : 'none'}
+				destroyOnHidden
+				onCancel={handleClose}
+				title={
+					<div className="flex items-baseline gap-2">
+						<span>{__('Edit student', 'power-course')}</span>
+						{!!user_id && (
+							<span className="text-gray-400 text-xs">#{user_id}</span>
+						)}
+					</div>
+				}
+				footer={
+					isEditing ? (
+						<Space.Compact>
+							<Button onClick={handleCancelEdit}>
+								{__('Cancel', 'power-course')}
+							</Button>
+							<Button type="primary" loading={isSaving} onClick={handleSave}>
+								{__('Save', 'power-course')}
+							</Button>
+						</Space.Compact>
+					) : (
+						<Button
+							type="primary"
+							icon={<EditOutlined />}
+							onClick={() => setIsEditing(true)}
+						>
+							{__('Edit user', 'power-course')}
 						</Button>
-						<Button type="primary" loading={isSaving} onClick={handleSave}>
-							{__('Save', 'power-course')}
-						</Button>
-					</Space.Compact>
-				) : (
-					<Button
-						type="primary"
-						icon={<EditOutlined />}
-						onClick={() => setIsEditing(true)}
-					>
-						{__('Edit user', 'power-course')}
-					</Button>
-				)
-			}
-		>
-			<IsEditingContext.Provider value={isEditing}>
-				<RecordContext.Provider value={detail}>
-					<Spin spinning={isUserFetching}>
-						{/* header row：左側頭像 + 顯示名稱 + #id + email；右側前往傳統用戶編輯介面。不受 view↔edit 切換影響。 */}
-						<div className="flex justify-between items-center py-2 mb-4">
-							<div>
-								{detail && (
-									<UserName
-										record={{
-											display_name: detail.display_name ?? '',
-											user_email: detail.email ?? '',
-											id: detail.id ?? '',
-											user_avatar_url: detail.user_avatar_url ?? '',
-										}}
-									/>
-								)}
+					)
+				}
+			>
+				<IsEditingContext.Provider value={isEditing}>
+					<RecordContext.Provider value={detail}>
+						<Spin spinning={isUserFetching}>
+							{/* header row：左側頭像 + 顯示名稱 + #id + email；右側前往傳統用戶編輯介面。不受 view↔edit 切換影響。 */}
+							<div className="flex justify-between items-center py-2 mb-4">
+								<div>
+									{detail && (
+										<UserName
+											record={{
+												display_name: detail.display_name ?? '',
+												user_email: detail.email ?? '',
+												id: detail.id ?? '',
+												user_avatar_url: detail.user_avatar_url ?? '',
+											}}
+										/>
+									)}
+								</div>
+								{/* F5：「前往傳統用戶編輯介面」按鈕僅 Administrator 可見 */}
+								<RoleGate capability="admin">
+									<Button
+										type="default"
+										// B4：edit_url 為空時 fallback 以 SITE_URL 組原生 user-edit.php 絕對網址，
+										// 避免 href 為 undefined 時 antd 渲染成 <button> 而點擊無跳轉。
+										href={
+											detail?.edit_url ||
+											(user_id
+												? `${SITE_URL}/wp-admin/user-edit.php?user_id=${user_id}`
+												: undefined)
+										}
+										target="_blank"
+										rel="noopener noreferrer"
+									>
+										{__('Go to legacy user edit interface', 'power-course')}
+									</Button>
+								</RoleGate>
 							</div>
-							{/* F5：「前往傳統用戶編輯介面」按鈕僅 Administrator 可見 */}
-							<RoleGate capability="admin">
-								<Button
-									type="default"
-									// B4：edit_url 為空時 fallback 以 SITE_URL 組原生 user-edit.php 絕對網址，
-									// 避免 href 為 undefined 時 antd 渲染成 <button> 而點擊無跳轉。
-									href={
-										detail?.edit_url ||
-										(user_id
-											? `${SITE_URL}/wp-admin/user-edit.php?user_id=${user_id}`
-											: undefined)
-									}
-									target="_blank"
-									rel="noopener noreferrer"
-								>
-									{__('Go to legacy user edit interface', 'power-course')}
-								</Button>
-							</RoleGate>
-						</div>
-						<Form<TFormValues> form={form} layout="vertical">
-							<Detail />
-						</Form>
-					</Spin>
-				</RecordContext.Provider>
-			</IsEditingContext.Provider>
-		</SimpleModal>
+							<Form<TFormValues> form={form} layout="vertical">
+								<Detail />
+							</Form>
+						</Spin>
+					</RecordContext.Provider>
+				</IsEditingContext.Provider>
+			</SimpleModal>
+		</ConfigProvider>
 	)
 }
 

@@ -44,7 +44,15 @@ const AutoGrantRow = ({ field, onRemove }: TAutoGrantRowProps) => {
 		form
 	)
 
-	const { selectProps } = useCourseSelect({ selectProps: { mode: undefined } })
+	// 每一列都帶整份清單的課程 ID，查詢條件相同，多列共用同一個請求
+	const autoGrantCourses: { course_id?: string | number }[] | undefined =
+		Form.useWatch(['auto_grant_courses'], form)
+	const { selectProps } = useCourseSelect({
+		selectProps: { mode: undefined },
+		selectedIds: (autoGrantCourses ?? []).flatMap((item) =>
+			item?.course_id ? [item.course_id] : []
+		),
+	})
 	const courseSelectProps = (({ value, onChange, ...rest }) => rest)(
 		selectProps
 	)
@@ -68,10 +76,16 @@ const AutoGrantRow = ({ field, onRemove }: TAutoGrantRowProps) => {
 	return (
 		<Card key={field.key} className="mb-4">
 			<div className="flex items-start justify-between gap-4">
-				<div className="flex-1">
+				{/* minWidth 0：課程名稱很長時由選單截斷，不把「移除」推出卡片 */}
+				<div className="flex-1" style={{ minWidth: 0 }}>
 					<Form.Item
 						label={__('Course', 'power-course')}
 						name={[field.name, 'course_id']}
+						// 設定 API 回傳數字、課程選項的值是字串，轉成字串選單才會標示已選（Issue #432）。
+						// 只影響顯示，表單值與存檔內容不變
+						getValueProps={(value?: string | number) => ({
+							value: value ? String(value) : undefined,
+						})}
 						rules={[
 							{
 								required: true,

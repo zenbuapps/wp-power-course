@@ -1,4 +1,7 @@
 import { useCustomMutation, useApiUrl } from '@refinedev/core'
+import { __ } from '@wordpress/i18n'
+
+import { getErrorNotification } from '@/utils'
 
 /**
  * Issue #235：呼叫 POST /power-course/v2/courses/{id} 切換課程類型
@@ -23,6 +26,13 @@ const useTypeChange = (courseId: string | number) => {
 					type: targetType,
 					confirm_type_change: true,
 				},
+				errorNotification: getErrorNotification(
+					__('Failed to switch course type', 'power-course'),
+					{
+						key: 'switch-course-type',
+						fallback: __('Please try again later', 'power-course'),
+					}
+				),
 			},
 			{
 				onSuccess: () => {
