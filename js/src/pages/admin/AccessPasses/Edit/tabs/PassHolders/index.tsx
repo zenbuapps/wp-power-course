@@ -32,6 +32,7 @@ import {
 	TAccessPassHoldersResponse,
 	TLimitType,
 } from '@/pages/admin/AccessPasses/types'
+import { getErrorNotification } from '@/utils'
 
 const PAGE_SIZE = 20
 
@@ -93,6 +94,10 @@ const PassHoldersComponent = ({
 				url: `${apiUrl}/access-passes/${passId}/grant`,
 				method: 'post',
 				values: { user_ids: selectedUserIds },
+				errorNotification: getErrorNotification(
+					__('Failed to grant access pass', 'power-course'),
+					{ key: 'grant-access-pass' }
+				),
 			},
 			{
 				onSuccess: (response) => {
@@ -123,12 +128,6 @@ const PassHoldersComponent = ({
 					close()
 					refetch()
 				},
-				onError: () => {
-					message.error({
-						content: __('Failed to grant access pass', 'power-course'),
-						key: 'grant-access-pass',
-					})
-				},
 			}
 		)
 	}
@@ -139,6 +138,10 @@ const PassHoldersComponent = ({
 				url: `${apiUrl}/access-passes/${passId}/revoke`,
 				method: 'post',
 				values: { user_ids: [userId] },
+				errorNotification: getErrorNotification(
+					__('Failed to revoke access pass', 'power-course'),
+					{ key: 'revoke-access-pass' }
+				),
 			},
 			{
 				onSuccess: () => {
@@ -147,12 +150,6 @@ const PassHoldersComponent = ({
 						key: 'revoke-access-pass',
 					})
 					refetch()
-				},
-				onError: () => {
-					message.error({
-						content: __('Failed to revoke access pass', 'power-course'),
-						key: 'revoke-access-pass',
-					})
 				},
 			}
 		)

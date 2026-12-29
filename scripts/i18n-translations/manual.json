@@ -8073,7 +8073,8 @@
 	},
 	{
 		"msgid": "Failed to restore announcement",
-		"msgstr_zh_TW": "還原公告失敗"
+		"msgstr_zh_TW": "還原公告失敗",
+		"msgstr_ja": "お知らせの復元に失敗しました"
 	},
 	{
 		"msgid": "No announcements yet. Click \"Add announcement\" to create one.",
@@ -8455,7 +8456,8 @@
 	},
 	{
 		"msgid": "Failed to revoke token",
-		"msgstr_zh_TW": "撤銷 Token 失敗"
+		"msgstr_zh_TW": "撤銷 Token 失敗",
+		"msgstr_ja": "トークンの失効に失敗しました"
 	},
 	{
 		"msgid": "Token revoked",
@@ -8643,7 +8645,8 @@
 	},
 	{
 		"msgid": "Failed to load token",
-		"msgstr_zh_TW": "載入 Token 失敗"
+		"msgstr_zh_TW": "載入 Token 失敗",
+		"msgstr_ja": "トークンの読み込みに失敗しました"
 	},
 	{
 		"msgid": "Loading token…",
@@ -12713,5 +12716,53 @@
 		"msgstr_zh_TW": "刪除失敗",
 		"msgstr_ja": "削除に失敗しました",
 		"context": "js/src/utils/notificationMessages.ts"
+	},
+	{
+		"msgid": "Failed to delete chapter",
+		"msgstr_zh_TW": "刪除章節失敗",
+		"msgstr_ja": "チャプターの削除に失敗しました",
+		"context": "js/src/components/course/SortableChapters/index.tsx"
+	},
+	{
+		"msgid": "Failed to delete courses",
+		"msgstr_zh_TW": "刪除課程失敗",
+		"msgstr_ja": "コースの削除に失敗しました",
+		"context": "js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx"
+	},
+	{
+		"msgid": "Failed to save settings",
+		"msgstr_zh_TW": "儲存設定失敗",
+		"msgstr_ja": "設定の保存に失敗しました",
+		"context": "js/src/pages/admin/Settings/hooks/useSave.tsx"
+	},
+	{
+		"msgid": "Failed to save student data",
+		"msgstr_zh_TW": "儲存學員資料失敗",
+		"msgstr_ja": "受講生情報の保存に失敗しました",
+		"context": "js/src/components/user/StudentEditModal/index.tsx"
+	},
+	{
+		"msgid": "Failed to save MCP settings",
+		"msgstr_zh_TW": "儲存 MCP 設定失敗",
+		"msgstr_ja": "MCP 設定の保存に失敗しました",
+		"context": "js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx"
+	},
+	{
+		"msgid": "Failed to create token",
+		"msgstr_zh_TW": "建立 Token 失敗",
+		"msgstr_ja": "トークンの作成に失敗しました",
+		"context": "js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx"
+	},
+	{
+		"msgid": "Failed to switch course type",
+		"msgstr_zh_TW": "切換課程類型失敗",
+		"msgstr_ja": "コースタイプの切り替えに失敗しました",
+		"context": "js/src/pages/admin/Courses/Edit/components/TypeSwitcher/hooks.ts"
+	},
+	{
+		"msgid": "Please try again later",
+		"msgstr_zh_TW": "請稍後再試",
+		"msgstr_ja": "しばらくしてからもう一度お試しください",
+		"context": "js/src/pages/admin/Courses/Edit/components/TypeSwitcher/hooks.ts"
 	}
 ]

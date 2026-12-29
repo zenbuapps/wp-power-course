@@ -3,6 +3,8 @@ import { __, sprintf } from '@wordpress/i18n'
 import { Button, message } from 'antd'
 import { FC } from 'react'
 
+import { getErrorNotification } from '@/utils'
+
 /**
  * 批次傳送密碼重設連結
  *
@@ -30,6 +32,10 @@ export const ResetPassButton: FC<{
 						'Content-Type': 'multipart/form-data;',
 					},
 				},
+				errorNotification: getErrorNotification(
+					__('Failed to send password reset links', 'power-course'),
+					{ key: 'reset-pass' }
+				),
 			},
 			{
 				onSuccess: () => {
@@ -43,12 +49,6 @@ export const ResetPassButton: FC<{
 					invalidate({
 						resource: 'users',
 						invalidates: ['list'],
-					})
-				},
-				onError: () => {
-					message.error({
-						content: __('Failed to send password reset links', 'power-course'),
-						key: 'reset-pass',
 					})
 				},
 			}

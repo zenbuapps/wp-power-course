@@ -30,6 +30,7 @@ import { TUserRecord } from '@/components/user/types'
 import HistoryDrawer from '@/components/user/UserTable/HistoryDrawer'
 import useColumns from '@/components/user/UserTable/hooks/useColumns'
 import { useEnv } from '@/hooks'
+import { getErrorNotification } from '@/utils'
 
 import AddOtherCourse from '../AddOtherCourse'
 
@@ -97,6 +98,10 @@ const StudentTable = () => {
 						'Content-Type': 'multipart/form-data;',
 					},
 				},
+				errorNotification: getErrorNotification(
+					__('Failed to remove students', 'power-course'),
+					{ key: 'remove-students' }
+				),
 			},
 			{
 				onSuccess: () => {
@@ -110,12 +115,6 @@ const StudentTable = () => {
 						invalidates: ['list'],
 					})
 					setSelectedRowKeys([])
-				},
-				onError: () => {
-					message.error({
-						content: __('Failed to remove students', 'power-course'),
-						key: 'remove-students',
-					})
 				},
 			}
 		)
@@ -139,6 +138,10 @@ const StudentTable = () => {
 						'Content-Type': 'multipart/form-data;',
 					},
 				},
+				errorNotification: getErrorNotification(
+					__('Failed to update watch time limit', 'power-course'),
+					{ key: 'update-students' }
+				),
 			},
 			{
 				onSuccess: () => {
@@ -156,12 +159,6 @@ const StudentTable = () => {
 					})
 					setSelectedRowKeys([])
 					setTime(undefined)
-				},
-				onError: () => {
-					message.error({
-						content: __('Failed to update watch time limit', 'power-course'),
-						key: 'update-students',
-					})
 				},
 			}
 		)
