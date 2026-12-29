@@ -4,6 +4,7 @@ import { message } from 'antd'
 import { memo } from 'react'
 
 import { PopconfirmDelete } from '@/components/general'
+import { getErrorNotification } from '@/utils'
 
 const UnbindCoursesComponent = ({
 	product_ids,
@@ -34,6 +35,10 @@ const UnbindCoursesComponent = ({
 						'Content-Type': 'multipart/form-data;',
 					},
 				},
+				errorNotification: getErrorNotification(
+					__('Failed to unbind', 'power-course'),
+					{ key: 'unbind-courses' }
+				),
 			},
 			{
 				onSuccess: () => {
@@ -45,12 +50,6 @@ const UnbindCoursesComponent = ({
 						resource: 'products',
 						dataProviderName: 'power-course',
 						invalidates: ['list'],
-					})
-				},
-				onError: () => {
-					message.error({
-						content: __('Failed to unbind', 'power-course'),
-						key: 'unbind-courses',
 					})
 				},
 				onSettled: () => {

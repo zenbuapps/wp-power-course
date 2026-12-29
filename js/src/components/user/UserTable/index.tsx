@@ -39,6 +39,7 @@ import {
 import { StudentEditModal } from '@/components/user/StudentEditModal'
 import { TUserRecord, TAVLCourse } from '@/components/user/types'
 import { useGCDItems, useEnv } from '@/hooks'
+import { getErrorNotification } from '@/utils'
 
 import { selectedUserIdsAtom } from './atom'
 import Filter, { TFilterValues } from './Filter'
@@ -239,6 +240,10 @@ const UserTableComponent = ({
 						'Content-Type': 'multipart/form-data;',
 					},
 				},
+				errorNotification: getErrorNotification(
+					__('Failed to add students to course', 'power-course'),
+					{ key: 'add-students' }
+				),
 			},
 			{
 				onSuccess: () => {
@@ -253,12 +258,6 @@ const UserTableComponent = ({
 					})
 					setSelectedUserIds([])
 					setExpireDate(undefined)
-				},
-				onError: () => {
-					message.error({
-						content: __('Failed to add students to course', 'power-course'),
-						key: 'add-students',
-					})
 				},
 			}
 		)
@@ -297,6 +296,10 @@ const UserTableComponent = ({
 		config: {
 			query: exportQueryParams ?? {},
 		},
+		errorNotification: getErrorNotification(
+			__('Failed to get export count', 'power-course'),
+			{ key: 'export-count' }
+		),
 		queryOptions: {
 			enabled: exportQueryParams !== null,
 			staleTime: 0,
@@ -336,7 +339,6 @@ const UserTableComponent = ({
 				setExportQueryParams(null)
 			},
 			onError: () => {
-				message.error(__('Failed to get export count', 'power-course'))
 				setExportQueryParams(null)
 			},
 		},

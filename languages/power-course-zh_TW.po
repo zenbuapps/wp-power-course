@@ -177,7 +177,7 @@ msgid "Cannot add students to external courses"
 msgstr "無法將學員加入外部課程"
 
 #: inc/classes/Api/Course/UserTrait.php:114
-#: js/src/components/user/UserTable/index.tsx:246
+#: js/src/components/user/UserTable/index.tsx:251
 msgid "Students added successfully"
 msgstr "學員新增成功"
 
@@ -190,7 +190,7 @@ msgid "Failed to remove students, user_ids and course_ids must be non-empty arra
 msgstr "移除學員失敗，user_ids 與 course_ids 必須是非空的正整數陣列"
 
 #: inc/classes/Api/Course/UserTrait.php:238
-#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:104
+#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:109
 msgid "Students removed successfully"
 msgstr "學員移除成功"
 
@@ -238,7 +238,7 @@ msgid "Keep this token secure. You can view it again later from the token list."
 msgstr "請妥善保管此 Token，你之後仍可從 Token 列表再次查看。"
 
 #: inc/classes/Api/Mcp/RestController.php:273
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:95
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:104
 #: js/src/pages/admin/Settings/Ai/Tokens/PlaintextTokenModal.tsx:138
 msgid "Token created"
 msgstr "Token 已建立"
@@ -269,11 +269,12 @@ msgid "You can only revoke your own tokens"
 msgstr "只能撤銷自己建立的 Token"
 
 #: inc/classes/Api/Mcp/RestController.php:386
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:145
 msgid "Failed to revoke token"
 msgstr "撤銷 Token 失敗"
 
 #: inc/classes/Api/Mcp/RestController.php:394
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:148
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:156
 msgid "Token revoked"
 msgstr "Token 已撤銷"
 
@@ -380,7 +381,7 @@ msgstr "id 為必填，且必須為正整數。"
 
 #: inc/classes/Api/Mcp/Tools/Announcement/AnnouncementDeleteTool.php:139
 #: inc/classes/Resources/Announcement/Core/Api.php:185
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:113
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:103
 #: js/src/utils/notificationMessages.ts:71
 msgid "Failed to delete announcement"
 msgstr "刪除公告失敗"
@@ -2276,12 +2277,12 @@ msgstr "綁定成功"
 #: inc/classes/Api/Product.php:985
 #: inc/classes/Api/User.php:215
 #: inc/classes/Api/User.php:831
-#: js/src/components/user/StudentEditModal/index.tsx:163
+#: js/src/components/user/StudentEditModal/index.tsx:168
 msgid "Modified successfully"
 msgstr "修改成功"
 
 #: inc/classes/Api/Product.php:518
-#: js/src/components/product/UnbindCourses/index.tsx:41
+#: js/src/components/product/UnbindCourses/index.tsx:46
 msgid "Unbound successfully"
 msgstr "解除綁定成功"
 
@@ -2373,7 +2374,6 @@ msgid "Product #%d (deleted)"
 msgstr "商品 #%d（已刪除）"
 
 #: inc/classes/Api/User.php:831
-#: js/src/components/user/StudentEditModal/index.tsx:187
 msgid "Modification failed"
 msgstr "修改失敗"
 
@@ -2832,12 +2832,12 @@ msgid "Access pass disabled"
 msgstr "已停用課程通行證"
 
 #: inc/classes/Resources/AccessPass/Core/Api.php:403
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:117
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:122
 msgid "Access pass granted"
 msgstr "通行證已發放"
 
 #: inc/classes/Resources/AccessPass/Core/Api.php:452
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:146
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:149
 msgid "Access pass revoked"
 msgstr "通行證已撤銷"
 
@@ -2918,12 +2918,12 @@ msgid "Access passes list"
 msgstr "課程通行證列表"
 
 #: inc/classes/Resources/Announcement/Core/Api.php:133
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:188
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:192
 msgid "Announcement created"
 msgstr "公告已建立"
 
 #: inc/classes/Resources/Announcement/Core/Api.php:161
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:166
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:172
 msgid "Announcement updated"
 msgstr "公告已更新"
 
@@ -2936,12 +2936,12 @@ msgid "Announcements deleted"
 msgstr "公告已刪除"
 
 #: inc/classes/Resources/Announcement/Core/Api.php:240
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:135
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:128
 msgid "Failed to restore announcement"
 msgstr "還原公告失敗"
 
 #: inc/classes/Resources/Announcement/Core/Api.php:246
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:130
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:134
 msgid "Announcement restored"
 msgstr "公告已還原"
 
@@ -2962,7 +2962,7 @@ msgid "Add new announcement"
 msgstr "新增公告"
 
 #: inc/classes/Resources/Announcement/Core/CPT.php:42
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:210
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:208
 msgid "Edit announcement"
 msgstr "編輯公告"
 
@@ -3311,7 +3311,7 @@ msgstr "新增項目"
 #: inc/classes/Resources/Chapter/Core/CPT.php:30
 #: js/src/components/product/ProductAction/index.tsx:43
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:47
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:198
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:197
 #: js/src/pages/admin/Emails/Edit/index.tsx:99
 #: js/src/utils/i18nProvider.ts:19
 msgid "Edit"
@@ -3629,7 +3629,7 @@ msgid "Admin manually revoked course #%d access failed"
 msgstr "管理員手動撤銷課程 #%d 權限失敗"
 
 #: inc/classes/Resources/Course/LifeCycle.php:513
-#: js/src/components/user/RemoveCourseAccess/index.tsx:51
+#: js/src/components/user/RemoveCourseAccess/index.tsx:39
 msgid "Failed to remove student"
 msgstr "移除學員失敗"
 
@@ -3783,7 +3783,7 @@ msgid "Failed to get export count of all students, %s"
 msgstr "取得全部學員的匯出筆數失敗，%s"
 
 #: inc/classes/Resources/Student/Core/Api.php:215
-#: js/src/components/user/UserTable/index.tsx:339
+#: js/src/components/user/UserTable/index.tsx:300
 msgid "Failed to get export count"
 msgstr "取得匯出筆數失敗"
 
@@ -4111,7 +4111,7 @@ msgstr "尚未開始"
 #: inc/templates/components/card/access-pass.php:48
 #: inc/templates/components/card/access-pass.php:81
 #: js/src/components/general/WatchStatusTag/index.tsx:29
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:166
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:163
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/StatusTag.tsx:21
 msgid "Expired"
 msgstr "已過期"
@@ -4233,7 +4233,7 @@ msgid "Expiring soon"
 msgstr "即將到期"
 
 #: inc/templates/components/card/access-pass.php:60
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:177
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:174
 msgid "Permanent"
 msgstr "永久"
 
@@ -4248,7 +4248,7 @@ msgid "Follows subscription, next payment on %s"
 msgstr "跟隨訂閱・下次扣款 %s"
 
 #: inc/templates/components/card/access-pass.php:72
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:183
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:180
 msgid "Follows subscription"
 msgstr "跟隨訂閱"
 
@@ -4300,7 +4300,7 @@ msgstr "日後新增且落在此範圍的課程會自動涵蓋。"
 
 #: inc/templates/components/card/access-pass.php:183
 #: inc/templates/components/card/available.php:162
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:255
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:252
 msgid "Watch period"
 msgstr "觀看期限"
 
@@ -4348,7 +4348,7 @@ msgid "%1$d hr %2$d min"
 msgstr "%1$d 小時 %2$d 分"
 
 #: inc/templates/components/card/pricing.php:102
-#: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/index.tsx:112
+#: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/index.tsx:106
 #: js/src/pages/admin/Courses/List/CreateCourseButton/index.tsx:66
 msgid "External platform course"
 msgstr "外部平台課程"
@@ -4456,7 +4456,7 @@ msgid "Expand content"
 msgstr "展開內容"
 
 #: inc/templates/components/typography/title/index.php:8
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:159
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:158
 msgid "Title"
 msgstr "標題"
 
@@ -4510,20 +4510,20 @@ msgstr "您仍要購買嗎？"
 #: js/src/components/general/PopconfirmDelete/index.tsx:29
 #: js/src/components/teacher/TeacherTable/BulkAction/RemoveRoleButton/index.tsx:129
 #: js/src/components/user/ContactRemarks/index.tsx:91
-#: js/src/components/user/StudentEditModal/index.tsx:216
-#: js/src/components/user/UserTable/index.tsx:324
+#: js/src/components/user/StudentEditModal/index.tsx:213
+#: js/src/components/user/UserTable/index.tsx:327
 #: js/src/hooks/useUserFormDrawer.tsx:157
 #: js/src/pages/admin/AccessPasses/components/DeletePassModal/index.tsx:79
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:286
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:352
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:283
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:349
 #: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:83
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:37
 #: js/src/pages/admin/Assignments/components/ExportButtons.tsx:61
 #: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/ConfirmModal.tsx:42
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:220
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:217
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:229
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:46
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:218
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:216
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:228
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:48
 #: js/src/pages/admin/Emails/List/JsonHealth/Item/index.tsx:81
 #: js/src/pages/admin/Settings/Ai/Tokens/CreateTokenModal.tsx:66
 #: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:42
@@ -4776,12 +4776,12 @@ msgstr "（已刪除的課程）"
 msgid "(Deleted user)"
 msgstr "（已刪除的使用者）"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:109
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:114
 #. 1: 成功筆數, 2: 失敗筆數
 msgid "%1$d granted, %2$d failed"
 msgstr "成功發放 %1$d 筆，失敗 %2$d 筆"
 
-#: js/src/components/teacher/TeacherTable/BulkAction/RemoveRoleButton/index.tsx:74
+#: js/src/components/teacher/TeacherTable/BulkAction/RemoveRoleButton/index.tsx:80
 #. 1: 成功數, 2: 失敗數
 msgid "%1$d succeeded, %2$d failed"
 msgstr "%1$d 成功、%2$d 失敗"
@@ -4824,7 +4824,7 @@ msgstr "%1$s年共 %2$s %3$s"
 msgid "%d course(s)"
 msgstr "%d 門課程"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:198
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:195
 #. %d: 剩餘天數
 msgid "%d days left"
 msgstr "剩 %d 天"
@@ -4962,9 +4962,9 @@ msgstr "課程通行證已儲存"
 msgid "Access period"
 msgstr "存取期間"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:275
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:272
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:111
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:189
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:188
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:166
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:70
 #: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:117
@@ -4991,7 +4991,7 @@ msgstr "實際學員人數 + "
 msgid "Add"
 msgstr "新增"
 
-#: js/src/components/user/UserTable/index.tsx:413
+#: js/src/components/user/UserTable/index.tsx:415
 #. %s: 勾選人數
 msgid "Add %s students to this course"
 msgstr "加入 %s 名學員到本課程"
@@ -5001,8 +5001,8 @@ msgstr "加入 %s 名學員到本課程"
 msgid "Add access pass"
 msgstr "新增通行證"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:211
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:268
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:209
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:267
 msgid "Add announcement"
 msgstr "新增公告"
 
@@ -5033,9 +5033,9 @@ msgstr "新增 Email"
 msgid "Add instructor"
 msgstr "新增講師"
 
-#: js/src/components/user/GrantCourseAccess/index.tsx:90
-#: js/src/components/user/UserTable/index.tsx:473
-#: js/src/components/user/UserTable/index.tsx:494
+#: js/src/components/user/GrantCourseAccess/index.tsx:89
+#: js/src/components/user/UserTable/index.tsx:475
+#: js/src/components/user/UserTable/index.tsx:496
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/AddOtherCourse/index.tsx:18
 msgid "Add other courses"
 msgstr "新增其他課程"
@@ -5048,7 +5048,7 @@ msgstr "新增回覆"
 msgid "Add review"
 msgstr "新增評論"
 
-#: js/src/components/user/UserTable/index.tsx:416
+#: js/src/components/user/UserTable/index.tsx:418
 msgid "Add students to this course"
 msgstr "加入學員到本課程"
 
@@ -5162,20 +5162,20 @@ msgstr "發生錯誤，請稍後再試"
 msgid "Analytics"
 msgstr "分析"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:258
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:256
 msgid "Announcement content"
 msgstr "公告內容"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:107
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:112
 msgid "Announcement moved to trash"
 msgstr "公告已移至垃圾桶"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:106
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:111
 msgid "Announcement permanently deleted"
 msgstr "公告已永久刪除"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:245
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:254
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:243
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:252
 msgid "Announcement title"
 msgstr "公告標題"
 
@@ -5183,11 +5183,11 @@ msgstr "公告標題"
 msgid "Appearance settings"
 msgstr "外觀設定"
 
-#: js/src/components/user/RemoveCourseAccess/index.tsx:66
+#: js/src/components/user/RemoveCourseAccess/index.tsx:65
 msgid "Are you sure to remove course access from these users?"
 msgstr "確定要移除這些使用者的課程存取權嗎？"
 
-#: js/src/components/product/UnbindCourses/index.tsx:67
+#: js/src/components/product/UnbindCourses/index.tsx:66
 msgid "Are you sure to unbind courses from these products?"
 msgstr "確定要解除這些商品與課程的綁定嗎？"
 
@@ -5199,11 +5199,11 @@ msgstr "確定要刪除此銷售方案嗎？"
 msgid "Are you sure you want to delete this subtitle?"
 msgstr "確定要刪除此字幕嗎？"
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:125
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:128
 msgid "Are you sure you want to do this?"
 msgstr "確定要執行此操作嗎？"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:241
+#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:238
 msgid "Are you sure you want to remove these students?"
 msgstr "確定要移除這些學員嗎？"
 
@@ -5215,7 +5215,7 @@ msgstr "參數"
 msgid "Ascending (ASC)"
 msgstr "升冪 (ASC)"
 
-#: js/src/components/chapters/Assignments/hooks/index.ts:111
+#: js/src/components/chapters/Assignments/hooks/index.ts:112
 msgid "Assignment deleted"
 msgstr "作業已刪除"
 
@@ -5232,7 +5232,7 @@ msgstr "作業說明"
 msgid "Assignment management"
 msgstr "作業管理"
 
-#: js/src/components/chapters/Assignments/hooks/index.ts:89
+#: js/src/components/chapters/Assignments/hooks/index.ts:90
 msgid "Assignment saved"
 msgstr "作業已儲存"
 
@@ -5320,12 +5320,12 @@ msgstr "基本資料"
 msgid "Batch actions"
 msgstr "批次操作"
 
-#: js/src/components/course/SortableChapters/index.tsx:334
+#: js/src/components/course/SortableChapters/index.tsx:338
 msgid "Batch delete"
 msgstr "批次刪除"
 
-#: js/src/components/product/UpdateBoundCourses/index.tsx:42
-#: js/src/components/user/ModifyCourseExpireDate/index.tsx:40
+#: js/src/components/product/UpdateBoundCourses/index.tsx:47
+#: js/src/components/user/ModifyCourseExpireDate/index.tsx:46
 msgid "Batch modify expire date successfully"
 msgstr "批次修改到期日成功"
 
@@ -5354,7 +5354,7 @@ msgstr "暢銷商品（前 40%）"
 msgid "Billing info"
 msgstr "帳單資料"
 
-#: js/src/components/product/BindCourses/index.tsx:73
+#: js/src/components/product/BindCourses/index.tsx:72
 #: js/src/pages/admin/Products/ProductTable/Table/index.tsx:172
 msgid "Bind other courses"
 msgstr "綁定其他課程"
@@ -5542,7 +5542,7 @@ msgstr "章節尚未解鎖"
 msgid "Chapter saved"
 msgstr "章節已儲存"
 
-#: js/src/components/course/SortableChapters/index.tsx:352
+#: js/src/components/course/SortableChapters/index.tsx:356
 #. %s: 以逗號分隔的章節 ID 列表，例如 "#12, #34"
 msgid "Chapters %s deleted successfully"
 msgstr "章節 %s 已成功刪除"
@@ -5667,8 +5667,8 @@ msgid "Confirm close"
 msgstr "確認關閉"
 
 #: js/src/pages/admin/AccessPasses/components/DeletePassModal/index.tsx:78
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:216
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:228
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:215
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:227
 msgid "Confirm delete"
 msgstr "確認刪除"
 
@@ -5684,7 +5684,7 @@ msgstr "確認刪除此備註?"
 msgid "Confirm delete?"
 msgstr "確認刪除？"
 
-#: js/src/components/user/UserTable/index.tsx:323
+#: js/src/components/user/UserTable/index.tsx:326
 #: js/src/pages/admin/Assignments/components/ExportButtons.tsx:60
 msgid "Confirm export"
 msgstr "確認匯出"
@@ -5693,7 +5693,7 @@ msgstr "確認匯出"
 msgid "Confirm new password"
 msgstr "確認新密碼"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:285
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:282
 #: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:41
 msgid "Confirm revoke"
 msgstr "確定撤銷"
@@ -5779,7 +5779,7 @@ msgstr "課程存取觸發條件"
 msgid "Course added"
 msgstr "課程已新增"
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:110
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:113
 msgid "Course chapters will also be deleted"
 msgstr "課程的章節也會一併刪除"
 
@@ -5851,16 +5851,16 @@ msgstr "課程銷售頁"
 msgid "Course saved"
 msgstr "課程已儲存"
 
-#: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/index.tsx:124
+#: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/index.tsx:118
 msgid "Course type"
 msgstr "課程類型"
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:58
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:60
 #. %s: 以逗號分隔的課程 ID 列表
 msgid "Courses %s deleted successfully"
 msgstr "課程 %s 已成功刪除"
 
-#: js/src/components/product/BindCourses/index.tsx:43
+#: js/src/components/product/BindCourses/index.tsx:48
 msgid "Courses bound successfully"
 msgstr "課程綁定成功"
 
@@ -5906,7 +5906,7 @@ msgstr "建立 MCP Token"
 msgid "Created at"
 msgstr "建立時間"
 
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:82
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:83
 msgid "Creating token…"
 msgstr "建立 Token 中…"
 
@@ -5960,7 +5960,7 @@ msgid "Danger zone"
 msgstr "危險操作"
 
 #: js/src/components/user/StudentEditModal/Detail/Meta/index.tsx:36
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:85
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:88
 msgid "Dangerous operation"
 msgstr "危險操作"
 
@@ -5990,9 +5990,9 @@ msgstr "預設 3"
 #: js/src/components/general/PopconfirmDelete/index.tsx:53
 #: js/src/components/general/PopconfirmDelete/index.tsx:68
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:64
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:233
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:232
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/ListItem/index.tsx:101
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:30
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:32
 #: js/src/pages/admin/Emails/List/Table/DeleteButton/index.tsx:64
 msgid "Delete"
 msgstr "刪除"
@@ -6002,12 +6002,12 @@ msgstr "刪除"
 msgid "Delete assignment"
 msgstr "刪除作業"
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:37
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:39
 #. %s: 以逗號分隔的課程 ID 列表，例如 "#12, #34"
 msgid "Delete courses %s"
 msgstr "刪除課程 %s"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:221
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:220
 msgid "Delete permanently"
 msgstr "永久刪除"
 
@@ -6015,7 +6015,7 @@ msgstr "永久刪除"
 msgid "Delete this assignment?"
 msgstr "確定要刪除此作業嗎？"
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:89
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:92
 msgid "Deleting courses will affect:"
 msgstr "刪除課程將會影響："
 
@@ -6155,11 +6155,11 @@ msgstr "編輯課程亮點描述"
 msgid "Edit instructor"
 msgstr "編輯講師"
 
-#: js/src/components/user/StudentEditModal/index.tsx:206
+#: js/src/components/user/StudentEditModal/index.tsx:203
 msgid "Edit student"
 msgstr "編輯學員"
 
-#: js/src/components/user/StudentEditModal/index.tsx:228
+#: js/src/components/user/StudentEditModal/index.tsx:225
 #: js/src/pages/admin/Teachers/Edit/index.tsx:109
 msgid "Edit user"
 msgstr "編輯用戶"
@@ -6205,11 +6205,11 @@ msgstr "找不到信件"
 msgid "Email saved"
 msgstr "信件已儲存"
 
-#: js/src/components/emails/SendCondition/Specific.tsx:91
+#: js/src/components/emails/SendCondition/Specific.tsx:97
 msgid "Email scheduled successfully"
 msgstr "信件已成功排程"
 
-#: js/src/components/emails/SendCondition/Specific.tsx:67
+#: js/src/components/emails/SendCondition/Specific.tsx:72
 msgid "Email sent successfully"
 msgstr "信件已成功寄出"
 
@@ -6259,8 +6259,8 @@ msgstr "結束日期"
 msgid "End time"
 msgstr "結束時間"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:311
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:169
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:309
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:168
 msgid "Enrolled students only"
 msgstr "僅限已購學員"
 
@@ -6305,7 +6305,7 @@ msgstr "等於"
 msgid "Error"
 msgstr "錯誤"
 
-#: js/src/components/user/UserTable/index.tsx:313
+#: js/src/components/user/UserTable/index.tsx:316
 #. %s: 預估筆數
 msgid "Estimated %s records to export. Confirm to export?"
 msgstr "預估將匯出 %s 筆紀錄，確認匯出？"
@@ -6314,7 +6314,7 @@ msgstr "預估將匯出 %s 筆紀錄，確認匯出？"
 msgid "Every"
 msgstr "每"
 
-#: js/src/components/course/SortableChapters/index.tsx:273
+#: js/src/components/course/SortableChapters/index.tsx:277
 msgid "Exceeded max depth, operation failed"
 msgstr "已超過最大層級，操作失敗"
 
@@ -6330,7 +6330,7 @@ msgstr "排除特定課程"
 msgid "Existing email content could not be parsed"
 msgstr "既有的 Email 內容無法解析"
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:98
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:101
 msgid "Existing user watch history will be deleted"
 msgstr "現有使用者觀看紀錄將被刪除"
 
@@ -6346,7 +6346,7 @@ msgstr "有效期限"
 msgid "Expiration date"
 msgstr "到期日"
 
-#: js/src/components/user/UserTable/index.tsx:421
+#: js/src/components/user/UserTable/index.tsx:423
 msgid "Expire date (applied to all selected)"
 msgstr "到期日（套用至所有勾選）"
 
@@ -6371,12 +6371,12 @@ msgstr "匯出批改用 CSV"
 msgid "Export single assignment CSV"
 msgstr "匯出單一作業 CSV"
 
-#: js/src/components/user/UserTable/index.tsx:308
-#: js/src/components/user/UserTable/index.tsx:377
+#: js/src/components/user/UserTable/index.tsx:311
+#: js/src/components/user/UserTable/index.tsx:379
 msgid "Export students as CSV"
 msgstr "匯出學員為 CSV"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:236
+#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:233
 msgid "Export students CSV"
 msgstr "匯出學員 CSV"
 
@@ -6404,7 +6404,7 @@ msgstr "外部連結 URL 與 CTA 按鈕文字將被隱藏但不刪除（切回�
 msgid "External Link URL is required"
 msgstr "外部連結網址為必填"
 
-#: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/index.tsx:90
+#: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/index.tsx:84
 msgid "External platform course: redirects to courses on other platforms (e.g., Hahow, Udemy); only the sales page is shown on this site."
 msgstr "外部平台課程：導向其他平台的課程（如 Hahow、Udemy），僅在本站展示銷售頁"
 
@@ -6448,20 +6448,20 @@ msgstr "新增講師失敗"
 msgid "Failed to add note"
 msgstr "新增備註失敗"
 
-#: js/src/components/user/GrantCourseAccess/index.tsx:62
+#: js/src/components/user/GrantCourseAccess/index.tsx:44
 msgid "Failed to add student"
 msgstr "新增學員失敗"
 
-#: js/src/components/user/UserTable/index.tsx:259
+#: js/src/components/user/UserTable/index.tsx:244
 msgid "Failed to add students to course"
 msgstr "加入學員到本課程失敗"
 
-#: js/src/components/product/UpdateBoundCourses/index.tsx:56
-#: js/src/components/user/ModifyCourseExpireDate/index.tsx:54
+#: js/src/components/product/UpdateBoundCourses/index.tsx:40
+#: js/src/components/user/ModifyCourseExpireDate/index.tsx:39
 msgid "Failed to batch modify expire date"
 msgstr "批次修改到期日失敗"
 
-#: js/src/components/product/BindCourses/index.tsx:54
+#: js/src/components/product/BindCourses/index.tsx:41
 msgid "Failed to bind courses"
 msgstr "綁定課程失敗"
 
@@ -6469,14 +6469,14 @@ msgstr "綁定課程失敗"
 msgid "Failed to check email templates for unparsable content"
 msgstr "檢查信件範本內容失敗"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:195
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:186
 #: js/src/utils/notificationMessages.ts:69
 msgid "Failed to create announcement"
 msgstr "建立公告失敗"
 
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:106
-msgid "Failed to create token, please try again"
-msgstr "建立 Token 失敗，請稍後再試"
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:93
+msgid "Failed to create token"
+msgstr "建立 Token 失敗"
 
 #: js/src/utils/notificationMessages.ts:87
 msgid "Failed to delete"
@@ -6489,6 +6489,14 @@ msgstr "刪除課程通行證失敗"
 #: js/src/utils/notificationMessages.ts:37
 msgid "Failed to delete bundle"
 msgstr "刪除銷售方案失敗"
+
+#: js/src/components/course/SortableChapters/index.tsx:173
+msgid "Failed to delete chapter"
+msgstr "刪除章節失敗"
+
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:67
+msgid "Failed to delete courses"
+msgstr "刪除課程失敗"
 
 #: js/src/utils/notificationMessages.ts:66
 msgid "Failed to delete note"
@@ -6511,7 +6519,7 @@ msgstr "停用課程通行證失敗"
 msgid "Failed to fetch %s API"
 msgstr "存取 %s API 失敗"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:128
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:98
 msgid "Failed to grant access pass"
 msgstr "發放通行證失敗"
 
@@ -6519,15 +6527,16 @@ msgstr "發放通行證失敗"
 msgid "Failed to load courses. Please try again."
 msgstr "課程載入失敗，請再試一次。"
 
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:207
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:186
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:216
 msgid "Failed to load token"
 msgstr "載入 Token 失敗"
 
-#: js/src/components/teacher/TeacherTable/BulkAction/RemoveRoleButton/index.tsx:103
+#: js/src/components/teacher/TeacherTable/BulkAction/RemoveRoleButton/index.tsx:66
 msgid "Failed to remove instructor role"
 msgstr "移除講師身分失敗"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:116
+#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:102
 msgid "Failed to remove students"
 msgstr "移除學員失敗"
 
@@ -6535,15 +6544,10 @@ msgstr "移除學員失敗"
 msgid "Failed to render email HTML. Save aborted to prevent data loss."
 msgstr "Email HTML 轉換失敗，已中止儲存以避免資料遺失。"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:153
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:142
 msgid "Failed to revoke access pass"
 msgstr "撤銷通行證失敗"
 
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:156
-msgid "Failed to revoke token, please try again"
-msgstr "撤銷 Token 失敗，請稍後再試"
-
-#: js/src/pages/admin/Settings/hooks/useSave.tsx:41
 #: js/src/utils/notificationMessages.ts:85
 msgid "Failed to save"
 msgstr "儲存失敗"
@@ -6572,28 +6576,36 @@ msgstr "儲存信件失敗"
 msgid "Failed to save instructor"
 msgstr "儲存講師失敗"
 
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:70
+msgid "Failed to save MCP settings"
+msgstr "儲存 MCP 設定失敗"
+
 #: js/src/utils/notificationMessages.ts:41
 msgid "Failed to save product"
 msgstr "儲存商品失敗"
 
-#: js/src/components/chapters/Assignments/hooks/index.ts:150
-#: js/src/components/course/SortableChapters/index.tsx:183
+#: js/src/pages/admin/Settings/hooks/useSave.tsx:26
+msgid "Failed to save settings"
+msgstr "儲存設定失敗"
+
+#: js/src/components/chapters/Assignments/hooks/index.ts:142
+#: js/src/components/course/SortableChapters/index.tsx:174
 msgid "Failed to save sort order"
 msgstr "儲存排序失敗"
 
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:79
-msgid "Failed to save, please try again later"
-msgstr "儲存失敗，請稍後再試"
+#: js/src/components/user/StudentEditModal/index.tsx:161
+msgid "Failed to save student data"
+msgstr "儲存學員資料失敗"
 
-#: js/src/components/emails/SendCondition/Specific.tsx:94
+#: js/src/components/emails/SendCondition/Specific.tsx:91
 msgid "Failed to schedule email"
 msgstr "排程信件失敗"
 
-#: js/src/components/emails/SendCondition/Specific.tsx:70
+#: js/src/components/emails/SendCondition/Specific.tsx:66
 msgid "Failed to send email"
 msgstr "寄送信件失敗"
 
-#: js/src/components/teacher/TeacherTable/BulkAction/ResetPassButton/index.tsx:50
+#: js/src/components/teacher/TeacherTable/BulkAction/ResetPassButton/index.tsx:36
 msgid "Failed to send password reset links"
 msgstr "傳送密碼重設連結失敗"
 
@@ -6601,20 +6613,20 @@ msgstr "傳送密碼重設連結失敗"
 msgid "Failed to submit assignment"
 msgstr "作業繳交失敗"
 
-#: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/index.tsx:71
-msgid "Failed to switch course type. Please try again later."
-msgstr "切換失敗，請稍後再試"
+#: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/hooks.ts:30
+msgid "Failed to switch course type"
+msgstr "切換課程類型失敗"
 
-#: js/src/components/product/UnbindCourses/index.tsx:52
+#: js/src/components/product/UnbindCourses/index.tsx:39
 msgid "Failed to unbind"
 msgstr "解除綁定失敗"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:173
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:166
 #: js/src/utils/notificationMessages.ts:70
 msgid "Failed to update announcement"
 msgstr "更新公告失敗"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:162
+#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:142
 msgid "Failed to update watch time limit"
 msgstr "更新觀看時間限制失敗"
 
@@ -6651,7 +6663,7 @@ msgstr "照範例檔填好，存成 CSV。"
 #: js/src/components/teacher/TeacherTable/Filter/index.tsx:108
 #: js/src/components/teacher/TeacherTable/index.tsx:148
 #: js/src/components/user/UserTable/Filter/index.tsx:71
-#: js/src/components/user/UserTable/index.tsx:364
+#: js/src/components/user/UserTable/index.tsx:366
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:131
 #: js/src/pages/admin/AccessPasses/List/index.tsx:151
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/Filter/index.tsx:160
@@ -6759,7 +6771,7 @@ msgstr "前往課程"
 msgid "Go to enable"
 msgstr "前往啟用"
 
-#: js/src/components/user/StudentEditModal/index.tsx:265
+#: js/src/components/user/StudentEditModal/index.tsx:262
 msgid "Go to legacy user edit interface"
 msgstr "前往傳統用戶編輯介面"
 
@@ -6780,11 +6792,11 @@ msgstr "批改結果"
 msgid "Grading saved"
 msgstr "批改結果已儲存"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:351
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:348
 msgid "Grant access pass"
 msgstr "發放通行證"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:267
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:264
 msgid "Granted at"
 msgstr "發放時間"
 
@@ -6794,7 +6806,7 @@ msgstr "發放時間"
 msgid "Granted courses"
 msgstr "已授權課程"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:214
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:211
 msgid "Granted manually"
 msgstr "手動發放"
 
@@ -6863,7 +6875,7 @@ msgstr "隱藏單一課程購買"
 msgid "Hide this course in the storefront listing"
 msgstr "在前台列表中隱藏此課程"
 
-#: js/src/components/course/SortableChapters/index.tsx:216
+#: js/src/components/course/SortableChapters/index.tsx:220
 msgid "Hold the ⋮⋮ handle and drag to nest it as a sub-chapter"
 msgstr "可以按住 ⋮⋮ 符號拖曳變成子母章節"
 
@@ -6883,11 +6895,11 @@ msgstr "匯入方式"
 msgid "How to use MCP →"
 msgstr "如何使用 MCP →"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:260
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:258
 msgid "HTML is supported. Power Editor integration is planned for a future iteration."
 msgstr "支援 HTML 格式。Power Editor 整合將於後續版本提供。"
 
-#: js/src/components/teacher/TeacherTable/BulkAction/RemoveRoleButton/index.tsx:15
+#: js/src/components/teacher/TeacherTable/BulkAction/RemoveRoleButton/index.tsx:17
 msgid "I am sure I want to remove these instructor roles"
 msgstr "我確定要移除這些講師的身分"
 
@@ -6899,7 +6911,7 @@ msgstr "我已複製，關閉"
 msgid "I know what I am doing"
 msgstr "我很清楚我在做什麼"
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:45
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:47
 msgid "I understand the impact, confirm delete"
 msgstr "我已了解影響範圍，確認刪除"
 
@@ -6920,7 +6932,7 @@ msgstr "若選擇跟隨訂閱，課程必須為訂閱型商品"
 msgid "If length is 0, duration will not be displayed on the frontend"
 msgstr "若長度為 0，前台將不顯示時長"
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:126
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:129
 msgid "If you understand the impact of deleting courses and still want to delete them, please type the following in the input box below:"
 msgstr "如果您了解刪除課程的影響仍要刪除，請在下方輸入框輸入以下文字："
 
@@ -6946,12 +6958,12 @@ msgstr "運送中"
 msgid "In trash"
 msgstr "在垃圾桶中"
 
-#: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/index.tsx:108
+#: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/index.tsx:102
 #: js/src/pages/admin/Courses/List/CreateCourseButton/index.tsx:51
 msgid "In-site course"
 msgstr "站內課程"
 
-#: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/index.tsx:84
+#: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/index.tsx:78
 msgid "In-site course: courses watched directly on this site, with chapter/video/student management."
 msgstr "站內課程：在本站直接觀看的課程，包含章節、影片與學員管理"
 
@@ -7026,7 +7038,7 @@ msgstr "項目"
 msgid "Items sold"
 msgstr "已售出數量"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:309
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:306
 msgid "Its expiration is tied to a real subscription, so it cannot be granted manually. Students get it by purchasing the subscription product."
 msgstr "它的到期時間綁定一張真實訂閱，因此無法手動發放；學員需購買訂閱商品才能取得。"
 
@@ -7109,17 +7121,17 @@ msgstr "留空 = 選擇所有章節"
 msgid "Leave empty = select all courses"
 msgstr "留空 = 選擇所有課程"
 
-#: js/src/components/user/UserTable/index.tsx:426
+#: js/src/components/user/UserTable/index.tsx:428
 msgid "Leave empty for permanent access"
 msgstr "留空代表永久開通"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:287
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:285
 msgid "Leave empty for permanent display. Must be later than the start time."
 msgstr "留空代表永久顯示。必須晚於起始時間。"
 
-#: js/src/components/user/GrantCourseAccess/index.tsx:76
+#: js/src/components/user/GrantCourseAccess/index.tsx:75
 #: js/src/components/user/ModifyCourseExpireDate/index.tsx:70
-#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:214
+#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:211
 msgid "Leave empty for unlimited"
 msgstr "留空表示無限制"
 
@@ -7167,7 +7179,7 @@ msgstr "載入討論中..."
 msgid "Loading failed"
 msgstr "載入失敗"
 
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:199
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:205
 msgid "Loading token…"
 msgstr "載入 Token 中…"
 
@@ -7223,7 +7235,7 @@ msgstr "MCP 預設為唯讀模式。開啟下方開關後，AI 才能透過 MCP 
 msgid "MCP permission control"
 msgstr "MCP 權限控制"
 
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:72
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:81
 msgid "MCP settings saved"
 msgstr "MCP 設定已儲存"
 
@@ -7278,10 +7290,10 @@ msgstr "手機 CTA：若只有一個課程，會直接加入課程並前往結�
 msgid "Modified date"
 msgstr "修改日期"
 
-#: js/src/components/product/UpdateBoundCourses/index.tsx:75
+#: js/src/components/product/UpdateBoundCourses/index.tsx:74
 #: js/src/components/user/ModifyCourseExpireDate/index.tsx:84
-#: js/src/components/user/UserTable/index.tsx:479
-#: js/src/components/user/UserTable/index.tsx:513
+#: js/src/components/user/UserTable/index.tsx:481
+#: js/src/components/user/UserTable/index.tsx:515
 msgid "Modify expire date"
 msgstr "修改到期日"
 
@@ -7313,7 +7325,7 @@ msgstr "更多篩選條件"
 msgid "Move down"
 msgstr "下移"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:227
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:226
 msgid "Move this announcement to trash?"
 msgstr "確定要將這則公告移到垃圾桶嗎？"
 
@@ -7418,7 +7430,7 @@ msgstr[0] "下個章節將在 %d 秒後自動播放"
 msgid "No access pass"
 msgstr "無通行證"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:281
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:280
 msgid "No announcements yet. Click \"Add announcement\" to create one."
 msgstr "尚無公告，點擊「新增公告」發佈第一則課程動態。"
 
@@ -7459,7 +7471,7 @@ msgstr "目前無紀錄"
 msgid "No reviews yet"
 msgstr "尚無評論"
 
-#: js/src/components/user/UserTable/index.tsx:319
+#: js/src/components/user/UserTable/index.tsx:322
 msgid "No student data under current filter conditions"
 msgstr "目前篩選條件下無學員資料"
 
@@ -7591,12 +7603,12 @@ msgstr "僅支援 video/mp4 格式的檔案"
 msgid "OO units remaining"
 msgstr "剩餘 OO 件"
 
-#: js/src/components/course/SortableChapters/index.tsx:316
+#: js/src/components/course/SortableChapters/index.tsx:320
 #: js/src/pages/admin/Emails/List/Table/DeleteButton/index.tsx:36
 msgid "Oops, something went wrong, please try again"
 msgstr "糟糕，發生錯誤，請再試一次"
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:66
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:70
 msgid "Oops, something went wrong. Please try again"
 msgstr "糟糕，發生錯誤，請再試一次"
 
@@ -7629,7 +7641,7 @@ msgstr "運算子"
 msgid "or"
 msgstr "或"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:227
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:224
 msgid "Order"
 msgstr "訂單"
 
@@ -7690,7 +7702,7 @@ msgstr "密碼"
 msgid "Password is required"
 msgstr "請輸入密碼"
 
-#: js/src/components/teacher/TeacherTable/BulkAction/ResetPassButton/index.tsx:37
+#: js/src/components/teacher/TeacherTable/BulkAction/ResetPassButton/index.tsx:43
 msgid "Password reset links sent successfully"
 msgstr "已成功傳送密碼重設連結"
 
@@ -7725,7 +7737,7 @@ msgstr "待審核"
 msgid "people"
 msgstr "人"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:212
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:211
 msgid "Permanently delete this announcement?"
 msgstr "確定要永久刪除這則公告嗎？"
 
@@ -7761,7 +7773,7 @@ msgstr "請輸入有效的網址（必須以 http:// 或 https:// 開頭）"
 msgid "Please enter access pass name"
 msgstr "請輸入通行證名稱"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:250
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:248
 msgid "Please enter announcement title"
 msgstr "請輸入公告標題"
 
@@ -7793,7 +7805,7 @@ msgstr "請輸入作業標題"
 msgid "Please enter the bundle name"
 msgstr "請輸入銷售方案名稱"
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:136
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:139
 msgid "Please enter the text above"
 msgstr "請輸入上方文字"
 
@@ -7806,7 +7818,7 @@ msgstr "請輸入您的 email"
 msgid "Please enter your thoughts"
 msgstr "請輸入您的想法"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:247
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:246
 msgid "Please save the course before adding announcements"
 msgstr "請先儲存課程後再新增公告"
 
@@ -7853,6 +7865,13 @@ msgstr "請選擇字幕語言"
 #: inc/assets/src/events/comment/components/SliderCaptcha.ts:50
 msgid "Please try again"
 msgstr "請再試一次"
+
+#: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/hooks.ts:33
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:74
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:149
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:97
+msgid "Please try again later"
+msgstr "請稍後再試"
 
 #: js/src/components/teacher/TeacherTable/BulkAction/RemoveRoleButton/index.tsx:153
 msgid "Please type the confirmation text above"
@@ -7969,7 +7988,7 @@ msgstr "商品變體"
 msgid "Products"
 msgstr "商品"
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:113
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:116
 msgid "Products linked to the courses will no longer be linked"
 msgstr "綁定課程的商品將不再被綁定"
 
@@ -7978,23 +7997,23 @@ msgstr "綁定課程的商品將不再被綁定"
 msgid "Progress"
 msgstr "進度"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:308
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:170
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:306
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:169
 msgid "Public (everyone)"
 msgstr "公開（所有人）"
 
 #: js/src/components/chapters/Edit.tsx:90
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:234
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:232
 msgid "Publish"
 msgstr "發布"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:285
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:180
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:283
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:179
 msgid "Publish end time"
 msgstr "發佈結束時間"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:269
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:173
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:267
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:172
 msgid "Publish start time"
 msgstr "發佈起始時間"
 
@@ -8106,9 +8125,9 @@ msgstr "原價"
 msgid "Remove"
 msgstr "移除"
 
-#: js/src/components/user/RemoveCourseAccess/index.tsx:73
-#: js/src/components/user/UserTable/index.tsx:486
-#: js/src/components/user/UserTable/index.tsx:512
+#: js/src/components/user/RemoveCourseAccess/index.tsx:72
+#: js/src/components/user/UserTable/index.tsx:488
+#: js/src/components/user/UserTable/index.tsx:514
 msgid "Remove course"
 msgstr "移除課程"
 
@@ -8117,7 +8136,7 @@ msgstr "移除課程"
 msgid "Remove instructor role"
 msgstr "移除講師角色"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:248
+#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:245
 msgid "Remove student access"
 msgstr "移除學員權限"
 
@@ -8164,7 +8183,7 @@ msgstr "留言需要審核"
 msgid "Reset"
 msgstr "重設"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:209
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:208
 msgid "Restore"
 msgstr "還原"
 
@@ -8172,12 +8191,12 @@ msgstr "還原"
 msgid "Review student submissions across courses, grade them and reply to questions."
 msgstr "跨課程查看學員繳交的作業、批改並回覆學員的提問。"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:291
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:288
 #: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:47
 msgid "Revoke"
 msgstr "撤銷"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:280
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:277
 msgid "Revoke this access pass?"
 msgstr "確定撤銷這張通行證？"
 
@@ -8267,7 +8286,7 @@ msgid "Sales volume (top 80%)"
 msgstr "銷售量（前 80%）"
 
 #: js/src/components/chapters/Assignments/AssignmentFormModal.tsx:131
-#: js/src/components/user/StudentEditModal/index.tsx:219
+#: js/src/components/user/StudentEditModal/index.tsx:216
 #: js/src/hooks/useUserFormDrawer.tsx:171
 #: js/src/pages/admin/AccessPasses/Edit/index.tsx:123
 #: js/src/pages/admin/Courses/Edit/index.tsx:356
@@ -8277,7 +8296,7 @@ msgstr "銷售量（前 80%）"
 msgid "Save"
 msgstr "儲存"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:227
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:225
 msgid "Save as draft"
 msgstr "儲存為草稿"
 
@@ -8297,22 +8316,22 @@ msgstr "儲存信件"
 msgid "Save grading result"
 msgstr "儲存批改結果"
 
-#: js/src/pages/admin/Settings/hooks/useSave.tsx:27
+#: js/src/pages/admin/Settings/hooks/useSave.tsx:33
 #: js/src/utils/notificationMessages.ts:84
 msgid "Saved successfully"
 msgstr "儲存成功"
 
-#: js/src/components/chapters/Assignments/hooks/index.ts:131
-#: js/src/components/course/SortableChapters/index.tsx:157
+#: js/src/components/chapters/Assignments/hooks/index.ts:132
+#: js/src/components/course/SortableChapters/index.tsx:158
 msgid "Saving sort order..."
 msgstr "儲存排序中..."
 
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:59
-#: js/src/pages/admin/Settings/hooks/useSave.tsx:13
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:60
+#: js/src/pages/admin/Settings/hooks/useSave.tsx:15
 msgid "Saving..."
 msgstr "儲存中..."
 
-#: js/src/components/emails/SendCondition/Specific.tsx:137
+#: js/src/components/emails/SendCondition/Specific.tsx:140
 msgid "Schedule send"
 msgstr "排程寄送"
 
@@ -8387,7 +8406,7 @@ msgstr "選擇章節"
 
 #: js/src/components/emails/SendCondition/Condition.tsx:216
 #: js/src/components/teacher/TeacherTable/Filter/index.tsx:84
-#: js/src/components/user/UserTable/index.tsx:530
+#: js/src/components/user/UserTable/index.tsx:532
 msgid "Select course"
 msgstr "選擇課程"
 
@@ -8408,11 +8427,11 @@ msgstr "選擇商品"
 msgid "Select role"
 msgstr "選擇角色"
 
-#: js/src/components/emails/SendCondition/Specific.tsx:121
+#: js/src/components/emails/SendCondition/Specific.tsx:124
 msgid "Select send time"
 msgstr "選擇寄送時間"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:348
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:345
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/index.tsx:63
 msgid "Select students"
 msgstr "選取學員"
@@ -8421,7 +8440,7 @@ msgstr "選取學員"
 msgid "Select students to add"
 msgstr "選取要加入的學員"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:323
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:320
 msgid "Select students to grant"
 msgstr "選擇要發放的學員"
 
@@ -8429,11 +8448,11 @@ msgstr "選擇要發放的學員"
 msgid "Select the assignment to export"
 msgstr "選擇要匯出的作業"
 
-#: js/src/components/emails/SendCondition/Specific.tsx:163
+#: js/src/components/emails/SendCondition/Specific.tsx:166
 msgid "Select users"
 msgstr "選擇用戶"
 
-#: js/src/components/emails/SendCondition/Specific.tsx:110
+#: js/src/components/emails/SendCondition/Specific.tsx:113
 msgid "Select users to send"
 msgstr "選擇要寄送的用戶"
 
@@ -8453,7 +8472,7 @@ msgstr "稍後寄送"
 msgid "Send manually to specific users"
 msgstr "手動寄送給特定用戶"
 
-#: js/src/components/emails/SendCondition/Specific.tsx:155
+#: js/src/components/emails/SendCondition/Specific.tsx:158
 msgid "Send now"
 msgstr "立即寄送"
 
@@ -8470,7 +8489,7 @@ msgstr "傳送密碼重設連結"
 msgid "Send password reset links (%s)"
 msgstr "批次傳送密碼重設連結 (%s)"
 
-#: js/src/components/emails/SendCondition/Specific.tsx:141
+#: js/src/components/emails/SendCondition/Specific.tsx:144
 msgid "Send time is approximate, not 100% accurate, depending on system load"
 msgstr "寄送時間為估計值，並非 100% 準確，會依系統負載而定"
 
@@ -8602,12 +8621,12 @@ msgstr "顯示問答"
 msgid "Show reviews"
 msgstr "顯示評論"
 
-#: js/src/components/user/UserTable/index.tsx:466
+#: js/src/components/user/UserTable/index.tsx:468
 #: js/src/components/user/UserTable/SelectedUser/index.tsx:44
 msgid "Show selected users"
 msgstr "顯示已選用戶"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:261
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:260
 msgid "Show timely announcements above the course tabs on the sales page."
 msgstr "在銷售頁的課程 Tab 上方顯示時效性公告。"
 
@@ -8645,7 +8664,7 @@ msgstr "簡單商品"
 msgid "Simple subscription"
 msgstr "簡單訂閱"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:271
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:269
 msgid "Site time zone is used. Future date triggers scheduled publish."
 msgstr "使用站台時區。設定為未來時間將觸發預約發佈。"
 
@@ -8685,12 +8704,12 @@ msgstr "排序順序"
 msgid "Sort order saved"
 msgstr "已儲存排序"
 
-#: js/src/components/chapters/Assignments/hooks/index.ts:144
-#: js/src/components/course/SortableChapters/index.tsx:175
+#: js/src/components/chapters/Assignments/hooks/index.ts:149
+#: js/src/components/course/SortableChapters/index.tsx:183
 msgid "Sort order saved successfully"
 msgstr "排序順序已成功儲存"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:261
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:258
 msgid "Source"
 msgstr "來源"
 
@@ -8738,7 +8757,7 @@ msgstr "縣市"
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:94
 #: js/src/pages/admin/AccessPasses/List/index.tsx:102
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:83
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:144
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:143
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:67
 #: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:32
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:31
@@ -8789,14 +8808,14 @@ msgid "Store-wide threshold (%s)"
 msgstr "全店門檻 (%s)"
 
 #: js/src/components/user/UserTable/hooks/useColumns.tsx:59
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:242
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:239
 #: js/src/pages/admin/Assignments/components/SubmissionThread.tsx:61
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:34
-#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:267
+#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:264
 msgid "Student"
 msgstr "學員"
 
-#: js/src/components/user/GrantCourseAccess/index.tsx:46
+#: js/src/components/user/GrantCourseAccess/index.tsx:51
 msgid "Student added successfully"
 msgstr "學員新增成功"
 
@@ -8812,7 +8831,7 @@ msgstr "學員 Email；沒有帳號會自動建立並寄設定密碼信"
 msgid "Student overview"
 msgstr "學生背景資料"
 
-#: js/src/components/user/RemoveCourseAccess/index.tsx:41
+#: js/src/components/user/RemoveCourseAccess/index.tsx:46
 msgid "Student removed successfully"
 msgstr "學員移除成功"
 
@@ -8836,7 +8855,7 @@ msgstr "繳交詳情"
 msgid "Submitted at"
 msgstr "繳交時間"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:237
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:234
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:223
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/utils/index.tsx:25
 msgid "Subscription"
@@ -8858,7 +8877,7 @@ msgstr "字幕管理"
 msgid "Success"
 msgstr "成功"
 
-#: js/src/components/teacher/TeacherTable/BulkAction/RemoveRoleButton/index.tsx:84
+#: js/src/components/teacher/TeacherTable/BulkAction/RemoveRoleButton/index.tsx:90
 #. %d: 已移除講師身分的用戶數
 msgid "Successfully removed instructor role for %d users"
 msgstr "已成功移除 %d 位用戶的講師身分"
@@ -8920,11 +8939,11 @@ msgstr "銷售方案名稱上方的紅色小字"
 msgid "The saved content is corrupted and cannot be displayed. Saving now will NOT overwrite the original data unless you edit the content below. Please contact support if you need to recover it."
 msgstr "已儲存的內容已損壞、無法顯示。在您實際編輯下方內容之前，現在儲存「不會」覆寫原始資料。如需復原請聯繫支援。"
 
-#: js/src/components/user/UserTable/index.tsx:538
+#: js/src/components/user/UserTable/index.tsx:540
 msgid "The selected users have no courses in common"
 msgstr "勾選的用戶沒有共同的課程"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:281
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:278
 msgid "The student loses access covered by this pass only. Courses they bought separately are not affected."
 msgstr "學員只會失去這張通行證涵蓋的觀看權，單獨購買的課程不受影響。"
 
@@ -8940,7 +8959,7 @@ msgstr "這些信件範本可能無法在編輯器中開啟，或寄出時格式
 msgid "These records reflect the instructor&apos;s own purchase history."
 msgstr "此處顯示的是講師本人的購買紀錄"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:305
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:302
 msgid "This access pass follows a subscription"
 msgstr "這張通行證跟隨訂閱"
 
@@ -9109,7 +9128,7 @@ msgstr "無法載入字型檔案"
 msgid "Unable to read PDF file"
 msgstr "無法讀取 PDF 檔案"
 
-#: js/src/components/product/UnbindCourses/index.tsx:74
+#: js/src/components/product/UnbindCourses/index.tsx:73
 msgid "Unbind"
 msgstr "解除綁定"
 
@@ -9157,7 +9176,7 @@ msgstr "到 2025-01-01 20:00"
 msgid "Until cancelled"
 msgstr "直到取消為止"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:226
+#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:223
 msgid "Update watch time limit"
 msgstr "更新觀看時間限制"
 
@@ -9186,11 +9205,11 @@ msgstr "請使用 %1$s 換行，不要用 %2$s"
 msgid "Use <br /> for line breaks"
 msgstr "請使用 <br /> 換行"
 
-#: js/src/components/user/UserTable/index.tsx:450
+#: js/src/components/user/UserTable/index.tsx:452
 msgid "user"
 msgstr "用戶"
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:104
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:107
 msgid "User comments and reviews on courses will be deleted"
 msgstr "用戶在課程上的留言與評論將會被刪除"
 
@@ -9214,7 +9233,7 @@ msgstr "用戶名稱為必填"
 msgid "Users must meet both conditions \"Purchased course\" and \"Not yet reviewed this course\" to review the course"
 msgstr "用戶必須同時符合「已購買課程」與「尚未評論此課程」兩個條件，才能評論該課程"
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:92
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:95
 msgid "Users who purchased the courses will no longer have access"
 msgstr "已購買課程的用戶將無法再存取"
 
@@ -9286,8 +9305,8 @@ msgstr "虛擬商品"
 msgid "Virtual products are intangible and do not require shipping."
 msgstr "虛擬商品為無形商品，不需要設定運送資訊。"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:302
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:164
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:300
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:163
 msgid "Visibility"
 msgstr "可見性"
 
@@ -9307,7 +9326,7 @@ msgstr "觀看時長"
 msgid "Watch time limit"
 msgstr "觀看時間限制"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:146
+#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:149
 msgid "Watch time limit updated successfully"
 msgstr "觀看時間限制更新成功"
 
@@ -9446,7 +9465,7 @@ msgstr "年初至今"
 msgid "Yes, and notify customer"
 msgstr "是，並通知顧客"
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:21
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:23
 msgid "Yes, nothing can stop me, I want to delete these courses"
 msgstr "是的，沒有什麼能阻止我，我要刪除這些課程"
 

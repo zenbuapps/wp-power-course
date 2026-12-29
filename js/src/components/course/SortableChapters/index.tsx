@@ -18,6 +18,7 @@ import { useState, useEffect, memo } from 'react'
 import { ChapterEdit } from '@/components/chapters'
 import { FloatingBatchBar, PopconfirmDelete } from '@/components/general'
 import { TChapterRecord } from '@/pages/admin/Courses/List/types'
+import { getErrorNotification } from '@/utils'
 
 import AddChapters from './AddChapters'
 import NodeRender from './NodeRender'
@@ -166,6 +167,13 @@ const SortableChaptersComponent = ({
 					from_tree,
 					to_tree,
 				},
+				// 單筆刪除也走這支 API，標題要寫明是哪個操作失敗
+				errorNotification: getErrorNotification(
+					deletedIds.length
+						? __('Failed to delete chapter', 'power-course')
+						: __('Failed to save sort order', 'power-course'),
+					{ key: 'chapter-sorting', loadingKey: 'chapter-sorting' }
+				),
 			},
 			{
 				onSuccess: () => {
@@ -177,12 +185,8 @@ const SortableChaptersComponent = ({
 					})
 				},
 				onError: () => {
-					// 【Issue #216 Q4】排序失敗時顯示紅色錯誤通知，
-					// 並把章節順序還原為拖曳前的 originTree，避免使用者誤以為已成功
-					message.error({
-						content: __('Failed to save sort order', 'power-course'),
-						key: 'chapter-sorting',
-					})
+					// 【Issue #216 Q4】排序失敗時把章節順序還原為拖曳前的 originTree，
+					// 避免使用者誤以為已成功（錯誤通知由 errorNotification 顯示）
 					setTreeData(originTree)
 				},
 				onSettled: () => {

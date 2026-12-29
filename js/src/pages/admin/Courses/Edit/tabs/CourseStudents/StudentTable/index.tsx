@@ -30,6 +30,7 @@ import { TUserRecord } from '@/components/user/types'
 import HistoryDrawer from '@/components/user/UserTable/HistoryDrawer'
 import useColumns from '@/components/user/UserTable/hooks/useColumns'
 import { useEnv } from '@/hooks'
+import { getErrorNotification } from '@/utils'
 
 import AddOtherCourse from '../AddOtherCourse'
 
@@ -97,6 +98,10 @@ const StudentTable = () => {
 						'Content-Type': 'multipart/form-data;',
 					},
 				},
+				errorNotification: getErrorNotification(
+					__('Failed to remove students', 'power-course'),
+					{ key: 'remove-students' }
+				),
 			},
 			{
 				onSuccess: () => {
@@ -110,12 +115,6 @@ const StudentTable = () => {
 						invalidates: ['list'],
 					})
 					setSelectedRowKeys([])
-				},
-				onError: () => {
-					message.error({
-						content: __('Failed to remove students', 'power-course'),
-						key: 'remove-students',
-					})
 				},
 			}
 		)
@@ -139,6 +138,10 @@ const StudentTable = () => {
 						'Content-Type': 'multipart/form-data;',
 					},
 				},
+				errorNotification: getErrorNotification(
+					__('Failed to update watch time limit', 'power-course'),
+					{ key: 'update-students' }
+				),
 			},
 			{
 				onSuccess: () => {
@@ -156,12 +159,6 @@ const StudentTable = () => {
 					})
 					setSelectedRowKeys([])
 					setTime(undefined)
-				},
-				onError: () => {
-					message.error({
-						content: __('Failed to update watch time limit', 'power-course'),
-						key: 'update-students',
-					})
 				},
 			}
 		)
@@ -207,7 +204,8 @@ const StudentTable = () => {
 				/>
 			</div>
 
-			<div className="mb-4 flex justify-between gap-4">
+			{/* 手機改上下兩排，樣式見 styles/student-table.css（Issue #433） */}
+			<div className="pc-student-toolbar mb-4">
 				<Space.Compact>
 					<DatePicker
 						value={time}
@@ -226,13 +224,8 @@ const StudentTable = () => {
 						{__('Update watch time limit', 'power-course')}
 					</Button>
 				</Space.Compact>
-				<div>
-					<Button
-						color="primary"
-						variant="filled"
-						className="mr-2"
-						onClick={handleExport}
-					>
+				<div className="pc-student-toolbar__actions">
+					<Button color="primary" variant="filled" onClick={handleExport}>
 						{__('Export students CSV', 'power-course')}
 					</Button>
 					<PopconfirmDelete
