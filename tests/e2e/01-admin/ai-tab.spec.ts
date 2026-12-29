@@ -59,4 +59,66 @@ test.describe('AI 設定 Tab（Issue #217）', () => {
 		await expect(link).toHaveAttribute('href', /mcp\.zh-TW\.md/)
 		await expect(link).toHaveAttribute('target', '_blank')
 	})
+
+	// Issue #438：頁首唯一一顆儲存要能存 AI 權限，且與其他頁籤互不影響
+	test('只有一顆儲存、存得進 AI 權限、儲存後停在原頁籤', async ({ page }) => {
+		const save = page.getByRole('button', { name: /^(儲\s*存|Save)$/ })
+		const pane = page.locator('.ant-tabs-tabpane-active')
+		const switches = pane.locator('.ant-switch')
+		const saveAndWait = async (endpoint: RegExp) => {
+			const response = page.waitForResponse(
+				(res) =>
+					endpoint.test(res.url()) && res.request().method() === 'POST',
+			)
+			await save.click()
+			expect((await response).status()).toBe(200)
+		}
+
+		await navigateToAdmin(page, '/settings')
+		await waitForFormLoaded(page)
+		await clickTab(page, 'AI')
+		await expect(switches).toHaveCount(2)
+		await expect(save).toHaveCount(1)
+		await expect(save).toBeDisabled()
+
+		await switches.nth(0).click()
+		await expect(pane.getByText(/有未儲存的變更|Unsaved changes/)).toBeVisible()
+		await saveAndWait(/power-course\/mcp\/settings/)
+		await expect(save).toBeDisabled()
+
+		try {
+			await page.reload()
+			await expect(page.getByRole('tab', { name: 'AI' })).toHaveAttribute(
+				'aria-selected',
+				'true',
+			)
+			await expect(switches.nth(0)).toBeChecked()
+			await expect(switches.nth(1)).not.toBeChecked()
+
+			// 其他頁籤：不送 AI 權限的請求，儲存後停在原頁籤
+			await clickTab(page, '外觀設定')
+			const mcpPosts: string[] = []
+			page.on('request', (req) => {
+				if (req.method() === 'POST' && /mcp\/settings/.test(req.url())) {
+					mcpPosts.push(req.url())
+				}
+			})
+			const reloaded = page.waitForEvent('load')
+			await saveAndWait(/power-course\/settings/)
+			await reloaded
+			await expect(page.getByRole('tab', { name: '外觀設定' })).toHaveAttribute(
+				'aria-selected',
+				'true',
+			)
+			expect(mcpPosts).toHaveLength(0)
+		} finally {
+			// 還原成預設的停用
+			await clickTab(page, 'AI')
+			await expect(switches.nth(0)).toBeChecked()
+			await switches.nth(0).click()
+			await saveAndWait(/power-course\/mcp\/settings/)
+		}
+		await page.reload()
+		await expect(switches.nth(0)).not.toBeChecked()
+	})
 })

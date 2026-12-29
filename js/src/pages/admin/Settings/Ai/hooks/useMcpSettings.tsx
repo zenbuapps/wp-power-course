@@ -18,12 +18,16 @@ type TSettingsResponse = {
  *
  * 此 hook 服務 Settings > AI tab，讀寫 MCP settings 中的
  * allow_update / allow_delete flag。MCP 後台管理 tab 已移除。
+ *
+ * @param options         選項
+ * @param options.enabled 是否發出請求；端點僅限 admin，未開啟 AI 頁籤時不需要請求
  */
-export const useMcpSettings = () => {
+export const useMcpSettings = ({ enabled = true } = {}) => {
 	const apiUrl = useApiUrl('power-course')
 	const queryResult = useCustom<TSettingsResponse>({
 		url: `${apiUrl}/mcp/settings`,
 		method: 'get',
+		queryOptions: { enabled },
 	})
 
 	const settings: TMcpSettings = queryResult.data?.data?.data ?? {

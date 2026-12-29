@@ -1,11 +1,13 @@
 import { __ } from '@wordpress/i18n'
 import { Form, Button, Tabs, TabsProps, Spin, theme } from 'antd'
-import { lazy, memo, Suspense } from 'react'
+import { lazy, memo, Suspense, useRef } from 'react'
+import { useSearchParams } from 'react-router'
 
 import { PageTitle } from '@/components/general'
 import { useStickyTop } from '@/hooks'
 import { IS_ADMIN } from '@/utils/env'
 
+import { TAiPermission, useAiPermission } from './Ai/hooks/useAiPermission'
 import Appearance from './Appearance'
 import AutoGrant from './AutoGrant'
 import General from './General'
@@ -14,7 +16,7 @@ import useSettings from './hooks/useSettings'
 
 const AiTab = lazy(() => import('./Ai'))
 
-const AiTabLoader = () => (
+const AiTabLoader = ({ permission }: { permission: TAiPermission }) => (
 	<Suspense
 		fallback={
 			<div className="flex justify-center py-16">
@@ -22,7 +24,7 @@ const AiTabLoader = () => (
 			</div>
 		}
 	>
-		<AiTab />
+		<AiTab permission={permission} />
 	</Suspense>
 )
 
@@ -38,12 +40,15 @@ const AiTabLoader = () => (
  * 而不是再寫一份 `IS_ADMIN` 條件 push，避免兩條判定路徑分歧。
  * 範例：`<RoleGate capability="admin"><SecretTab /></RoleGate>`
  */
-const getItems = (): TabsProps['items'] => {
+const getItems = (permission: TAiPermission) => {
 	const items: NonNullable<TabsProps['items']> = [
 		{
 			key: 'general',
 			label: __('General settings', 'power-course'),
 			children: <General />,
+			// 從其他頁籤開啟頁面時也要掛載：儲存只送出已掛載的欄位，
+			// 強制掛載讓送出的欄位與原本「一律先開啟一般設定」時相同（#438）
+			forceRender: true,
 		},
 		{
 			key: 'appearance',
@@ -61,12 +66,14 @@ const getItems = (): TabsProps['items'] => {
 		items.push({
 			key: 'ai',
 			label: __('AI', 'power-course'),
-			children: <AiTabLoader />,
+			children: <AiTabLoader permission={permission} />,
 		})
 	}
 
 	return items
 }
+
+const DEFAULT_TAB = 'general'
 
 const Settings = () => {
 	const [form] = Form.useForm()
@@ -75,6 +82,20 @@ const Settings = () => {
 	const { isLoading: isGetLoading } = useSettings({ form })
 	const stickyTop = useStickyTop()
 	const { token } = theme.useToken()
+
+	// 目前頁籤記在網址（?tab=），儲存後重新整理頁面仍停在原頁籤（#438）
+	const [searchParams, setSearchParams] = useSearchParams()
+	const tab = searchParams.get('tab')
+	const isAiTab = IS_ADMIN && tab === 'ai'
+	// 打開過 AI 頁籤才載入 AI 權限；切走後維持 true，避免切回來時重新載入、清掉未儲存的變更
+	const aiOpened = useRef(false)
+	aiOpened.current ||= isAiTab
+	const aiPermission = useAiPermission({ enabled: aiOpened.current })
+
+	const items = getItems(aiPermission)
+	const activeKey = items.some(({ key }) => key === tab)
+		? (tab as string)
+		: DEFAULT_TAB
 
 	return (
 		<Form layout="vertical" form={form} onFinish={handleSave}>
@@ -95,16 +116,22 @@ const Settings = () => {
 						'power-course'
 					)}
 				/>
+				{/* AI 權限走獨立端點，不送出外層表單；其他頁籤則不會動到 AI 權限（#438） */}
 				<Button
 					type="primary"
-					htmlType="submit"
-					loading={isSaveLoading}
-					disabled={isGetLoading}
+					htmlType={isAiTab ? 'button' : 'submit'}
+					onClick={isAiTab ? aiPermission.handleSave : undefined}
+					loading={isAiTab ? aiPermission.isSaving : isSaveLoading}
+					disabled={isAiTab ? !aiPermission.isDirty : isGetLoading}
 				>
 					{__('Save', 'power-course')}
 				</Button>
 			</div>
-			<Tabs defaultActiveKey="general" items={getItems()} />
+			<Tabs
+				activeKey={activeKey}
+				onChange={(key) => setSearchParams({ tab: key }, { replace: true })}
+				items={items}
+			/>
 		</Form>
 	)
 }

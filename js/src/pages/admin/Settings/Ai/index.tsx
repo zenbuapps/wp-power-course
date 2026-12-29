@@ -1,10 +1,8 @@
 import { __ } from '@wordpress/i18n'
-import { Alert, Button, Card, Space, Spin } from 'antd'
-import { memo, useCallback, useEffect, useState } from 'react'
+import { Alert, Card, Spin } from 'antd'
+import { memo } from 'react'
 
-import { TMcpSettings } from '@/types/mcp'
-
-import { useMcpSettings, useSaveMcpSettings } from './hooks/useMcpSettings'
+import type { TAiPermission } from './hooks/useAiPermission'
 import { PermissionControl } from './PermissionControl'
 import { TokensList } from './Tokens'
 
@@ -14,62 +12,18 @@ import { TokensList } from './Tokens'
  * 集中管理 AI 相關功能的安全設定，目前提供：
  *  - MCP 權限控制（允許修改 / 允許刪除）
  *
- * 採用與 MCP Tab 相同的「獨立 form / 自帶 Save 按鈕」模式，不依賴外層 Form。
- * 兩個 Tab 共用同一個 pc_mcp_settings option，但後端 POST 為 PATCH 語意，
- * 各 Tab 各自 Save 不會互相覆蓋對方的欄位。
+ * 編輯狀態由設定頁持有（useAiPermission），由頁首唯一一顆「儲存」送出（Issue #438）。
  */
-const Ai = () => {
-	const { settings, isLoading, isFetching, refetch } = useMcpSettings()
-	const { save, isLoading: isSaving } = useSaveMcpSettings()
-
-	const [allowUpdate, setAllowUpdate] = useState<boolean>(false)
-	const [allowDelete, setAllowDelete] = useState<boolean>(false)
-	const [isDirty, setIsDirty] = useState<boolean>(false)
-
-	useEffect(() => {
-		if (isFetching) {
-			return
-		}
-		setAllowUpdate(settings.allow_update ?? false)
-		setAllowDelete(settings.allow_delete ?? false)
-		setIsDirty(false)
-	}, [isFetching, settings.allow_update, settings.allow_delete])
-
-	const handleAllowUpdateChange = useCallback((next: boolean) => {
-		setAllowUpdate(next)
-		setIsDirty(true)
-	}, [])
-
-	const handleAllowDeleteChange = useCallback((next: boolean) => {
-		setAllowDelete(next)
-		setIsDirty(true)
-	}, [])
-
-	const handleSave = useCallback(() => {
-		// 一併送出 enabled / enabled_categories / rate_limit 已知值，
-		// 防止未來後端改為 PUT 全替換語意時破裂
-		const values: TMcpSettings = {
-			enabled: settings.enabled,
-			enabled_categories: settings.enabled_categories,
-			...(typeof settings.rate_limit === 'number'
-				? { rate_limit: settings.rate_limit }
-				: {}),
-			allow_update: allowUpdate,
-			allow_delete: allowDelete,
-		}
-		save(values, () => {
-			setIsDirty(false)
-			refetch()
-		})
-	}, [
+const Ai = ({ permission }: { permission: TAiPermission }) => {
+	const {
 		allowUpdate,
 		allowDelete,
-		settings.enabled,
-		settings.enabled_categories,
-		settings.rate_limit,
-		save,
-		refetch,
-	])
+		isLoading,
+		isSaving,
+		isDirty,
+		handleAllowUpdateChange,
+		handleAllowDeleteChange,
+	} = permission
 
 	if (isLoading) {
 		return (
@@ -97,25 +51,14 @@ const Ai = () => {
 					allowDelete={allowDelete}
 					onAllowUpdateChange={handleAllowUpdateChange}
 					onAllowDeleteChange={handleAllowDeleteChange}
+					disabled={isSaving}
 				/>
 
-				<div className="mt-6 pt-4 border-t">
-					<Space>
-						<Button
-							type="primary"
-							onClick={handleSave}
-							loading={isSaving}
-							disabled={!isDirty}
-						>
-							{__('Save', 'power-course')}
-						</Button>
-						{isDirty && (
-							<span className="text-xs text-orange-500">
-								{__('Unsaved changes', 'power-course')}
-							</span>
-						)}
-					</Space>
-				</div>
+				{isDirty && (
+					<div className="mt-4 text-xs text-orange-500">
+						{__('Unsaved changes', 'power-course')}
+					</div>
+				)}
 			</Card>
 
 			<Card title={__('MCP token management', 'power-course')}>
