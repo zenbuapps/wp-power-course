@@ -153,6 +153,15 @@ async function checkProduct(page: Page): Promise<void> {
 const selectCommonCourse = (page: Page, scope: Page | Locator = page) =>
 	scope.locator('.ant-tag.cursor-pointer:visible').filter({ hasText: COURSE }).first().click()
 
+/** 勾選商品後從底部批次列開啟視窗（#442） */
+async function openProductModal(page: Page, name: RegExp): Promise<Locator> {
+	await checkProduct(page)
+	await button(page.locator('.pc-floating-batch-bar'), name).click()
+	const modal = page.locator('.ant-modal:visible')
+	await expect(modal).toBeVisible()
+	return modal
+}
+
 async function checkTeacher(page: Page): Promise<void> {
 	await navigateToAdmin(page, '/teachers')
 	await waitForTableLoaded(page)
@@ -221,19 +230,18 @@ const operations: TOperation[] = [
 		title: '批次修改到期日失敗',
 		url: /products\/update-bound-courses/,
 		open: async (page) => {
-			await checkProduct(page)
-			await selectCommonCourse(page)
+			await selectCommonCourse(page, await openProductModal(page, /修改到期日/))
 		},
-		act: (page) => button(page, /修改到期日/).click(),
+		act: (page) => button(page.locator('.ant-modal:visible'), /修改到期日/).click(),
 	},
 	{
 		name: '解除綁定',
 		title: '解除綁定失敗',
 		url: /products\/unbind-courses/,
 		open: async (page) => {
-			await checkProduct(page)
-			await selectCommonCourse(page)
-			await button(page, /解除綁定/).click()
+			const modal = await openProductModal(page, /解除綁定/)
+			await selectCommonCourse(page, modal)
+			await button(modal, /解除綁定/).click()
 		},
 		act: confirmPopup,
 	},
@@ -242,10 +250,10 @@ const operations: TOperation[] = [
 		title: '綁定課程失敗',
 		url: /products\/bind-courses/,
 		open: async (page) => {
-			await checkProduct(page)
-			await pickCourse(page, page.locator('.ant-space-compact').filter({ has: button(page, /綁定其他課程/) }).last())
+			const modal = await openProductModal(page, /綁定其他課程/)
+			await pickCourse(page, modal.locator('.ant-space-compact').filter({ has: page.locator('.ant-select') }).last())
 		},
-		act: (page) => button(page, /綁定其他課程/).click(),
+		act: (page) => button(page.locator('.ant-modal:visible'), /綁定其他課程/).click(),
 	},
 	{
 		name: '開通課程',
