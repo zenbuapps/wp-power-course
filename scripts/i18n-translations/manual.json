@@ -7827,6 +7827,30 @@
 		"context": "js/src/pages/admin/Settings/Ai/PermissionControl.tsx"
 	},
 	{
+		"msgid": "Failed to load AI permissions",
+		"msgstr_zh_TW": "AI 權限讀取失敗",
+		"msgstr_ja": "AI 権限の読み込みに失敗しました",
+		"context": "js/src/pages/admin/Settings/Ai/index.tsx"
+	},
+	{
+		"msgid": "The permissions below are from the last successful load and may be out of date.",
+		"msgstr_zh_TW": "下方是上次成功讀取的權限，可能不是最新狀態。",
+		"msgstr_ja": "以下は前回読み込みに成功した時点の権限で、最新ではない可能性があります。",
+		"context": "js/src/pages/admin/Settings/Ai/index.tsx"
+	},
+	{
+		"msgid": "The current permissions are unknown, so they cannot be changed or saved until they are loaded.",
+		"msgstr_zh_TW": "目前無法得知權限狀態，重新讀取成功後才能修改與儲存。",
+		"msgstr_ja": "現在の権限を確認できないため、読み込みに成功するまで変更・保存できません。",
+		"context": "js/src/pages/admin/Settings/Ai/index.tsx"
+	},
+	{
+		"msgid": "Load again",
+		"msgstr_zh_TW": "重新讀取",
+		"msgstr_ja": "再読み込み",
+		"context": "js/src/pages/admin/Settings/Ai/index.tsx"
+	},
+	{
 		"msgid": "AI permission settings",
 		"msgstr_zh_TW": "AI 權限設定",
 		"context": "js/src/pages/admin/Settings/Ai/index.tsx"
@@ -12713,29 +12737,5 @@
 		"msgstr_zh_TW": "刪除失敗",
 		"msgstr_ja": "削除に失敗しました",
 		"context": "js/src/utils/notificationMessages.ts"
-	},
-	{
-		"msgid": "Failed to load AI permissions",
-		"msgstr_zh_TW": "AI 權限讀取失敗",
-		"msgstr_ja": "AI 権限の読み込みに失敗しました",
-		"context": "js/src/pages/admin/Settings/Ai/index.tsx"
-	},
-	{
-		"msgid": "The permissions below are from the last successful load and may be out of date.",
-		"msgstr_zh_TW": "下方是上次成功讀取的權限，可能不是最新狀態。",
-		"msgstr_ja": "以下は前回読み込みに成功した時点の権限で、最新ではない可能性があります。",
-		"context": "js/src/pages/admin/Settings/Ai/index.tsx"
-	},
-	{
-		"msgid": "The current permissions are unknown, so they cannot be changed or saved until they are loaded.",
-		"msgstr_zh_TW": "目前無法得知權限狀態，重新讀取成功後才能修改與儲存。",
-		"msgstr_ja": "現在の権限を確認できないため、読み込みに成功するまで変更・保存できません。",
-		"context": "js/src/pages/admin/Settings/Ai/index.tsx"
-	},
-	{
-		"msgid": "Load again",
-		"msgstr_zh_TW": "重新讀取",
-		"msgstr_ja": "再読み込み",
-		"context": "js/src/pages/admin/Settings/Ai/index.tsx"
 	}
 ]
