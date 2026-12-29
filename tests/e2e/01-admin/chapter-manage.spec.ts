@@ -166,6 +166,17 @@ test.describe('章節管理', () => {
 					expect(
 						(await rect(slug.locator('input'))).width,
 					).toBeGreaterThanOrEqual(180)
+					// 網域較長或子章節（網址含上層代稱）時，前綴要換行而不是超出面板
+					const prefix = slug.locator('.ant-typography')
+					await prefix.evaluate((el) => {
+						if (el.firstChild) {
+							el.firstChild.nodeValue =
+								'https://a-rather-long-domain.example.com/classroom/parent-chapter/'
+						}
+					})
+					expect((await rect(prefix)).right).toBeLessThanOrEqual(
+						panelRect.right,
+					)
 				}
 				expect(
 					(await rect(slug.locator('.ant-input-group-addon').last())).right,

@@ -21,6 +21,15 @@
 		overflow-wrap: anywhere;
 	}
 
+	/*
+	 * 章節網址的前綴另外包了一層單行省略的文字（上限 25rem，比手機還寬），
+	 * 網域較長或子章節（網址含上層代稱）時會超出面板，改成跟著欄位寬度換行。
+	 */
+	.pc-slug-input.ant-input-group-wrapper .ant-input-group > .ant-input-group-addon:first-child .ant-typography {
+		max-width: 100%;
+		white-space: normal;
+	}
+
 	/* 有 allowClear 時 antd 會多包一層 affix-wrapper */
 	.pc-slug-input.ant-input-group-wrapper .ant-input-group > .ant-input,
 	.pc-slug-input.ant-input-group-wrapper .ant-input-group > .ant-input-affix-wrapper {
