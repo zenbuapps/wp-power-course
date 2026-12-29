@@ -1,13 +1,24 @@
 import { useTable } from '@refinedev/antd'
 import { HttpError } from '@refinedev/core'
-import { __ } from '@wordpress/i18n'
-import { Table, FormInstance, Spin, TableProps, Card, Form } from 'antd'
+import { __, _n, sprintf } from '@wordpress/i18n'
+import {
+	Button,
+	Table,
+	FormInstance,
+	Modal,
+	Spin,
+	TableProps,
+	Card,
+	Form,
+	Typography,
+} from 'antd'
 import { useRowSelection } from 'antd-toolkit'
 import { FilterTags } from 'antd-toolkit/refine'
 import { useSetAtom } from 'jotai'
-import { useEffect, memo } from 'react'
+import { useEffect, memo, useState } from 'react'
 
 import { WatchLimit } from '@/components/formItem'
+import { FloatingBatchBar } from '@/components/general'
 import {
 	BindCourses,
 	UpdateBoundCourses,
@@ -56,43 +67,40 @@ const Main = () => {
 	const { rowSelection, selectedRowKeys, setSelectedRowKeys } =
 		useRowSelection<TProductRecord>({
 			getCheckboxProps: (record) => {
-				// 當觀看期限選擇 follow_subscription "跟隨訂閱" 時，只能選擇訂閱商品
-				const isSubscriptionProduct = record?.type?.includes('subscription')
-				const disabledForFollowSubscription =
-					!isSubscriptionProduct && watchLimitType === 'follow_subscription'
-
 				// 可變商品的母體不必可選，變體可選就好
 				const isVariableProduct = record?.type?.startsWith('variable')
 				return {
-					disabled: !!isVariableProduct || disabledForFollowSubscription,
+					disabled: !!isVariableProduct,
 					className: isVariableProduct ? 'tw-hidden' : '',
 				}
 			},
 		})
 
-	useEffect(() => {
-		if ('follow_subscription' === watchLimitType) {
-			const subscriptionProductIds = tableProps?.dataSource?.reduce(
-				(acc, product) => {
-					if ('subscription' === product.type) {
-						acc.push(product.id)
-					}
-					if ('variable-subscription' === product.type) {
-						const variationIds =
-							product?.children?.map((variation) => variation.id) || []
-						acc.push(...variationIds)
-					}
-					return acc
-				},
-				[] as string[]
-			)
+	// 批次列開啟的 Modal（#442）
+	const [batchAction, setBatchAction] = useState<'bind' | 'expire' | 'unbind'>(
+		'bind'
+	)
+	const [isModalOpen, setIsModalOpen] = useState(false)
+	const openBatchModal = (action: typeof batchAction) => () => {
+		setBatchAction(action)
+		setIsModalOpen(true)
+	}
 
-			const removeNonSubscriptionProductIds = selectedRowKeys?.filter((id) =>
-				subscriptionProductIds?.includes(id as string)
-			)
-			setSelectedRowKeys(removeNonSubscriptionProductIds)
+	/** 觀看時長選「跟隨訂閱」時只套用到訂閱商品，其他勾選的商品不送出 */
+	const subscriptionProductIds = (tableProps?.dataSource ?? []).flatMap(
+		(product) => {
+			if ('subscription' === product.type) return [product.id]
+			if ('variable-subscription' === product.type) {
+				return product?.children?.map((variation) => variation.id) ?? []
+			}
+			return []
 		}
-	}, [watchLimitType])
+	)
+	const limitProductIds = (selectedRowKeys as string[]).filter(
+		(id) =>
+			'follow_subscription' !== watchLimitType ||
+			subscriptionProductIds.includes(id)
+	)
 
 	/*
 	 * 換頁時，將已加入的商品全局狀態同步到當前頁面的 selectedRowKeys 狀態
@@ -134,6 +142,20 @@ const Main = () => {
 			allItems: selectedAllBindCoursesData,
 		})
 
+	const closeBatchModal = () => {
+		setIsModalOpen(false)
+		setSelectedGCDs([])
+	}
+
+	const modalTitles = {
+		bind: __('Bind other courses', 'power-course'),
+		expire: __('Modify expire date', 'power-course'),
+		unbind: __('Unbind', 'power-course'),
+	}
+	// 解除綁定沒有觀看時長，套用到所有勾選的商品
+	const modalProductIds =
+		'unbind' === batchAction ? (selectedRowKeys as string[]) : limitProductIds
+
 	return (
 		<Spin spinning={tableProps?.loading as boolean}>
 			<Card title={__('Filter', 'power-course')} className="mb-4">
@@ -159,55 +181,6 @@ const Main = () => {
 				</div>
 			</Card>
 			<Card>
-				<Form layout="vertical" form={form}>
-					{/* Issue #403：xl 以下「觀看時長」獨佔一行，四顆選項才放得下文字 */}
-					<div className="grid grid-cols-1 xl:grid-cols-4 gap-x-6">
-						<div>
-							<WatchLimit />
-						</div>
-						<div className="xl:col-span-3">
-							<div className="mb-4">
-								<BindCourses
-									product_ids={selectedRowKeys as string[]}
-									label={__('Bind other courses', 'power-course')}
-								/>
-							</div>
-							<div className="mb-4 flex gap-x-6">
-								<div>
-									{/* eslint-disable-next-line jsx-a11y/label-has-associated-control */}
-									<label className="tw-block mb-2">
-										{__('Bulk actions', 'power-course')}
-									</label>
-									<div className="flex gap-x-4">
-										<UpdateBoundCourses
-											product_ids={selectedRowKeys as string[]}
-											course_ids={selectedGCDs}
-											onSettled={() => {
-												setSelectedGCDs([])
-											}}
-										/>
-										<UnbindCourses
-											product_ids={selectedRowKeys as string[]}
-											course_ids={selectedGCDs}
-											onSettled={() => {
-												setSelectedGCDs([])
-											}}
-										/>
-									</div>
-								</div>
-								{!!gcdItems.length && (
-									<div className="flex-1">
-										{/* eslint-disable-next-line jsx-a11y/label-has-associated-control */}
-										<label className="tw-block mb-2">
-											{__('Select courses', 'power-course')}
-										</label>
-										<GcdItemsTags />
-									</div>
-								)}
-							</div>
-						</div>
-					</div>
-				</Form>
 				<Table
 					{...(defaultTableProps as unknown as TableProps<TProductRecord>)}
 					{...tableProps}
@@ -223,6 +196,94 @@ const Main = () => {
 					scroll={{ x: 1650 }}
 				/>
 			</Card>
+
+			{/* 勾選後才浮出的批次列，比照學員列表（#347、#442） */}
+			<FloatingBatchBar
+				selectedCount={selectedRowKeys.length}
+				onClear={() => setSelectedRowKeys([])}
+			>
+				<Button type="primary" onClick={openBatchModal('bind')}>
+					{__('Bind other courses', 'power-course')}
+				</Button>
+				<Button onClick={openBatchModal('expire')}>
+					{__('Modify expire date', 'power-course')}
+				</Button>
+				<Button danger onClick={openBatchModal('unbind')}>
+					{__('Unbind', 'power-course')}
+				</Button>
+			</FloatingBatchBar>
+
+			<Modal
+				open={isModalOpen}
+				onCancel={closeBatchModal}
+				centered
+				title={modalTitles[batchAction]}
+				footer={null}
+				destroyOnClose
+			>
+				{/* preserve={false}：關閉後觀看時長回到預設值，下次開啟不會沿用上一次的選擇 */}
+				<Form layout="vertical" form={form} preserve={false}>
+					<Typography.Paragraph type="secondary">
+						{sprintf(
+							// translators: %d: 已勾選的筆數
+							_n(
+								'%d selected',
+								'%d selected',
+								modalProductIds.length,
+								'power-course'
+							),
+							modalProductIds.length
+						)}
+					</Typography.Paragraph>
+					{'unbind' !== batchAction && (
+						// 「指定時間」的日期欄沒有下邊距，補上才不會貼著下一個欄位
+						<div
+							style={{ marginBottom: 'assigned' === watchLimitType ? 24 : 0 }}
+						>
+							<WatchLimit />
+						</div>
+					)}
+					{'bind' === batchAction && (
+						<Form.Item label={__('Select courses', 'power-course')}>
+							<BindCourses
+								product_ids={modalProductIds}
+								onSuccess={closeBatchModal}
+							/>
+						</Form.Item>
+					)}
+					{'bind' !== batchAction && (
+						<>
+							<Form.Item label={__('Select courses', 'power-course')}>
+								{gcdItems.length ? (
+									<div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+										<GcdItemsTags />
+									</div>
+								) : (
+									<Typography.Text type="secondary">
+										{__(
+											'The selected products have no bound courses in common',
+											'power-course'
+										)}
+									</Typography.Text>
+								)}
+							</Form.Item>
+							{'expire' === batchAction ? (
+								<UpdateBoundCourses
+									product_ids={modalProductIds}
+									course_ids={selectedGCDs}
+									onSettled={closeBatchModal}
+								/>
+							) : (
+								<UnbindCourses
+									product_ids={modalProductIds}
+									course_ids={selectedGCDs}
+									onSettled={closeBatchModal}
+								/>
+							)}
+						</>
+					)}
+				</Form>
+			</Modal>
 		</Spin>
 	)
 }

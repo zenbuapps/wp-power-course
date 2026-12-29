@@ -8,7 +8,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"POT-Creation-Date: 2026-12-29T10:24:28.477Z\n"
+"POT-Creation-Date: 2026-12-29T14:05:13.555Z\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: J7 <j7.dev.gg@gmail.com>\n"
 "Language-Team: J7 <j7.dev.gg@gmail.com>\n"
@@ -4992,6 +4992,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: js/src/components/general/FloatingBatchBar/index.tsx:73
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:229
 #. %d: 已勾選的筆數
 msgid "%d selected"
 msgid_plural "%d selected"
@@ -5526,8 +5527,9 @@ msgstr ""
 msgid "Billing info"
 msgstr ""
 
-#: js/src/components/product/BindCourses/index.tsx:72
-#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:172
+#: js/src/components/product/BindCourses/index.tsx:76
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:151
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:206
 msgid "Bind other courses"
 msgstr ""
 
@@ -5550,10 +5552,6 @@ msgstr ""
 
 #: js/src/components/product/ProductTable/utils/index.ts:27
 msgid "Brand"
-msgstr ""
-
-#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:179
-msgid "Bulk actions"
 msgstr ""
 
 #: js/src/components/product/ProductType/index.tsx:88
@@ -6044,7 +6042,7 @@ msgstr ""
 msgid "Courses %s deleted successfully"
 msgstr ""
 
-#: js/src/components/product/BindCourses/index.tsx:48
+#: js/src/components/product/BindCourses/index.tsx:51
 msgid "Courses bound successfully"
 msgstr ""
 
@@ -6662,7 +6660,7 @@ msgstr ""
 msgid "Failed to batch modify expire date"
 msgstr ""
 
-#: js/src/components/product/BindCourses/index.tsx:41
+#: js/src/components/product/BindCourses/index.tsx:44
 msgid "Failed to bind courses"
 msgstr ""
 
@@ -6873,7 +6871,7 @@ msgstr ""
 #: js/src/pages/admin/AccessPasses/List/index.tsx:151
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/Filter/index.tsx:160
 #: js/src/pages/admin/Courses/List/Table/index.tsx:77
-#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:139
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:161
 msgid "Filter"
 msgstr ""
 
@@ -7533,6 +7531,8 @@ msgstr ""
 #: js/src/components/user/ModifyCourseExpireDate/index.tsx:84
 #: js/src/components/user/UserTable/index.tsx:481
 #: js/src/components/user/UserTable/index.tsx:515
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:152
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:209
 msgid "Modify expire date"
 msgstr ""
 
@@ -8226,7 +8226,7 @@ msgstr ""
 msgid "Product variation"
 msgstr ""
 
-#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:217
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:190
 msgid "Products"
 msgstr ""
 
@@ -8657,7 +8657,8 @@ msgstr ""
 msgid "Select course"
 msgstr ""
 
-#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:202
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:247
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:256
 msgid "Select courses"
 msgstr ""
 
@@ -9213,6 +9214,10 @@ msgid ""
 "contact support if you need to recover it."
 msgstr ""
 
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:263
+msgid "The selected products have no bound courses in common"
+msgstr ""
+
 #: js/src/components/user/UserTable/index.tsx:540
 msgid "The selected users have no courses in common"
 msgstr ""
@@ -9425,6 +9430,8 @@ msgid "Unable to read PDF file"
 msgstr ""
 
 #: js/src/components/product/UnbindCourses/index.tsx:73
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:153
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:212
 msgid "Unbind"
 msgstr ""
 

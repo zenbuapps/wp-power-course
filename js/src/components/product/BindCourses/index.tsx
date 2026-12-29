@@ -10,9 +10,12 @@ import { getErrorNotification } from '@/utils'
 const BindCoursesComponent = ({
 	product_ids,
 	label,
+	onSuccess,
 }: {
 	product_ids: string[]
 	label?: string
+	/** 綁定成功後的 callback（例如關閉外層 Modal） */
+	onSuccess?: () => void
 }) => {
 	const { selectProps, courseIds: course_ids } = useCourseSelect()
 
@@ -48,6 +51,7 @@ const BindCoursesComponent = ({
 						content: __('Courses bound successfully', 'power-course'),
 						key: 'bind-courses',
 					})
+					onSuccess?.()
 					invalidate({
 						resource: 'products',
 						dataProviderName: 'power-course',
