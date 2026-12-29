@@ -21,6 +21,7 @@ import {
 	selectedUserIdsAtom,
 	SelectedUser,
 } from '@/components/user/UserTable'
+import { getErrorNotification } from '@/utils'
 
 const disabledDate: DatePickerProps['disabledDate'] = (current) => {
 	// Can not select days before today and today
@@ -61,13 +62,14 @@ const Specific = ({ email_ids }: { email_ids: string[] }) => {
 					email_ids,
 					user_ids: selectedUserIds,
 				},
+				errorNotification: getErrorNotification(
+					__('Failed to send email', 'power-course'),
+					{ key: 'send-email' }
+				),
 			},
 			{
 				onSuccess: () => {
 					message.success(__('Email sent successfully', 'power-course'))
-				},
-				onError: () => {
-					message.error(__('Failed to send email', 'power-course'))
 				},
 			}
 		)
@@ -85,13 +87,14 @@ const Specific = ({ email_ids }: { email_ids: string[] }) => {
 					user_ids: selectedUserIds,
 					timestamp: time?.unix(), // 10位
 				},
+				errorNotification: getErrorNotification(
+					__('Failed to schedule email', 'power-course'),
+					{ key: 'schedule-email' }
+				),
 			},
 			{
 				onSuccess: () => {
 					message.success(__('Email scheduled successfully', 'power-course'))
-				},
-				onError: () => {
-					message.error(__('Failed to schedule email', 'power-course'))
 				},
 			}
 		)

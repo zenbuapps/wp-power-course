@@ -4,6 +4,8 @@ import { Button, Modal, Input, message } from 'antd'
 import { useSetAtom } from 'jotai'
 import { FC, useState } from 'react'
 
+import { getErrorNotification } from '@/utils'
+
 import { selectedTeacherIdsAtom } from '../../atom'
 
 /**
@@ -60,6 +62,10 @@ export const RemoveRoleButton: FC<{
 						'Content-Type': 'multipart/form-data;',
 					},
 				},
+				errorNotification: getErrorNotification(
+					__('Failed to remove instructor role', 'power-course'),
+					{ key: 'remove-teachers' }
+				),
 			},
 			{
 				onSuccess: (response) => {
@@ -97,12 +103,6 @@ export const RemoveRoleButton: FC<{
 					})
 					setSelectedTeacherIds([])
 					handleCancel()
-				},
-				onError: () => {
-					message.error({
-						content: __('Failed to remove instructor role', 'power-course'),
-						key: 'remove-teachers',
-					})
 				},
 			}
 		)

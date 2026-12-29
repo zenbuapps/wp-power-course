@@ -1,0 +1,17 @@
+/*
+ * 作業批改列表（#435）
+ *
+ * 表頭一律單行；學員 Email、作業名稱等長字串在欄內換行，不撐寬欄位。
+ */
+.pc-assignment-submission-table .ant-table-thead > tr > th {
+	white-space: nowrap;
+}
+
+.pc-assignment-submission-table .ant-table-tbody > tr > td {
+	overflow-wrap: anywhere;
+}
+
+/* 固定在右側的「詳情」欄：左緣加分隔線，捲動時看得出蓋在其他欄上面 */
+.pc-assignment-submission-table .ant-table-cell-fix-right {
+	box-shadow: inset 1px 0 0 #f0f0f0;
+}

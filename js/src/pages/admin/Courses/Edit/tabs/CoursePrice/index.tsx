@@ -63,7 +63,8 @@ const CoursePriceComponent = ({ formProps }: { formProps: FormProps }) => {
 
 	return (
 		<Form {...formProps}>
-			<div className="grid grid-cols-3 gap-6">
+			{/* 欄數隨寬度變化，樣式見 styles/course-price.css（Issue #431） */}
+			<div className="pc-course-price">
 				<div>
 					<Heading>
 						{isExternal
@@ -161,7 +162,7 @@ const CoursePriceComponent = ({ formProps }: { formProps: FormProps }) => {
 					</Item>
 					{/* 外部課程隱藏免費/隱藏單堂課 toggles */}
 					{!isExternal && (
-						<div className="grid grid-cols-2 gap-4">
+						<div className="pc-course-price__switches">
 							<FiSwitch
 								formItemProps={{
 									name: ['is_free'],
@@ -196,7 +197,7 @@ const CoursePriceComponent = ({ formProps }: { formProps: FormProps }) => {
 
 				{/* 外部課程隱藏觀看期限、開課時間、課程時長 */}
 				{!isExternal && (
-					<div className="min-h-[12rem] mb-12">
+					<div className="pc-course-price__watch-limit min-h-[12rem] mb-12">
 						<Heading>{__('Watch time limit', 'power-course')}</Heading>
 
 						<div className="flex flex-col gap-y-6">

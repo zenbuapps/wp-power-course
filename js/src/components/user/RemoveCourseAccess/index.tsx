@@ -4,6 +4,7 @@ import { message } from 'antd'
 import React, { memo } from 'react'
 
 import { PopconfirmDelete } from '@/components/general'
+import { getErrorNotification } from '@/utils'
 
 const RemoveCourseAccessComponent = ({
 	user_ids,
@@ -34,6 +35,10 @@ const RemoveCourseAccessComponent = ({
 						'Content-Type': 'multipart/form-data;',
 					},
 				},
+				errorNotification: getErrorNotification(
+					__('Failed to remove student', 'power-course'),
+					{ key: 'remove-students' }
+				),
 			},
 			{
 				onSuccess: () => {
@@ -44,12 +49,6 @@ const RemoveCourseAccessComponent = ({
 					invalidate({
 						resource: 'users',
 						invalidates: ['list'],
-					})
-				},
-				onError: () => {
-					message.error({
-						content: __('Failed to remove student', 'power-course'),
-						key: 'remove-students',
 					})
 				},
 				onSettled: () => {

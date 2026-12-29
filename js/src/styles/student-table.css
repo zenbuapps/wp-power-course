@@ -1,0 +1,31 @@
+/*
+ * 課程編輯「學員」頁籤的按鈕列（#433）
+ *
+ * 768px 以上一行；手機改上下兩排：日期欄＋更新按鈕占滿寬度，匯出與移除在第二排。
+ * 不用 Tailwind 的 md: 前綴：Powerhouse 的 md 是 810px，768px 平板會變成兩排。
+ */
+.pc-student-toolbar {
+	display: flex;
+	justify-content: space-between;
+	gap: 1rem;
+}
+
+.pc-student-toolbar__actions {
+	display: flex;
+	gap: 0.5rem;
+}
+
+@media (max-width: 767.98px) {
+	.pc-student-toolbar {
+		flex-direction: column;
+	}
+
+	.pc-student-toolbar .ant-picker {
+		flex: 1 1 0;
+		min-width: 0;
+	}
+
+	.pc-student-toolbar__actions {
+		flex-wrap: wrap;
+	}
+}

@@ -11,8 +11,8 @@
  * 最小寬度只加在內層 <table>（components.table），Table 外框與分頁器維持容器寬度，手機上分頁器不會被推出畫面。
  */
 
-/** 表格最小寬度（px）：8 個欄位在這個寬度下都能維持單行標題 */
-const TABLE_MIN_WIDTH = 960
+/** 表格最小寬度（px）：扣掉固定寬度的欄位後，「作業」欄至少還有 160px */
+const TABLE_MIN_WIDTH = 1010
 import { __ } from '@wordpress/i18n'
 import { Empty, Table } from 'antd'
 import { memo } from 'react'
@@ -46,6 +46,8 @@ const SubmissionTableComponent = ({
 		<div className="pc-assignment-submission-table overflow-x-auto">
 			<Table<TSubmissionRecord>
 				components={{ table: MinWidthTable }}
+				// 依欄位設定的寬度排版，長作業名稱不會把其他欄壓扁（#435）
+				tableLayout="fixed"
 				rowKey="id"
 				columns={columns}
 				dataSource={items}

@@ -8,7 +8,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"POT-Creation-Date: 2026-12-28T12:01:36.849Z\n"
+"POT-Creation-Date: 2026-12-28T13:57:50.027Z\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: J7 <j7.dev.gg@gmail.com>\n"
 "Language-Team: J7 <j7.dev.gg@gmail.com>\n"
@@ -178,7 +178,7 @@ msgid "Cannot add students to external courses"
 msgstr ""
 
 #: inc/classes/Api/Course/UserTrait.php:114
-#: js/src/components/user/UserTable/index.tsx:246
+#: js/src/components/user/UserTable/index.tsx:251
 msgid "Students added successfully"
 msgstr ""
 
@@ -193,7 +193,7 @@ msgid ""
 msgstr ""
 
 #: inc/classes/Api/Course/UserTrait.php:238
-#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:104
+#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:109
 msgid "Students removed successfully"
 msgstr ""
 
@@ -243,7 +243,7 @@ msgid "Keep this token secure. You can view it again later from the token list."
 msgstr ""
 
 #: inc/classes/Api/Mcp/RestController.php:273
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:95
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:104
 #: js/src/pages/admin/Settings/Ai/Tokens/PlaintextTokenModal.tsx:138
 msgid "Token created"
 msgstr ""
@@ -274,11 +274,12 @@ msgid "You can only revoke your own tokens"
 msgstr ""
 
 #: inc/classes/Api/Mcp/RestController.php:386
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:145
 msgid "Failed to revoke token"
 msgstr ""
 
 #: inc/classes/Api/Mcp/RestController.php:394
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:148
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:156
 msgid "Token revoked"
 msgstr ""
 
@@ -393,7 +394,7 @@ msgstr ""
 
 #: inc/classes/Api/Mcp/Tools/Announcement/AnnouncementDeleteTool.php:139
 #: inc/classes/Resources/Announcement/Core/Api.php:185
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:113
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:103
 #: js/src/utils/notificationMessages.ts:71
 msgid "Failed to delete announcement"
 msgstr ""
@@ -2381,12 +2382,12 @@ msgstr ""
 #: inc/classes/Api/Product.php:985
 #: inc/classes/Api/User.php:215
 #: inc/classes/Api/User.php:831
-#: js/src/components/user/StudentEditModal/index.tsx:163
+#: js/src/components/user/StudentEditModal/index.tsx:168
 msgid "Modified successfully"
 msgstr ""
 
 #: inc/classes/Api/Product.php:518
-#: js/src/components/product/UnbindCourses/index.tsx:41
+#: js/src/components/product/UnbindCourses/index.tsx:46
 msgid "Unbound successfully"
 msgstr ""
 
@@ -2486,7 +2487,6 @@ msgid "Product #%d (deleted)"
 msgstr ""
 
 #: inc/classes/Api/User.php:831
-#: js/src/components/user/StudentEditModal/index.tsx:187
 msgid "Modification failed"
 msgstr ""
 
@@ -2944,12 +2944,12 @@ msgid "Access pass disabled"
 msgstr ""
 
 #: inc/classes/Resources/AccessPass/Core/Api.php:403
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:117
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:122
 msgid "Access pass granted"
 msgstr ""
 
 #: inc/classes/Resources/AccessPass/Core/Api.php:452
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:146
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:149
 msgid "Access pass revoked"
 msgstr ""
 
@@ -3030,12 +3030,12 @@ msgid "Access passes list"
 msgstr ""
 
 #: inc/classes/Resources/Announcement/Core/Api.php:133
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:188
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:192
 msgid "Announcement created"
 msgstr ""
 
 #: inc/classes/Resources/Announcement/Core/Api.php:161
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:166
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:172
 msgid "Announcement updated"
 msgstr ""
 
@@ -3048,12 +3048,12 @@ msgid "Announcements deleted"
 msgstr ""
 
 #: inc/classes/Resources/Announcement/Core/Api.php:240
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:135
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:128
 msgid "Failed to restore announcement"
 msgstr ""
 
 #: inc/classes/Resources/Announcement/Core/Api.php:246
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:130
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:134
 msgid "Announcement restored"
 msgstr ""
 
@@ -3074,7 +3074,7 @@ msgid "Add new announcement"
 msgstr ""
 
 #: inc/classes/Resources/Announcement/Core/CPT.php:42
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:210
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:208
 msgid "Edit announcement"
 msgstr ""
 
@@ -3430,7 +3430,7 @@ msgstr ""
 #: inc/classes/Resources/Chapter/Core/CPT.php:30
 #: js/src/components/product/ProductAction/index.tsx:43
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:47
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:198
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:197
 #: js/src/pages/admin/Emails/Edit/index.tsx:99
 #: js/src/utils/i18nProvider.ts:19
 msgid "Edit"
@@ -3752,7 +3752,7 @@ msgid "Admin manually revoked course #%d access failed"
 msgstr ""
 
 #: inc/classes/Resources/Course/LifeCycle.php:513
-#: js/src/components/user/RemoveCourseAccess/index.tsx:51
+#: js/src/components/user/RemoveCourseAccess/index.tsx:39
 msgid "Failed to remove student"
 msgstr ""
 
@@ -3908,7 +3908,7 @@ msgid "Failed to get export count of all students, %s"
 msgstr ""
 
 #: inc/classes/Resources/Student/Core/Api.php:215
-#: js/src/components/user/UserTable/index.tsx:339
+#: js/src/components/user/UserTable/index.tsx:300
 msgid "Failed to get export count"
 msgstr ""
 
@@ -4236,7 +4236,7 @@ msgstr ""
 #: inc/templates/components/card/access-pass.php:48
 #: inc/templates/components/card/access-pass.php:81
 #: js/src/components/general/WatchStatusTag/index.tsx:29
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:166
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:163
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/StatusTag.tsx:21
 msgid "Expired"
 msgstr ""
@@ -4360,7 +4360,7 @@ msgid "Expiring soon"
 msgstr ""
 
 #: inc/templates/components/card/access-pass.php:60
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:177
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:174
 msgid "Permanent"
 msgstr ""
 
@@ -4375,7 +4375,7 @@ msgid "Follows subscription, next payment on %s"
 msgstr ""
 
 #: inc/templates/components/card/access-pass.php:72
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:183
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:180
 msgid "Follows subscription"
 msgstr ""
 
@@ -4430,7 +4430,7 @@ msgstr ""
 
 #: inc/templates/components/card/access-pass.php:183
 #: inc/templates/components/card/available.php:162
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:255
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:252
 msgid "Watch period"
 msgstr ""
 
@@ -4479,7 +4479,7 @@ msgid "%1$d hr %2$d min"
 msgstr ""
 
 #: inc/templates/components/card/pricing.php:102
-#: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/index.tsx:112
+#: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/index.tsx:106
 #: js/src/pages/admin/Courses/List/CreateCourseButton/index.tsx:66
 msgid "External platform course"
 msgstr ""
@@ -4587,7 +4587,7 @@ msgid "Expand content"
 msgstr ""
 
 #: inc/templates/components/typography/title/index.php:8
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:159
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:158
 msgid "Title"
 msgstr ""
 
@@ -4647,20 +4647,20 @@ msgstr ""
 #: js/src/components/general/PopconfirmDelete/index.tsx:29
 #: js/src/components/teacher/TeacherTable/BulkAction/RemoveRoleButton/index.tsx:129
 #: js/src/components/user/ContactRemarks/index.tsx:91
-#: js/src/components/user/StudentEditModal/index.tsx:216
-#: js/src/components/user/UserTable/index.tsx:324
+#: js/src/components/user/StudentEditModal/index.tsx:213
+#: js/src/components/user/UserTable/index.tsx:327
 #: js/src/hooks/useUserFormDrawer.tsx:157
 #: js/src/pages/admin/AccessPasses/components/DeletePassModal/index.tsx:79
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:286
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:352
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:283
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:349
 #: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:83
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:37
 #: js/src/pages/admin/Assignments/components/ExportButtons.tsx:61
 #: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/ConfirmModal.tsx:42
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:220
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:217
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:229
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:46
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:218
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:216
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:228
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:48
 #: js/src/pages/admin/Emails/List/JsonHealth/Item/index.tsx:81
 #: js/src/pages/admin/Settings/Ai/Tokens/CreateTokenModal.tsx:66
 #: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:42
@@ -4924,12 +4924,12 @@ msgstr ""
 msgid "(Deleted user)"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:109
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:114
 #. 1: 成功筆數, 2: 失敗筆數
 msgid "%1$d granted, %2$d failed"
 msgstr ""
 
-#: js/src/components/teacher/TeacherTable/BulkAction/RemoveRoleButton/index.tsx:74
+#: js/src/components/teacher/TeacherTable/BulkAction/RemoveRoleButton/index.tsx:80
 #. 1: 成功數, 2: 失敗數
 msgid "%1$d succeeded, %2$d failed"
 msgstr ""
@@ -4972,7 +4972,7 @@ msgstr ""
 msgid "%d course(s)"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:198
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:195
 #. %d: 剩餘天數
 msgid "%d days left"
 msgstr ""
@@ -5120,9 +5120,9 @@ msgstr ""
 msgid "Access period"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:275
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:272
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:111
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:189
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:188
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:166
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:70
 #: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:117
@@ -5149,7 +5149,7 @@ msgstr ""
 msgid "Add"
 msgstr ""
 
-#: js/src/components/user/UserTable/index.tsx:413
+#: js/src/components/user/UserTable/index.tsx:415
 #. %s: 勾選人數
 msgid "Add %s students to this course"
 msgstr ""
@@ -5159,8 +5159,8 @@ msgstr ""
 msgid "Add access pass"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:211
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:268
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:209
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:267
 msgid "Add announcement"
 msgstr ""
 
@@ -5191,9 +5191,9 @@ msgstr ""
 msgid "Add instructor"
 msgstr ""
 
-#: js/src/components/user/GrantCourseAccess/index.tsx:90
-#: js/src/components/user/UserTable/index.tsx:473
-#: js/src/components/user/UserTable/index.tsx:494
+#: js/src/components/user/GrantCourseAccess/index.tsx:89
+#: js/src/components/user/UserTable/index.tsx:475
+#: js/src/components/user/UserTable/index.tsx:496
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/AddOtherCourse/index.tsx:18
 msgid "Add other courses"
 msgstr ""
@@ -5206,7 +5206,7 @@ msgstr ""
 msgid "Add review"
 msgstr ""
 
-#: js/src/components/user/UserTable/index.tsx:416
+#: js/src/components/user/UserTable/index.tsx:418
 msgid "Add students to this course"
 msgstr ""
 
@@ -5328,20 +5328,20 @@ msgstr ""
 msgid "Analytics"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:258
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:256
 msgid "Announcement content"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:107
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:112
 msgid "Announcement moved to trash"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:106
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:111
 msgid "Announcement permanently deleted"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:245
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:254
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:243
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:252
 msgid "Announcement title"
 msgstr ""
 
@@ -5349,11 +5349,11 @@ msgstr ""
 msgid "Appearance settings"
 msgstr ""
 
-#: js/src/components/user/RemoveCourseAccess/index.tsx:66
+#: js/src/components/user/RemoveCourseAccess/index.tsx:65
 msgid "Are you sure to remove course access from these users?"
 msgstr ""
 
-#: js/src/components/product/UnbindCourses/index.tsx:67
+#: js/src/components/product/UnbindCourses/index.tsx:66
 msgid "Are you sure to unbind courses from these products?"
 msgstr ""
 
@@ -5365,11 +5365,11 @@ msgstr ""
 msgid "Are you sure you want to delete this subtitle?"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:125
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:128
 msgid "Are you sure you want to do this?"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:241
+#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:238
 msgid "Are you sure you want to remove these students?"
 msgstr ""
 
@@ -5381,7 +5381,7 @@ msgstr ""
 msgid "Ascending (ASC)"
 msgstr ""
 
-#: js/src/components/chapters/Assignments/hooks/index.ts:111
+#: js/src/components/chapters/Assignments/hooks/index.ts:112
 msgid "Assignment deleted"
 msgstr ""
 
@@ -5398,7 +5398,7 @@ msgstr ""
 msgid "Assignment management"
 msgstr ""
 
-#: js/src/components/chapters/Assignments/hooks/index.ts:89
+#: js/src/components/chapters/Assignments/hooks/index.ts:90
 msgid "Assignment saved"
 msgstr ""
 
@@ -5490,12 +5490,12 @@ msgstr ""
 msgid "Batch actions"
 msgstr ""
 
-#: js/src/components/course/SortableChapters/index.tsx:334
+#: js/src/components/course/SortableChapters/index.tsx:338
 msgid "Batch delete"
 msgstr ""
 
-#: js/src/components/product/UpdateBoundCourses/index.tsx:42
-#: js/src/components/user/ModifyCourseExpireDate/index.tsx:40
+#: js/src/components/product/UpdateBoundCourses/index.tsx:47
+#: js/src/components/user/ModifyCourseExpireDate/index.tsx:46
 msgid "Batch modify expire date successfully"
 msgstr ""
 
@@ -5526,7 +5526,7 @@ msgstr ""
 msgid "Billing info"
 msgstr ""
 
-#: js/src/components/product/BindCourses/index.tsx:73
+#: js/src/components/product/BindCourses/index.tsx:72
 #: js/src/pages/admin/Products/ProductTable/Table/index.tsx:172
 msgid "Bind other courses"
 msgstr ""
@@ -5716,7 +5716,7 @@ msgstr ""
 msgid "Chapter saved"
 msgstr ""
 
-#: js/src/components/course/SortableChapters/index.tsx:352
+#: js/src/components/course/SortableChapters/index.tsx:356
 #. %s: 以逗號分隔的章節 ID 列表，例如 "#12, #34"
 msgid "Chapters %s deleted successfully"
 msgstr ""
@@ -5847,8 +5847,8 @@ msgid "Confirm close"
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/components/DeletePassModal/index.tsx:78
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:216
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:228
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:215
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:227
 msgid "Confirm delete"
 msgstr ""
 
@@ -5864,7 +5864,7 @@ msgstr ""
 msgid "Confirm delete?"
 msgstr ""
 
-#: js/src/components/user/UserTable/index.tsx:323
+#: js/src/components/user/UserTable/index.tsx:326
 #: js/src/pages/admin/Assignments/components/ExportButtons.tsx:60
 msgid "Confirm export"
 msgstr ""
@@ -5873,7 +5873,7 @@ msgstr ""
 msgid "Confirm new password"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:285
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:282
 #: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:41
 msgid "Confirm revoke"
 msgstr ""
@@ -5963,7 +5963,7 @@ msgstr ""
 msgid "Course added"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:110
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:113
 msgid "Course chapters will also be deleted"
 msgstr ""
 
@@ -6035,16 +6035,16 @@ msgstr ""
 msgid "Course saved"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/index.tsx:124
+#: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/index.tsx:118
 msgid "Course type"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:58
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:60
 #. %s: 以逗號分隔的課程 ID 列表
 msgid "Courses %s deleted successfully"
 msgstr ""
 
-#: js/src/components/product/BindCourses/index.tsx:43
+#: js/src/components/product/BindCourses/index.tsx:48
 msgid "Courses bound successfully"
 msgstr ""
 
@@ -6094,7 +6094,7 @@ msgstr ""
 msgid "Created at"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:82
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:83
 msgid "Creating token…"
 msgstr ""
 
@@ -6151,7 +6151,7 @@ msgid "Danger zone"
 msgstr ""
 
 #: js/src/components/user/StudentEditModal/Detail/Meta/index.tsx:36
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:85
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:88
 msgid "Dangerous operation"
 msgstr ""
 
@@ -6181,9 +6181,9 @@ msgstr ""
 #: js/src/components/general/PopconfirmDelete/index.tsx:53
 #: js/src/components/general/PopconfirmDelete/index.tsx:68
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:64
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:233
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:232
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/ListItem/index.tsx:101
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:30
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:32
 #: js/src/pages/admin/Emails/List/Table/DeleteButton/index.tsx:64
 msgid "Delete"
 msgstr ""
@@ -6193,12 +6193,12 @@ msgstr ""
 msgid "Delete assignment"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:37
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:39
 #. %s: 以逗號分隔的課程 ID 列表，例如 "#12, #34"
 msgid "Delete courses %s"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:221
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:220
 msgid "Delete permanently"
 msgstr ""
 
@@ -6206,7 +6206,7 @@ msgstr ""
 msgid "Delete this assignment?"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:89
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:92
 msgid "Deleting courses will affect:"
 msgstr ""
 
@@ -6348,11 +6348,11 @@ msgstr ""
 msgid "Edit instructor"
 msgstr ""
 
-#: js/src/components/user/StudentEditModal/index.tsx:206
+#: js/src/components/user/StudentEditModal/index.tsx:203
 msgid "Edit student"
 msgstr ""
 
-#: js/src/components/user/StudentEditModal/index.tsx:228
+#: js/src/components/user/StudentEditModal/index.tsx:225
 #: js/src/pages/admin/Teachers/Edit/index.tsx:109
 msgid "Edit user"
 msgstr ""
@@ -6400,11 +6400,11 @@ msgstr ""
 msgid "Email saved"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Specific.tsx:91
+#: js/src/components/emails/SendCondition/Specific.tsx:97
 msgid "Email scheduled successfully"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Specific.tsx:67
+#: js/src/components/emails/SendCondition/Specific.tsx:72
 msgid "Email sent successfully"
 msgstr ""
 
@@ -6454,8 +6454,8 @@ msgstr ""
 msgid "End time"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:311
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:169
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:309
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:168
 msgid "Enrolled students only"
 msgstr ""
 
@@ -6502,7 +6502,7 @@ msgstr ""
 msgid "Error"
 msgstr ""
 
-#: js/src/components/user/UserTable/index.tsx:313
+#: js/src/components/user/UserTable/index.tsx:316
 #. %s: 預估筆數
 msgid "Estimated %s records to export. Confirm to export?"
 msgstr ""
@@ -6511,7 +6511,7 @@ msgstr ""
 msgid "Every"
 msgstr ""
 
-#: js/src/components/course/SortableChapters/index.tsx:273
+#: js/src/components/course/SortableChapters/index.tsx:277
 msgid "Exceeded max depth, operation failed"
 msgstr ""
 
@@ -6527,7 +6527,7 @@ msgstr ""
 msgid "Existing email content could not be parsed"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:98
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:101
 msgid "Existing user watch history will be deleted"
 msgstr ""
 
@@ -6543,7 +6543,7 @@ msgstr ""
 msgid "Expiration date"
 msgstr ""
 
-#: js/src/components/user/UserTable/index.tsx:421
+#: js/src/components/user/UserTable/index.tsx:423
 msgid "Expire date (applied to all selected)"
 msgstr ""
 
@@ -6568,12 +6568,12 @@ msgstr ""
 msgid "Export single assignment CSV"
 msgstr ""
 
-#: js/src/components/user/UserTable/index.tsx:308
-#: js/src/components/user/UserTable/index.tsx:377
+#: js/src/components/user/UserTable/index.tsx:311
+#: js/src/components/user/UserTable/index.tsx:379
 msgid "Export students as CSV"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:236
+#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:233
 msgid "Export students CSV"
 msgstr ""
 
@@ -6603,7 +6603,7 @@ msgstr ""
 msgid "External Link URL is required"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/index.tsx:90
+#: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/index.tsx:84
 msgid ""
 "External platform course: redirects to courses on other platforms (e.g., "
 "Hahow, Udemy); only the sales page is shown on this site."
@@ -6649,20 +6649,20 @@ msgstr ""
 msgid "Failed to add note"
 msgstr ""
 
-#: js/src/components/user/GrantCourseAccess/index.tsx:62
+#: js/src/components/user/GrantCourseAccess/index.tsx:44
 msgid "Failed to add student"
 msgstr ""
 
-#: js/src/components/user/UserTable/index.tsx:259
+#: js/src/components/user/UserTable/index.tsx:244
 msgid "Failed to add students to course"
 msgstr ""
 
-#: js/src/components/product/UpdateBoundCourses/index.tsx:56
-#: js/src/components/user/ModifyCourseExpireDate/index.tsx:54
+#: js/src/components/product/UpdateBoundCourses/index.tsx:40
+#: js/src/components/user/ModifyCourseExpireDate/index.tsx:39
 msgid "Failed to batch modify expire date"
 msgstr ""
 
-#: js/src/components/product/BindCourses/index.tsx:54
+#: js/src/components/product/BindCourses/index.tsx:41
 msgid "Failed to bind courses"
 msgstr ""
 
@@ -6670,13 +6670,13 @@ msgstr ""
 msgid "Failed to check email templates for unparsable content"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:195
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:186
 #: js/src/utils/notificationMessages.ts:69
 msgid "Failed to create announcement"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:106
-msgid "Failed to create token, please try again"
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:93
+msgid "Failed to create token"
 msgstr ""
 
 #: js/src/utils/notificationMessages.ts:87
@@ -6689,6 +6689,14 @@ msgstr ""
 
 #: js/src/utils/notificationMessages.ts:37
 msgid "Failed to delete bundle"
+msgstr ""
+
+#: js/src/components/course/SortableChapters/index.tsx:173
+msgid "Failed to delete chapter"
+msgstr ""
+
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:67
+msgid "Failed to delete courses"
 msgstr ""
 
 #: js/src/utils/notificationMessages.ts:66
@@ -6712,7 +6720,7 @@ msgstr ""
 msgid "Failed to fetch %s API"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:128
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:98
 msgid "Failed to grant access pass"
 msgstr ""
 
@@ -6720,15 +6728,16 @@ msgstr ""
 msgid "Failed to load courses. Please try again."
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:207
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:186
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:216
 msgid "Failed to load token"
 msgstr ""
 
-#: js/src/components/teacher/TeacherTable/BulkAction/RemoveRoleButton/index.tsx:103
+#: js/src/components/teacher/TeacherTable/BulkAction/RemoveRoleButton/index.tsx:66
 msgid "Failed to remove instructor role"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:116
+#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:102
 msgid "Failed to remove students"
 msgstr ""
 
@@ -6736,15 +6745,10 @@ msgstr ""
 msgid "Failed to render email HTML. Save aborted to prevent data loss."
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:153
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:142
 msgid "Failed to revoke access pass"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:156
-msgid "Failed to revoke token, please try again"
-msgstr ""
-
-#: js/src/pages/admin/Settings/hooks/useSave.tsx:41
 #: js/src/utils/notificationMessages.ts:85
 msgid "Failed to save"
 msgstr ""
@@ -6773,28 +6777,36 @@ msgstr ""
 msgid "Failed to save instructor"
 msgstr ""
 
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:70
+msgid "Failed to save MCP settings"
+msgstr ""
+
 #: js/src/utils/notificationMessages.ts:41
 msgid "Failed to save product"
 msgstr ""
 
-#: js/src/components/chapters/Assignments/hooks/index.ts:150
-#: js/src/components/course/SortableChapters/index.tsx:183
+#: js/src/pages/admin/Settings/hooks/useSave.tsx:26
+msgid "Failed to save settings"
+msgstr ""
+
+#: js/src/components/chapters/Assignments/hooks/index.ts:142
+#: js/src/components/course/SortableChapters/index.tsx:174
 msgid "Failed to save sort order"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:79
-msgid "Failed to save, please try again later"
+#: js/src/components/user/StudentEditModal/index.tsx:161
+msgid "Failed to save student data"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Specific.tsx:94
+#: js/src/components/emails/SendCondition/Specific.tsx:91
 msgid "Failed to schedule email"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Specific.tsx:70
+#: js/src/components/emails/SendCondition/Specific.tsx:66
 msgid "Failed to send email"
 msgstr ""
 
-#: js/src/components/teacher/TeacherTable/BulkAction/ResetPassButton/index.tsx:50
+#: js/src/components/teacher/TeacherTable/BulkAction/ResetPassButton/index.tsx:36
 msgid "Failed to send password reset links"
 msgstr ""
 
@@ -6802,20 +6814,20 @@ msgstr ""
 msgid "Failed to submit assignment"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/index.tsx:71
-msgid "Failed to switch course type. Please try again later."
+#: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/hooks.ts:30
+msgid "Failed to switch course type"
 msgstr ""
 
-#: js/src/components/product/UnbindCourses/index.tsx:52
+#: js/src/components/product/UnbindCourses/index.tsx:39
 msgid "Failed to unbind"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:173
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:166
 #: js/src/utils/notificationMessages.ts:70
 msgid "Failed to update announcement"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:162
+#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:142
 msgid "Failed to update watch time limit"
 msgstr ""
 
@@ -6852,7 +6864,7 @@ msgstr ""
 #: js/src/components/teacher/TeacherTable/Filter/index.tsx:108
 #: js/src/components/teacher/TeacherTable/index.tsx:148
 #: js/src/components/user/UserTable/Filter/index.tsx:71
-#: js/src/components/user/UserTable/index.tsx:364
+#: js/src/components/user/UserTable/index.tsx:366
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:131
 #: js/src/pages/admin/AccessPasses/List/index.tsx:151
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/Filter/index.tsx:160
@@ -6973,7 +6985,7 @@ msgstr ""
 msgid "Go to enable"
 msgstr ""
 
-#: js/src/components/user/StudentEditModal/index.tsx:265
+#: js/src/components/user/StudentEditModal/index.tsx:262
 msgid "Go to legacy user edit interface"
 msgstr ""
 
@@ -6994,11 +7006,11 @@ msgstr ""
 msgid "Grading saved"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:351
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:348
 msgid "Grant access pass"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:267
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:264
 msgid "Granted at"
 msgstr ""
 
@@ -7008,7 +7020,7 @@ msgstr ""
 msgid "Granted courses"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:214
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:211
 msgid "Granted manually"
 msgstr ""
 
@@ -7077,7 +7089,7 @@ msgstr ""
 msgid "Hide this course in the storefront listing"
 msgstr ""
 
-#: js/src/components/course/SortableChapters/index.tsx:216
+#: js/src/components/course/SortableChapters/index.tsx:220
 msgid "Hold the ⋮⋮ handle and drag to nest it as a sub-chapter"
 msgstr ""
 
@@ -7097,13 +7109,13 @@ msgstr ""
 msgid "How to use MCP →"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:260
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:258
 msgid ""
 "HTML is supported. Power Editor integration is planned for a future "
 "iteration."
 msgstr ""
 
-#: js/src/components/teacher/TeacherTable/BulkAction/RemoveRoleButton/index.tsx:15
+#: js/src/components/teacher/TeacherTable/BulkAction/RemoveRoleButton/index.tsx:17
 msgid "I am sure I want to remove these instructor roles"
 msgstr ""
 
@@ -7115,7 +7127,7 @@ msgstr ""
 msgid "I know what I am doing"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:45
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:47
 msgid "I understand the impact, confirm delete"
 msgstr ""
 
@@ -7138,7 +7150,7 @@ msgstr ""
 msgid "If length is 0, duration will not be displayed on the frontend"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:126
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:129
 msgid ""
 "If you understand the impact of deleting courses and still want to delete "
 "them, please type the following in the input box below:"
@@ -7166,12 +7178,12 @@ msgstr ""
 msgid "In trash"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/index.tsx:108
+#: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/index.tsx:102
 #: js/src/pages/admin/Courses/List/CreateCourseButton/index.tsx:51
 msgid "In-site course"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/index.tsx:84
+#: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/index.tsx:78
 msgid ""
 "In-site course: courses watched directly on this site, with "
 "chapter/video/student management."
@@ -7250,7 +7262,7 @@ msgstr ""
 msgid "Items sold"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:309
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:306
 msgid ""
 "Its expiration is tied to a real subscription, so it cannot be granted "
 "manually. Students get it by purchasing the subscription product."
@@ -7335,17 +7347,17 @@ msgstr ""
 msgid "Leave empty = select all courses"
 msgstr ""
 
-#: js/src/components/user/UserTable/index.tsx:426
+#: js/src/components/user/UserTable/index.tsx:428
 msgid "Leave empty for permanent access"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:287
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:285
 msgid "Leave empty for permanent display. Must be later than the start time."
 msgstr ""
 
-#: js/src/components/user/GrantCourseAccess/index.tsx:76
+#: js/src/components/user/GrantCourseAccess/index.tsx:75
 #: js/src/components/user/ModifyCourseExpireDate/index.tsx:70
-#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:214
+#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:211
 msgid "Leave empty for unlimited"
 msgstr ""
 
@@ -7393,7 +7405,7 @@ msgstr ""
 msgid "Loading failed"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:199
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:205
 msgid "Loading token…"
 msgstr ""
 
@@ -7451,7 +7463,7 @@ msgstr ""
 msgid "MCP permission control"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:72
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:81
 msgid "MCP settings saved"
 msgstr ""
 
@@ -7509,10 +7521,10 @@ msgstr ""
 msgid "Modified date"
 msgstr ""
 
-#: js/src/components/product/UpdateBoundCourses/index.tsx:75
+#: js/src/components/product/UpdateBoundCourses/index.tsx:74
 #: js/src/components/user/ModifyCourseExpireDate/index.tsx:84
-#: js/src/components/user/UserTable/index.tsx:479
-#: js/src/components/user/UserTable/index.tsx:513
+#: js/src/components/user/UserTable/index.tsx:481
+#: js/src/components/user/UserTable/index.tsx:515
 msgid "Modify expire date"
 msgstr ""
 
@@ -7544,7 +7556,7 @@ msgstr ""
 msgid "Move down"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:227
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:226
 msgid "Move this announcement to trash?"
 msgstr ""
 
@@ -7650,7 +7662,7 @@ msgstr[1] ""
 msgid "No access pass"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:281
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:280
 msgid "No announcements yet. Click \"Add announcement\" to create one."
 msgstr ""
 
@@ -7691,7 +7703,7 @@ msgstr ""
 msgid "No reviews yet"
 msgstr ""
 
-#: js/src/components/user/UserTable/index.tsx:319
+#: js/src/components/user/UserTable/index.tsx:322
 msgid "No student data under current filter conditions"
 msgstr ""
 
@@ -7825,12 +7837,12 @@ msgstr ""
 msgid "OO units remaining"
 msgstr ""
 
-#: js/src/components/course/SortableChapters/index.tsx:316
+#: js/src/components/course/SortableChapters/index.tsx:320
 #: js/src/pages/admin/Emails/List/Table/DeleteButton/index.tsx:36
 msgid "Oops, something went wrong, please try again"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:66
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:70
 msgid "Oops, something went wrong. Please try again"
 msgstr ""
 
@@ -7863,7 +7875,7 @@ msgstr ""
 msgid "or"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:227
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:224
 msgid "Order"
 msgstr ""
 
@@ -7924,7 +7936,7 @@ msgstr ""
 msgid "Password is required"
 msgstr ""
 
-#: js/src/components/teacher/TeacherTable/BulkAction/ResetPassButton/index.tsx:37
+#: js/src/components/teacher/TeacherTable/BulkAction/ResetPassButton/index.tsx:43
 msgid "Password reset links sent successfully"
 msgstr ""
 
@@ -7959,7 +7971,7 @@ msgstr ""
 msgid "people"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:212
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:211
 msgid "Permanently delete this announcement?"
 msgstr ""
 
@@ -7995,7 +8007,7 @@ msgstr ""
 msgid "Please enter access pass name"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:250
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:248
 msgid "Please enter announcement title"
 msgstr ""
 
@@ -8027,7 +8039,7 @@ msgstr ""
 msgid "Please enter the bundle name"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:136
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:139
 msgid "Please enter the text above"
 msgstr ""
 
@@ -8040,7 +8052,7 @@ msgstr ""
 msgid "Please enter your thoughts"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:247
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:246
 msgid "Please save the course before adding announcements"
 msgstr ""
 
@@ -8086,6 +8098,13 @@ msgstr ""
 
 #: inc/assets/src/events/comment/components/SliderCaptcha.ts:50
 msgid "Please try again"
+msgstr ""
+
+#: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/hooks.ts:33
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:74
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:149
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:97
+msgid "Please try again later"
 msgstr ""
 
 #: js/src/components/teacher/TeacherTable/BulkAction/RemoveRoleButton/index.tsx:153
@@ -8203,7 +8222,7 @@ msgstr ""
 msgid "Products"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:113
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:116
 msgid "Products linked to the courses will no longer be linked"
 msgstr ""
 
@@ -8212,23 +8231,23 @@ msgstr ""
 msgid "Progress"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:308
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:170
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:306
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:169
 msgid "Public (everyone)"
 msgstr ""
 
 #: js/src/components/chapters/Edit.tsx:90
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:234
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:232
 msgid "Publish"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:285
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:180
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:283
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:179
 msgid "Publish end time"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:269
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:173
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:267
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:172
 msgid "Publish start time"
 msgstr ""
 
@@ -8342,9 +8361,9 @@ msgstr ""
 msgid "Remove"
 msgstr ""
 
-#: js/src/components/user/RemoveCourseAccess/index.tsx:73
-#: js/src/components/user/UserTable/index.tsx:486
-#: js/src/components/user/UserTable/index.tsx:512
+#: js/src/components/user/RemoveCourseAccess/index.tsx:72
+#: js/src/components/user/UserTable/index.tsx:488
+#: js/src/components/user/UserTable/index.tsx:514
 msgid "Remove course"
 msgstr ""
 
@@ -8353,7 +8372,7 @@ msgstr ""
 msgid "Remove instructor role"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:248
+#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:245
 msgid "Remove student access"
 msgstr ""
 
@@ -8400,7 +8419,7 @@ msgstr ""
 msgid "Reset"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:209
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:208
 msgid "Restore"
 msgstr ""
 
@@ -8410,12 +8429,12 @@ msgid ""
 "questions."
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:291
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:288
 #: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:47
 msgid "Revoke"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:280
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:277
 msgid "Revoke this access pass?"
 msgstr ""
 
@@ -8507,7 +8526,7 @@ msgid "Sales volume (top 80%)"
 msgstr ""
 
 #: js/src/components/chapters/Assignments/AssignmentFormModal.tsx:131
-#: js/src/components/user/StudentEditModal/index.tsx:219
+#: js/src/components/user/StudentEditModal/index.tsx:216
 #: js/src/hooks/useUserFormDrawer.tsx:171
 #: js/src/pages/admin/AccessPasses/Edit/index.tsx:123
 #: js/src/pages/admin/Courses/Edit/index.tsx:356
@@ -8517,7 +8536,7 @@ msgstr ""
 msgid "Save"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:227
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:225
 msgid "Save as draft"
 msgstr ""
 
@@ -8537,22 +8556,22 @@ msgstr ""
 msgid "Save grading result"
 msgstr ""
 
-#: js/src/pages/admin/Settings/hooks/useSave.tsx:27
+#: js/src/pages/admin/Settings/hooks/useSave.tsx:33
 #: js/src/utils/notificationMessages.ts:84
 msgid "Saved successfully"
 msgstr ""
 
-#: js/src/components/chapters/Assignments/hooks/index.ts:131
-#: js/src/components/course/SortableChapters/index.tsx:157
+#: js/src/components/chapters/Assignments/hooks/index.ts:132
+#: js/src/components/course/SortableChapters/index.tsx:158
 msgid "Saving sort order..."
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:59
-#: js/src/pages/admin/Settings/hooks/useSave.tsx:13
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:60
+#: js/src/pages/admin/Settings/hooks/useSave.tsx:15
 msgid "Saving..."
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Specific.tsx:137
+#: js/src/components/emails/SendCondition/Specific.tsx:140
 msgid "Schedule send"
 msgstr ""
 
@@ -8627,7 +8646,7 @@ msgstr ""
 
 #: js/src/components/emails/SendCondition/Condition.tsx:216
 #: js/src/components/teacher/TeacherTable/Filter/index.tsx:84
-#: js/src/components/user/UserTable/index.tsx:530
+#: js/src/components/user/UserTable/index.tsx:532
 msgid "Select course"
 msgstr ""
 
@@ -8648,11 +8667,11 @@ msgstr ""
 msgid "Select role"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Specific.tsx:121
+#: js/src/components/emails/SendCondition/Specific.tsx:124
 msgid "Select send time"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:348
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:345
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/index.tsx:63
 msgid "Select students"
 msgstr ""
@@ -8661,7 +8680,7 @@ msgstr ""
 msgid "Select students to add"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:323
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:320
 msgid "Select students to grant"
 msgstr ""
 
@@ -8669,11 +8688,11 @@ msgstr ""
 msgid "Select the assignment to export"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Specific.tsx:163
+#: js/src/components/emails/SendCondition/Specific.tsx:166
 msgid "Select users"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Specific.tsx:110
+#: js/src/components/emails/SendCondition/Specific.tsx:113
 msgid "Select users to send"
 msgstr ""
 
@@ -8693,7 +8712,7 @@ msgstr ""
 msgid "Send manually to specific users"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Specific.tsx:155
+#: js/src/components/emails/SendCondition/Specific.tsx:158
 msgid "Send now"
 msgstr ""
 
@@ -8710,7 +8729,7 @@ msgstr ""
 msgid "Send password reset links (%s)"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Specific.tsx:141
+#: js/src/components/emails/SendCondition/Specific.tsx:144
 msgid "Send time is approximate, not 100% accurate, depending on system load"
 msgstr ""
 
@@ -8845,12 +8864,12 @@ msgstr ""
 msgid "Show reviews"
 msgstr ""
 
-#: js/src/components/user/UserTable/index.tsx:466
+#: js/src/components/user/UserTable/index.tsx:468
 #: js/src/components/user/UserTable/SelectedUser/index.tsx:44
 msgid "Show selected users"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:261
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:260
 msgid "Show timely announcements above the course tabs on the sales page."
 msgstr ""
 
@@ -8890,7 +8909,7 @@ msgstr ""
 msgid "Simple subscription"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:271
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:269
 msgid "Site time zone is used. Future date triggers scheduled publish."
 msgstr ""
 
@@ -8930,12 +8949,12 @@ msgstr ""
 msgid "Sort order saved"
 msgstr ""
 
-#: js/src/components/chapters/Assignments/hooks/index.ts:144
-#: js/src/components/course/SortableChapters/index.tsx:175
+#: js/src/components/chapters/Assignments/hooks/index.ts:149
+#: js/src/components/course/SortableChapters/index.tsx:183
 msgid "Sort order saved successfully"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:261
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:258
 msgid "Source"
 msgstr ""
 
@@ -8985,7 +9004,7 @@ msgstr ""
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:94
 #: js/src/pages/admin/AccessPasses/List/index.tsx:102
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:83
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:144
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:143
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:67
 #: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:32
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:31
@@ -9036,14 +9055,14 @@ msgid "Store-wide threshold (%s)"
 msgstr ""
 
 #: js/src/components/user/UserTable/hooks/useColumns.tsx:59
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:242
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:239
 #: js/src/pages/admin/Assignments/components/SubmissionThread.tsx:61
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:34
-#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:267
+#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:264
 msgid "Student"
 msgstr ""
 
-#: js/src/components/user/GrantCourseAccess/index.tsx:46
+#: js/src/components/user/GrantCourseAccess/index.tsx:51
 msgid "Student added successfully"
 msgstr ""
 
@@ -9059,7 +9078,7 @@ msgstr ""
 msgid "Student overview"
 msgstr ""
 
-#: js/src/components/user/RemoveCourseAccess/index.tsx:41
+#: js/src/components/user/RemoveCourseAccess/index.tsx:46
 msgid "Student removed successfully"
 msgstr ""
 
@@ -9083,7 +9102,7 @@ msgstr ""
 msgid "Submitted at"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:237
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:234
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:223
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/utils/index.tsx:25
 msgid "Subscription"
@@ -9105,7 +9124,7 @@ msgstr ""
 msgid "Success"
 msgstr ""
 
-#: js/src/components/teacher/TeacherTable/BulkAction/RemoveRoleButton/index.tsx:84
+#: js/src/components/teacher/TeacherTable/BulkAction/RemoveRoleButton/index.tsx:90
 #. %d: 已移除講師身分的用戶數
 msgid "Successfully removed instructor role for %d users"
 msgstr ""
@@ -9175,11 +9194,11 @@ msgid ""
 "contact support if you need to recover it."
 msgstr ""
 
-#: js/src/components/user/UserTable/index.tsx:538
+#: js/src/components/user/UserTable/index.tsx:540
 msgid "The selected users have no courses in common"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:281
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:278
 msgid ""
 "The student loses access covered by this pass only. Courses they bought "
 "separately are not affected."
@@ -9201,7 +9220,7 @@ msgstr ""
 msgid "These records reflect the instructor&apos;s own purchase history."
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:305
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:302
 msgid "This access pass follows a subscription"
 msgstr ""
 
@@ -9386,7 +9405,7 @@ msgstr ""
 msgid "Unable to read PDF file"
 msgstr ""
 
-#: js/src/components/product/UnbindCourses/index.tsx:74
+#: js/src/components/product/UnbindCourses/index.tsx:73
 msgid "Unbind"
 msgstr ""
 
@@ -9436,7 +9455,7 @@ msgstr ""
 msgid "Until cancelled"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:226
+#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:223
 msgid "Update watch time limit"
 msgstr ""
 
@@ -9465,11 +9484,11 @@ msgstr ""
 msgid "Use <br /> for line breaks"
 msgstr ""
 
-#: js/src/components/user/UserTable/index.tsx:450
+#: js/src/components/user/UserTable/index.tsx:452
 msgid "user"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:104
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:107
 msgid "User comments and reviews on courses will be deleted"
 msgstr ""
 
@@ -9495,7 +9514,7 @@ msgid ""
 "this course\" to review the course"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:92
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:95
 msgid "Users who purchased the courses will no longer have access"
 msgstr ""
 
@@ -9567,8 +9586,8 @@ msgstr ""
 msgid "Virtual products are intangible and do not require shipping."
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:302
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:164
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:300
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:163
 msgid "Visibility"
 msgstr ""
 
@@ -9588,7 +9607,7 @@ msgstr ""
 msgid "Watch time limit"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:146
+#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:149
 msgid "Watch time limit updated successfully"
 msgstr ""
 
@@ -9759,7 +9778,7 @@ msgstr ""
 msgid "Yes, and notify customer"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:21
+#: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:23
 msgid "Yes, nothing can stop me, I want to delete these courses"
 msgstr ""
 

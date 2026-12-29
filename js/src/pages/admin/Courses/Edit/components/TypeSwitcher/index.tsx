@@ -67,12 +67,6 @@ const TypeSwitcher = ({
 				onSuccess()
 			},
 			onError: () => {
-				message.error(
-					__(
-						'Failed to switch course type. Please try again later.',
-						'power-course'
-					)
-				)
 				setPendingTarget(null)
 			},
 		})

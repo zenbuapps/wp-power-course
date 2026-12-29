@@ -1,4 +1,5 @@
 import { useParsed } from '@refinedev/core'
+import { useWindowSize } from '@uidotdev/usehooks'
 import { __, sprintf } from '@wordpress/i18n'
 import { Switch, TableProps, Tooltip } from 'antd'
 import { useSetAtom } from 'jotai'
@@ -10,11 +11,26 @@ import { UserName } from '@/components/user/UserName'
 
 import { studentEditModalAtom } from '../atom'
 
+/**
+ * 窄螢幕（< 1100px）的欄位最小寬度（px），讓表頭維持單行、改由表格水平捲動（Issue #433）
+ * 1100px 以上空間足夠，維持自動分配
+ */
+const NARROW_MIN_WIDTH = {
+	/** 標題＋「顯示全部」開關 */
+	avl_courses: 280,
+	billing_phone: 60,
+}
+
 type TUseColumnsParams = {
 	onClick?: (_record: TUserRecord | undefined) => () => void
 }
 
 const useColumns = (params?: TUseColumnsParams) => {
+	const { width } = useWindowSize()
+	const isNarrow = (width || 400) < 1100
+	const getMinWidthCell = (minWidth: number) => () =>
+		isNarrow ? { style: { minWidth } } : {}
+
 	const setEditModal = useSetAtom(studentEditModalAtom)
 	// 預設點擊行為：開啟學員快速編輯 Modal；若外部傳入 onClick 則優先使用
 	const handleClick =
@@ -35,7 +51,7 @@ const useColumns = (params?: TUseColumnsParams) => {
 	const [showAllCourses, setShowAllCourses] = useState(false)
 
 	const grantedCoursesTitle = currentCourseId ? (
-		<div className="flex items-center justify-between gap-2">
+		<div className="flex items-center justify-between gap-2 whitespace-nowrap">
 			<span>{__('Granted courses', 'power-course')}</span>
 			<div className="flex items-center gap-2 text-xs font-normal">
 				<Tooltip
@@ -66,6 +82,7 @@ const useColumns = (params?: TUseColumnsParams) => {
 			dataIndex: 'avl_courses',
 			// Issue #353：課程資訊改為可換行後，給這欄較大的比例
 			width: 400,
+			onCell: getMinWidthCell(NARROW_MIN_WIDTH.avl_courses),
 			render: (_avl_courses, record) => (
 				<AvlCoursesList
 					record={record}
@@ -78,6 +95,7 @@ const useColumns = (params?: TUseColumnsParams) => {
 			title: __('Phone', 'power-course'),
 			dataIndex: 'billing_phone',
 			width: 140,
+			onCell: getMinWidthCell(NARROW_MIN_WIDTH.billing_phone),
 			render: (phone) => phone || '-',
 		},
 		{
