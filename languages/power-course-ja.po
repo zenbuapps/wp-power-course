@@ -4842,6 +4842,7 @@ msgid_plural "%d more errors"
 msgstr[0] "ほか %d 件のエラー"
 
 #: js/src/components/general/FloatingBatchBar/index.tsx:73
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:229
 #. %d: 已勾選的筆數
 msgid "%d selected"
 msgid_plural "%d selected"
@@ -5354,8 +5355,9 @@ msgstr "ベストセラー商品（上位 40%）"
 msgid "Billing info"
 msgstr ""
 
-#: js/src/components/product/BindCourses/index.tsx:73
-#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:172
+#: js/src/components/product/BindCourses/index.tsx:77
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:151
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:206
 msgid "Bind other courses"
 msgstr "他のコースを紐付け"
 
@@ -5379,10 +5381,6 @@ msgstr "紐付けされたコース"
 #: js/src/components/product/ProductTable/utils/index.ts:27
 msgid "Brand"
 msgstr "ブランド"
-
-#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:179
-msgid "Bulk actions"
-msgstr "一括アクション"
 
 #: js/src/components/product/ProductType/index.tsx:88
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:100
@@ -5860,7 +5858,7 @@ msgstr "コースタイプ"
 msgid "Courses %s deleted successfully"
 msgstr "コース %s が正常に削除されました"
 
-#: js/src/components/product/BindCourses/index.tsx:43
+#: js/src/components/product/BindCourses/index.tsx:46
 msgid "Courses bound successfully"
 msgstr "コースが正常にバインドされました"
 
@@ -6461,7 +6459,7 @@ msgstr "受講生のコースへの追加に失敗しました"
 msgid "Failed to batch modify expire date"
 msgstr "有効期限の一括変更に失敗しました"
 
-#: js/src/components/product/BindCourses/index.tsx:54
+#: js/src/components/product/BindCourses/index.tsx:58
 msgid "Failed to bind courses"
 msgstr "コースのバインドに失敗しました"
 
@@ -6656,7 +6654,7 @@ msgstr "サンプルファイルに入力し、CSV で保存します。"
 #: js/src/pages/admin/AccessPasses/List/index.tsx:151
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/Filter/index.tsx:160
 #: js/src/pages/admin/Courses/List/Table/index.tsx:77
-#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:139
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:161
 msgid "Filter"
 msgstr "フィルター"
 
@@ -7282,6 +7280,8 @@ msgstr "更新日"
 #: js/src/components/user/ModifyCourseExpireDate/index.tsx:84
 #: js/src/components/user/UserTable/index.tsx:479
 #: js/src/components/user/UserTable/index.tsx:513
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:152
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:209
 msgid "Modify expire date"
 msgstr "有効期限を変更"
 
@@ -7965,7 +7965,7 @@ msgstr "商品タイプ"
 msgid "Product variation"
 msgstr "商品バリエーション"
 
-#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:217
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:190
 msgid "Products"
 msgstr "商品"
 
@@ -8391,7 +8391,8 @@ msgstr "チャプターを選択"
 msgid "Select course"
 msgstr "コースを選択"
 
-#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:202
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:247
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:256
 msgid "Select courses"
 msgstr "コースを選択"
 
@@ -8920,6 +8921,10 @@ msgstr "バンドル名の上に表示される赤色の小さなテキスト"
 msgid "The saved content is corrupted and cannot be displayed. Saving now will NOT overwrite the original data unless you edit the content below. Please contact support if you need to recover it."
 msgstr "保存済みコンテンツが破損しているため表示できません。下のコンテンツを編集しない限り、保存しても元のデータは上書きされません。復元が必要な場合はサポートにお問い合わせください。"
 
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:263
+msgid "The selected products have no bound courses in common"
+msgstr "選択した商品に共通して紐付けられたコースはありません"
+
 #: js/src/components/user/UserTable/index.tsx:538
 msgid "The selected users have no courses in common"
 msgstr "選択したユーザーに共通のコースはありません"
@@ -9110,6 +9115,8 @@ msgid "Unable to read PDF file"
 msgstr "PDF ファイルを読み取れません"
 
 #: js/src/components/product/UnbindCourses/index.tsx:74
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:153
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:212
 msgid "Unbind"
 msgstr "解除"
 

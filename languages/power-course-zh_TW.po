@@ -4842,6 +4842,7 @@ msgid_plural "%d more errors"
 msgstr[0] "另有 %d 筆錯誤"
 
 #: js/src/components/general/FloatingBatchBar/index.tsx:73
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:229
 #. %d: 已勾選的筆數
 msgid "%d selected"
 msgid_plural "%d selected"
@@ -5354,8 +5355,9 @@ msgstr "暢銷商品（前 40%）"
 msgid "Billing info"
 msgstr "帳單資料"
 
-#: js/src/components/product/BindCourses/index.tsx:73
-#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:172
+#: js/src/components/product/BindCourses/index.tsx:77
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:151
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:206
 msgid "Bind other courses"
 msgstr "綁定其他課程"
 
@@ -5379,10 +5381,6 @@ msgstr "已綁定的課程"
 #: js/src/components/product/ProductTable/utils/index.ts:27
 msgid "Brand"
 msgstr "品牌"
-
-#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:179
-msgid "Bulk actions"
-msgstr "批次操作"
 
 #: js/src/components/product/ProductType/index.tsx:88
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:100
@@ -5860,7 +5858,7 @@ msgstr "課程類型"
 msgid "Courses %s deleted successfully"
 msgstr "課程 %s 已成功刪除"
 
-#: js/src/components/product/BindCourses/index.tsx:43
+#: js/src/components/product/BindCourses/index.tsx:46
 msgid "Courses bound successfully"
 msgstr "課程綁定成功"
 
@@ -6461,7 +6459,7 @@ msgstr "加入學員到本課程失敗"
 msgid "Failed to batch modify expire date"
 msgstr "批次修改到期日失敗"
 
-#: js/src/components/product/BindCourses/index.tsx:54
+#: js/src/components/product/BindCourses/index.tsx:58
 msgid "Failed to bind courses"
 msgstr "綁定課程失敗"
 
@@ -6656,7 +6654,7 @@ msgstr "照範例檔填好，存成 CSV。"
 #: js/src/pages/admin/AccessPasses/List/index.tsx:151
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/Filter/index.tsx:160
 #: js/src/pages/admin/Courses/List/Table/index.tsx:77
-#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:139
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:161
 msgid "Filter"
 msgstr "篩選"
 
@@ -7282,6 +7280,8 @@ msgstr "修改日期"
 #: js/src/components/user/ModifyCourseExpireDate/index.tsx:84
 #: js/src/components/user/UserTable/index.tsx:479
 #: js/src/components/user/UserTable/index.tsx:513
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:152
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:209
 msgid "Modify expire date"
 msgstr "修改到期日"
 
@@ -7965,7 +7965,7 @@ msgstr "商品類型"
 msgid "Product variation"
 msgstr "商品變體"
 
-#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:217
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:190
 msgid "Products"
 msgstr "商品"
 
@@ -8391,7 +8391,8 @@ msgstr "選擇章節"
 msgid "Select course"
 msgstr "選擇課程"
 
-#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:202
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:247
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:256
 msgid "Select courses"
 msgstr "選擇課程"
 
@@ -8920,6 +8921,10 @@ msgstr "銷售方案名稱上方的紅色小字"
 msgid "The saved content is corrupted and cannot be displayed. Saving now will NOT overwrite the original data unless you edit the content below. Please contact support if you need to recover it."
 msgstr "已儲存的內容已損壞、無法顯示。在您實際編輯下方內容之前，現在儲存「不會」覆寫原始資料。如需復原請聯繫支援。"
 
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:263
+msgid "The selected products have no bound courses in common"
+msgstr "勾選的商品沒有共同綁定的課程"
+
 #: js/src/components/user/UserTable/index.tsx:538
 msgid "The selected users have no courses in common"
 msgstr "勾選的用戶沒有共同的課程"
@@ -9110,6 +9115,8 @@ msgid "Unable to read PDF file"
 msgstr "無法讀取 PDF 檔案"
 
 #: js/src/components/product/UnbindCourses/index.tsx:74
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:153
+#: js/src/pages/admin/Products/ProductTable/Table/index.tsx:212
 msgid "Unbind"
 msgstr "解除綁定"
 
