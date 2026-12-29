@@ -341,6 +341,8 @@ function updateNextButton(unlockedIds: number[]) {
 				.removeClass('pc-btn-disabled pointer-events-none opacity-50')
 				.removeAttr('aria-disabled')
 				.attr('data-next-locked', 'false')
+				.attr('href', $nextBtn.attr('data-next-url') || '#')
+			$('.pc-next-locked-hint').remove()
 		}
 	}
 }

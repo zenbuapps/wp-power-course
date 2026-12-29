@@ -6,6 +6,7 @@ import {
 	useCustomMutation,
 	HttpError,
 } from '@refinedev/core'
+import { useWindowSize } from '@uidotdev/usehooks'
 import { __, sprintf } from '@wordpress/i18n'
 import {
 	Alert,
@@ -52,6 +53,7 @@ const PassHoldersComponent = ({
 	passId: number
 	limitType?: TLimitType
 }) => {
+	const { width } = useWindowSize()
 	const apiUrl = useApiUrl('power-course')
 	const { show, modalProps, close } = useModal()
 	const [selectedUserIds, setSelectedUserIds] = useAtom(selectedUserIdsAtom)
@@ -331,6 +333,8 @@ const PassHoldersComponent = ({
 				dataSource={holders}
 				loading={isLoading}
 				size="small"
+				// Issue #439：放不下時在表格內水平捲動，不撐破卡片；手機另給最小寬度，讓欄位維持單行
+				scroll={{ x: (width || 400) < 768 ? 880 : true }}
 				pagination={{
 					current: page,
 					pageSize: PAGE_SIZE,
