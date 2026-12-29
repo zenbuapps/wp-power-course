@@ -46,6 +46,8 @@ final class AtHelper {
 	];
 
 	/**
+	 * 時機點 label，init 之前建立的實例會延後到第一次讀取才取翻譯，見 init()
+	 *
 	 * @var string 時機點 label
 	 */
 	public string $label = '';
@@ -81,7 +83,13 @@ final class AtHelper {
 	 */
 	private function init(): void {
 		$this->validate_slug( $this->slug );
-		$this->set_label();
+		if ( \did_action( 'init' ) ) {
+			$this->set_label();
+		} else {
+			// At 在 plugins_loaded 就會建立實例來取 hook 名稱，此時取翻譯會觸發
+			// 「textdomain 太早載入」的 notice（#445）。先 unset，第一次讀取 label 時由 __get() 補上
+			unset( $this->label );
+		}
 		// 觸發發信時機點
 		$this->hook = "power_email_send_{$this->slug}";
 		// 達成條件的時間點
@@ -90,6 +98,29 @@ final class AtHelper {
 		$this->meta_key_sent_at = "{$this->slug}_sent_at";
 	}
 
+	/**
+	 * 第一次讀取尚未設定的 label 時才取翻譯，之後就是一般屬性
+	 *
+	 * @param string $name 屬性名稱
+	 * @return mixed
+	 */
+	public function __get( string $name ): mixed {
+		if ( 'label' === $name ) {
+			$this->set_label();
+		}
+		// 其他名稱維持 PHP 原本「未定義屬性」的 warning
+		return $this->$name;
+	}
+
+	/**
+	 * 讓 isset() 與 empty() 對尚未設定的 label 維持原本的結果
+	 *
+	 * @param string $name 屬性名稱
+	 * @return bool
+	 */
+	public function __isset( string $name ): bool {
+		return 'label' === $name;
+	}
 
 	/**
 	 * 取得時機點的 label
