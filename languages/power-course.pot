@@ -8,7 +8,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"POT-Creation-Date: 2026-12-28T13:57:50.027Z\n"
+"POT-Creation-Date: 2026-12-29T10:24:28.477Z\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: J7 <j7.dev.gg@gmail.com>\n"
 "Language-Team: J7 <j7.dev.gg@gmail.com>\n"
@@ -51,9 +51,9 @@ msgstr ""
 #: js/src/hooks/useEditorDrawer.tsx:18
 #: js/src/hooks/useEditorDrawer.tsx:31
 #: js/src/pages/admin/Analytics/Filter/index.tsx:191
-#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:57
+#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:63
 #: js/src/pages/admin/Courses/List/Table/index.tsx:107
-#: js/src/pages/admin/Settings/AutoGrant/index.tsx:73
+#: js/src/pages/admin/Settings/AutoGrant/index.tsx:82
 msgid "Course"
 msgstr ""
 
@@ -394,7 +394,7 @@ msgstr ""
 
 #: inc/classes/Api/Mcp/Tools/Announcement/AnnouncementDeleteTool.php:139
 #: inc/classes/Resources/Announcement/Core/Api.php:185
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:103
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:105
 #: js/src/utils/notificationMessages.ts:71
 msgid "Failed to delete announcement"
 msgstr ""
@@ -2382,7 +2382,7 @@ msgstr ""
 #: inc/classes/Api/Product.php:985
 #: inc/classes/Api/User.php:215
 #: inc/classes/Api/User.php:831
-#: js/src/components/user/StudentEditModal/index.tsx:168
+#: js/src/components/user/StudentEditModal/index.tsx:174
 msgid "Modified successfully"
 msgstr ""
 
@@ -2901,12 +2901,12 @@ msgid "Before access pass expires"
 msgstr ""
 
 #: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:111
-#: js/src/components/emails/SendCondition/Condition.tsx:203
+#: js/src/components/emails/SendCondition/Condition.tsx:210
 msgid "When assignment graded"
 msgstr ""
 
 #: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:112
-#: js/src/components/emails/SendCondition/Condition.tsx:207
+#: js/src/components/emails/SendCondition/Condition.tsx:214
 msgid "Before assignment due"
 msgstr ""
 
@@ -3048,12 +3048,12 @@ msgid "Announcements deleted"
 msgstr ""
 
 #: inc/classes/Resources/Announcement/Core/Api.php:240
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:128
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:130
 msgid "Failed to restore announcement"
 msgstr ""
 
 #: inc/classes/Resources/Announcement/Core/Api.php:246
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:134
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:136
 msgid "Announcement restored"
 msgstr ""
 
@@ -3146,7 +3146,7 @@ msgid "Assignments"
 msgstr ""
 
 #: inc/classes/Resources/Assignment/Core/CPT.php:42
-#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:73
+#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:80
 msgid "Assignment"
 msgstr ""
 
@@ -3430,7 +3430,7 @@ msgstr ""
 #: inc/classes/Resources/Chapter/Core/CPT.php:30
 #: js/src/components/product/ProductAction/index.tsx:43
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:47
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:197
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:200
 #: js/src/pages/admin/Emails/Edit/index.tsx:99
 #: js/src/utils/i18nProvider.ts:19
 msgid "Edit"
@@ -4188,7 +4188,7 @@ msgid "You have already reviewed this course, cannot review again"
 msgstr ""
 
 #: inc/classes/Utils/Course.php:53
-#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:149
+#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:150
 #: js/src/pages/admin/Settings/Appearance/index.tsx:84
 msgid "Enroll now"
 msgstr ""
@@ -4498,7 +4498,7 @@ msgid "Buy single lesson"
 msgstr ""
 
 #: inc/templates/components/countdown/index.php:10
-#: js/src/components/emails/SendCondition/Condition.tsx:358
+#: js/src/components/emails/SendCondition/Condition.tsx:366
 #: js/src/components/formItem/WatchLimit/index.tsx:144
 #: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/ProductPriceFields/Subscription.tsx:28
 #: js/src/pages/admin/Settings/AutoGrant/index.tsx:35
@@ -4506,14 +4506,14 @@ msgid "Day"
 msgstr ""
 
 #: inc/templates/components/countdown/index.php:10
-#: js/src/components/emails/SendCondition/Condition.tsx:362
-#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:218
+#: js/src/components/emails/SendCondition/Condition.tsx:370
+#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:219
 msgid "Hour"
 msgstr ""
 
 #: inc/templates/components/countdown/index.php:10
-#: js/src/components/emails/SendCondition/Condition.tsx:366
-#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:225
+#: js/src/components/emails/SendCondition/Condition.tsx:374
+#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:226
 msgid "Minute"
 msgstr ""
 
@@ -4587,7 +4587,7 @@ msgid "Expand content"
 msgstr ""
 
 #: inc/templates/components/typography/title/index.php:8
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:158
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:160
 msgid "Title"
 msgstr ""
 
@@ -4646,8 +4646,8 @@ msgstr ""
 #: js/src/components/formItem/VideoInput/SubtitleManager.tsx:135
 #: js/src/components/general/PopconfirmDelete/index.tsx:29
 #: js/src/components/teacher/TeacherTable/BulkAction/RemoveRoleButton/index.tsx:129
-#: js/src/components/user/ContactRemarks/index.tsx:91
-#: js/src/components/user/StudentEditModal/index.tsx:213
+#: js/src/components/user/ContactRemarks/index.tsx:105
+#: js/src/components/user/StudentEditModal/index.tsx:220
 #: js/src/components/user/UserTable/index.tsx:327
 #: js/src/hooks/useUserFormDrawer.tsx:157
 #: js/src/pages/admin/AccessPasses/components/DeletePassModal/index.tsx:79
@@ -4658,8 +4658,8 @@ msgstr ""
 #: js/src/pages/admin/Assignments/components/ExportButtons.tsx:61
 #: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/ConfirmModal.tsx:42
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:218
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:216
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:228
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:219
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:231
 #: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:48
 #: js/src/pages/admin/Emails/List/JsonHealth/Item/index.tsx:81
 #: js/src/pages/admin/Settings/Ai/Tokens/CreateTokenModal.tsx:66
@@ -4768,14 +4768,14 @@ msgid "All chapters published"
 msgstr ""
 
 #: inc/templates/pages/course-product/body.php:88
-#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:206
+#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:207
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:111
 msgid "Course start time"
 msgstr ""
 
 #: inc/templates/pages/course-product/body.php:94
 #: js/src/components/chapters/Edit.tsx:149
-#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:212
+#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:213
 msgid "Course duration"
 msgstr ""
 
@@ -4915,12 +4915,12 @@ msgid ""
 "product"
 msgstr ""
 
-#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:64
+#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:71
 msgid "(Deleted course)"
 msgstr ""
 
 #: js/src/pages/admin/Assignments/components/StudentOverview.tsx:32
-#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:41
+#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:47
 msgid "(Deleted user)"
 msgstr ""
 
@@ -5116,13 +5116,13 @@ msgstr ""
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:115
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:80
 #: js/src/pages/admin/AccessPasses/List/index.tsx:106
-#: js/src/pages/admin/Settings/AutoGrant/index.tsx:90
+#: js/src/pages/admin/Settings/AutoGrant/index.tsx:104
 msgid "Access period"
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:272
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:111
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:188
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:190
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:166
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:70
 #: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:117
@@ -5143,7 +5143,7 @@ msgid "Actual student count + "
 msgstr ""
 
 #: js/src/components/course/SortableChapters/AddChapters/index.tsx:60
-#: js/src/components/user/ContactRemarks/index.tsx:175
+#: js/src/components/user/ContactRemarks/index.tsx:190
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:129
 #: js/src/pages/admin/Courses/Edit/tabs/CourseQA/index.tsx:55
 msgid "Add"
@@ -5160,7 +5160,7 @@ msgid "Add access pass"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:209
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:267
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:270
 msgid "Add announcement"
 msgstr ""
 
@@ -5174,7 +5174,7 @@ msgid "Add comment"
 msgstr ""
 
 #: js/src/pages/admin/Courses/List/CreateCourseButton/index.tsx:82
-#: js/src/pages/admin/Settings/AutoGrant/index.tsx:215
+#: js/src/pages/admin/Settings/AutoGrant/index.tsx:229
 msgid "Add course"
 msgstr ""
 
@@ -5218,7 +5218,7 @@ msgstr ""
 msgid "Add trial video"
 msgstr ""
 
-#: js/src/components/user/ContactRemarks/index.tsx:73
+#: js/src/components/user/ContactRemarks/index.tsx:85
 #. %s: 添加者名稱
 msgid "Added by %s"
 msgstr ""
@@ -5261,15 +5261,15 @@ msgid ""
 "when you switch back."
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Condition.tsx:321
+#: js/src/components/emails/SendCondition/Condition.tsx:329
 msgid "After trigger condition is met"
 msgstr ""
 
-#: js/src/pages/admin/Settings/index.tsx:63
+#: js/src/pages/admin/Settings/index.tsx:68
 msgid "AI"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/index.tsx:87
+#: js/src/pages/admin/Settings/Ai/index.tsx:44
 msgid "AI permission settings"
 msgstr ""
 
@@ -5292,7 +5292,7 @@ msgid ""
 "collect user reviews without displaying them."
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Condition.tsx:422
+#: js/src/components/emails/SendCondition/Condition.tsx:430
 msgid "Allow repeat send"
 msgstr ""
 
@@ -5332,11 +5332,11 @@ msgstr ""
 msgid "Announcement content"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:112
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:114
 msgid "Announcement moved to trash"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:111
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:113
 msgid "Announcement permanently deleted"
 msgstr ""
 
@@ -5345,7 +5345,7 @@ msgstr ""
 msgid "Announcement title"
 msgstr ""
 
-#: js/src/pages/admin/Settings/index.tsx:50
+#: js/src/pages/admin/Settings/index.tsx:55
 msgid "Appearance settings"
 msgstr ""
 
@@ -5369,7 +5369,7 @@ msgstr ""
 msgid "Are you sure you want to do this?"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:238
+#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:234
 msgid "Are you sure you want to remove these students?"
 msgstr ""
 
@@ -5411,7 +5411,7 @@ msgid "Attached products"
 msgstr ""
 
 #: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:73
-#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:92
+#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:102
 msgid "Attachments"
 msgstr ""
 
@@ -5435,11 +5435,11 @@ msgstr ""
 msgid "Auto online/offline schedule"
 msgstr ""
 
-#: js/src/pages/admin/Settings/index.tsx:55
+#: js/src/pages/admin/Settings/index.tsx:60
 msgid "Auto-grant"
 msgstr ""
 
-#: js/src/pages/admin/Settings/AutoGrant/index.tsx:191
+#: js/src/pages/admin/Settings/AutoGrant/index.tsx:205
 msgid "Automatically grant course access when users register"
 msgstr ""
 
@@ -5836,7 +5836,7 @@ msgstr ""
 
 #: js/src/components/formItem/VideoInput/SubtitleManager.tsx:134
 #: js/src/components/general/PopconfirmDelete/index.tsx:28
-#: js/src/components/user/ContactRemarks/index.tsx:90
+#: js/src/components/user/ContactRemarks/index.tsx:104
 #: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:82
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:36
 msgid "Confirm"
@@ -5847,8 +5847,8 @@ msgid "Confirm close"
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/components/DeletePassModal/index.tsx:78
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:215
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:227
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:218
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:230
 msgid "Confirm delete"
 msgstr ""
 
@@ -5856,7 +5856,7 @@ msgstr ""
 msgid "Confirm delete access pass"
 msgstr ""
 
-#: js/src/components/user/ContactRemarks/index.tsx:86
+#: js/src/components/user/ContactRemarks/index.tsx:100
 msgid "Confirm delete this note?"
 msgstr ""
 
@@ -5899,7 +5899,7 @@ msgstr ""
 msgid "Contact notes"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/index.tsx:88
+#: js/src/pages/admin/Settings/Ai/index.tsx:45
 msgid ""
 "Control what AI can do via MCP tools. Read access is always allowed; modify "
 "and delete must be enabled explicitly."
@@ -6011,7 +6011,7 @@ msgstr ""
 msgid "Course Name"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:71
+#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:72
 msgid "Course pricing"
 msgstr ""
 
@@ -6019,7 +6019,7 @@ msgstr ""
 msgid "Course Pricing"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:77
+#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:78
 msgid "Course product type"
 msgstr ""
 
@@ -6131,15 +6131,15 @@ msgstr ""
 msgid "Custom course rating"
 msgstr ""
 
-#: js/src/components/user/ContactRemarks/index.tsx:57
+#: js/src/components/user/ContactRemarks/index.tsx:69
 msgid "Customer note"
 msgstr ""
 
-#: js/src/components/user/ContactRemarks/index.tsx:163
+#: js/src/components/user/ContactRemarks/index.tsx:178
 msgid "Customer note, the customer will see this note"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:140
+#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:141
 msgid ""
 "Customize the purchase button text for this course only. Leave empty to use "
 "the site-wide setting in Appearance, which falls back to the default "
@@ -6181,7 +6181,7 @@ msgstr ""
 #: js/src/components/general/PopconfirmDelete/index.tsx:53
 #: js/src/components/general/PopconfirmDelete/index.tsx:68
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:64
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:232
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:235
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/ListItem/index.tsx:101
 #: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:32
 #: js/src/pages/admin/Emails/List/Table/DeleteButton/index.tsx:64
@@ -6198,7 +6198,7 @@ msgstr ""
 msgid "Delete courses %s"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:220
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:223
 msgid "Delete permanently"
 msgstr ""
 
@@ -6222,17 +6222,17 @@ msgstr ""
 msgid "Descending (DESC)"
 msgstr ""
 
-#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:132
+#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:144
 msgid "Details"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:125
+#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:126
 msgid ""
 "Detected a price of 0. Consider enabling the \"This is a free course\" "
 "option instead."
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Condition.tsx:436
+#: js/src/components/emails/SendCondition/Condition.tsx:444
 #: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:87
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:57
 #: js/src/pages/admin/Emails/Edit/index.tsx:114
@@ -6250,7 +6250,7 @@ msgstr ""
 msgid "Disabled"
 msgstr ""
 
-#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:120
+#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:131
 msgid "Discussion"
 msgstr ""
 
@@ -6262,7 +6262,7 @@ msgstr ""
 msgid "Display count"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:70
+#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:71
 msgid "Display price"
 msgstr ""
 
@@ -6348,11 +6348,11 @@ msgstr ""
 msgid "Edit instructor"
 msgstr ""
 
-#: js/src/components/user/StudentEditModal/index.tsx:203
+#: js/src/components/user/StudentEditModal/index.tsx:210
 msgid "Edit student"
 msgstr ""
 
-#: js/src/components/user/StudentEditModal/index.tsx:225
+#: js/src/components/user/StudentEditModal/index.tsx:232
 #: js/src/pages/admin/Teachers/Edit/index.tsx:109
 msgid "Edit user"
 msgstr ""
@@ -6431,7 +6431,7 @@ msgstr ""
 msgid "Emails %s deleted successfully"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Condition.tsx:435
+#: js/src/components/emails/SendCondition/Condition.tsx:443
 #: js/src/pages/admin/Emails/Edit/index.tsx:113
 msgid "Enable"
 msgstr ""
@@ -6450,12 +6450,12 @@ msgstr ""
 msgid "End date"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Condition.tsx:410
+#: js/src/components/emails/SendCondition/Condition.tsx:418
 msgid "End time"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:309
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:168
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:170
 msgid "Enrolled students only"
 msgstr ""
 
@@ -6539,7 +6539,7 @@ msgstr ""
 msgid "Expiration"
 msgstr ""
 
-#: js/src/pages/admin/Settings/AutoGrant/index.tsx:135
+#: js/src/pages/admin/Settings/AutoGrant/index.tsx:149
 msgid "Expiration date"
 msgstr ""
 
@@ -6573,7 +6573,7 @@ msgstr ""
 msgid "Export students as CSV"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:233
+#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:229
 msgid "Export students CSV"
 msgstr ""
 
@@ -6724,6 +6724,10 @@ msgstr ""
 msgid "Failed to grant access pass"
 msgstr ""
 
+#: js/src/pages/admin/Settings/Ai/index.tsx:55
+msgid "Failed to load AI permissions"
+msgstr ""
+
 #: inc/assets/src/events/courses/index.ts:204
 msgid "Failed to load courses. Please try again."
 msgstr ""
@@ -6777,7 +6781,7 @@ msgstr ""
 msgid "Failed to save instructor"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:70
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:79
 msgid "Failed to save MCP settings"
 msgstr ""
 
@@ -6794,7 +6798,7 @@ msgstr ""
 msgid "Failed to save sort order"
 msgstr ""
 
-#: js/src/components/user/StudentEditModal/index.tsx:161
+#: js/src/components/user/StudentEditModal/index.tsx:167
 msgid "Failed to save student data"
 msgstr ""
 
@@ -6969,7 +6973,7 @@ msgstr ""
 msgid "General"
 msgstr ""
 
-#: js/src/pages/admin/Settings/index.tsx:45
+#: js/src/pages/admin/Settings/index.tsx:47
 msgid "General settings"
 msgstr ""
 
@@ -6985,7 +6989,7 @@ msgstr ""
 msgid "Go to enable"
 msgstr ""
 
-#: js/src/components/user/StudentEditModal/index.tsx:262
+#: js/src/components/user/StudentEditModal/index.tsx:269
 msgid "Go to legacy user edit interface"
 msgstr ""
 
@@ -7014,8 +7018,8 @@ msgstr ""
 msgid "Granted at"
 msgstr ""
 
-#: js/src/components/user/UserTable/hooks/useColumns.tsx:39
-#: js/src/components/user/UserTable/hooks/useColumns.tsx:54
+#: js/src/components/user/UserTable/hooks/useColumns.tsx:55
+#: js/src/components/user/UserTable/hooks/useColumns.tsx:70
 #: js/src/pages/admin/Teachers/Edit/Detail/Learning/index.tsx:26
 msgid "Granted courses"
 msgstr ""
@@ -7081,7 +7085,7 @@ msgstr ""
 msgid "Hide My Courses menu in My Account"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:174
+#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:175
 msgid "Hide single course purchase"
 msgstr ""
 
@@ -7233,8 +7237,8 @@ msgstr ""
 msgid "Instructors"
 msgstr ""
 
-#: js/src/components/user/ContactRemarks/index.tsx:167
-#: js/src/components/user/ContactRemarks/index.tsx:58
+#: js/src/components/user/ContactRemarks/index.tsx:182
+#: js/src/components/user/ContactRemarks/index.tsx:70
 msgid "Internal note"
 msgstr ""
 
@@ -7326,7 +7330,7 @@ msgstr ""
 msgid "Last used at"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Condition.tsx:377
+#: js/src/components/emails/SendCondition/Condition.tsx:385
 msgid "later at"
 msgstr ""
 
@@ -7339,11 +7343,11 @@ msgstr ""
 msgid "Learning records"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Condition.tsx:246
+#: js/src/components/emails/SendCondition/Condition.tsx:254
 msgid "Leave empty = select all chapters"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Condition.tsx:222
+#: js/src/components/emails/SendCondition/Condition.tsx:229
 msgid "Leave empty = select all courses"
 msgstr ""
 
@@ -7357,7 +7361,7 @@ msgstr ""
 
 #: js/src/components/user/GrantCourseAccess/index.tsx:75
 #: js/src/components/user/ModifyCourseExpireDate/index.tsx:70
-#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:211
+#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:212
 msgid "Leave empty for unlimited"
 msgstr ""
 
@@ -7394,6 +7398,10 @@ msgstr ""
 #: js/src/pages/admin/Shortcodes/General/Courses.tsx:105
 #: js/src/pages/admin/Shortcodes/General/MyCourses.tsx:64
 msgid "Live preview"
+msgstr ""
+
+#: js/src/pages/admin/Settings/Ai/index.tsx:69
+msgid "Load again"
 msgstr ""
 
 #: inc/assets/src/events/assignments/thread.ts:144
@@ -7463,11 +7471,11 @@ msgstr ""
 msgid "MCP permission control"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:81
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:90
 msgid "MCP settings saved"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/index.tsx:121
+#: js/src/pages/admin/Settings/Ai/index.tsx:94
 msgid "MCP token management"
 msgstr ""
 
@@ -7556,7 +7564,7 @@ msgstr ""
 msgid "Move down"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:226
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:229
 msgid "Move this announcement to trash?"
 msgstr ""
 
@@ -7585,10 +7593,10 @@ msgstr ""
 msgid "Multiple selection"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Condition.tsx:218
-#: js/src/components/emails/SendCondition/Condition.tsx:228
-#: js/src/components/emails/SendCondition/Condition.tsx:242
-#: js/src/components/emails/SendCondition/Condition.tsx:267
+#: js/src/components/emails/SendCondition/Condition.tsx:225
+#: js/src/components/emails/SendCondition/Condition.tsx:236
+#: js/src/components/emails/SendCondition/Condition.tsx:250
+#: js/src/components/emails/SendCondition/Condition.tsx:275
 msgid "Multiple selection supported, keyword search available"
 msgstr ""
 
@@ -7662,7 +7670,7 @@ msgstr[1] ""
 msgid "No access pass"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:280
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:283
 msgid "No announcements yet. Click \"Add announcement\" to create one."
 msgstr ""
 
@@ -7707,7 +7715,7 @@ msgstr ""
 msgid "No student data under current filter conditions"
 msgstr ""
 
-#: js/src/pages/admin/Assignments/components/SubmissionTable.tsx:57
+#: js/src/pages/admin/Assignments/components/SubmissionTable.tsx:59
 msgid "No submissions"
 msgstr ""
 
@@ -7971,13 +7979,13 @@ msgstr ""
 msgid "people"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:211
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:214
 msgid "Permanently delete this announcement?"
 msgstr ""
 
 #: js/src/components/teacher/TeacherTable/hooks/useColumns.tsx:38
 #: js/src/components/user/InfoTable/index.tsx:74
-#: js/src/components/user/UserTable/hooks/useColumns.tsx:78
+#: js/src/components/user/UserTable/hooks/useColumns.tsx:95
 msgid "Phone"
 msgstr ""
 
@@ -8019,7 +8027,7 @@ msgstr ""
 msgid "Please enter email name"
 msgstr ""
 
-#: js/src/pages/admin/Settings/AutoGrant/index.tsx:108
+#: js/src/pages/admin/Settings/AutoGrant/index.tsx:122
 msgid "Please enter period value"
 msgstr ""
 
@@ -8052,11 +8060,11 @@ msgstr ""
 msgid "Please enter your thoughts"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:246
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:249
 msgid "Please save the course before adding announcements"
 msgstr ""
 
-#: js/src/pages/admin/Settings/AutoGrant/index.tsx:78
+#: js/src/pages/admin/Settings/AutoGrant/index.tsx:92
 msgid "Please select a course"
 msgstr ""
 
@@ -8080,11 +8088,11 @@ msgstr ""
 msgid "Please select date range"
 msgstr ""
 
-#: js/src/pages/admin/Settings/AutoGrant/index.tsx:139
+#: js/src/pages/admin/Settings/AutoGrant/index.tsx:153
 msgid "Please select expiration date"
 msgstr ""
 
-#: js/src/pages/admin/Settings/AutoGrant/index.tsx:121
+#: js/src/pages/admin/Settings/AutoGrant/index.tsx:135
 msgid "Please select period unit"
 msgstr ""
 
@@ -8101,7 +8109,7 @@ msgid "Please try again"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/hooks.ts:33
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:74
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:83
 #: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:149
 #: js/src/pages/admin/Settings/Ai/hooks/useMcpTokens.tsx:97
 msgid "Please try again later"
@@ -8232,7 +8240,7 @@ msgid "Progress"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:306
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:169
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:171
 msgid "Public (everyone)"
 msgstr ""
 
@@ -8242,12 +8250,12 @@ msgid "Publish"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:283
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:179
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:181
 msgid "Publish end time"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:267
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:172
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:174
 msgid "Publish start time"
 msgstr ""
 
@@ -8268,7 +8276,7 @@ msgstr ""
 msgid "Published date"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:139
+#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:140
 #: js/src/pages/admin/Settings/Appearance/index.tsx:74
 msgid "Purchase button text"
 msgstr ""
@@ -8277,8 +8285,8 @@ msgstr ""
 msgid "Purchase limit"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:155
-#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:158
+#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:156
+#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:159
 msgid "Purchase note"
 msgstr ""
 
@@ -8286,7 +8294,7 @@ msgstr ""
 msgid "Q&A Settings"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Condition.tsx:307
+#: js/src/components/emails/SendCondition/Condition.tsx:315
 msgid "Quantity"
 msgstr ""
 
@@ -8330,13 +8338,13 @@ msgid "Refunded orders"
 msgstr ""
 
 #: js/src/components/teacher/TeacherTable/hooks/useColumns.tsx:83
-#: js/src/components/user/UserTable/hooks/useColumns.tsx:92
+#: js/src/components/user/UserTable/hooks/useColumns.tsx:110
 #. %s: 相對時間，如「3天前」
 msgid "Registered %s"
 msgstr ""
 
 #: js/src/components/teacher/TeacherTable/hooks/useColumns.tsx:74
-#: js/src/components/user/UserTable/hooks/useColumns.tsx:84
+#: js/src/components/user/UserTable/hooks/useColumns.tsx:102
 #: js/src/pages/admin/Assignments/components/StudentOverview.tsx:42
 #: js/src/pages/admin/Teachers/Edit/Detail/index.tsx:75
 #: js/src/pages/admin/Teachers/Edit/Detail/index.tsx:76
@@ -8357,7 +8365,7 @@ msgstr ""
 msgid "Regular price"
 msgstr ""
 
-#: js/src/pages/admin/Settings/AutoGrant/index.tsx:179
+#: js/src/pages/admin/Settings/AutoGrant/index.tsx:193
 msgid "Remove"
 msgstr ""
 
@@ -8372,7 +8380,7 @@ msgstr ""
 msgid "Remove instructor role"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:245
+#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:241
 msgid "Remove student access"
 msgstr ""
 
@@ -8419,7 +8427,7 @@ msgstr ""
 msgid "Reset"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:208
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:211
 msgid "Restore"
 msgstr ""
 
@@ -8526,12 +8534,11 @@ msgid "Sales volume (top 80%)"
 msgstr ""
 
 #: js/src/components/chapters/Assignments/AssignmentFormModal.tsx:131
-#: js/src/components/user/StudentEditModal/index.tsx:216
+#: js/src/components/user/StudentEditModal/index.tsx:223
 #: js/src/hooks/useUserFormDrawer.tsx:171
 #: js/src/pages/admin/AccessPasses/Edit/index.tsx:123
 #: js/src/pages/admin/Courses/Edit/index.tsx:356
-#: js/src/pages/admin/Settings/Ai/index.tsx:110
-#: js/src/pages/admin/Settings/index.tsx:104
+#: js/src/pages/admin/Settings/index.tsx:127
 #: js/src/pages/admin/Teachers/Edit/index.tsx:96
 msgid "Save"
 msgstr ""
@@ -8566,7 +8573,7 @@ msgstr ""
 msgid "Saving sort order..."
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:60
+#: js/src/pages/admin/Settings/Ai/hooks/useMcpSettings.tsx:69
 #: js/src/pages/admin/Settings/hooks/useSave.tsx:15
 msgid "Saving..."
 msgstr ""
@@ -8611,12 +8618,12 @@ msgstr ""
 msgid "Search by name"
 msgstr ""
 
-#: js/src/hooks/useCourseSelect.tsx:48
+#: js/src/hooks/useCourseSelect.tsx:61
 #: js/src/pages/admin/AccessPasses/hooks/useCourseSelectOptions.tsx:43
 msgid "Search course keyword"
 msgstr ""
 
-#: js/src/pages/admin/Settings/AutoGrant/index.tsx:85
+#: js/src/pages/admin/Settings/AutoGrant/index.tsx:99
 msgid "Search course keywords"
 msgstr ""
 
@@ -8640,11 +8647,11 @@ msgid "Select category or tag"
 msgstr ""
 
 #: js/src/components/chapters/Assignments/AssignmentFormModal.tsx:225
-#: js/src/components/emails/SendCondition/Condition.tsx:239
+#: js/src/components/emails/SendCondition/Condition.tsx:247
 msgid "Select chapter"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Condition.tsx:216
+#: js/src/components/emails/SendCondition/Condition.tsx:223
 #: js/src/components/teacher/TeacherTable/Filter/index.tsx:84
 #: js/src/components/user/UserTable/index.tsx:532
 msgid "Select course"
@@ -8700,11 +8707,11 @@ msgstr ""
 msgid "Sell one pass that unlocks a group of courses, and manage who holds it."
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Condition.tsx:327
+#: js/src/components/emails/SendCondition/Condition.tsx:335
 msgid "Send immediately"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Condition.tsx:331
+#: js/src/components/emails/SendCondition/Condition.tsx:339
 msgid "Send later"
 msgstr ""
 
@@ -8749,7 +8756,7 @@ msgid ""
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/Edit/index.tsx:135
-#: js/src/pages/admin/Settings/index.tsx:92
+#: js/src/pages/admin/Settings/index.tsx:113
 #: js/src/resources/index.tsx:89
 msgid "Settings"
 msgstr ""
@@ -8799,11 +8806,11 @@ msgstr ""
 msgid "Show \"OO units remaining\" text"
 msgstr ""
 
-#: js/src/components/user/UserTable/hooks/useColumns.tsx:44
+#: js/src/components/user/UserTable/hooks/useColumns.tsx:60
 msgid "Show all"
 msgstr ""
 
-#: js/src/components/user/UserTable/hooks/useColumns.tsx:42
+#: js/src/components/user/UserTable/hooks/useColumns.tsx:58
 msgid "Show all courses granted to the user"
 msgstr ""
 
@@ -8852,7 +8859,7 @@ msgstr ""
 msgid "Show price in mobile CTA"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:187
+#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:188
 msgid "Show price on the storefront"
 msgstr ""
 
@@ -8869,7 +8876,7 @@ msgstr ""
 msgid "Show selected users"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:260
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:263
 msgid "Show timely announcements above the course tabs on the sales page."
 msgstr ""
 
@@ -8913,7 +8920,7 @@ msgstr ""
 msgid "Site time zone is used. Future date triggers scheduled publish."
 msgstr ""
 
-#: js/src/pages/admin/Settings/index.tsx:93
+#: js/src/pages/admin/Settings/index.tsx:114
 msgid "Site-wide options for courses, the classroom, auto-grant and AI."
 msgstr ""
 
@@ -8992,7 +8999,7 @@ msgstr ""
 msgid "Start Learning Now"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Condition.tsx:409
+#: js/src/components/emails/SendCondition/Condition.tsx:417
 msgid "Start time"
 msgstr ""
 
@@ -9003,8 +9010,8 @@ msgstr ""
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:97
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:94
 #: js/src/pages/admin/AccessPasses/List/index.tsx:102
-#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:83
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:143
+#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:92
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:145
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:67
 #: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:32
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:31
@@ -9054,11 +9061,11 @@ msgstr ""
 msgid "Store-wide threshold (%s)"
 msgstr ""
 
-#: js/src/components/user/UserTable/hooks/useColumns.tsx:59
+#: js/src/components/user/UserTable/hooks/useColumns.tsx:75
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:239
 #: js/src/pages/admin/Assignments/components/SubmissionThread.tsx:61
-#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:34
-#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:264
+#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:39
+#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:260
 msgid "Student"
 msgstr ""
 
@@ -9098,7 +9105,7 @@ msgstr ""
 msgid "Submission details"
 msgstr ""
 
-#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:79
+#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:87
 msgid "Submitted at"
 msgstr ""
 
@@ -9145,7 +9152,7 @@ msgstr ""
 msgid "Switched to in-site course successfully"
 msgstr ""
 
-#: js/src/components/user/ContactRemarks/index.tsx:75
+#: js/src/components/user/ContactRemarks/index.tsx:87
 msgid "System"
 msgstr ""
 
@@ -9170,6 +9177,12 @@ msgstr ""
 msgid "The assignment will be moved to trash. Student submissions will be kept."
 msgstr ""
 
+#: js/src/pages/admin/Settings/Ai/index.tsx:62
+msgid ""
+"The current permissions are unknown, so they cannot be changed or saved "
+"until they are loaded."
+msgstr ""
+
 #: js/src/pages/admin/Emails/List/JsonHealth/Item/index.tsx:103
 msgid ""
 "The HTML used for sending was altered, so CSS may appear as text in sent "
@@ -9181,6 +9194,12 @@ msgstr ""
 msgid ""
 "The original content will be backed up first, and only the editor content "
 "will be updated."
+msgstr ""
+
+#: js/src/pages/admin/Settings/Ai/index.tsx:58
+msgid ""
+"The permissions below are from the last successful load and may be out of "
+"date."
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:300
@@ -9259,11 +9278,11 @@ msgid ""
 "contact technical support."
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:175
+#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:176
 msgid "This feature also applies to free courses (hides the free course card)"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:168
+#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:169
 msgid "This is a free course"
 msgstr ""
 
@@ -9367,7 +9386,7 @@ msgstr ""
 msgid "Trial video #%d"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Condition.tsx:278
+#: js/src/components/emails/SendCondition/Condition.tsx:286
 msgid "Trigger condition"
 msgstr ""
 
@@ -9375,11 +9394,11 @@ msgstr ""
 msgid "Trigger course access when the order reaches this status"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Condition.tsx:169
+#: js/src/components/emails/SendCondition/Condition.tsx:176
 msgid "Trigger timing"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Condition.tsx:175
+#: js/src/components/emails/SendCondition/Condition.tsx:182
 msgid "Trigger timing is required"
 msgstr ""
 
@@ -9439,7 +9458,7 @@ msgstr ""
 msgid "Unknown status"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/index.tsx:114
+#: js/src/pages/admin/Settings/Ai/index.tsx:88
 msgid "Unsaved changes"
 msgstr ""
 
@@ -9455,7 +9474,7 @@ msgstr ""
 msgid "Until cancelled"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:223
+#: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:224
 msgid "Update watch time limit"
 msgstr ""
 
@@ -9547,7 +9566,7 @@ msgstr ""
 msgid "View bundles"
 msgstr ""
 
-#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:136
+#: js/src/pages/admin/Assignments/hooks/useColumns.tsx:151
 #: js/src/pages/admin/Emails/List/JsonHealth/index.tsx:42
 msgid "View details"
 msgstr ""
@@ -9574,7 +9593,7 @@ msgstr ""
 
 #: js/src/components/product/ProductTable/utils/index.ts:35
 #: js/src/components/product/ProductType/index.tsx:50
-#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:101
+#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:102
 msgid "Virtual product"
 msgstr ""
 
@@ -9582,12 +9601,12 @@ msgstr ""
 msgid "Virtual Product"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:104
+#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:105
 msgid "Virtual products are intangible and do not require shipping."
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:300
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:163
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:165
 msgid "Visibility"
 msgstr ""
 
@@ -9603,7 +9622,7 @@ msgstr ""
 msgid "Watch duration"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:200
+#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:201
 msgid "Watch time limit"
 msgstr ""
 
@@ -9634,19 +9653,19 @@ msgstr ""
 msgid "Week"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Condition.tsx:289
+#: js/src/components/emails/SendCondition/Condition.tsx:297
 msgid "When all are met"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Condition.tsx:285
+#: js/src/components/emails/SendCondition/Condition.tsx:293
 msgid "When any one is met"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Condition.tsx:199
+#: js/src/components/emails/SendCondition/Condition.tsx:206
 msgid "When chapter is entered"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Condition.tsx:195
+#: js/src/components/emails/SendCondition/Condition.tsx:202
 msgid "When chapter is finished"
 msgstr ""
 
@@ -9656,25 +9675,25 @@ msgid ""
 "Useful for limited items such as art pieces or handmade goods."
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Condition.tsx:187
+#: js/src/components/emails/SendCondition/Condition.tsx:194
 msgid "When course is finished"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Condition.tsx:183
+#: js/src/components/emails/SendCondition/Condition.tsx:190
 msgid "When course is granted"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Condition.tsx:191
+#: js/src/components/emails/SendCondition/Condition.tsx:198
 msgid "When course is launched"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Condition.tsx:424
+#: js/src/components/emails/SendCondition/Condition.tsx:432
 msgid ""
 "When disabled, each student receives this email at most once per enrollment "
 "period; re-granting access after revocation starts a new round."
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:188
+#: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:189
 msgid ""
 "When disabled, prices are hidden on the course sales page (including its "
 "bundles), course lists and the fixed mobile CTA. Enrollment and checkout "
@@ -9750,7 +9769,7 @@ msgid ""
 "subscription status of the product bundled with this access pass"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Condition.tsx:294
+#: js/src/components/emails/SendCondition/Condition.tsx:302
 msgid "When reaching specified quantity"
 msgstr ""
 
