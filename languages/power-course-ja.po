@@ -2690,7 +2690,7 @@ msgid "Assignment due date"
 msgstr "課題の締め切り日時"
 
 #: inc/classes/PowerEmail/Resources/Email/Replace/Chapter.php:36
-#: js/src/components/chapters/Edit.tsx:120
+#: js/src/components/chapters/Edit.tsx:136
 msgid "Chapter name"
 msgstr "チャプター名"
 
@@ -2748,57 +2748,57 @@ msgstr "ユーザーログイン"
 msgid "%s already scheduled or sent, skip duplicate schedule"
 msgstr "%s は既にスケジュール登録済みまたは送信済みです。重複スケジュールをスキップします"
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:101
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:132
 msgid "After course access granted"
 msgstr "コースアクセス権付与後"
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:102
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:133
 msgid "When course finished"
 msgstr "コース完了時"
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:103
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:134
 msgid "When course launched"
 msgstr "コース開始時"
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:104
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:135
 msgid "When lesson entered"
 msgstr "レッスン開始時"
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:105
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:136
 msgid "When lesson finished"
 msgstr "レッスン完了時"
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:106
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:137
 msgid "When order created"
 msgstr "注文作成時"
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:107
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:138
 msgid "When lesson unfinished"
 msgstr "レッスン未完了時"
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:108
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:139
 msgid "When admin manually revokes course access"
 msgstr "管理者がコースアクセス権を手動で取り消した時"
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:109
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:140
 msgid "When student course duration updated"
 msgstr "受講生のコース有効期間が更新された時"
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:110
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:141
 msgid "Before access pass expires"
 msgstr "アクセスパスの期限切れ前"
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:111
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:142
 #: js/src/components/emails/SendCondition/Condition.tsx:210
 msgid "When assignment graded"
 msgstr "課題の採点時"
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:112
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:143
 #: js/src/components/emails/SendCondition/Condition.tsx:214
 msgid "Before assignment due"
 msgstr "課題の締め切り前"
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:113
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:144
 msgid "Invalid trigger timing"
 msgstr "無効なトリガータイミング"
 
@@ -2832,12 +2832,12 @@ msgid "Access pass disabled"
 msgstr "アクセスパスを無効化しました"
 
 #: inc/classes/Resources/AccessPass/Core/Api.php:403
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:122
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:124
 msgid "Access pass granted"
 msgstr "アクセスパスを付与しました"
 
 #: inc/classes/Resources/AccessPass/Core/Api.php:452
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:149
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:151
 msgid "Access pass revoked"
 msgstr "アクセスパスを取り消しました"
 
@@ -3313,6 +3313,7 @@ msgstr "新しい項目を追加"
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:47
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:200
 #: js/src/pages/admin/Emails/Edit/index.tsx:99
+#: js/src/pages/admin/Emails/List/Table/EmailRowActions.tsx:29
 #: js/src/utils/i18nProvider.ts:19
 msgid "Edit"
 msgstr "編集"
@@ -4111,7 +4112,7 @@ msgstr "未開始"
 #: inc/templates/components/card/access-pass.php:48
 #: inc/templates/components/card/access-pass.php:81
 #: js/src/components/general/WatchStatusTag/index.tsx:29
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:163
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:165
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/StatusTag.tsx:21
 msgid "Expired"
 msgstr "期限切れ"
@@ -4233,7 +4234,7 @@ msgid "Expiring soon"
 msgstr "まもなく期限切れ"
 
 #: inc/templates/components/card/access-pass.php:60
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:174
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:176
 msgid "Permanent"
 msgstr "永久"
 
@@ -4248,7 +4249,7 @@ msgid "Follows subscription, next payment on %s"
 msgstr "サブスクリプションに連動・次回請求日 %s"
 
 #: inc/templates/components/card/access-pass.php:72
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:180
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:182
 msgid "Follows subscription"
 msgstr "サブスクリプションに連動"
 
@@ -4300,7 +4301,7 @@ msgstr "この範囲に該当する新規コースは自動的に含まれます
 
 #: inc/templates/components/card/access-pass.php:183
 #: inc/templates/components/card/available.php:162
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:252
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:254
 msgid "Watch period"
 msgstr "視聴期間"
 
@@ -4414,7 +4415,7 @@ msgstr "%d 名の受講生がこのバンドルを購入しました"
 msgid "No courses match the criteria"
 msgstr ""
 
-#: inc/templates/components/related-posts/prev-next.php:26
+#: inc/templates/components/related-posts/prev-next.php:28
 #. translators: 3: 「上一個」標籤文字
 msgid "Previous"
 msgstr "前へ"
@@ -4424,7 +4425,7 @@ msgstr "前へ"
 msgid "Next"
 msgstr "次へ"
 
-#: inc/templates/components/related-posts/prev-next.php:84
+#: inc/templates/components/related-posts/prev-next.php:90
 msgid "Complete this chapter to unlock the next one"
 msgstr "このチャプターを完了すると次のチャプターがアンロックされます"
 
@@ -4514,8 +4515,8 @@ msgstr "それでも購入しますか？"
 #: js/src/components/user/UserTable/index.tsx:327
 #: js/src/hooks/useUserFormDrawer.tsx:157
 #: js/src/pages/admin/AccessPasses/components/DeletePassModal/index.tsx:79
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:283
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:349
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:285
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:353
 #: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:83
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:37
 #: js/src/pages/admin/Assignments/components/ExportButtons.tsx:61
@@ -4637,7 +4638,7 @@ msgid "Course start time"
 msgstr "コース開始時間"
 
 #: inc/templates/pages/course-product/body.php:94
-#: js/src/components/chapters/Edit.tsx:149
+#: js/src/components/chapters/Edit.tsx:166
 #: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:213
 msgid "Course duration"
 msgstr "コース時間"
@@ -4776,7 +4777,7 @@ msgstr "（削除されたコース）"
 msgid "(Deleted user)"
 msgstr "（削除されたユーザー）"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:114
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:116
 #. 1: 成功筆數, 2: 失敗筆數
 msgid "%1$d granted, %2$d failed"
 msgstr "%1$d 件成功、%2$d 件失敗"
@@ -4824,7 +4825,7 @@ msgstr "%1$s年 合計 %2$s %3$s"
 msgid "%d course(s)"
 msgstr "%d 個のコース"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:195
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:197
 #. %d: 剩餘天數
 msgid "%d days left"
 msgstr "残り %d 日"
@@ -4963,7 +4964,7 @@ msgstr "アクセスパスを保存しました"
 msgid "Access period"
 msgstr "アクセス期間"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:272
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:274
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:111
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:190
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:166
@@ -5026,7 +5027,7 @@ msgstr "コースを追加"
 msgid "Add current course %s"
 msgstr "現在のコース %s を追加"
 
-#: js/src/pages/admin/Emails/List/Table/index.tsx:54
+#: js/src/pages/admin/Emails/List/index.tsx:40
 msgid "Add email"
 msgstr "メールを追加"
 
@@ -5545,7 +5546,7 @@ msgstr "チャプターを保存しました"
 msgid "Chapters %s deleted successfully"
 msgstr "チャプター %s が正常に削除されました"
 
-#: js/src/components/chapters/Edit.tsx:82
+#: js/src/components/chapters/Edit.tsx:97
 msgid "Chapters and courses are saved separately. Please remember to save after editing."
 msgstr "チャプターとコースは別途保存されます。編集後は保存することを忘れないでください。"
 
@@ -5691,7 +5692,7 @@ msgstr "エクスポート確認"
 msgid "Confirm new password"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:282
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:284
 #: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:41
 msgid "Confirm revoke"
 msgstr ""
@@ -6084,7 +6085,7 @@ msgstr "サンプルCSVファイルをダウンロード"
 msgid "Downloadable"
 msgstr "ダウンロード可能"
 
-#: js/src/components/chapters/Edit.tsx:91
+#: js/src/components/chapters/Edit.tsx:106
 #: js/src/pages/admin/Courses/Edit/index.tsx:379
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:192
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:127
@@ -6118,7 +6119,7 @@ msgstr "チャプター/レッスンを複製"
 msgid "Duplicate course"
 msgstr "コースを複製"
 
-#: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:81
+#: js/src/pages/admin/Emails/List/Table/EmailRowActions.tsx:37
 msgid "Duplicate email"
 msgstr "メールを複製"
 
@@ -6167,7 +6168,7 @@ msgstr "ユーザーを編集"
 msgid "Edit: %s"
 msgstr "編集： %s"
 
-#: js/src/components/chapters/Edit.tsx:66
+#: js/src/components/chapters/Edit.tsx:71
 #. %s: 章節名稱
 msgid "Editing %s"
 msgstr "%s を編集中"
@@ -6220,7 +6221,8 @@ msgstr "メール件名"
 msgid "Email subject, will be sent to users"
 msgstr "メール件名、ユーザーに送信されます"
 
-#: js/src/pages/admin/Emails/List/index.tsx:25
+#: js/src/pages/admin/Emails/List/index.tsx:26
+#: js/src/pages/admin/Emails/List/index.tsx:48
 #: js/src/resources/index.tsx:106
 msgid "Email templates"
 msgstr "メールテンプレート"
@@ -6517,7 +6519,7 @@ msgstr "アクセスパスの無効化に失敗しました"
 msgid "Failed to fetch %s API"
 msgstr "%s APIの取得に失敗しました"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:98
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:100
 msgid "Failed to grant access pass"
 msgstr "アクセスパスの付与に失敗しました"
 
@@ -6546,7 +6548,7 @@ msgstr "受講生の削除に失敗しました"
 msgid "Failed to render email HTML. Save aborted to prevent data loss."
 msgstr "メールHTMLの変換に失敗しました。データ損失を防ぐため保存を中止しました。"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:142
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:144
 msgid "Failed to revoke access pass"
 msgstr "アクセスパスの取り消しに失敗しました"
 
@@ -6794,11 +6796,11 @@ msgstr "採点結果"
 msgid "Grading saved"
 msgstr "採点結果を保存しました"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:348
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:352
 msgid "Grant access pass"
 msgstr "アクセスパスを付与"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:264
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:266
 msgid "Granted at"
 msgstr "付与日時"
 
@@ -6808,7 +6810,7 @@ msgstr "付与日時"
 msgid "Granted courses"
 msgstr "付与済みコース"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:211
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:213
 msgid "Granted manually"
 msgstr "手動付与"
 
@@ -7040,7 +7042,7 @@ msgstr "件"
 msgid "Items sold"
 msgstr "販売数"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:306
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:308
 msgid "Its expiration is tied to a real subscription, so it cannot be granted manually. Students get it by purchasing the subscription product."
 msgstr "有効期限が実際のサブスクリプションに紐づくため、手動では付与できません。受講者はサブスクリプション商品を購入して取得します。"
 
@@ -7212,6 +7214,10 @@ msgstr "分"
 #: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/StockFields/index.tsx:71
 msgid "Manage stock"
 msgstr "在庫管理"
+
+#: js/src/pages/admin/Emails/List/index.tsx:27
+msgid "Manage the emails sent to students and review scheduled sends."
+msgstr "受講生に送信するメールを管理し、送信スケジュールの記録を確認します。"
 
 #: js/src/pages/admin/Teachers/index.tsx:13
 msgid "Manage which users are instructors and the courses they teach."
@@ -7649,7 +7655,7 @@ msgstr ""
 msgid "or"
 msgstr "または"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:224
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:226
 msgid "Order"
 msgstr "注文"
 
@@ -7901,7 +7907,7 @@ msgstr "コース教材の流出を防ぐ"
 msgid "Prevent your hard-recorded videos from being pirated"
 msgstr "録画済み動画の海賊版を防止します"
 
-#: js/src/components/chapters/Edit.tsx:105
+#: js/src/components/chapters/Edit.tsx:120
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:202
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:203
 msgid "Preview"
@@ -8010,7 +8016,7 @@ msgstr ""
 msgid "Public (everyone)"
 msgstr ""
 
-#: js/src/components/chapters/Edit.tsx:90
+#: js/src/components/chapters/Edit.tsx:105
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:232
 msgid "Publish"
 msgstr "公開"
@@ -8199,12 +8205,12 @@ msgstr ""
 msgid "Review student submissions across courses, grade them and reply to questions."
 msgstr "コースをまたいで受講生の提出物を確認し、採点や質問への返信を行います。"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:288
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:290
 #: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:47
 msgid "Revoke"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:277
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:279
 msgid "Revoke this access pass?"
 msgstr "このアクセスパスを取り消しますか？"
 
@@ -8311,7 +8317,7 @@ msgstr ""
 msgid "Save bundle"
 msgstr "バンドルを保存"
 
-#: js/src/components/chapters/Edit.tsx:74
+#: js/src/components/chapters/Edit.tsx:80
 msgid "Save chapter"
 msgstr "チャプターを保存"
 
@@ -8338,7 +8344,7 @@ msgstr "並び順を保存中..."
 msgid "Saving..."
 msgstr "保存中..."
 
-#: js/src/components/emails/SendCondition/Specific.tsx:140
+#: js/src/components/emails/SendCondition/Specific.tsx:141
 msgid "Schedule send"
 msgstr "送信予約"
 
@@ -8346,8 +8352,8 @@ msgstr "送信予約"
 msgid "Scheduled"
 msgstr "予約済み"
 
-#: js/src/pages/admin/Emails/List/AsTable/index.tsx:38
-#: js/src/pages/admin/Emails/List/index.tsx:35
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:48
+#: js/src/pages/admin/Emails/List/index.tsx:58
 msgid "Scheduled actions"
 msgstr "スケジュール済みアクション"
 
@@ -8435,11 +8441,11 @@ msgstr "商品を選択"
 msgid "Select role"
 msgstr "ロールを選択"
 
-#: js/src/components/emails/SendCondition/Specific.tsx:124
+#: js/src/components/emails/SendCondition/Specific.tsx:125
 msgid "Select send time"
 msgstr "送信時刻を選択"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:345
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:349
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/index.tsx:63
 msgid "Select students"
 msgstr "受講生を選択"
@@ -8448,7 +8454,7 @@ msgstr "受講生を選択"
 msgid "Select students to add"
 msgstr "追加する受講生を選択"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:320
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:322
 msgid "Select students to grant"
 msgstr "付与する受講者を選択"
 
@@ -8480,7 +8486,7 @@ msgstr "後で送信"
 msgid "Send manually to specific users"
 msgstr "特定のユーザーに手動で送信"
 
-#: js/src/components/emails/SendCondition/Specific.tsx:158
+#: js/src/components/emails/SendCondition/Specific.tsx:159
 msgid "Send now"
 msgstr "今すぐ送信"
 
@@ -8497,7 +8503,7 @@ msgstr "パスワードリセットリンクを送信"
 msgid "Send password reset links (%s)"
 msgstr "パスワードリセットリンクを送信（%s）"
 
-#: js/src/components/emails/SendCondition/Specific.tsx:144
+#: js/src/components/emails/SendCondition/Specific.tsx:145
 msgid "Send time is approximate, not 100% accurate, depending on system load"
 msgstr "送信時刻はおおよそで、システム負荷により100%正確ではありません"
 
@@ -8576,7 +8582,7 @@ msgstr "ユーザーに付与されたすべてのコースを表示"
 msgid "Show chapters"
 msgstr "チャプターを表示"
 
-#: js/src/components/chapters/Edit.tsx:157
+#: js/src/components/chapters/Edit.tsx:174
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:319
 msgid "Show comments"
 msgstr "コメントを表示"
@@ -8717,7 +8723,7 @@ msgstr "並び順を保存しました"
 msgid "Sort order saved successfully"
 msgstr "並び順を保存しました"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:258
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:260
 msgid "Source"
 msgstr "取得元"
 
@@ -8816,7 +8822,7 @@ msgid "Store-wide threshold (%s)"
 msgstr "ストア全体のしきい値（%s）"
 
 #: js/src/components/user/UserTable/hooks/useColumns.tsx:75
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:239
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:241
 #: js/src/pages/admin/Assignments/components/SubmissionThread.tsx:61
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:39
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:260
@@ -8863,7 +8869,7 @@ msgstr "提出の詳細"
 msgid "Submitted at"
 msgstr "提出日時"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:234
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:236
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:223
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/utils/index.tsx:25
 msgid "Subscription"
@@ -8963,7 +8969,7 @@ msgstr "選択した商品に共通して紐付けられたコースはありま
 msgid "The selected users have no courses in common"
 msgstr "選択したユーザーに共通のコースはありません"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:278
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:280
 msgid "The student loses access covered by this pass only. Courses they bought separately are not affected."
 msgstr "このパスで付与された視聴権のみが失われ、個別に購入したコースには影響しません。"
 
@@ -8979,7 +8985,7 @@ msgstr "これらのメールテンプレートは、エディターで開けな
 msgid "These records reflect the instructor&apos;s own purchase history."
 msgstr "これらの記録は講師自身の購入履歴を反映しています。"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:302
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:304
 msgid "This access pass follows a subscription"
 msgstr "このアクセスパスはサブスクリプションに連動します"
 
@@ -9202,7 +9208,7 @@ msgstr "キャンセルされるまで"
 msgid "Update watch time limit"
 msgstr "視聴時間制限を更新"
 
-#: js/src/components/chapters/Edit.tsx:145
+#: js/src/components/chapters/Edit.tsx:162
 msgid "Upload course content"
 msgstr "コースコンテンツをアップロード"
 
@@ -9214,7 +9220,7 @@ msgstr "CSV ファイルをアップロード"
 msgid "Upload CSV file (please backup database first)"
 msgstr "CSV ファイルをアップロード（先にデータベースをバックアップしてください）"
 
-#: js/src/components/chapters/Edit.tsx:124
+#: js/src/components/chapters/Edit.tsx:140
 msgid "URL slug"
 msgstr "URL スラッグ"
 
@@ -9305,7 +9311,7 @@ msgstr "特定のコース／商品を表示"
 msgid "View students, grant or remove course access, and update expiry dates."
 msgstr "受講生を確認し、コースの受講権限の付与・削除や有効期限の変更を行います。"
 
-#: js/src/pages/admin/Emails/List/index.tsx:19
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:39
 msgid "View WooCommerce scheduled actions"
 msgstr "WooCommerce のスケジュール済みアクションを表示"
 

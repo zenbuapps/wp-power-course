@@ -44,7 +44,7 @@ const createCourse = async (page: Page) => {
 }
 
 const createEmail = (page: Page) =>
-	page.getByRole('button', { name: /新增 Email/ }).click()
+	page.getByRole('button', { name: /新增信件/ }).click()
 
 test.describe('後台操作結果通知', () => {
 	const cases = [

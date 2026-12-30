@@ -2,13 +2,13 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Power Course 1.8.29\n"
+"Project-Id-Version: Power Course 1.8.30\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugins/power-course\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"POT-Creation-Date: 2026-12-29T14:05:13.555Z\n"
+"POT-Creation-Date: 2026-12-30T04:00:31.991Z\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: J7 <j7.dev.gg@gmail.com>\n"
 "Language-Team: J7 <j7.dev.gg@gmail.com>\n"
@@ -2802,7 +2802,7 @@ msgid "Assignment due date"
 msgstr ""
 
 #: inc/classes/PowerEmail/Resources/Email/Replace/Chapter.php:36
-#: js/src/components/chapters/Edit.tsx:120
+#: js/src/components/chapters/Edit.tsx:136
 msgid "Chapter name"
 msgstr ""
 
@@ -2860,57 +2860,57 @@ msgstr ""
 msgid "%s already scheduled or sent, skip duplicate schedule"
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:101
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:132
 msgid "After course access granted"
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:102
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:133
 msgid "When course finished"
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:103
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:134
 msgid "When course launched"
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:104
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:135
 msgid "When lesson entered"
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:105
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:136
 msgid "When lesson finished"
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:106
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:137
 msgid "When order created"
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:107
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:138
 msgid "When lesson unfinished"
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:108
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:139
 msgid "When admin manually revokes course access"
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:109
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:140
 msgid "When student course duration updated"
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:110
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:141
 msgid "Before access pass expires"
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:111
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:142
 #: js/src/components/emails/SendCondition/Condition.tsx:210
 msgid "When assignment graded"
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:112
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:143
 #: js/src/components/emails/SendCondition/Condition.tsx:214
 msgid "Before assignment due"
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:113
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:144
 msgid "Invalid trigger timing"
 msgstr ""
 
@@ -2944,12 +2944,12 @@ msgid "Access pass disabled"
 msgstr ""
 
 #: inc/classes/Resources/AccessPass/Core/Api.php:403
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:122
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:124
 msgid "Access pass granted"
 msgstr ""
 
 #: inc/classes/Resources/AccessPass/Core/Api.php:452
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:149
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:151
 msgid "Access pass revoked"
 msgstr ""
 
@@ -3432,6 +3432,7 @@ msgstr ""
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:47
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:200
 #: js/src/pages/admin/Emails/Edit/index.tsx:99
+#: js/src/pages/admin/Emails/List/Table/EmailRowActions.tsx:29
 #: js/src/utils/i18nProvider.ts:19
 msgid "Edit"
 msgstr ""
@@ -4236,7 +4237,7 @@ msgstr ""
 #: inc/templates/components/card/access-pass.php:48
 #: inc/templates/components/card/access-pass.php:81
 #: js/src/components/general/WatchStatusTag/index.tsx:29
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:163
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:165
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/StatusTag.tsx:21
 msgid "Expired"
 msgstr ""
@@ -4360,7 +4361,7 @@ msgid "Expiring soon"
 msgstr ""
 
 #: inc/templates/components/card/access-pass.php:60
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:174
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:176
 msgid "Permanent"
 msgstr ""
 
@@ -4375,7 +4376,7 @@ msgid "Follows subscription, next payment on %s"
 msgstr ""
 
 #: inc/templates/components/card/access-pass.php:72
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:180
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:182
 msgid "Follows subscription"
 msgstr ""
 
@@ -4430,7 +4431,7 @@ msgstr ""
 
 #: inc/templates/components/card/access-pass.php:183
 #: inc/templates/components/card/available.php:162
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:252
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:254
 msgid "Watch period"
 msgstr ""
 
@@ -4545,7 +4546,7 @@ msgstr ""
 msgid "No courses match the criteria"
 msgstr ""
 
-#: inc/templates/components/related-posts/prev-next.php:26
+#: inc/templates/components/related-posts/prev-next.php:28
 #. translators: 3: 「上一個」標籤文字
 msgid "Previous"
 msgstr ""
@@ -4555,7 +4556,7 @@ msgstr ""
 msgid "Next"
 msgstr ""
 
-#: inc/templates/components/related-posts/prev-next.php:84
+#: inc/templates/components/related-posts/prev-next.php:90
 msgid "Complete this chapter to unlock the next one"
 msgstr ""
 
@@ -4651,8 +4652,8 @@ msgstr ""
 #: js/src/components/user/UserTable/index.tsx:327
 #: js/src/hooks/useUserFormDrawer.tsx:157
 #: js/src/pages/admin/AccessPasses/components/DeletePassModal/index.tsx:79
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:283
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:349
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:285
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:353
 #: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:83
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:37
 #: js/src/pages/admin/Assignments/components/ExportButtons.tsx:61
@@ -4774,7 +4775,7 @@ msgid "Course start time"
 msgstr ""
 
 #: inc/templates/pages/course-product/body.php:94
-#: js/src/components/chapters/Edit.tsx:149
+#: js/src/components/chapters/Edit.tsx:166
 #: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:213
 msgid "Course duration"
 msgstr ""
@@ -4924,7 +4925,7 @@ msgstr ""
 msgid "(Deleted user)"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:114
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:116
 #. 1: 成功筆數, 2: 失敗筆數
 msgid "%1$d granted, %2$d failed"
 msgstr ""
@@ -4972,7 +4973,7 @@ msgstr ""
 msgid "%d course(s)"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:195
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:197
 #. %d: 剩餘天數
 msgid "%d days left"
 msgstr ""
@@ -5121,7 +5122,7 @@ msgstr ""
 msgid "Access period"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:272
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:274
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:111
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:190
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:166
@@ -5184,7 +5185,7 @@ msgstr ""
 msgid "Add current course %s"
 msgstr ""
 
-#: js/src/pages/admin/Emails/List/Table/index.tsx:54
+#: js/src/pages/admin/Emails/List/index.tsx:40
 msgid "Add email"
 msgstr ""
 
@@ -5719,7 +5720,7 @@ msgstr ""
 msgid "Chapters %s deleted successfully"
 msgstr ""
 
-#: js/src/components/chapters/Edit.tsx:82
+#: js/src/components/chapters/Edit.tsx:97
 msgid ""
 "Chapters and courses are saved separately. Please remember to save after "
 "editing."
@@ -5871,7 +5872,7 @@ msgstr ""
 msgid "Confirm new password"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:282
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:284
 #: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:41
 msgid "Confirm revoke"
 msgstr ""
@@ -6277,7 +6278,7 @@ msgstr ""
 msgid "Downloadable"
 msgstr ""
 
-#: js/src/components/chapters/Edit.tsx:91
+#: js/src/components/chapters/Edit.tsx:106
 #: js/src/pages/admin/Courses/Edit/index.tsx:379
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:192
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:127
@@ -6311,7 +6312,7 @@ msgstr ""
 msgid "Duplicate course"
 msgstr ""
 
-#: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:81
+#: js/src/pages/admin/Emails/List/Table/EmailRowActions.tsx:37
 msgid "Duplicate email"
 msgstr ""
 
@@ -6360,7 +6361,7 @@ msgstr ""
 msgid "Edit: %s"
 msgstr ""
 
-#: js/src/components/chapters/Edit.tsx:66
+#: js/src/components/chapters/Edit.tsx:71
 #. %s: 章節名稱
 msgid "Editing %s"
 msgstr ""
@@ -6415,7 +6416,8 @@ msgstr ""
 msgid "Email subject, will be sent to users"
 msgstr ""
 
-#: js/src/pages/admin/Emails/List/index.tsx:25
+#: js/src/pages/admin/Emails/List/index.tsx:26
+#: js/src/pages/admin/Emails/List/index.tsx:48
 #: js/src/resources/index.tsx:106
 msgid "Email templates"
 msgstr ""
@@ -6718,7 +6720,7 @@ msgstr ""
 msgid "Failed to fetch %s API"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:98
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:100
 msgid "Failed to grant access pass"
 msgstr ""
 
@@ -6747,7 +6749,7 @@ msgstr ""
 msgid "Failed to render email HTML. Save aborted to prevent data loss."
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:142
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:144
 msgid "Failed to revoke access pass"
 msgstr ""
 
@@ -7008,11 +7010,11 @@ msgstr ""
 msgid "Grading saved"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:348
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:352
 msgid "Grant access pass"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:264
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:266
 msgid "Granted at"
 msgstr ""
 
@@ -7022,7 +7024,7 @@ msgstr ""
 msgid "Granted courses"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:211
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:213
 msgid "Granted manually"
 msgstr ""
 
@@ -7264,7 +7266,7 @@ msgstr ""
 msgid "Items sold"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:306
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:308
 msgid ""
 "Its expiration is tied to a real subscription, so it cannot be granted "
 "manually. Students get it by purchasing the subscription product."
@@ -7437,6 +7439,10 @@ msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/StockFields/index.tsx:71
 msgid "Manage stock"
+msgstr ""
+
+#: js/src/pages/admin/Emails/List/index.tsx:27
+msgid "Manage the emails sent to students and review scheduled sends."
 msgstr ""
 
 #: js/src/pages/admin/Teachers/index.tsx:13
@@ -7883,7 +7889,7 @@ msgstr ""
 msgid "or"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:224
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:226
 msgid "Order"
 msgstr ""
 
@@ -8135,7 +8141,7 @@ msgstr ""
 msgid "Prevent your hard-recorded videos from being pirated"
 msgstr ""
 
-#: js/src/components/chapters/Edit.tsx:105
+#: js/src/components/chapters/Edit.tsx:120
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:202
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:203
 msgid "Preview"
@@ -8244,7 +8250,7 @@ msgstr ""
 msgid "Public (everyone)"
 msgstr ""
 
-#: js/src/components/chapters/Edit.tsx:90
+#: js/src/components/chapters/Edit.tsx:105
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:232
 msgid "Publish"
 msgstr ""
@@ -8437,12 +8443,12 @@ msgid ""
 "questions."
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:288
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:290
 #: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:47
 msgid "Revoke"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:277
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:279
 msgid "Revoke this access pass?"
 msgstr ""
 
@@ -8551,7 +8557,7 @@ msgstr ""
 msgid "Save bundle"
 msgstr ""
 
-#: js/src/components/chapters/Edit.tsx:74
+#: js/src/components/chapters/Edit.tsx:80
 msgid "Save chapter"
 msgstr ""
 
@@ -8578,7 +8584,7 @@ msgstr ""
 msgid "Saving..."
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Specific.tsx:140
+#: js/src/components/emails/SendCondition/Specific.tsx:141
 msgid "Schedule send"
 msgstr ""
 
@@ -8586,8 +8592,8 @@ msgstr ""
 msgid "Scheduled"
 msgstr ""
 
-#: js/src/pages/admin/Emails/List/AsTable/index.tsx:38
-#: js/src/pages/admin/Emails/List/index.tsx:35
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:48
+#: js/src/pages/admin/Emails/List/index.tsx:58
 msgid "Scheduled actions"
 msgstr ""
 
@@ -8675,11 +8681,11 @@ msgstr ""
 msgid "Select role"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Specific.tsx:124
+#: js/src/components/emails/SendCondition/Specific.tsx:125
 msgid "Select send time"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:345
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:349
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/index.tsx:63
 msgid "Select students"
 msgstr ""
@@ -8688,7 +8694,7 @@ msgstr ""
 msgid "Select students to add"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:320
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:322
 msgid "Select students to grant"
 msgstr ""
 
@@ -8720,7 +8726,7 @@ msgstr ""
 msgid "Send manually to specific users"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Specific.tsx:158
+#: js/src/components/emails/SendCondition/Specific.tsx:159
 msgid "Send now"
 msgstr ""
 
@@ -8737,7 +8743,7 @@ msgstr ""
 msgid "Send password reset links (%s)"
 msgstr ""
 
-#: js/src/components/emails/SendCondition/Specific.tsx:144
+#: js/src/components/emails/SendCondition/Specific.tsx:145
 msgid "Send time is approximate, not 100% accurate, depending on system load"
 msgstr ""
 
@@ -8819,7 +8825,7 @@ msgstr ""
 msgid "Show chapters"
 msgstr ""
 
-#: js/src/components/chapters/Edit.tsx:157
+#: js/src/components/chapters/Edit.tsx:174
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:319
 msgid "Show comments"
 msgstr ""
@@ -8962,7 +8968,7 @@ msgstr ""
 msgid "Sort order saved successfully"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:258
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:260
 msgid "Source"
 msgstr ""
 
@@ -9063,7 +9069,7 @@ msgid "Store-wide threshold (%s)"
 msgstr ""
 
 #: js/src/components/user/UserTable/hooks/useColumns.tsx:75
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:239
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:241
 #: js/src/pages/admin/Assignments/components/SubmissionThread.tsx:61
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:39
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:260
@@ -9110,7 +9116,7 @@ msgstr ""
 msgid "Submitted at"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:234
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:236
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:223
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/utils/index.tsx:25
 msgid "Subscription"
@@ -9222,7 +9228,7 @@ msgstr ""
 msgid "The selected users have no courses in common"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:278
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:280
 msgid ""
 "The student loses access covered by this pass only. Courses they bought "
 "separately are not affected."
@@ -9244,7 +9250,7 @@ msgstr ""
 msgid "These records reflect the instructor&apos;s own purchase history."
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:302
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:304
 msgid "This access pass follows a subscription"
 msgstr ""
 
@@ -9485,7 +9491,7 @@ msgstr ""
 msgid "Update watch time limit"
 msgstr ""
 
-#: js/src/components/chapters/Edit.tsx:145
+#: js/src/components/chapters/Edit.tsx:162
 msgid "Upload course content"
 msgstr ""
 
@@ -9497,7 +9503,7 @@ msgstr ""
 msgid "Upload CSV file (please backup database first)"
 msgstr ""
 
-#: js/src/components/chapters/Edit.tsx:124
+#: js/src/components/chapters/Edit.tsx:140
 msgid "URL slug"
 msgstr ""
 
@@ -9590,7 +9596,7 @@ msgstr ""
 msgid "View students, grant or remove course access, and update expiry dates."
 msgstr ""
 
-#: js/src/pages/admin/Emails/List/index.tsx:19
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:39
 msgid "View WooCommerce scheduled actions"
 msgstr ""
 

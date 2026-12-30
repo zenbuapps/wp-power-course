@@ -5019,7 +5019,7 @@
 		"msgid": "Duplicate email",
 		"msgstr_zh_TW": "複製信件",
 		"msgstr_ja": "メールを複製",
-		"context": "js/src/pages/admin/Emails/List/hooks/useColumns.tsx:82"
+		"context": "js/src/pages/admin/Emails/List/Table/EmailRowActions.tsx"
 	},
 	{
 		"msgid": "Duration",
@@ -12372,9 +12372,9 @@
 	},
 	{
 		"msgid": "Add email",
-		"msgstr_zh_TW": "新增 Email",
+		"msgstr_zh_TW": "新增信件",
 		"msgstr_ja": "メールを追加",
-		"context": "js/src/pages/admin/Emails/List/Table/index.tsx"
+		"context": "js/src/pages/admin/Emails/List/index.tsx"
 	},
 	{
 		"msgid": "Click or drag a file here to upload",
@@ -12794,5 +12794,11 @@
 		"msgstr_zh_TW": "請稍後再試",
 		"msgstr_ja": "しばらくしてからもう一度お試しください",
 		"context": "js/src/pages/admin/Courses/Edit/components/TypeSwitcher/hooks.ts"
+	},
+	{
+		"msgid": "Manage the emails sent to students and review scheduled sends.",
+		"msgstr_zh_TW": "管理寄給學員的信件，並查看排程寄送紀錄。",
+		"msgstr_ja": "受講生に送信するメールを管理し、送信スケジュールの記録を確認します。",
+		"context": "js/src/pages/admin/Emails/List/index.tsx"
 	}
 ]
