@@ -9,6 +9,7 @@ use J7\WpUtils\Classes\ApiBase;
 use J7\WpUtils\Classes\File;
 use J7\WpUtils\Classes\UniqueArray;
 use J7\PowerCourse\Resources\Course\Service\AddStudent;
+use J7\PowerCourse\Utils\Datetime;
 
 /** Class Api */
 final class User extends ApiBase {
@@ -324,9 +325,22 @@ final class User extends ApiBase {
 				'recent_orders'         => $this->get_recent_orders( $user_id ),
 				'contact_remarks'       => $this->get_contact_remarks( $user_id ),
 				'other_meta_data'       => $this->get_other_meta_data( $user_id ),
+				// --- 網站時區版本，供畫面顯示（Issue #454）。原欄位維持 UTC，避免影響既有串接 ---
+				'user_registered_local'  => $this->to_local_datetime( $user_registered ),
+				'date_last_active_local' => $this->to_local_datetime( $stats['date_last_active'] ),
 			],
 			200
 		);
+	}
+
+	/**
+	 * UTC 時間字串轉網站時區；沒有資料（空字串、0000-00-00）回傳空字串
+	 *
+	 * @param string $gmt UTC 時間字串.
+	 * @return string
+	 */
+	private function to_local_datetime( string $gmt ): string {
+		return \str_starts_with( $gmt, '0000-00-00' ) ? '' : Datetime::to_site_timezone( $gmt );
 	}
 
 	/**

@@ -154,6 +154,84 @@ class StudentQuickEditDetailApiTest extends TestCase {
 	}
 
 	/**
+	 * 設定網站時區並取得用戶資料
+	 *
+	 * @param string           $timezone   timezone_string；空字串代表改用 gmt_offset
+	 * @param float|int|string $gmt_offset UTC 偏移（小時）
+	 * @return array<string, mixed>
+	 */
+	private function get_user_data_in_timezone( string $timezone, $gmt_offset ): array {
+		\update_option( 'timezone_string', $timezone );
+		\update_option( 'gmt_offset', $gmt_offset );
+		return $this->api->get_users_with_id_callback( $this->make_get_request( $this->wang_id ) )->get_data();
+	}
+
+	/**
+	 * @test
+	 * @group happy
+	 * @dataProvider provide_timezones
+	 * Rule: *_local 欄位為網站時區、且與學員列表相同；原欄位維持 UTC（Issue #454）
+	 *
+	 * @param string    $timezone    timezone_string
+	 * @param float|int $gmt_offset  UTC 偏移
+	 * @param string    $registered  預期註冊時間
+	 * @param string    $last_active 預期上次登入
+	 */
+	public function test_local_datetime_fields_use_site_timezone( string $timezone, $gmt_offset, string $registered, string $last_active ): void {
+		global $wpdb;
+		$wpdb->update( $wpdb->users, [ 'user_registered' => '2026-07-01 20:26:57' ], [ 'ID' => $this->wang_id ] );
+		\clean_user_cache( $this->wang_id );
+		\update_user_meta( $this->wang_id, 'wc_last_active', (string) \strtotime( '2026-07-02 00:00:00 UTC' ) );
+
+		$data = $this->get_user_data_in_timezone( $timezone, $gmt_offset );
+
+		$this->assertSame( $registered, $data['user_registered_local'] );
+		$this->assertSame( $last_active, $data['date_last_active_local'] );
+
+		// 既有欄位不變
+		$this->assertSame( '2026-07-01 20:26:57', $data['user_registered'] );
+		$this->assertSame( '2026-07-02 00:00:00', $data['date_last_active'] );
+		$this->assertSame(
+			\sprintf( \__( '%s ago', 'power-course' ), \human_time_diff( (int) \strtotime( '2026-07-01 20:26:57 UTC' ) ) ),
+			$data['user_registered_human']
+		);
+
+		// 與學員列表使用的轉換結果相同
+		$this->assertSame( \J7\PowerCourse\Utils\Datetime::to_site_timezone( $data['user_registered'] ), $data['user_registered_local'] );
+	}
+
+	/**
+	 * @return array<string, array{0: string, 1: float|int, 2: string, 3: string}>
+	 */
+	public function provide_timezones(): array {
+		return [
+			'台北'            => [ 'Asia/Taipei', 0, '2026-07-02 04:26:57', '2026-07-02 08:00:00' ],
+			'紐約（日光節約）' => [ 'America/New_York', 0, '2026-07-01 16:26:57', '2026-07-01 20:00:00' ],
+			'UTC+5.5'         => [ '', 5.5, '2026-07-02 01:56:57', '2026-07-02 05:30:00' ],
+			'UTC'             => [ 'UTC', 0, '2026-07-01 20:26:57', '2026-07-02 00:00:00' ],
+		];
+	}
+
+	/**
+	 * @test
+	 * @group edge
+	 * Rule: 沒登入過、沒下過單、註冊時間異常時回傳空字串，不會變成 1970 或其他日期（Issue #454）
+	 */
+	public function test_local_datetime_fields_are_empty_without_data(): void {
+		global $wpdb;
+		$wpdb->update( $wpdb->users, [ 'user_registered' => '0000-00-00 00:00:00' ], [ 'ID' => $this->wang_id ] );
+		\clean_user_cache( $this->wang_id );
+		\delete_user_meta( $this->wang_id, 'wc_last_active' );
+
+		$data = $this->get_user_data_in_timezone( 'Asia/Taipei', 0 );
+
+		$this->assertSame( '', $data['user_registered_local'] );
+		$this->assertSame( '', $data['date_last_active_local'] );
+		$this->assertSame( '', $data['date_last_order'] );
+		$this->assertSame( '0000-00-00 00:00:00', $data['user_registered'] );
+	}
+
+	/**
 	 * @test
 	 * @group happy
 	 * Rule: billing 物件含完整欄位（含 email/phone/company）；shipping 物件不含 email
