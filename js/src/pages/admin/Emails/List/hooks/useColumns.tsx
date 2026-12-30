@@ -76,11 +76,16 @@ const useColumns = () => {
 		},
 	]
 
-	// 表頭一律單行，與課程通行證列表一致
-	return columns.map((column) => ({
-		...column,
-		onHeaderCell: () => ({ style: { whiteSpace: 'nowrap' } }),
-	}))
+	// 表頭一律單行，與課程通行證列表一致。
+	// 勾選欄不能複製：antd 以物件本身辨識 SELECTION_COLUMN，複製後會多出一個空白欄。
+	return columns.map((column) =>
+		column === Table.SELECTION_COLUMN
+			? column
+			: {
+					...column,
+					onHeaderCell: () => ({ style: { whiteSpace: 'nowrap' } }),
+				}
+	)
 }
 
 export default useColumns

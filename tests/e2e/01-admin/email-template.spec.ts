@@ -75,6 +75,9 @@ test.describe('信件範本列表版面', () => {
 		await expect(header.getByRole('heading', { name: '信件範本' })).toBeVisible()
 		await expect(header.getByRole('button', { name: /新增信件/ })).toBeVisible()
 
+		// 勾選＋名稱＋狀態＋主旨＋最後修改＋操作，沒有多餘的空白欄
+		await expect(emailRow(page).locator('td')).toHaveCount(6)
+
 		const editButton = emailRow(page).getByRole('button', { name: '編輯' })
 		await expect(editButton).toHaveText('編輯')
 		await editButton.click()
