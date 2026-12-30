@@ -2,7 +2,6 @@ import { __ } from '@wordpress/i18n'
 import {
 	Form,
 	Switch,
-	Slider,
 	InputNumber,
 	Rate,
 	Tooltip,
@@ -14,6 +13,8 @@ import { memo } from 'react'
 import { FiSwitch } from '@/components/formItem'
 import { Heading } from '@/components/general'
 import { useRecord } from '@/pages/admin/Courses/Edit/hooks'
+
+import { RatingSlider } from './RatingSlider'
 
 const { Item } = Form
 
@@ -27,7 +28,13 @@ const CourseOtherComponent = ({ formProps }: { formProps: FormProps }) => {
 	const watchShowTotalStudent: boolean =
 		Form.useWatch(['show_total_student'], form) === 'yes'
 
-	const watchCustomRating: number = Form.useWatch(['custom_rating'], form)
+	const watchCustomRating: number | null | undefined = Form.useWatch(
+		['custom_rating'],
+		form
+	)
+	// 沒設定過評分時後端回 null，與「存成 0 分」不同（Issue #452）
+	const hasCustomRating =
+		watchCustomRating !== null && watchCustomRating !== undefined
 	const watchExtraReviewCount: number = Form.useWatch(
 		['extra_review_count'],
 		form
@@ -194,19 +201,26 @@ const CourseOtherComponent = ({ formProps }: { formProps: FormProps }) => {
 						<Item
 							label={__('Custom course rating', 'power-course')}
 							name={['custom_rating']}
-							initialValue={2.5}
 						>
-							<Slider step={0.1} min={0} max={5} />
+							<RatingSlider />
 						</Item>
 						<div>
 							<p className="mb-2">{__('Preview', 'power-course')}</p>
 							<Tooltip title={__('Preview', 'power-course')} className="w-fit">
 								<div className="flex items-center text-gray-800">
-									<span className="mr-2 text-2xl font-semibold">
-										{Number(watchCustomRating).toFixed(1)}
-									</span>
-									<Rate disabled value={watchCustomRating} allowHalf />
-									<span className="ml-2">({watchExtraReviewCount || 0})</span>
+									{hasCustomRating ? (
+										<>
+											<span className="mr-2 text-2xl font-semibold">
+												{Number(watchCustomRating).toFixed(1)}
+											</span>
+											<Rate disabled value={watchCustomRating} allowHalf />
+											<span className="ml-2">
+												({watchExtraReviewCount || 0})
+											</span>
+										</>
+									) : (
+										__('Not set yet', 'power-course')
+									)}
 								</div>
 							</Tooltip>
 						</div>

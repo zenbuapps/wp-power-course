@@ -153,6 +153,14 @@ export const CoursesEdit = () => {
 			}
 		}
 
+		// Issue #452：沒設定過評分（null）就不送，避免只是存檔卻寫入評分
+		if (
+			normalized.custom_rating === null ||
+			normalized.custom_rating === undefined
+		) {
+			delete normalized.custom_rating
+		}
+
 		const {
 			images = [],
 			// @ts-ignore -- files 欄位已廢棄，從表單值中移除以免傳送

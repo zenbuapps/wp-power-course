@@ -2275,8 +2275,8 @@ msgstr "バインドに成功しました"
 
 #: inc/classes/Api/Product.php:462
 #: inc/classes/Api/Product.php:985
-#: inc/classes/Api/User.php:215
-#: inc/classes/Api/User.php:831
+#: inc/classes/Api/User.php:216
+#: inc/classes/Api/User.php:845
 #: js/src/components/user/StudentEditModal/index.tsx:174
 msgid "Modified successfully"
 msgstr "変更に成功しました"
@@ -2339,8 +2339,8 @@ msgstr "画像サイズを取得できません"
 msgid "File uploaded successfully"
 msgstr "ファイルのアップロードに成功しました"
 
-#: inc/classes/Api/User.php:115
-#: inc/classes/Api/User.php:143
+#: inc/classes/Api/User.php:116
+#: inc/classes/Api/User.php:144
 #: inc/classes/Resources/AccessPass/Core/Api.php:529
 #: inc/classes/Resources/AccessPass/Core/Api.php:553
 #: inc/classes/Resources/Assignment/Core/MyApi.php:161
@@ -2348,102 +2348,102 @@ msgstr "ファイルのアップロードに成功しました"
 msgid "You are not currently logged in."
 msgstr "現在ログインしていません。"
 
-#: inc/classes/Api/User.php:123
-#: inc/classes/Api/User.php:151
+#: inc/classes/Api/User.php:124
+#: inc/classes/Api/User.php:152
 #: inc/classes/Resources/AccessPass/Core/Api.php:572
 #: inc/classes/Resources/Chapter/Core/ContentGuard.php:107
 #: inc/classes/Resources/Student/Core/Api.php:87
 msgid "Sorry, you are not allowed to do that."
 msgstr "申し訳ありませんが、その操作は許可されていません。"
 
-#: inc/classes/Api/User.php:247
-#: inc/classes/Api/User.php:858
+#: inc/classes/Api/User.php:248
+#: inc/classes/Api/User.php:872
 msgid "User not found"
 msgstr ""
 
-#: inc/classes/Api/User.php:310
+#: inc/classes/Api/User.php:311
 #. translators: %s: 距今多久（例如 3 天）
 #, php-format
 msgid "%s ago"
 msgstr ""
 
-#: inc/classes/Api/User.php:485
+#: inc/classes/Api/User.php:499
 #. translators: %d: 商品 ID
 #, php-format
 msgid "Product #%d (deleted)"
 msgstr ""
 
-#: inc/classes/Api/User.php:831
+#: inc/classes/Api/User.php:845
 msgid "Modification failed"
 msgstr "変更に失敗しました"
 
-#: inc/classes/Api/User.php:871
+#: inc/classes/Api/User.php:885
 #: js/src/components/user/StudentEditModal/Detail/Basic/index.tsx:66
 msgid "Password reset email sent"
 msgstr ""
 
-#: inc/classes/Api/User.php:881
+#: inc/classes/Api/User.php:895
 #: js/src/components/user/StudentEditModal/Detail/Basic/index.tsx:70
 msgid "Failed to send password reset email"
 msgstr ""
 
-#: inc/classes/Api/User.php:1029
+#: inc/classes/Api/User.php:1043
 msgid "Note content cannot be empty"
 msgstr ""
 
-#: inc/classes/Api/User.php:1040
+#: inc/classes/Api/User.php:1054
 msgid "The specified user does not exist"
 msgstr ""
 
-#: inc/classes/Api/User.php:1066
+#: inc/classes/Api/User.php:1080
 msgid "Failed to create note"
 msgstr ""
 
-#: inc/classes/Api/User.php:1105
+#: inc/classes/Api/User.php:1119
 msgid "Note not found"
 msgstr ""
 
-#: inc/classes/Api/User.php:1117
+#: inc/classes/Api/User.php:1131
 msgid "Only contact notes can be deleted"
 msgstr ""
 
-#: inc/classes/Api/User.php:1166
-#: inc/classes/Api/User.php:1249
+#: inc/classes/Api/User.php:1180
+#: inc/classes/Api/User.php:1263
 msgid "user_ids is required"
 msgstr "user_ids は必須です"
 
-#: inc/classes/Api/User.php:1204
+#: inc/classes/Api/User.php:1218
 msgid "Failed to batch convert users to instructors"
 msgstr "ユーザーを講師に一括変換できませんでした"
 
-#: inc/classes/Api/User.php:1205
+#: inc/classes/Api/User.php:1219
 msgid "Users batch converted to instructors successfully"
 msgstr "ユーザーの講師への一括変換に成功しました"
 
-#: inc/classes/Api/User.php:1280
+#: inc/classes/Api/User.php:1294
 msgid "Failed to batch remove instructors"
 msgstr "講師の一括削除に失敗しました"
 
-#: inc/classes/Api/User.php:1281
+#: inc/classes/Api/User.php:1295
 msgid "Instructors batch removed successfully"
 msgstr "講師の一括削除に成功しました"
 
-#: inc/classes/Api/User.php:1313
+#: inc/classes/Api/User.php:1327
 msgid "Failed to read uploaded file"
 msgstr "アップロードされたファイルの読み込みに失敗しました"
 
-#: inc/classes/Api/User.php:1325
+#: inc/classes/Api/User.php:1339
 msgid "Failed to upload students"
 msgstr "受講生のアップロードに失敗しました"
 
-#: inc/classes/Api/User.php:1351
-#: inc/classes/Api/User.php:1406
+#: inc/classes/Api/User.php:1365
+#: inc/classes/Api/User.php:1420
 #. translators: %s: 錯誤訊息
 #, php-format
 msgid "Failed to upload students: %s"
 msgstr "受講生のアップロードに失敗しました: %s"
 
-#: inc/classes/Api/User.php:1364
+#: inc/classes/Api/User.php:1378
 #. translators: %d: 每批次筆數
 #, php-format
 msgid ""
@@ -2457,23 +2457,23 @@ msgstr ""
 "\n"
 ""
 
-#: inc/classes/Api/User.php:1393
+#: inc/classes/Api/User.php:1407
 msgid "Student upload scheduled successfully, results will be notified via email"
 msgstr "受講生アップロードのスケジュール登録に成功しました。結果はメールで通知されます"
 
-#: inc/classes/Api/User.php:1459
+#: inc/classes/Api/User.php:1473
 #. translators: 1: 錯誤訊息, 2: 用戶名稱, 3: 用戶信箱
 #, php-format
 msgid "Failed to create user: %1$s, username: %2$s, email: %3$s"
 msgstr "ユーザーの作成に失敗しました: %1$s、ユーザー名: %2$s、email: %3$s"
 
-#: inc/classes/Api/User.php:1476
+#: inc/classes/Api/User.php:1490
 #. translators: 1: 錯誤訊息, 2: 用戶名稱, 3: 用戶信箱
 #, php-format
 msgid "Failed to send password reset email: %1$s, username: %2$s, email: %3$s"
 msgstr "パスワードリセットメールの送信に失敗しました: %1$s、ユーザー名: %2$s、email: %3$s"
 
-#: inc/classes/Api/User.php:1503
+#: inc/classes/Api/User.php:1517
 #. translators: 1: 用戶 ID, 2: 課程 ID, 3: 到期日
 #, php-format
 msgid ""
@@ -2485,29 +2485,29 @@ msgstr ""
 "\n"
 ""
 
-#: inc/classes/Api/User.php:1518
+#: inc/classes/Api/User.php:1532
 #, php-format
 msgid "Attachment #%1$d %2$s CSV import is on the last batch, sending email and ending"
 msgstr "添付ファイル #%1$d %2$s の CSV インポートは最終バッチです。メールを送信して終了します"
 
-#: inc/classes/Api/User.php:1520
+#: inc/classes/Api/User.php:1534
 #, php-format
 msgid "Attachment #%1$d %2$s CSV import is not on the last batch, continuing"
 msgstr "添付ファイル #%1$d %2$s の CSV インポートは最終バッチではありません。継続します"
 
-#: inc/classes/Api/User.php:1553
+#: inc/classes/Api/User.php:1567
 #. translators: 1: 附件 ID, 2: 附件 URL, 3: 下次排程 action ID
 #, php-format
 msgid "Attachment #%1$d %2$s CSV import next scheduled as %3$d"
 msgstr "添付ファイル #%1$d %2$s の次回 CSV インポートは %3$d にスケジュールされました"
 
-#: inc/classes/Api/User.php:1580
+#: inc/classes/Api/User.php:1594
 #. translators: 1: 總筆數, 2: 批次數, 3: 每批筆數
 #, php-format
 msgid "CSV student import result: %1$d records total, %2$d batches, %3$d per batch"
 msgstr "CSV 受講生インポート結果: 合計 %1$d 件、%2$d バッチ、1バッチあたり %3$d 件"
 
-#: inc/classes/Api/User.php:1585
+#: inc/classes/Api/User.php:1599
 msgid "Download student course access details"
 msgstr "受講生のコースアクセス詳細をダウンロード"
 
@@ -2949,7 +2949,7 @@ msgstr ""
 #: inc/classes/Resources/Announcement/Core/CPT.php:52
 #: inc/classes/Resources/Announcement/Core/CPT.php:59
 #: inc/templates/pages/course-product/announcement.php:58
-#: js/src/pages/admin/Courses/Edit/index.tsx:236
+#: js/src/pages/admin/Courses/Edit/index.tsx:244
 msgid "Announcements"
 msgstr ""
 
@@ -4069,29 +4069,29 @@ msgstr "このコースはすでにレビュー済みのため、再度レビュ
 msgid "Enroll now"
 msgstr "今すぐ申し込む"
 
-#: inc/classes/Utils/Course.php:683
+#: inc/classes/Utils/Course.php:698
 #. translators: %s: 訂閱編號
 #, php-format
 msgid "Subscription #%s has expired"
 msgstr "サブスクリプション #%s は期限切れです"
 
-#: inc/classes/Utils/Course.php:688
+#: inc/classes/Utils/Course.php:703
 #. translators: %s: 訂閱編號
 #, php-format
 msgid "Follows subscription #%s"
 msgstr "サブスクリプション #%s に従う"
 
-#: inc/classes/Utils/Course.php:696
+#: inc/classes/Utils/Course.php:711
 #. translators: %s: 到期時間
 #, php-format
 msgid "Your course access expired on %s"
 msgstr "コースへのアクセス権は %s に期限切れになりました"
 
-#: inc/classes/Utils/Course.php:702
+#: inc/classes/Utils/Course.php:717
 msgid "No expiration"
 msgstr "期限なし"
 
-#: inc/classes/Utils/Course.php:707
+#: inc/classes/Utils/Course.php:722
 #: js/src/components/product/ProductBoundCourses/index.tsx:45
 #. translators: %s: 到期時間
 #. %s: 到期時間（YYYY/MM/DD HH:mm）
@@ -4099,16 +4099,16 @@ msgstr "期限なし"
 msgid "Until %s"
 msgstr "%s まで"
 
-#: inc/classes/Utils/Course.php:730
+#: inc/classes/Utils/Course.php:745
 msgid "Not purchased"
 msgstr "未購入"
 
-#: inc/classes/Utils/Course.php:737
+#: inc/classes/Utils/Course.php:752
 #: inc/templates/pages/my-account/index.php:19
 msgid "Not started"
 msgstr "未開始"
 
-#: inc/classes/Utils/Course.php:744
+#: inc/classes/Utils/Course.php:759
 #: inc/templates/components/card/access-pass.php:48
 #: inc/templates/components/card/access-pass.php:81
 #: js/src/components/general/WatchStatusTag/index.tsx:29
@@ -4117,7 +4117,7 @@ msgstr "未開始"
 msgid "Expired"
 msgstr "期限切れ"
 
-#: inc/classes/Utils/Course.php:750
+#: inc/classes/Utils/Course.php:765
 msgid "Available"
 msgstr "利用可能"
 
@@ -4664,7 +4664,7 @@ msgid "Watch time"
 msgstr "視聴時間"
 
 #: inc/templates/pages/course-product/body.php:121
-#: js/src/pages/admin/Courses/Edit/index.tsx:248
+#: js/src/pages/admin/Courses/Edit/index.tsx:256
 #: js/src/pages/admin/Students/index.tsx:13
 #: js/src/resources/index.tsx:47
 msgid "Students"
@@ -4690,7 +4690,7 @@ msgstr "講師について"
 msgid "OOPS! No courses found."
 msgstr "申し訳ありません！コースが見つかりません。"
 
-#: inc/templates/pages/course-product/header/index.php:132
+#: inc/templates/pages/course-product/header/index.php:133
 msgid "View course"
 msgstr "コースを表示"
 
@@ -4978,11 +4978,11 @@ msgid "Active"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:333
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:76
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:83
 msgid "Actual sales + "
 msgstr "実際の販売数 + "
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:289
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:303
 msgid "Actual student count + "
 msgstr "実際の受講生数 + "
 
@@ -5120,11 +5120,11 @@ msgstr "取り寄せを許可"
 msgid "Allow file submission"
 msgstr "ファイル提出を許可"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:346
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:360
 msgid "Allow purchased users to review course"
 msgstr "購入したユーザーにコースのレビューを許可"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:351
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:365
 msgid "Allow purchased users to review the course. You can also design it to only collect user reviews without displaying them."
 msgstr "購入したユーザーにコースのレビューを許可します。表示せずにユーザーレビューを収集するだけの設計にすることもできます。"
 
@@ -5159,7 +5159,7 @@ msgstr "エラーが発生しました"
 msgid "An error occurred. Please try again later"
 msgstr "エラーが発生しました。後でもう一度お試しください"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:254
+#: js/src/pages/admin/Courses/Edit/index.tsx:262
 #: js/src/resources/index.tsx:97
 msgid "Analytics"
 msgstr "分析"
@@ -5442,8 +5442,8 @@ msgstr "バンドルタイプ"
 msgid "Bundle Type Display Text"
 msgstr "バンドルタイプ表示テキスト"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:214
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:388
+#: js/src/pages/admin/Courses/Edit/index.tsx:222
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:402
 msgid "Bundles"
 msgstr "バンドル"
 
@@ -5529,7 +5529,7 @@ msgstr "パスワードを直接変更"
 msgid "Changes here take effect immediately, no save required"
 msgstr "ここでの変更はすぐに反映され、保存は不要です"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:223
+#: js/src/pages/admin/Courses/Edit/index.tsx:231
 msgid "Chapter management"
 msgstr "チャプター管理"
 
@@ -5574,7 +5574,7 @@ msgstr ""
 msgid "Classroom"
 msgstr "教室"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:369
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:383
 msgid "Classroom Settings"
 msgstr "教室設定"
 
@@ -5790,12 +5790,12 @@ msgstr "コースカバー画像"
 msgid "Course Cover Video"
 msgstr "コースカバー動画"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:202
+#: js/src/pages/admin/Courses/Edit/index.tsx:210
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:174
 msgid "Course Description"
 msgstr "コース説明"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:299
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:313
 msgid "Course Details"
 msgstr "コース詳細"
 
@@ -5803,11 +5803,11 @@ msgstr "コース詳細"
 msgid "Course Free Preview Videos"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:228
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:242
 msgid "Course Information"
 msgstr "コース情報"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:50
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:57
 msgid "Course Introduction Section"
 msgstr "コース紹介セクション"
 
@@ -5830,7 +5830,7 @@ msgstr "コース名"
 msgid "Course pricing"
 msgstr "コース価格設定"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:208
+#: js/src/pages/admin/Courses/Edit/index.tsx:216
 msgid "Course Pricing"
 msgstr "コース価格設定"
 
@@ -5938,7 +5938,7 @@ msgstr ""
 msgid "Custom code"
 msgstr "カスタムコード"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:195
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:202
 msgid "Custom course rating"
 msgstr "カスタムコース評価"
 
@@ -6086,7 +6086,7 @@ msgid "Downloadable"
 msgstr "ダウンロード可能"
 
 #: js/src/components/chapters/Edit.tsx:106
-#: js/src/pages/admin/Courses/Edit/index.tsx:379
+#: js/src/pages/admin/Courses/Edit/index.tsx:387
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:192
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:127
 #: js/src/utils/constants.ts:20
@@ -6241,7 +6241,7 @@ msgstr "メール %s が正常に削除されました"
 msgid "Enable"
 msgstr "有効化"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:374
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:388
 msgid "Enable sequential learning mode"
 msgstr "順次学習モードを有効化"
 
@@ -6642,7 +6642,7 @@ msgstr "添付ファイルのアップロードに失敗しました"
 msgid "Failed to upload subtitle"
 msgstr "字幕のアップロードに失敗しました"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:144
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:151
 msgid "Featured Course"
 msgstr "おすすめコース"
 
@@ -6684,7 +6684,7 @@ msgstr "完了"
 msgid "Finished lessons count"
 msgstr "完了したレッスン数"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:428
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:442
 msgid "Fix mobile CTA at bottom (< 810px)"
 msgstr "モバイルCTAを下部に固定 (< 810px)"
 
@@ -6738,15 +6738,15 @@ msgstr "含める商品を選択して、バンドルを自由にカスタマイ
 msgid "Frontend displayed \"OO students have purchased this bundle\" = actual sales + padded sales count. Reports and bestseller rankings still use actual sales."
 msgstr "フロントエンドに表示される「OO人の受講生がこのプランを購入済み」= 実際の販売数 + 水増し販売数。レポートと売上ランキングは引き続き実際の販売数を使用します。"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:216
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:230
 msgid "Frontend displayed review count = actual review count + padded review count"
 msgstr "フロントエンド表示レビュー数 = 実際のレビュー数 + 水増しレビュー数"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:69
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:76
 msgid "Frontend displayed sales = actual sales + padded sales count. Applies to \"Sold OO units\" on the course page and \"OO students have purchased\" on the single course card. Reports and bestseller rankings still use actual sales."
 msgstr "フロントエンド表示販売数 = 実際の販売数 + 水増し販売数。コースページの「OO個販売」と単体コースカードの「OO人の受講生が購入済み」に適用されます。レポートと売上ランキングは引き続き実際の販売数を使用します。"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:282
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:296
 msgid "Frontend displayed student count = actual student count + padded student count"
 msgstr "フロントエンド表示受講生数 = 実際の受講生数 + 水増し受講生数"
 
@@ -7294,7 +7294,7 @@ msgstr "%s が見つかりません"
 msgid "Missing required parameters"
 msgstr "必須パラメータが不足しています"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:429
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:443
 msgid "Mobile CTA: if there is only one course, it will directly add the course and go to checkout; if there are multiple bundles, it will scroll to the bundles section for user selection"
 msgstr "モバイルCTA：コースが1つのみの場合、コースを直接追加してチェックアウトに進みます。複数のバンドルがある場合は、バンドルセクションまでスクロールしてユーザーに選択させます"
 
@@ -7529,6 +7529,11 @@ msgstr "未採点"
 msgid "Not ready to publish your course site? You can hide the My Courses menu in My Account."
 msgstr "コースサイトを公開する準備ができていませんか？マイアカウントのマイコースメニューを非表示にできます。"
 
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:222
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/RatingSlider.tsx:29
+msgid "Not set yet"
+msgstr "未設定"
+
 #: js/src/components/product/ProductType/index.tsx:51
 msgid "Not virtual product"
 msgstr "バーチャル商品ではない"
@@ -7605,7 +7610,7 @@ msgstr "教室内でアップロードされたPDFのみウォーターマーク
 msgid "Only show courses that users have not been granted access to"
 msgstr "ユーザーがアクセス権を付与されていないコースのみ表示"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:404
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:418
 msgid "Only takes effect when you have set the course stock quantity"
 msgstr "コースの在庫数を設定している場合のみ有効"
 
@@ -7613,7 +7618,7 @@ msgstr "コースの在庫数を設定している場合のみ有効"
 msgid "Only video/mp4 files are supported"
 msgstr "video/mp4 形式のファイルのみ対応しています"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:89
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:96
 msgid "OO units remaining"
 msgstr "残りOO個"
 
@@ -7630,11 +7635,11 @@ msgstr "エラーが発生しました。もう一度お試しください"
 msgid "Open Bunny media library"
 msgstr "Bunnyメディアライブラリを開く"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:319
+#: js/src/pages/admin/Courses/Edit/index.tsx:327
 msgid "Open Classic Product Editor"
 msgstr "クラシック商品エディタを開く"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:339
+#: js/src/pages/admin/Courses/Edit/index.tsx:347
 msgid "Open Classroom"
 msgstr "教室を開く"
 
@@ -7672,7 +7677,7 @@ msgstr "注文合計"
 msgid "Other fields"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:242
+#: js/src/pages/admin/Courses/Edit/index.tsx:250
 msgid "Other Settings"
 msgstr "その他の設定"
 
@@ -7681,16 +7686,16 @@ msgstr "その他の設定"
 msgid "Out of stock"
 msgstr "在庫切れ"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:214
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:228
 msgid "Padded review count"
 msgstr "レビュー数の水増し"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/BundleForm.tsx:325
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:67
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:74
 msgid "Padded sales count"
 msgstr "販売数の水増し"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:280
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:294
 msgid "Padded student count"
 msgstr "受講生数の水増し"
 
@@ -7747,7 +7752,7 @@ msgstr "レビュー待ち"
 
 #: js/src/pages/admin/Analytics/utils/index.tsx:151
 #: js/src/pages/admin/Analytics/utils/index.tsx:203
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:290
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:304
 msgid "people"
 msgstr "人"
 
@@ -7891,7 +7896,7 @@ msgstr "しばらくしてからもう一度お試しください"
 msgid "Please type the confirmation text above"
 msgstr "上記の確認テキストを入力してください"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:115
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:122
 msgid "Popular Course"
 msgstr "人気コース"
 
@@ -7908,8 +7913,8 @@ msgid "Prevent your hard-recorded videos from being pirated"
 msgstr "録画済み動画の海賊版を防止します"
 
 #: js/src/components/chapters/Edit.tsx:120
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:202
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:203
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:208
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:209
 msgid "Preview"
 msgstr "プレビュー"
 
@@ -8035,7 +8040,7 @@ msgstr ""
 msgid "Publish Time"
 msgstr "公開時刻"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:378
+#: js/src/pages/admin/Courses/Edit/index.tsx:386
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:191
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:120
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:126
@@ -8062,7 +8067,7 @@ msgstr "購入制限"
 msgid "Purchase note"
 msgstr "購入メモ"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:229
+#: js/src/pages/admin/Courses/Edit/index.tsx:237
 msgid "Q&A Settings"
 msgstr "Q&A設定"
 
@@ -8303,7 +8308,7 @@ msgstr "販売数（上位80%）"
 #: js/src/components/user/StudentEditModal/index.tsx:223
 #: js/src/hooks/useUserFormDrawer.tsx:171
 #: js/src/pages/admin/AccessPasses/Edit/index.tsx:123
-#: js/src/pages/admin/Courses/Edit/index.tsx:356
+#: js/src/pages/admin/Courses/Edit/index.tsx:364
 #: js/src/pages/admin/Settings/index.tsx:127
 #: js/src/pages/admin/Teachers/Edit/index.tsx:96
 msgid "Save"
@@ -8550,23 +8555,23 @@ msgid "Shortcodes"
 msgstr "ショートコード"
 
 #: inc/assets/src/events/comment/components/CommentItem.ts:192
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:100
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:126
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:156
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:57
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:87
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:107
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:133
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:163
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:64
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:94
 msgid "Show"
 msgstr "表示"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:237
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:251
 msgid "Show \"Course fully launched\""
 msgstr "「コース全公開」を表示"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:393
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:407
 msgid "Show \"OO students have purchased this bundle\" text"
 msgstr "「OO人がこのバンドルを購入しました」テキストを表示"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:403
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:417
 msgid "Show \"OO units remaining\" text"
 msgstr "「残りOO個」テキストを表示"
 
@@ -8578,28 +8583,28 @@ msgstr "すべて表示"
 msgid "Show all courses granted to the user"
 msgstr "ユーザーに付与されたすべてのコースを表示"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:313
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:327
 msgid "Show chapters"
 msgstr "チャプターを表示"
 
 #: js/src/components/chapters/Edit.tsx:174
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:319
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:333
 msgid "Show comments"
 msgstr "コメントを表示"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:252
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:266
 msgid "Show course duration"
 msgstr "コース時間を表示"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:189
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:196
 msgid "Show course rating stars"
 msgstr "コース評価の星を表示"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:244
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:258
 msgid "Show course start date"
 msgstr "コース開始日を表示"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:274
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:288
 msgid "Show course students"
 msgstr "コース受講生を表示"
 
@@ -8607,7 +8612,7 @@ msgstr "コース受講生を表示"
 msgid "Show in catalog"
 msgstr "カタログに表示"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:304
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:318
 msgid "Show introduction"
 msgstr "紹介を表示"
 
@@ -8615,11 +8620,11 @@ msgstr "紹介を表示"
 msgid "Show more filters"
 msgstr "フィルターをもっと表示"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:260
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:274
 msgid "Show number of chapters"
 msgstr "チャプター数を表示"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:441
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:455
 msgid "Show price in mobile CTA"
 msgstr "モバイルCTAに価格を表示"
 
@@ -8627,11 +8632,11 @@ msgstr "モバイルCTAに価格を表示"
 msgid "Show price on the storefront"
 msgstr "フロントに価格を表示"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:327
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:341
 msgid "Show Q&A"
 msgstr "Q&Aを表示"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:334
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:348
 msgid "Show reviews"
 msgstr "レビューを表示"
 
@@ -8644,11 +8649,11 @@ msgstr "選択したユーザーを表示"
 msgid "Show timely announcements above the course tabs on the sales page."
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:342
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:356
 msgid "Show user course reviews"
 msgstr "ユーザーのコースレビューを表示"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:267
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:281
 msgid "Show watch time"
 msgstr "視聴時間を表示"
 
@@ -8698,7 +8703,7 @@ msgstr "右にスライドしてパズルを完成させてください"
 msgid "Sold individually"
 msgstr "個別販売"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:59
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:66
 msgid "Sold OO units"
 msgstr "OO個販売"
 
@@ -8755,7 +8760,7 @@ msgstr "ダウンロードした PDF に受講生の名前・メールなどを�
 msgid "Start date"
 msgstr "開始日"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:176
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:183
 msgid "Start Learning Now"
 msgstr "今すぐ学習を始める"
 
@@ -8779,7 +8784,7 @@ msgstr ""
 msgid "Status"
 msgstr "ステータス"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:414
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:428
 msgid "Sticky bundles on desktop (>= 810px)"
 msgstr "デスクトップ（>= 810px）でバンドルを固定表示"
 
@@ -8997,7 +9002,7 @@ msgstr "このチャプターはまだ解放されていません"
 msgid "This course has no chapters and cannot enter the classroom"
 msgstr "このコースにはチャプターがないため、教室に入れません"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:326
+#: js/src/pages/admin/Courses/Edit/index.tsx:334
 msgid "This course has no chapters yet, the classroom is unavailable."
 msgstr "このコースにはまだチャプターがないため、教室は利用できません。"
 
@@ -9257,7 +9262,7 @@ msgstr "ユーザー名"
 msgid "Username is required"
 msgstr "ユーザー名は必須です"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:355
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:369
 msgid "Users must meet both conditions \"Purchased course\" and \"Not yet reviewed this course\" to review the course"
 msgstr "ユーザーがコースをレビューするには「コースを購入済み」と「このコースを未レビュー」の両方の条件を満たす必要があります"
 
@@ -9299,7 +9304,7 @@ msgstr "バンドルを表示"
 msgid "View details"
 msgstr "詳細を見る"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:350
+#: js/src/pages/admin/Courses/Edit/index.tsx:358
 msgid "View Sales Page"
 msgstr "セールスページを表示"
 
@@ -9421,7 +9426,7 @@ msgstr "無効にすると、各受講者は同一の登録期間中にこのメ
 msgid "When disabled, prices are hidden on the course sales page (including its bundles), course lists and the fixed mobile CTA. Enrollment and checkout still work as usual, and the price is shown in the cart and at checkout."
 msgstr "オフにすると、コース販売ページ（このコースの販売プランを含む）、コース一覧、モバイル固定 CTA に価格が表示されません。申し込みと決済には影響せず、カートと決済ページには価格が表示されます。"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:442
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:456
 msgid "When disabled, the fixed mobile CTA hides the price and the enroll button expands to full width. Useful when bundles have different prices and the course price would mislead customers."
 msgstr "オフにすると、モバイルの固定CTAに価格を表示せず、申込ボタンが全幅に広がります。バンドルの価格がコース本体と異なり、コース価格が誤解を招く場合に便利です。"
 
@@ -9441,11 +9446,11 @@ msgstr "有効にすると、コース商品はショップページやアーカ
 msgid "When enabled, course products will not be found in search results."
 msgstr "有効にすると、コース商品は検索結果に表示されません。"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:418
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:432
 msgid "When enabled, if your course introduction is too long, the bundles on the side will stick to the screen"
 msgstr "有効にすると、コース紹介が長すぎる場合に、サイドのバンドルが画面に固定されます"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:375
+#: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:389
 msgid "When enabled, students must complete chapters in order. The next chapter will only unlock after the current one is completed."
 msgstr "有効にすると、受講生はチャプターを順番に完了する必要があります。次のチャプターは現在のチャプターを完了した後にのみ解放されます。"
 

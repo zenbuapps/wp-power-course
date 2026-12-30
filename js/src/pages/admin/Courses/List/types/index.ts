@@ -30,7 +30,8 @@ export type TCourseBaseRecord = {
 	downloadable: boolean
 	permalink: string
 	edit_url: string
-	custom_rating: number
+	/** Issue #452：從沒設定過時為 null（與存成 0 分不同） */
+	custom_rating: number | null
 	extra_review_count: number
 	price_html: string
 	regular_price: string

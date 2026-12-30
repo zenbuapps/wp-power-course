@@ -108,8 +108,9 @@ if ( !is_array( $teacher_ids ) ) {
 			]
 		);
 
-		if ( $show_review ) {
-			$rating = (float) $product->get_meta( 'custom_rating' );
+		// 沒設定過自訂評分時整個評分區塊不輸出；存成 0 分仍照常顯示（Issue #452）
+		$rating = $show_review ? CourseUtils::get_custom_rating( $product ) : null;
+		if ( null !== $rating ) {
 			$review_count = $product->get_review_count();
 			$extra_review_count = (int) $product->get_meta( 'extra_review_count' );
 			Plugin::load_template(
