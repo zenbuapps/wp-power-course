@@ -1,0 +1,16 @@
+/*
+ * 後台主色統一（#456）
+ *
+ * `text-primary` 的顏色來自 Powerhouse 的 daisyUI 主題（紫），跟 antd 元件的主色（藍）不同。
+ * 這裡只在後台改成 antd 主色：後台外框是 `<body id="tw">`，前台是 `<html id="tw">`，
+ * 所以 `body#tw` 不會影響前台；掛在 body 的視窗、抽屜也在範圍內。
+ *
+ * 色碼與 main.tsx 的 colorPrimary 相同，改主色時兩邊要一起改。
+ */
+body#tw .text-primary {
+	color: #1677ff;
+}
+
+body#tw .hover\:text-primary\/70:hover {
+	color: rgba(22, 119, 255, 0.7);
+}

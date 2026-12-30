@@ -1,8 +1,6 @@
-import { PlusOutlined } from '@ant-design/icons'
 import { useTable } from '@refinedev/antd'
-import { HttpError, useCreate } from '@refinedev/core'
-import { __ } from '@wordpress/i18n'
-import { Table, Button, TableProps, Card } from 'antd'
+import { HttpError } from '@refinedev/core'
+import { Table, TableProps, Card } from 'antd'
 import { useRowSelection } from 'antd-toolkit'
 import { memo } from 'react'
 
@@ -27,33 +25,8 @@ const Main = () => {
 
 	const columns = useColumns()
 
-	const { mutate: create, isLoading: isCreating } = useCreate({
-		resource: 'emails',
-		dataProviderName: 'power-email',
-		invalidates: ['list'],
-		meta: {
-			headers: { 'Content-Type': 'multipart/form-data;' },
-		},
-	})
-
-	const createEmail = () => {
-		create({
-			values: {},
-		})
-	}
-
 	return (
 		<Card>
-			<div className="mb-4 flex justify-between">
-				<Button
-					loading={isCreating}
-					type="primary"
-					icon={<PlusOutlined />}
-					onClick={createEmail}
-				>
-					{__('Add email', 'power-course')}
-				</Button>
-			</div>
 			<Table
 				{...(defaultTableProps as unknown as TableProps<TEmailListRecord>)}
 				{...tableProps}
@@ -64,6 +37,8 @@ const Main = () => {
 				rowSelection={rowSelection}
 				columns={columns}
 				rowKey={(record) => record.id.toString()}
+				// 窄螢幕改為橫捲，欄位與「⋯」不被壓扁；1100 寬時內容區約 800px，不會出現橫捲
+				scroll={{ x: 780 }}
 			/>
 			{/* 勾選後才浮出的批次列（#347） */}
 			<FloatingBatchBar

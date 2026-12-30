@@ -39,6 +39,168 @@ test.describe('Email 模板管理', () => {
 })
 
 /**
+ * 信件範本列表：頁首、操作欄（Issue #455）與後台主色（Issue #456）
+ */
+test.describe('信件範本列表版面', () => {
+	test.use({ storageState: '.auth/admin.json' })
+
+	/** 與 js/src/main.tsx 的 colorPrimary 相同 */
+	const ANTD_PRIMARY = 'rgb(22, 119, 255)'
+
+	let api: ApiClient
+	let dispose: () => Promise<void>
+	let emailId: number
+
+	test.beforeAll(async ({ browser }) => {
+		const setup = await setupApiFromBrowser(browser)
+		api = setup.api
+		dispose = setup.dispose
+		emailId = await api.createEmailTemplate()
+	})
+
+	test.afterAll(async () => {
+		await api.deleteEmailTemplate(emailId)
+		await dispose()
+	})
+
+	const emailRow = (page: Page) =>
+		page.locator('.ant-table-row').filter({ hasText: `ID: ${emailId}` })
+
+	test('頁首有標題與新增按鈕，操作欄的「編輯」進入編輯頁', async ({ page }) => {
+		await page.setViewportSize({ width: 1440, height: 900 })
+		await navigateToAdmin(page, '/emails')
+		await waitForTableLoaded(page)
+
+		const header = page.locator('.ant-page-header-heading')
+		await expect(header.getByRole('heading', { name: '信件範本' })).toBeVisible()
+		await expect(header.getByRole('button', { name: /新增信件/ })).toBeVisible()
+
+		const editButton = emailRow(page).getByRole('button', { name: '編輯' })
+		await expect(editButton).toHaveText('編輯')
+		await editButton.click()
+		await expect(page).toHaveURL(new RegExp(`#/emails/edit/${emailId}`))
+	})
+
+	test('「⋯」選單內的「複製信件」會多出一封信件', async ({ page }) => {
+		await navigateToAdmin(page, '/emails')
+		await waitForTableLoaded(page)
+
+		await emailRow(page).getByRole('button', { name: '更多操作' }).click()
+		const duplicated = page.waitForResponse(
+			(resp) =>
+				resp.url().includes(`/duplicate/${emailId}`) &&
+				'POST' === resp.request().method(),
+		)
+		await page.getByRole('menuitem', { name: /複製信件/ }).click()
+		const resp = await duplicated
+		expect(resp.status()).toBe(200)
+
+		const { data: newId } = (await resp.json()) as { data: number | string }
+		await expect(
+			page.locator('.ant-table-row').filter({ hasText: `ID: ${newId}` }),
+		).toBeVisible()
+		await api.deleteEmailTemplate(Number(newId))
+	})
+
+	test('手機寬度：「查看 WooCommerce 排程動作」在排程作業頁籤內，不跟頁籤同一行', async ({
+		page,
+	}) => {
+		await page.setViewportSize({ width: 390, height: 900 })
+		await navigateToAdmin(page, '/emails')
+		await waitForTableLoaded(page)
+		const link = page.getByRole('link', { name: '查看 WooCommerce 排程動作' })
+		await expect(link).toHaveCount(0)
+
+		await clickTab(page, '排程作業')
+		await expect(link).toBeVisible()
+		const tab = await page
+			.locator('.ant-tabs-tab', { hasText: '排程作業' })
+			.boundingBox()
+		const button = await link.boundingBox()
+		expect(button!.y).toBeGreaterThanOrEqual(tab!.y + tab!.height)
+	})
+
+	test('信件名稱的顏色與 antd 主色相同，掛在 body 的元素也一樣', async ({
+		page,
+	}) => {
+		await navigateToAdmin(page, '/emails')
+		await waitForTableLoaded(page)
+		const name = emailRow(page).locator('.text-primary')
+		await page.mouse.move(0, 0)
+		await expect(name).toHaveCSS('color', ANTD_PRIMARY)
+		await name.hover()
+		await expect(name).not.toHaveCSS('color', ANTD_PRIMARY)
+
+		const portalColor = await page.evaluate(() => {
+			const element = document.createElement('span')
+			element.className = 'text-primary'
+			document.body.append(element)
+			return getComputedStyle(element).color
+		})
+		expect(portalColor).toBe(ANTD_PRIMARY)
+	})
+})
+
+/**
+ * 「手動寄送給特定用戶」頁籤的窄版版面（Issue #453）
+ * 只量位置，不點任何寄送按鈕。
+ */
+test.describe('手動寄送給特定用戶版面', () => {
+	test.use({ storageState: '.auth/admin.json' })
+
+	let api: ApiClient
+	let dispose: () => Promise<void>
+	let emailId: number
+
+	test.beforeAll(async ({ browser }) => {
+		const setup = await setupApiFromBrowser(browser)
+		api = setup.api
+		dispose = setup.dispose
+		emailId = await api.createEmailTemplate()
+	})
+
+	test.afterAll(async () => {
+		await api.deleteEmailTemplate(emailId)
+		await dispose()
+	})
+
+	for (const { width, sameRow } of [
+		{ width: 390, sameRow: false },
+		{ width: 768, sameRow: true },
+		{ width: 1440, sameRow: true },
+	]) {
+		test(`${width} 寬：兩個寄送按鈕都在畫面內`, async ({ page }) => {
+			// 頁籤要 Powerhouse 設定開啟才會出現，改寫回應即可，不動測試站設定
+			await page.route(/power-email\/emails\/options/, async (route) => {
+				const response = await route.fetch()
+				const body = await response.json()
+				await route.fulfill({
+					response,
+					json: { ...body, enable_manual_send_email: 'yes' },
+				})
+			})
+			await page.setViewportSize({ width, height: 1000 })
+			await navigateToAdmin(page, `/emails/edit/${emailId}`)
+			await clickTab(page, '手動寄送給特定用戶')
+
+			const schedule = page.getByRole('button', { name: '排程寄送' })
+			const sendNow = page.getByRole('button', { name: '立即寄送' })
+			await expect(schedule).toBeDisabled()
+			await expect(sendNow).toBeDisabled()
+
+			const scheduleBox = (await schedule.boundingBox())!
+			const sendNowBox = (await sendNow.boundingBox())!
+			expect(scheduleBox.x + scheduleBox.width).toBeLessThanOrEqual(width - 24)
+			expect(sendNowBox.x + sendNowBox.width).toBeLessThanOrEqual(width - 24)
+			expect(Math.abs(scheduleBox.y - sendNowBox.y) < 1).toBe(sameRow)
+			expect(
+				await page.evaluate(() => document.documentElement.scrollWidth),
+			).toBe(width)
+		})
+	}
+})
+
+/**
  * Email 模板 — 作業 Trigger 選項（Issue #131 P7-R，DEC-11）
  *
  * 對應計劃：specs/plan/issue-131-assignment-grading/implementation-plan.md
@@ -64,7 +226,7 @@ test.describe('Email 模板管理', () => {
  *
  * 資料準備（S-RED-E2E 硬性規則 1）：Email 模板以 REST 建立
  * （`adminApi.createEmailTemplate()`，見 api-client.ts 既有 helper），
- * 不透過 UI 點擊「新增 Email」按鈕。
+ * 不透過 UI 點擊「新增信件」按鈕。
  *
  * 本檔兩個 test 各自獨立建立自己的 Email 模板（不共用狀態、不使用 serial），
  * 使兩個情境（下拉選項＋持久化 / 欄位隱藏規則）各自能顯示真實紅燈原因。

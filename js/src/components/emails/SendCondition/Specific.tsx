@@ -103,8 +103,8 @@ const Specific = ({ email_ids }: { email_ids: string[] }) => {
 	return (
 		<>
 			<Form form={form} layout="vertical" className="mb-8">
-				<div className="w-full max-w-[20rem]">
-					<div className="mb-4 flex gap-x-2 items-center">
+				<div className="w-full">
+					<div className="mb-4 flex flex-wrap gap-x-2 gap-y-2 items-center">
 						<Button
 							onClick={show}
 							icon={<ArrowsAltOutlined />}
@@ -117,8 +117,9 @@ const Specific = ({ email_ids }: { email_ids: string[] }) => {
 							onClear={() => setSelectedUserIds([])}
 						/>
 					</div>
-					<div>
-						<div className="flex gap-x-2 items-center">
+					{/* 放不下時「立即寄送」整顆換到下一行（Issue #453） */}
+					<div className="flex flex-wrap gap-x-6 gap-y-2 items-center">
+						<div className="flex gap-x-2 items-center max-w-full">
 							<Space.Compact>
 								<DatePicker
 									placeholder={__('Select send time', 'power-course')}
@@ -148,16 +149,15 @@ const Specific = ({ email_ids }: { email_ids: string[] }) => {
 							>
 								<ExclamationCircleFilled className="text-red-500" />
 							</Tooltip>
-							<Button
-								className="ml-4"
-								type="primary"
-								onClick={handleSendNow}
-								loading={isLoading}
-								disabled={email_ids.length !== 1 || !selectedUserIds.length}
-							>
-								{__('Send now', 'power-course')}
-							</Button>
 						</div>
+						<Button
+							type="primary"
+							onClick={handleSendNow}
+							loading={isLoading}
+							disabled={email_ids.length !== 1 || !selectedUserIds.length}
+						>
+							{__('Send now', 'power-course')}
+						</Button>
 					</div>
 				</div>
 			</Form>

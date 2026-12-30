@@ -2690,7 +2690,7 @@ msgid "Assignment due date"
 msgstr "作業截止時間"
 
 #: inc/classes/PowerEmail/Resources/Email/Replace/Chapter.php:36
-#: js/src/components/chapters/Edit.tsx:120
+#: js/src/components/chapters/Edit.tsx:136
 msgid "Chapter name"
 msgstr "章節名稱"
 
@@ -2748,57 +2748,57 @@ msgstr "使用者帳號"
 msgid "%s already scheduled or sent, skip duplicate schedule"
 msgstr "%s 已排程或已寄送，略過重複排程"
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:101
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:132
 msgid "After course access granted"
 msgstr "課程權限開通後"
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:102
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:133
 msgid "When course finished"
 msgstr "課程結束時"
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:103
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:134
 msgid "When course launched"
 msgstr "課程開課時"
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:104
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:135
 msgid "When lesson entered"
 msgstr "進入小節時"
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:105
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:136
 msgid "When lesson finished"
 msgstr "完成小節時"
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:106
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:137
 msgid "When order created"
 msgstr "建立訂單時"
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:107
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:138
 msgid "When lesson unfinished"
 msgstr "取消完成小節時"
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:108
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:139
 msgid "When admin manually revokes course access"
 msgstr "管理員手動撤銷課程權限時"
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:109
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:140
 msgid "When student course duration updated"
 msgstr "學員課程效期更新時"
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:110
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:141
 msgid "Before access pass expires"
 msgstr "通行證到期前"
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:111
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:142
 #: js/src/components/emails/SendCondition/Condition.tsx:210
 msgid "When assignment graded"
 msgstr "作業批改時"
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:112
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:143
 #: js/src/components/emails/SendCondition/Condition.tsx:214
 msgid "Before assignment due"
 msgstr "作業截止前"
 
-#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:113
+#: inc/classes/PowerEmail/Resources/Email/Trigger/AtHelper.php:144
 msgid "Invalid trigger timing"
 msgstr "無效的觸發時機"
 
@@ -2832,12 +2832,12 @@ msgid "Access pass disabled"
 msgstr "已停用課程通行證"
 
 #: inc/classes/Resources/AccessPass/Core/Api.php:403
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:122
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:124
 msgid "Access pass granted"
 msgstr "通行證已發放"
 
 #: inc/classes/Resources/AccessPass/Core/Api.php:452
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:149
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:151
 msgid "Access pass revoked"
 msgstr "通行證已撤銷"
 
@@ -3313,6 +3313,7 @@ msgstr "新增項目"
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:47
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:200
 #: js/src/pages/admin/Emails/Edit/index.tsx:99
+#: js/src/pages/admin/Emails/List/Table/EmailRowActions.tsx:29
 #: js/src/utils/i18nProvider.ts:19
 msgid "Edit"
 msgstr "編輯"
@@ -4111,7 +4112,7 @@ msgstr "尚未開始"
 #: inc/templates/components/card/access-pass.php:48
 #: inc/templates/components/card/access-pass.php:81
 #: js/src/components/general/WatchStatusTag/index.tsx:29
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:163
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:165
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/StatusTag.tsx:21
 msgid "Expired"
 msgstr "已過期"
@@ -4233,7 +4234,7 @@ msgid "Expiring soon"
 msgstr "即將到期"
 
 #: inc/templates/components/card/access-pass.php:60
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:174
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:176
 msgid "Permanent"
 msgstr "永久"
 
@@ -4248,7 +4249,7 @@ msgid "Follows subscription, next payment on %s"
 msgstr "跟隨訂閱・下次扣款 %s"
 
 #: inc/templates/components/card/access-pass.php:72
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:180
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:182
 msgid "Follows subscription"
 msgstr "跟隨訂閱"
 
@@ -4300,7 +4301,7 @@ msgstr "日後新增且落在此範圍的課程會自動涵蓋。"
 
 #: inc/templates/components/card/access-pass.php:183
 #: inc/templates/components/card/available.php:162
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:252
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:254
 msgid "Watch period"
 msgstr "觀看期限"
 
@@ -4414,7 +4415,7 @@ msgstr "%d 位學員已購買此銷售方案"
 msgid "No courses match the criteria"
 msgstr "目前沒有符合條件的課程"
 
-#: inc/templates/components/related-posts/prev-next.php:26
+#: inc/templates/components/related-posts/prev-next.php:28
 #. translators: 3: 「上一個」標籤文字
 msgid "Previous"
 msgstr "上一個"
@@ -4424,7 +4425,7 @@ msgstr "上一個"
 msgid "Next"
 msgstr "下一個"
 
-#: inc/templates/components/related-posts/prev-next.php:84
+#: inc/templates/components/related-posts/prev-next.php:90
 msgid "Complete this chapter to unlock the next one"
 msgstr "完成此章節以解鎖下一個章節"
 
@@ -4514,8 +4515,8 @@ msgstr "您仍要購買嗎？"
 #: js/src/components/user/UserTable/index.tsx:327
 #: js/src/hooks/useUserFormDrawer.tsx:157
 #: js/src/pages/admin/AccessPasses/components/DeletePassModal/index.tsx:79
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:283
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:349
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:285
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:353
 #: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:83
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:37
 #: js/src/pages/admin/Assignments/components/ExportButtons.tsx:61
@@ -4637,7 +4638,7 @@ msgid "Course start time"
 msgstr "課程開始時間"
 
 #: inc/templates/pages/course-product/body.php:94
-#: js/src/components/chapters/Edit.tsx:149
+#: js/src/components/chapters/Edit.tsx:166
 #: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:213
 msgid "Course duration"
 msgstr "課程時長"
@@ -4776,7 +4777,7 @@ msgstr "（已刪除的課程）"
 msgid "(Deleted user)"
 msgstr "（已刪除的使用者）"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:114
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:116
 #. 1: 成功筆數, 2: 失敗筆數
 msgid "%1$d granted, %2$d failed"
 msgstr "成功發放 %1$d 筆，失敗 %2$d 筆"
@@ -4824,7 +4825,7 @@ msgstr "%1$s年共 %2$s %3$s"
 msgid "%d course(s)"
 msgstr "%d 門課程"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:195
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:197
 #. %d: 剩餘天數
 msgid "%d days left"
 msgstr "剩 %d 天"
@@ -4963,7 +4964,7 @@ msgstr "課程通行證已儲存"
 msgid "Access period"
 msgstr "存取期間"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:272
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:274
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:111
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:190
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:166
@@ -5026,9 +5027,9 @@ msgstr "新增課程"
 msgid "Add current course %s"
 msgstr "新增目前課程 %s"
 
-#: js/src/pages/admin/Emails/List/Table/index.tsx:54
+#: js/src/pages/admin/Emails/List/index.tsx:40
 msgid "Add email"
-msgstr "新增 Email"
+msgstr "新增信件"
 
 #: js/src/hooks/useUserFormDrawer.tsx:141
 msgid "Add instructor"
@@ -5545,7 +5546,7 @@ msgstr "章節已儲存"
 msgid "Chapters %s deleted successfully"
 msgstr "章節 %s 已成功刪除"
 
-#: js/src/components/chapters/Edit.tsx:82
+#: js/src/components/chapters/Edit.tsx:97
 msgid "Chapters and courses are saved separately. Please remember to save after editing."
 msgstr "章節與課程是分開儲存的，編輯後請記得儲存。"
 
@@ -5691,7 +5692,7 @@ msgstr "確認匯出"
 msgid "Confirm new password"
 msgstr "確認新密碼"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:282
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:284
 #: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:41
 msgid "Confirm revoke"
 msgstr "確定撤銷"
@@ -6084,7 +6085,7 @@ msgstr "下載 CSV 範例檔"
 msgid "Downloadable"
 msgstr "可下載"
 
-#: js/src/components/chapters/Edit.tsx:91
+#: js/src/components/chapters/Edit.tsx:106
 #: js/src/pages/admin/Courses/Edit/index.tsx:379
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:192
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:127
@@ -6118,7 +6119,7 @@ msgstr "複製章節／小節"
 msgid "Duplicate course"
 msgstr "複製課程"
 
-#: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:81
+#: js/src/pages/admin/Emails/List/Table/EmailRowActions.tsx:37
 msgid "Duplicate email"
 msgstr "複製信件"
 
@@ -6167,7 +6168,7 @@ msgstr "編輯用戶"
 msgid "Edit: %s"
 msgstr "編輯：%s"
 
-#: js/src/components/chapters/Edit.tsx:66
+#: js/src/components/chapters/Edit.tsx:71
 #. %s: 章節名稱
 msgid "Editing %s"
 msgstr "正在編輯 %s"
@@ -6220,7 +6221,8 @@ msgstr "信件主旨"
 msgid "Email subject, will be sent to users"
 msgstr "信件主旨，會發送給使用者"
 
-#: js/src/pages/admin/Emails/List/index.tsx:25
+#: js/src/pages/admin/Emails/List/index.tsx:26
+#: js/src/pages/admin/Emails/List/index.tsx:48
 #: js/src/resources/index.tsx:106
 msgid "Email templates"
 msgstr "信件範本"
@@ -6517,7 +6519,7 @@ msgstr "停用課程通行證失敗"
 msgid "Failed to fetch %s API"
 msgstr "存取 %s API 失敗"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:98
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:100
 msgid "Failed to grant access pass"
 msgstr "發放通行證失敗"
 
@@ -6546,7 +6548,7 @@ msgstr "移除學員失敗"
 msgid "Failed to render email HTML. Save aborted to prevent data loss."
 msgstr "Email HTML 轉換失敗，已中止儲存以避免資料遺失。"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:142
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:144
 msgid "Failed to revoke access pass"
 msgstr "撤銷通行證失敗"
 
@@ -6794,11 +6796,11 @@ msgstr "批改結果"
 msgid "Grading saved"
 msgstr "批改結果已儲存"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:348
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:352
 msgid "Grant access pass"
 msgstr "發放通行證"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:264
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:266
 msgid "Granted at"
 msgstr "發放時間"
 
@@ -6808,7 +6810,7 @@ msgstr "發放時間"
 msgid "Granted courses"
 msgstr "已授權課程"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:211
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:213
 msgid "Granted manually"
 msgstr "手動發放"
 
@@ -7040,7 +7042,7 @@ msgstr "項目"
 msgid "Items sold"
 msgstr "已售出數量"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:306
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:308
 msgid "Its expiration is tied to a real subscription, so it cannot be granted manually. Students get it by purchasing the subscription product."
 msgstr "它的到期時間綁定一張真實訂閱，因此無法手動發放；學員需購買訂閱商品才能取得。"
 
@@ -7212,6 +7214,10 @@ msgstr "分"
 #: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/StockFields/index.tsx:71
 msgid "Manage stock"
 msgstr "管理庫存"
+
+#: js/src/pages/admin/Emails/List/index.tsx:27
+msgid "Manage the emails sent to students and review scheduled sends."
+msgstr "管理寄給學員的信件，並查看排程寄送紀錄。"
 
 #: js/src/pages/admin/Teachers/index.tsx:13
 msgid "Manage which users are instructors and the courses they teach."
@@ -7649,7 +7655,7 @@ msgstr "運算子"
 msgid "or"
 msgstr "或"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:224
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:226
 msgid "Order"
 msgstr "訂單"
 
@@ -7901,7 +7907,7 @@ msgstr "防止您的課程講義被外流"
 msgid "Prevent your hard-recorded videos from being pirated"
 msgstr "防止您辛苦錄製的影片被盜用"
 
-#: js/src/components/chapters/Edit.tsx:105
+#: js/src/components/chapters/Edit.tsx:120
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:202
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:203
 msgid "Preview"
@@ -8010,7 +8016,7 @@ msgstr "進度"
 msgid "Public (everyone)"
 msgstr "公開（所有人）"
 
-#: js/src/components/chapters/Edit.tsx:90
+#: js/src/components/chapters/Edit.tsx:105
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:232
 msgid "Publish"
 msgstr "發布"
@@ -8199,12 +8205,12 @@ msgstr "還原"
 msgid "Review student submissions across courses, grade them and reply to questions."
 msgstr "跨課程查看學員繳交的作業、批改並回覆學員的提問。"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:288
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:290
 #: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:47
 msgid "Revoke"
 msgstr "撤銷"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:277
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:279
 msgid "Revoke this access pass?"
 msgstr "確定撤銷這張通行證？"
 
@@ -8311,7 +8317,7 @@ msgstr "儲存為草稿"
 msgid "Save bundle"
 msgstr "儲存銷售方案"
 
-#: js/src/components/chapters/Edit.tsx:74
+#: js/src/components/chapters/Edit.tsx:80
 msgid "Save chapter"
 msgstr "儲存章節"
 
@@ -8338,7 +8344,7 @@ msgstr "儲存排序中..."
 msgid "Saving..."
 msgstr "儲存中..."
 
-#: js/src/components/emails/SendCondition/Specific.tsx:140
+#: js/src/components/emails/SendCondition/Specific.tsx:141
 msgid "Schedule send"
 msgstr "排程寄送"
 
@@ -8346,8 +8352,8 @@ msgstr "排程寄送"
 msgid "Scheduled"
 msgstr "已排程"
 
-#: js/src/pages/admin/Emails/List/AsTable/index.tsx:38
-#: js/src/pages/admin/Emails/List/index.tsx:35
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:48
+#: js/src/pages/admin/Emails/List/index.tsx:58
 msgid "Scheduled actions"
 msgstr "排程作業"
 
@@ -8435,11 +8441,11 @@ msgstr "選擇商品"
 msgid "Select role"
 msgstr "選擇角色"
 
-#: js/src/components/emails/SendCondition/Specific.tsx:124
+#: js/src/components/emails/SendCondition/Specific.tsx:125
 msgid "Select send time"
 msgstr "選擇寄送時間"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:345
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:349
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/index.tsx:63
 msgid "Select students"
 msgstr "選取學員"
@@ -8448,7 +8454,7 @@ msgstr "選取學員"
 msgid "Select students to add"
 msgstr "選取要加入的學員"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:320
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:322
 msgid "Select students to grant"
 msgstr "選擇要發放的學員"
 
@@ -8480,7 +8486,7 @@ msgstr "稍後寄送"
 msgid "Send manually to specific users"
 msgstr "手動寄送給特定用戶"
 
-#: js/src/components/emails/SendCondition/Specific.tsx:158
+#: js/src/components/emails/SendCondition/Specific.tsx:159
 msgid "Send now"
 msgstr "立即寄送"
 
@@ -8497,7 +8503,7 @@ msgstr "傳送密碼重設連結"
 msgid "Send password reset links (%s)"
 msgstr "批次傳送密碼重設連結 (%s)"
 
-#: js/src/components/emails/SendCondition/Specific.tsx:144
+#: js/src/components/emails/SendCondition/Specific.tsx:145
 msgid "Send time is approximate, not 100% accurate, depending on system load"
 msgstr "寄送時間為估計值，並非 100% 準確，會依系統負載而定"
 
@@ -8576,7 +8582,7 @@ msgstr "顯示授予該用戶的所有課程"
 msgid "Show chapters"
 msgstr "顯示章節"
 
-#: js/src/components/chapters/Edit.tsx:157
+#: js/src/components/chapters/Edit.tsx:174
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:319
 msgid "Show comments"
 msgstr "顯示留言"
@@ -8717,7 +8723,7 @@ msgstr "已儲存排序"
 msgid "Sort order saved successfully"
 msgstr "排序順序已成功儲存"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:258
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:260
 msgid "Source"
 msgstr "來源"
 
@@ -8816,7 +8822,7 @@ msgid "Store-wide threshold (%s)"
 msgstr "全店門檻 (%s)"
 
 #: js/src/components/user/UserTable/hooks/useColumns.tsx:75
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:239
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:241
 #: js/src/pages/admin/Assignments/components/SubmissionThread.tsx:61
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:39
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:260
@@ -8863,7 +8869,7 @@ msgstr "繳交詳情"
 msgid "Submitted at"
 msgstr "繳交時間"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:234
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:236
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:223
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/utils/index.tsx:25
 msgid "Subscription"
@@ -8963,7 +8969,7 @@ msgstr "勾選的商品沒有共同綁定的課程"
 msgid "The selected users have no courses in common"
 msgstr "勾選的用戶沒有共同的課程"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:278
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:280
 msgid "The student loses access covered by this pass only. Courses they bought separately are not affected."
 msgstr "學員只會失去這張通行證涵蓋的觀看權，單獨購買的課程不受影響。"
 
@@ -8979,7 +8985,7 @@ msgstr "這些信件範本可能無法在編輯器中開啟，或寄出時格式
 msgid "These records reflect the instructor&apos;s own purchase history."
 msgstr "此處顯示的是講師本人的購買紀錄"
 
-#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:302
+#: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:304
 msgid "This access pass follows a subscription"
 msgstr "這張通行證跟隨訂閱"
 
@@ -9202,7 +9208,7 @@ msgstr "直到取消為止"
 msgid "Update watch time limit"
 msgstr "更新觀看時間限制"
 
-#: js/src/components/chapters/Edit.tsx:145
+#: js/src/components/chapters/Edit.tsx:162
 msgid "Upload course content"
 msgstr "上傳課程內容"
 
@@ -9214,7 +9220,7 @@ msgstr "上傳 CSV 檔案"
 msgid "Upload CSV file (please backup database first)"
 msgstr "上傳 CSV 檔案（請先備份資料庫）"
 
-#: js/src/components/chapters/Edit.tsx:124
+#: js/src/components/chapters/Edit.tsx:140
 msgid "URL slug"
 msgstr "URL slug"
 
@@ -9305,7 +9311,7 @@ msgstr "查看特定課程／商品"
 msgid "View students, grant or remove course access, and update expiry dates."
 msgstr "查看學員、開通或移除課程權限，並調整到期日。"
 
-#: js/src/pages/admin/Emails/List/index.tsx:19
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:39
 msgid "View WooCommerce scheduled actions"
 msgstr "查看 WooCommerce 排程動作"
 

@@ -2,8 +2,8 @@ import { useNavigation } from '@refinedev/core'
 import { __ } from '@wordpress/i18n'
 import { Table, TableProps, Tag } from 'antd'
 
-import { DuplicateButton } from '@/components/general'
 import { ProductName } from '@/components/product'
+import { EmailRowActions } from '@/pages/admin/Emails/List/Table/EmailRowActions'
 import { TEmailListRecord } from '@/pages/admin/Emails/types'
 import { getPostStatus } from '@/utils'
 
@@ -17,7 +17,7 @@ const useColumns = () => {
 		{
 			title: __('Email name', 'power-course'),
 			dataIndex: 'name',
-			width: 300,
+			width: 240,
 			render: (_name: string, record) => (
 				<ProductName<TEmailListRecord>
 					record={record}
@@ -29,7 +29,7 @@ const useColumns = () => {
 
 		{
 			title: __('Status', 'power-course'),
-			width: 64,
+			width: 88,
 			align: 'center',
 			dataIndex: 'status',
 			render: (status: string) => (
@@ -43,7 +43,7 @@ const useColumns = () => {
 		{
 			title: __('Email subject', 'power-course'),
 			dataIndex: 'subject',
-			width: 300,
+			// 不設寬度：吃掉剩餘空間
 		},
 
 		// {
@@ -70,21 +70,17 @@ const useColumns = () => {
 			title: __('Actions', 'power-course'),
 			dataIndex: '_actions',
 			key: '_actions',
-			width: 48,
-			render: (_, record) => (
-				<DuplicateButton
-					id={record.id}
-					invalidateProps={{
-						resource: 'emails',
-						dataProviderName: 'power-email',
-					}}
-					tooltipProps={{ title: __('Duplicate email', 'power-course') }}
-				/>
-			),
+			width: 120,
+			align: 'center',
+			render: (_, record) => <EmailRowActions record={record} />,
 		},
 	]
 
-	return columns
+	// 表頭一律單行，與課程通行證列表一致
+	return columns.map((column) => ({
+		...column,
+		onHeaderCell: () => ({ style: { whiteSpace: 'nowrap' } }),
+	}))
 }
 
 export default useColumns
