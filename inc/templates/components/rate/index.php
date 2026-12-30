@@ -35,7 +35,9 @@ $fill_star_num    = ( (int) $value ) + ( $rest >= 0.8 ? 1 : 0 );
 $half_star_num    = ( $rest > 0.2 && $rest < 0.8 ) ? 1 : 0;
 $outline_star_num = $count - $fill_star_num - $half_star_num;
 $cursor           = $disabled ? 'cursor-default' : '';
-$disabled         = $disabled ? 'disabled' : '';
+// 星星樣式是把「被選中那顆之後」的星星變淡；一顆都沒選中時會全部變成實心，唯讀顯示時要自己變淡（Issue #452）
+$empty_style = ( $disabled && 0 === $fill_star_num && 0 === $half_star_num ) ? 'style="opacity:.2"' : '';
+$disabled    = trim( ( $disabled ? 'disabled' : '' ) . ' ' . $empty_style );
 
 
 $icons_html = sprintf(
