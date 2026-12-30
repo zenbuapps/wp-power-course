@@ -58,6 +58,43 @@ test.describe('學員快速編輯', () => {
 		await dispose()
 	})
 
+	// ── Issue #454：時間與列表一致，沒有資料顯示「-」─────────────────────────
+	test('視窗的註冊時間應與列表相同，沒有登入與下單紀錄時顯示「-」', async ({
+		page,
+	}) => {
+		await navigateToAdmin(page, '/students')
+		await waitForTableLoaded(page)
+
+		const row = page
+			.locator('.ant-table-row')
+			.filter({ hasText: `#${studentId}` })
+		await expect(row).toBeVisible({ timeout: 15_000 })
+		const registered = (await row.innerText()).match(
+			/\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}/,
+		)?.[0]
+		expect(registered, '列表應顯示註冊時間').toBeTruthy()
+
+		await row.locator('p').first().click()
+		const modal = page.locator('.student-edit-modal')
+		await expect(modal).toBeVisible({ timeout: 10_000 })
+
+		/** 依標題取統計欄位的值 */
+		const stat = (title: string) =>
+			modal
+				.locator('.ant-statistic')
+				.filter({
+					has: page.locator('.ant-statistic-title', { hasText: title }),
+				})
+				.locator('.ant-statistic-content')
+
+		await expect(stat('註冊時間')).toHaveText(registered as string, {
+			timeout: 15_000,
+		})
+		await expect(stat('上次登入')).toHaveText('-')
+		await expect(stat('上次下單時間')).toHaveText('-')
+		await expect(stat('總訂單數')).toHaveText('0')
+	})
+
 	// ── Smoke 01：全域學員頁點名字開 Modal ──────────────────────────────────
 	// 對應 Rule: 透過點擊學員開啟共用的編輯 Modal
 	// Scenario: 從全域學員管理點擊學員開啟 Modal

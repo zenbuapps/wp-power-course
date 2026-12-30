@@ -162,12 +162,19 @@ export type TUserDetail = {
 	role: string
 	user_birthday: string
 	user_avatar_url: string
+	/** UTC */
 	user_registered: string
+	/** 網站時區；沒有資料為空字串 */
+	user_registered_local: string
 	user_registered_human: string
 	total_spend: number | null
 	orders_count: number | null
 	avg_order_value: number | null
+	/** UTC */
 	date_last_active: string | null
+	/** 網站時區；沒有資料為空字串 */
+	date_last_active_local: string
+	/** 網站時區 */
 	date_last_order: string | null
 	edit_url: string
 	billing: TUserInfo

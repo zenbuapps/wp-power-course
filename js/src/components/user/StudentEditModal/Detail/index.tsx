@@ -57,9 +57,9 @@ const DetailComponent = () => {
 		total_spend,
 		orders_count,
 		avg_order_value,
-		date_last_active,
+		date_last_active_local,
 		date_last_order,
-		user_registered,
+		user_registered_local,
 		user_registered_human,
 	} = record
 
@@ -94,12 +94,12 @@ const DetailComponent = () => {
 							<Statistic
 								className="mt-4"
 								title={__('Last active', 'power-course')}
-								value={date_last_active || ''}
+								value={date_last_active_local || '-'}
 							/>
 							<Statistic
 								className="mt-4"
 								title={__('Last order', 'power-course')}
-								value={date_last_order || ''}
+								value={date_last_order || '-'}
 							/>
 							<Statistic
 								className="mt-4"
@@ -112,7 +112,7 @@ const DetailComponent = () => {
 											)
 										: __('Registration time', 'power-course')
 								}
-								value={user_registered || ''}
+								value={user_registered_local || '-'}
 							/>
 						</div>
 					)}
