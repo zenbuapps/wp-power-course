@@ -43,9 +43,14 @@ export const announcementToggle = () => {
 			)
 			if (!toggle) return
 
+			// 「使用者是否點過展開」看按鈕，不看 content：內文不超出時 content 會被自動設為展開，
+			// 若拿它當依據，視窗縮窄後按鈕出現時內文仍是全展開，與「展開內容」的文字對不上（Issue #471）。
+			const wasExpanded =
+				toggle.querySelector(SELECTOR_BTN)?.getAttribute('aria-expanded') ===
+				'true'
+
 			// 量測前先強制以折疊狀態檢查（避免目前展開時 scrollHeight === clientHeight 造成 false negative）。
-			const wasExpanded = content.getAttribute('aria-expanded') === 'true'
-			if (wasExpanded) content.setAttribute('aria-expanded', 'false')
+			content.setAttribute('aria-expanded', 'false')
 
 			const overflows = content.scrollHeight > content.clientHeight + 1
 
