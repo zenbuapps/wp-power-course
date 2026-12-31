@@ -22,3 +22,23 @@ export const keyLabelMapper = (key: string | number | symbol): string => {
 			return key as string
 	}
 }
+
+/** Filter tag 顯示用的 value → 文字映射 */
+export const valueLabelMapper = (
+	value: string,
+	key: string | number | symbol | undefined,
+	roles: { value: string; label: string }[]
+): string => {
+	switch (key) {
+		case 'is_teacher':
+			return 'yes' === value
+				? __('Yes', 'power-course')
+				: __('No', 'power-course')
+		case 'role__in':
+			return roles.find((role) => role.value === value)?.label ?? value
+		case 'teacher_course_id':
+			return `#${value}`
+		default:
+			return value
+	}
+}

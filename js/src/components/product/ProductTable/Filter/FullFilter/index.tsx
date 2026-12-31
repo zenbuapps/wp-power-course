@@ -28,6 +28,13 @@ import { backordersOptions, stockStatusOptions, statusOptions } from '@/utils'
 const { Item } = Form
 const { RangePicker } = DatePicker
 
+/** 布林篩選的選項；antd-toolkit 內建的是「ALL／✓／✗」，改用文字（Issue #492） */
+const BOOLEAN_OPTIONS = [
+	{ label: __('All', 'power-course'), value: '' },
+	{ label: __('Yes', 'power-course'), value: '1' },
+	{ label: __('No', 'power-course'), value: '0' },
+]
+
 export const initialFilteredValues = {
 	status: [],
 	featured: '',
@@ -72,7 +79,6 @@ const FullFilter: FC<{
 					...initialFilteredValues,
 					is_course: '',
 				}}
-				className="antd-form-sm"
 			>
 				<div className="grid grid-cols-2 xl:grid-cols-4 gap-x-4">
 					<Item name={['s']} label={keyLabelMapper('s')}>
@@ -86,6 +92,7 @@ const FullFilter: FC<{
 					    is_course 改由課程列表 useTable 的 permanent filter 固定帶上 */}
 					{!isCourse && (
 						<BooleanRadioButton
+							radioGroupProps={{ options: BOOLEAN_OPTIONS }}
 							formItemProps={{
 								name: ['is_course'],
 								label: keyLabelMapper('is_course'),
@@ -155,6 +162,7 @@ const FullFilter: FC<{
 					).map((key) => (
 						<BooleanRadioButton
 							key={key}
+							radioGroupProps={{ options: BOOLEAN_OPTIONS }}
 							formItemProps={{
 								name: [key],
 								label: keyLabelMapper(key),
@@ -197,7 +205,7 @@ const FullFilter: FC<{
 						/>
 					</Item>
 				</div>
-				<div className="grid grid-cols-2 xl:grid-cols-4 gap-x-4 mt-4">
+				<div className="grid grid-cols-2 xl:grid-cols-4 gap-x-4">
 					<Button
 						htmlType="submit"
 						type="primary"

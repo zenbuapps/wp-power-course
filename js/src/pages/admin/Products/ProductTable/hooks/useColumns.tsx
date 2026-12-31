@@ -4,12 +4,13 @@ import { Table, TableProps, Tag } from 'antd'
 import {
 	ProductName,
 	ProductPrice,
-	ProductTotalSales,
+	SalesQuantity,
 	ProductCat,
 	ProductBoundCourses,
 	ProductType,
 	AccessPassSelector,
 } from '@/components/product'
+import useOptions from '@/components/product/ProductTable/hooks/useOptions'
 import { TProductRecord } from '@/components/product/ProductTable/types'
 import { useAccessPassOptions } from '@/pages/admin/AccessPasses/hooks'
 import { getPostStatus } from '@/utils'
@@ -18,6 +19,9 @@ const useColumns = () => {
 	// 表格層級抓一次啟用中的權限包選項，注入每列 Select，避免逐列重複查詢
 	const { options: accessPassOptions, isLoading: isAccessPassLoading } =
 		useAccessPassOptions()
+
+	const { options } = useOptions({ endpoint: 'products/options' })
+	const maxSales = options?.top_sales_products?.[0]?.total_sales || 0
 
 	const columns: TableProps<TProductRecord>['columns'] = [
 		Table.SELECTION_COLUMN,
@@ -54,11 +58,13 @@ const useColumns = () => {
 			),
 		},
 		{
-			title: __('Total sales', 'power-course'),
+			title: __('Units sold', 'power-course'),
 			dataIndex: 'total_sales',
 			width: 100,
 			align: 'center',
-			render: (_, record) => <ProductTotalSales record={record} />,
+			render: (_, record) => (
+				<SalesQuantity value={record?.total_sales} max={maxSales} />
+			),
 		},
 		{
 			title: __('Price', 'power-course'),
@@ -92,7 +98,7 @@ const useColumns = () => {
 		},
 	]
 
-	// Issue #354：表頭一律單行，不讓「總銷售額」這類表頭被擠成兩三行
+	// Issue #354：表頭一律單行，不讓「銷售數量」這類表頭被擠成兩三行
 	// SELECTION_COLUMN / EXPAND_COLUMN 是 antd 以物件 identity 辨識的佔位欄，不可展開複製
 	return columns.map((column) =>
 		column === Table.SELECTION_COLUMN || column === Table.EXPAND_COLUMN

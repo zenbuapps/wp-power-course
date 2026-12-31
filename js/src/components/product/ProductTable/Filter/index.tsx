@@ -1,11 +1,10 @@
-import { useWindowSize } from '@uidotdev/usehooks'
 import { FormProps } from 'antd'
 import { FC, memo } from 'react'
 
+import { ResponsiveFilter } from '@/components/general'
 import { TUseOptionsParams } from '@/components/product/ProductTable/hooks/useOptions'
 
 import FullFilter from './FullFilter'
-import MobileFilter from './MobileFilter'
 
 export const initialFilteredValues = {
 	status: [],
@@ -26,27 +25,14 @@ const Filter: FC<{
 	optionParams?: TUseOptionsParams
 	isCourse?: boolean
 }> = ({ searchFormProps, optionParams, isCourse = false }) => {
-	const { width = 1920 } = useWindowSize()
-	const isMobile = width ? width < 810 : false
-
-	if (isMobile) {
-		return (
-			<MobileFilter>
-				<FullFilter
-					searchFormProps={searchFormProps}
-					optionParams={optionParams}
-					isCourse={isCourse}
-				/>
-			</MobileFilter>
-		)
-	}
-
 	return (
-		<FullFilter
-			searchFormProps={searchFormProps}
-			optionParams={optionParams}
-			isCourse={isCourse}
-		/>
+		<ResponsiveFilter>
+			<FullFilter
+				searchFormProps={searchFormProps}
+				optionParams={optionParams}
+				isCourse={isCourse}
+			/>
+		</ResponsiveFilter>
 	)
 }
 

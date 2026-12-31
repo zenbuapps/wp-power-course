@@ -3,6 +3,7 @@ import { __ } from '@wordpress/i18n'
 import { FormProps, Form, Input, Button, FormInstance, Select } from 'antd'
 import { memo } from 'react'
 
+import { ResponsiveFilter } from '@/components/general'
 import { useCourseSelect } from '@/hooks'
 
 export type TFilterValues = {
@@ -25,7 +26,7 @@ const Filter = ({ formProps }: { formProps: FormProps }) => {
 	const { selectProps: courseSelectProps } = useCourseSelect()
 
 	return (
-		<div className="mb-2">
+		<ResponsiveFilter>
 			<Form {...formProps} layout="vertical">
 				<div className="grid grid-cols-1 sm:grid-cols-3 gap-x-4">
 					<Item name="search" label={__('Keyword search', 'power-course')}>
@@ -83,7 +84,7 @@ const Filter = ({ formProps }: { formProps: FormProps }) => {
 					</Button>
 				</div>
 			</Form>
-		</div>
+		</ResponsiveFilter>
 	)
 }
 

@@ -397,10 +397,16 @@ const UserTableComponent = ({
 				{...cardProps}
 			>
 				<Filter formProps={searchFormProps} />
-				<FilterTags
-					form={searchFormProps.form as FormInstance}
-					keyLabelMapper={keyLabelMapper}
-				/>
+				<div className="mt-2">
+					{/* FilterTags 有 memo，屬性沒變就不會重畫；傳行內函式讓標籤跟著查詢結果更新（Issue #497） */}
+					<FilterTags
+						form={searchFormProps.form as FormInstance}
+						keyLabelMapper={keyLabelMapper}
+						valueLabelMapper={(value, key) =>
+							'avl_course_ids' === key ? `#${value}` : value
+						}
+					/>
+				</div>
 			</Card>
 			<Card variant="borderless" {...cardProps}>
 				{/* 全域學員頁的勾選狀態改由浮動批次列顯示（#347），這裡不再佔位 */}

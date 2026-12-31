@@ -12,6 +12,7 @@ import {
 import { defaultSelectProps } from 'antd-toolkit'
 import { memo } from 'react'
 
+import { ResponsiveFilter } from '@/components/general'
 import { useCourseSelect } from '@/hooks'
 
 import { useOptions } from '../hooks/useOptions'
@@ -27,7 +28,7 @@ export type TFilterValues = {
 const { Item } = Form
 
 const IS_TEACHER_OPTIONS = [
-	{ label: 'ALL', value: '' },
+	{ label: __('All', 'power-course'), value: '' },
 	{ label: __('Yes', 'power-course'), value: 'yes' },
 	{ label: __('No', 'power-course'), value: '!yes' },
 ]
@@ -38,7 +39,7 @@ const Filter = ({ formProps }: { formProps: FormProps }) => {
 	const { selectProps: courseSelectProps } = useCourseSelect()
 
 	return (
-		<div className="mb-2">
+		<ResponsiveFilter>
 			<Form
 				{...formProps}
 				layout="vertical"
@@ -120,7 +121,7 @@ const Filter = ({ formProps }: { formProps: FormProps }) => {
 					</Button>
 				</div>
 			</Form>
-		</div>
+		</ResponsiveFilter>
 	)
 }
 

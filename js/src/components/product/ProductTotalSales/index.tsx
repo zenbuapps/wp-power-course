@@ -32,7 +32,7 @@ export const ProductTotalSales: FC<{
 
 	if (total_sales === undefined) return null
 
-	const { color, label } = get_tier(total_sales, max_sales)
+	const { color, label } = getSalesTier(total_sales, max_sales)
 
 	return (
 		<Tooltip zIndex={1000000 + 20} title={label}>
@@ -41,7 +41,7 @@ export const ProductTotalSales: FC<{
 	)
 }
 
-function get_tier(total_sales: number, max_sales: number) {
+export function getSalesTier(total_sales: number, max_sales: number) {
 	if (total_sales > max_sales * 0.8 || max_sales === 0) {
 		return {
 			color: COLOR_GRADE['tier-1'],

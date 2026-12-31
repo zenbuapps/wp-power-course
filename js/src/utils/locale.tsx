@@ -4,6 +4,17 @@ import antdJaJP from 'antd/locale/ja_JP'
 import antdZhTW from 'antd/locale/zh_TW'
 import { en_US, ja_JP, zh_TW, type TLocale } from 'antd-toolkit'
 
+/** 套件的繁中文案用「發佈」，本外掛一律用「發布」，在這裡覆蓋（Issue #486） */
+const zhTW: TLocale = {
+	...zh_TW,
+	WpConstants: { ...zh_TW.WpConstants, publishStatus: '已發布' },
+	WcProduct: {
+		...zh_TW.WcProduct,
+		dateCreated: '商品發布日期',
+		filterDateCreated: (label: string) => `${label}發布日期`,
+	},
+}
+
 /**
  * WordPress locale 字串 → antd-toolkit TLocale 物件的對照表。
  *
@@ -12,7 +23,7 @@ import { en_US, ja_JP, zh_TW, type TLocale } from 'antd-toolkit'
  * 無法單純以同名字串比對。
  */
 const WP_LOCALE_TO_ANTD_TOOLKIT: Record<string, TLocale> = {
-	zh_TW,
+	zh_TW: zhTW,
 	en_US,
 	ja: ja_JP,
 }
@@ -27,7 +38,7 @@ const WP_LOCALE_TO_ANTD_TOOLKIT: Record<string, TLocale> = {
  * @return 對應的 antd-toolkit TLocale 物件
  */
 export const getAntdToolkitLocale = (wpLocale: string): TLocale =>
-	WP_LOCALE_TO_ANTD_TOOLKIT[wpLocale] ?? zh_TW
+	WP_LOCALE_TO_ANTD_TOOLKIT[wpLocale] ?? zhTW
 
 /**
  * WordPress locale 字串 → antd 原生 Locale 物件的對照表。

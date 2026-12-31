@@ -314,7 +314,7 @@ msgstr "文章狀態。搭配未來的 post_date 使用 future 即可排程。"
 
 #: inc/classes/Api/Mcp/Tools/Announcement/AnnouncementCreateTool.php:74
 msgid "The publish date (Y-m-d H:i:s, site timezone). Defaults to now."
-msgstr "發佈時間（Y-m-d H:i:s，站台時區）。預設為現在。"
+msgstr "發布時間（Y-m-d H:i:s，站台時區）。預設為現在。"
 
 #: inc/classes/Api/Mcp/Tools/Announcement/AnnouncementCreateTool.php:80
 #: inc/classes/Api/Mcp/Tools/Announcement/AnnouncementGetTool.php:93
@@ -411,7 +411,7 @@ msgstr "文章狀態，例如 publish、future、draft。"
 #: inc/classes/Api/Mcp/Tools/Announcement/AnnouncementGetTool.php:85
 #: inc/classes/Api/Mcp/Tools/Announcement/AnnouncementUpdateTool.php:73
 msgid "The publish date (Y-m-d H:i:s, site timezone)."
-msgstr "發佈時間（Y-m-d H:i:s，站台時區）。"
+msgstr "發布時間（Y-m-d H:i:s，站台時區）。"
 
 #: inc/classes/Api/Mcp/Tools/Announcement/AnnouncementGetTool.php:89
 msgid "The course ID this announcement belongs to."
@@ -1226,7 +1226,7 @@ msgstr "觸發時機：course_granted、course_finish、course_launch、chapter_
 
 #: inc/classes/Api/Mcp/Tools/Email/EmailCreateTool.php:80
 msgid "Template status. Only published templates are triggered automatically."
-msgstr "模板狀態。只有已發佈的模板會自動觸發。"
+msgstr "模板狀態。只有已發布的模板會自動觸發。"
 
 #: inc/classes/Api/Mcp/Tools/Email/EmailCreateTool.php:96
 msgid "The newly created email template ID."
@@ -2311,7 +2311,7 @@ msgstr "排程時間已過，方案已立即上線。"
 
 #: inc/classes/Api/Product.php:1375
 msgid "The bundle has been set to draft and will be published automatically at the scheduled online time."
-msgstr "方案已轉為草稿，將於設定的上線時間自動發佈。"
+msgstr "方案已轉為草稿，將於設定的上線時間自動發布。"
 
 #: inc/classes/Api/Reports/Revenue/Api.php:110
 msgid "No data found"
@@ -2851,7 +2851,7 @@ msgid "Access passes"
 msgstr "課程通行證"
 
 #: inc/classes/Resources/AccessPass/Core/CPT.php:46
-#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:76
+#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:82
 msgid "Access pass"
 msgstr "課程通行證"
 
@@ -2866,7 +2866,6 @@ msgid "Add new access pass"
 msgstr "新增課程通行證"
 
 #: inc/classes/Resources/AccessPass/Core/CPT.php:49
-#: js/src/pages/admin/AccessPasses/Edit/index.tsx:111
 msgid "Edit access pass"
 msgstr "編輯課程通行證"
 
@@ -3314,7 +3313,6 @@ msgstr "新增項目"
 #: js/src/components/product/ProductAction/index.tsx:43
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:47
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:67
-#: js/src/pages/admin/Emails/Edit/index.tsx:106
 #: js/src/pages/admin/Emails/List/Table/EmailRowActions.tsx:29
 #: js/src/utils/i18nProvider.ts:19
 msgid "Edit"
@@ -3348,9 +3346,11 @@ msgid "Parent item"
 msgstr "父項目"
 
 #: inc/classes/Resources/Chapter/Core/CPT.php:38
-#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:102
-#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:111
-#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:120
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:33
+#: js/src/components/teacher/TeacherTable/Filter/index.tsx:31
+#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:103
+#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:112
+#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:121
 #: js/src/pages/admin/Assignments/components/CourseTabs.tsx:23
 #: js/src/pages/admin/Assignments/components/StatsCards.tsx:28
 #: js/src/pages/admin/Assignments/components/StatusFilter.tsx:31
@@ -3970,14 +3970,18 @@ msgstr "運送地址 2"
 
 #: inc/classes/Resources/Student/Service/ExportAllCSV.php:192
 #: inc/classes/Resources/Student/Service/ExportCSV.php:152
-#: js/src/components/teacher/TeacherTable/Filter/index.tsx:31
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:34
+#: js/src/components/teacher/TeacherTable/Filter/index.tsx:32
+#: js/src/components/teacher/TeacherTable/utils/index.tsx:35
 #: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/StockFields/index.tsx:61
 msgid "Yes"
 msgstr "是"
 
 #: inc/classes/Resources/Student/Service/ExportAllCSV.php:192
 #: inc/classes/Resources/Student/Service/ExportCSV.php:152
-#: js/src/components/teacher/TeacherTable/Filter/index.tsx:32
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:35
+#: js/src/components/teacher/TeacherTable/Filter/index.tsx:33
+#: js/src/components/teacher/TeacherTable/utils/index.tsx:36
 #: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/StockFields/index.tsx:62
 msgid "No"
 msgstr "否"
@@ -4634,7 +4638,7 @@ msgstr "所有章節已發布"
 
 #: inc/templates/pages/course-product/body.php:88
 #: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:207
-#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:111
+#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:110
 msgid "Course start time"
 msgstr "課程開始時間"
 
@@ -4870,12 +4874,12 @@ msgstr[0] "已選擇 %d 個用戶"
 #: js/src/components/product/ProductTable/utils/index.ts:19
 #. %s: 資源名稱（如「商品」或「課程」）
 msgid "%s category"
-msgstr "%s 分類"
+msgstr "%s分類"
 
 #: js/src/components/product/ProductTable/utils/index.ts:41
 #. %s: 資源名稱
 msgid "%s created date"
-msgstr "%s 建立日期"
+msgstr "%s建立日期"
 
 #: js/src/components/general/FileUpload/index.tsx:61
 #. %s: 檔案名稱
@@ -4890,7 +4894,7 @@ msgstr "%s 不是 CSV 檔案"
 #: js/src/components/product/ProductTable/utils/index.ts:30
 #. %s: 資源名稱
 msgid "%s status"
-msgstr "%s 狀態"
+msgstr "%s狀態"
 
 #: js/src/components/formItem/VideoInput/hooks/useSubtitles.tsx:122
 #. %s: 字幕語言代碼，例如 zh-TW、en
@@ -4905,7 +4909,7 @@ msgstr "%s 字幕上傳成功"
 #: js/src/components/product/ProductTable/utils/index.ts:24
 #. %s: 資源名稱
 msgid "%s tag"
-msgstr "%s 標籤"
+msgstr "%s標籤"
 
 #: js/src/components/general/FileUpload/index.tsx:50
 #. %s: 檔案名稱
@@ -4964,7 +4968,7 @@ msgid "Access pass saved"
 msgstr "課程通行證已儲存"
 
 #: js/src/pages/admin/AccessPasses/components/AccessPassFormFields/index.tsx:52
-#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:115
+#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:116
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:82
 #: js/src/pages/admin/AccessPasses/List/index.tsx:106
 #: js/src/pages/admin/Settings/AutoGrant/index.tsx:104
@@ -4974,7 +4978,7 @@ msgstr "存取期間"
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:274
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:113
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:183
-#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:166
+#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:165
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:70
 #: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:124
 msgid "Actions"
@@ -5000,7 +5004,7 @@ msgstr "實際學員人數 + "
 msgid "Add"
 msgstr "新增"
 
-#: js/src/components/user/UserTable/index.tsx:428
+#: js/src/components/user/UserTable/index.tsx:434
 #. %s: 勾選人數
 msgid "Add %s students to this course"
 msgstr "加入 %s 名學員到本課程"
@@ -5047,8 +5051,8 @@ msgid "Add email"
 msgstr "新增信件"
 
 #: js/src/components/user/GrantCourseAccess/index.tsx:89
-#: js/src/components/user/UserTable/index.tsx:488
-#: js/src/components/user/UserTable/index.tsx:509
+#: js/src/components/user/UserTable/index.tsx:494
+#: js/src/components/user/UserTable/index.tsx:515
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/AddOtherCourse/index.tsx:18
 msgid "Add other courses"
 msgstr "新增其他課程"
@@ -5061,7 +5065,7 @@ msgstr "新增回覆"
 msgid "Add review"
 msgstr "新增評論"
 
-#: js/src/components/user/UserTable/index.tsx:431
+#: js/src/components/user/UserTable/index.tsx:437
 msgid "Add students to this course"
 msgstr "加入學員到本課程"
 
@@ -5347,7 +5351,7 @@ msgstr "批次刪除"
 msgid "Batch modify expire date successfully"
 msgstr "批次修改到期日成功"
 
-#: js/src/components/teacher/TeacherTable/index.tsx:162
+#: js/src/components/teacher/TeacherTable/index.tsx:170
 msgid "Batch operation"
 msgstr "批次操作"
 
@@ -5391,7 +5395,7 @@ msgstr "生日"
 msgid "Both operator and value are required"
 msgstr "運算子與數值必須同時提供"
 
-#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:70
+#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:76
 msgid "Bound courses"
 msgstr "已綁定的課程"
 
@@ -5875,7 +5879,7 @@ msgstr "課程商品類型"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:108
 msgid "Course Publishing"
-msgstr "課程發佈"
+msgstr "課程發布"
 
 #: js/src/pages/admin/Settings/Appearance/index.tsx:23
 msgid "Course sales page"
@@ -6077,7 +6081,7 @@ msgstr "偵測到價格為 0，建議改用「這是免費課程」開關。"
 #: js/src/components/emails/SendCondition/Condition.tsx:444
 #: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:87
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:57
-#: js/src/pages/admin/Emails/Edit/index.tsx:121
+#: js/src/pages/admin/Emails/Edit/index.tsx:120
 msgid "Disable"
 msgstr "停用"
 
@@ -6167,7 +6171,7 @@ msgstr "複製課程"
 msgid "Duplicate email"
 msgstr "複製信件"
 
-#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:152
+#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:151
 msgid "Duration"
 msgstr "時長"
 
@@ -6235,7 +6239,7 @@ msgstr "Email 內容不合法，已中止儲存以避免覆寫既有內容。"
 msgid "Email is required"
 msgstr "信件為必填"
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:135
+#: js/src/pages/admin/Emails/Edit/index.tsx:134
 #: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:22
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:18
 msgid "Email name"
@@ -6257,12 +6261,12 @@ msgstr "信件已成功排程"
 msgid "Email sent successfully"
 msgstr "信件已成功寄出"
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:151
+#: js/src/pages/admin/Emails/Edit/index.tsx:150
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:44
 msgid "Email subject"
 msgstr "信件主旨"
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:153
+#: js/src/pages/admin/Emails/Edit/index.tsx:152
 msgid "Email subject, will be sent to users"
 msgstr "信件主旨，會發送給使用者"
 
@@ -6282,7 +6286,7 @@ msgid "Emails %s deleted successfully"
 msgstr "信件 %s 已成功刪除"
 
 #: js/src/components/emails/SendCondition/Condition.tsx:443
-#: js/src/pages/admin/Emails/Edit/index.tsx:120
+#: js/src/pages/admin/Emails/Edit/index.tsx:119
 msgid "Enable"
 msgstr "啟用"
 
@@ -6331,13 +6335,13 @@ msgstr "請輸入新密碼"
 msgid "Enter this"
 msgstr "填這個"
 
-#: js/src/components/teacher/TeacherTable/Filter/index.tsx:95
-#: js/src/components/user/UserTable/Filter/index.tsx:53
+#: js/src/components/teacher/TeacherTable/Filter/index.tsx:96
+#: js/src/components/user/UserTable/Filter/index.tsx:54
 msgid "Enter user ID"
 msgstr "輸入使用者 ID"
 
-#: js/src/components/teacher/TeacherTable/Filter/index.tsx:50
-#: js/src/components/user/UserTable/Filter/index.tsx:33
+#: js/src/components/teacher/TeacherTable/Filter/index.tsx:51
+#: js/src/components/user/UserTable/Filter/index.tsx:34
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/Filter/index.tsx:58
 msgid "Enter user ID, username, email or display name"
 msgstr "輸入使用者 ID、帳號、Email 或顯示名稱"
@@ -6395,7 +6399,7 @@ msgstr "有效期限"
 msgid "Expiration date"
 msgstr "到期日"
 
-#: js/src/components/user/UserTable/index.tsx:436
+#: js/src/components/user/UserTable/index.tsx:442
 msgid "Expire date (applied to all selected)"
 msgstr "到期日（套用至所有勾選）"
 
@@ -6718,18 +6722,22 @@ msgstr "檔案必填"
 msgid "Fill in the sample file and save it as CSV."
 msgstr "照範例檔填好，存成 CSV。"
 
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:207
-#: js/src/components/teacher/TeacherTable/Filter/index.tsx:108
-#: js/src/components/teacher/TeacherTable/index.tsx:147
-#: js/src/components/user/UserTable/Filter/index.tsx:71
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:215
+#: js/src/components/teacher/TeacherTable/Filter/index.tsx:109
+#: js/src/components/teacher/TeacherTable/index.tsx:149
+#: js/src/components/user/UserTable/Filter/index.tsx:72
 #: js/src/components/user/UserTable/index.tsx:379
-#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:131
+#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:132
 #: js/src/pages/admin/AccessPasses/List/index.tsx:151
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/Filter/index.tsx:160
 #: js/src/pages/admin/Courses/List/Table/index.tsx:77
 #: js/src/pages/admin/Products/ProductTable/Table/index.tsx:161
 msgid "Filter"
 msgstr "篩選"
+
+#: js/src/components/general/ResponsiveFilter/index.tsx:35
+msgid "Filter conditions"
+msgstr "篩選條件"
 
 #: inc/assets/src/events/finishChapter.ts:74
 msgid "Finished"
@@ -6769,7 +6777,7 @@ msgstr "例如：若您輸入「courses」，使用者拜訪 courses/{slug} 也�
 msgid "For example, if your header height is 64px, enter 64. On mobile, the video and tabs will stick to the top with an offset of 64px."
 msgstr "例如：若您的頁首高度為 64px，請輸入 64。在行動裝置上，影片與分頁將會以 64px 偏移量黏附於頂端。"
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:137
+#: js/src/pages/admin/Emails/Edit/index.tsx:136
 msgid "For internal management only, will not be sent to users"
 msgstr "僅作為內部管理使用，不會發送給使用者"
 
@@ -6805,8 +6813,8 @@ msgstr "前台顯示銷量 = 實際銷量 + 灌水銷量。套用於課程頁的
 msgid "Frontend displayed student count = actual student count + padded student count"
 msgstr "前台顯示學員數 = 實際學員數 + 灌水學員數"
 
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:195
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:80
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:203
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:86
 msgid "Fuzzy search"
 msgstr "模糊搜尋"
 
@@ -6869,7 +6877,7 @@ msgstr "已授權課程"
 msgid "Granted manually"
 msgstr "手動發放"
 
-#: js/src/components/user/UserTable/Filter/index.tsx:42
+#: js/src/components/user/UserTable/Filter/index.tsx:43
 #: js/src/components/user/UserTable/utils/index.tsx:6
 msgid "Granted specific courses"
 msgstr "授權特定課程"
@@ -6914,7 +6922,7 @@ msgstr "於搜尋結果隱藏課程商品"
 msgid "Hide course products on shop page"
 msgstr "於商店頁隱藏課程商品"
 
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:134
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:141
 msgid "Hide filters"
 msgstr "隱藏篩選條件"
 
@@ -7026,9 +7034,10 @@ msgstr "站內課程"
 msgid "In-site course: courses watched directly on this site, with chapter/video/student management."
 msgstr "站內課程：在本站直接觀看的課程，包含章節、影片與學員管理"
 
-#: js/src/components/teacher/TeacherTable/Filter/index.tsx:90
+#: js/src/components/teacher/TeacherTable/Filter/index.tsx:91
 #: js/src/components/teacher/TeacherTable/utils/index.tsx:20
-#: js/src/components/user/UserTable/Filter/index.tsx:49
+#: js/src/components/user/UserTable/Filter/index.tsx:50
+#: js/src/components/user/UserTable/utils/index.tsx:10
 msgid "Include specific users"
 msgstr "包含特定使用者"
 
@@ -7037,7 +7046,7 @@ msgstr "包含特定使用者"
 msgid "Included user IDs: %s"
 msgstr "包含用戶 id: %s"
 
-#: js/src/components/teacher/TeacherTable/Filter/index.tsx:58
+#: js/src/components/teacher/TeacherTable/Filter/index.tsx:59
 #: js/src/components/teacher/TeacherTable/hooks/useColumns.tsx:25
 #: js/src/components/teacher/TeacherTable/utils/index.tsx:14
 #: js/src/components/user/UserName/index.tsx:46
@@ -7064,7 +7073,7 @@ msgstr "講師資訊"
 msgid "Instructor saved"
 msgstr "講師已儲存"
 
-#: js/src/components/teacher/TeacherTable/index.tsx:178
+#: js/src/components/teacher/TeacherTable/index.tsx:186
 #: js/src/pages/admin/Teachers/index.tsx:12
 #: js/src/resources/index.tsx:39
 msgid "Instructors"
@@ -7109,9 +7118,10 @@ msgstr "繼續編輯"
 msgid "Keyword"
 msgstr "關鍵字"
 
-#: js/src/components/teacher/TeacherTable/Filter/index.tsx:48
+#: js/src/components/teacher/TeacherTable/Filter/index.tsx:49
 #: js/src/components/teacher/TeacherTable/utils/index.tsx:12
-#: js/src/components/user/UserTable/Filter/index.tsx:31
+#: js/src/components/user/UserTable/Filter/index.tsx:32
+#: js/src/components/user/UserTable/utils/index.tsx:8
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/Filter/index.tsx:54
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/utils/index.tsx:53
 msgid "Keyword search"
@@ -7184,7 +7194,7 @@ msgstr "留空 = 選擇所有章節"
 msgid "Leave empty = select all courses"
 msgstr "留空 = 選擇所有課程"
 
-#: js/src/components/user/UserTable/index.tsx:441
+#: js/src/components/user/UserTable/index.tsx:447
 msgid "Leave empty for permanent access"
 msgstr "留空代表永久開通"
 
@@ -7363,8 +7373,8 @@ msgstr "修改日期"
 
 #: js/src/components/product/UpdateBoundCourses/index.tsx:74
 #: js/src/components/user/ModifyCourseExpireDate/index.tsx:84
-#: js/src/components/user/UserTable/index.tsx:494
-#: js/src/components/user/UserTable/index.tsx:528
+#: js/src/components/user/UserTable/index.tsx:500
+#: js/src/components/user/UserTable/index.tsx:534
 #: js/src/pages/admin/Products/ProductTable/Table/index.tsx:152
 #: js/src/pages/admin/Products/ProductTable/Table/index.tsx:209
 msgid "Modify expire date"
@@ -7390,7 +7400,7 @@ msgstr "本月至今"
 msgid "More actions"
 msgstr "更多操作"
 
-#: js/src/components/product/ProductTable/Filter/MobileFilter/index.tsx:23
+#: js/src/components/general/ResponsiveFilter/index.tsx:32
 msgid "More filter conditions"
 msgstr "更多篩選條件"
 
@@ -7414,11 +7424,11 @@ msgstr "上移"
 msgid "Moves around regularly, so it is hard to crop out"
 msgstr "會定時換位置，難以裁掉"
 
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:103
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:114
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:172
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:110
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:121
 #: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:180
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:187
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:188
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:195
 #: js/src/components/product/ProductTable/Filter/TermSelector/index.tsx:77
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:196
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:207
@@ -7448,7 +7458,7 @@ msgstr "我的課程"
 
 #: js/src/components/user/InfoTable/index.tsx:48
 #: js/src/components/user/StudentEditModal/Detail/Basic/index.tsx:81
-#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:90
+#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:91
 #: js/src/pages/admin/AccessPasses/List/index.tsx:100
 #: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:87
 #: js/src/pages/admin/Shortcodes/General/Courses.tsx:150
@@ -7505,7 +7515,7 @@ msgstr "無通行證"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:237
 msgid "No announcements yet. Click \"Add announcement\" to create one."
-msgstr "尚無公告，點擊「新增公告」發佈第一則課程動態。"
+msgstr "尚無公告，點擊「新增公告」發布第一則課程動態。"
 
 #: js/src/components/chapters/Assignments/AssignmentList.tsx:155
 msgid "No assignments yet"
@@ -7875,7 +7885,7 @@ msgstr "請輸入公告標題"
 msgid "Please enter answer"
 msgstr "請輸入答案"
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:144
+#: js/src/pages/admin/Emails/Edit/index.tsx:143
 msgid "Please enter email name"
 msgstr "請輸入信件名稱"
 
@@ -7993,8 +8003,8 @@ msgstr "防止您辛苦錄製的影片被盜用"
 msgid "Preview"
 msgstr "預覽"
 
-#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:96
-#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:64
+#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:95
+#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:70
 msgid "Price"
 msgstr "價格"
 
@@ -8003,6 +8013,7 @@ msgid "Price range"
 msgstr "價格範圍"
 
 #: js/src/utils/constants.ts:21
+#: js/src/utils/functions/post.tsx:22
 msgid "Private"
 msgstr "私密"
 
@@ -8027,7 +8038,7 @@ msgstr "未選擇商品屬性"
 msgid "Product attributes selected"
 msgstr "已選擇商品屬性"
 
-#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:158
+#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:157
 msgid "Product categories / Tags"
 msgstr "商品分類 / 標籤"
 
@@ -8036,17 +8047,13 @@ msgid "Product category"
 msgstr "商品分類"
 
 #: js/src/pages/admin/AccessPasses/components/ScopeFields/index.tsx:75
-#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:88
+#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:94
 msgid "Product category / Product tag"
 msgstr "商品分類 / 商品標籤"
 
 #: js/src/utils/constants.ts:32
 msgid "Product created date"
 msgstr "商品建立日期"
-
-#: js/src/components/product/ProductTable/Filter/MobileFilter/index.tsx:26
-msgid "Product filter conditions"
-msgstr "商品篩選條件"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/Gallery.tsx:111
 msgid "Product Images"
@@ -8056,8 +8063,8 @@ msgstr "商品圖片"
 msgid "Product modified date"
 msgstr "商品修改日期"
 
-#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:43
-#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:26
+#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:42
+#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:30
 msgid "Product name"
 msgstr "商品名稱"
 
@@ -8069,8 +8076,8 @@ msgstr "商品已儲存"
 msgid "Product tag"
 msgstr "商品標籤"
 
-#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:55
-#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:40
+#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:54
+#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:44
 msgid "Product type"
 msgstr "商品類型"
 
@@ -8104,12 +8111,12 @@ msgstr "發布"
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:283
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:174
 msgid "Publish end time"
-msgstr "發佈結束時間"
+msgstr "發布結束時間"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:267
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:167
 msgid "Publish start time"
-msgstr "發佈起始時間"
+msgstr "發布起始時間"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:165
 msgid "Publish Time"
@@ -8224,8 +8231,8 @@ msgid "Remove"
 msgstr "移除"
 
 #: js/src/components/user/RemoveCourseAccess/index.tsx:72
-#: js/src/components/user/UserTable/index.tsx:501
-#: js/src/components/user/UserTable/index.tsx:527
+#: js/src/components/user/UserTable/index.tsx:507
+#: js/src/components/user/UserTable/index.tsx:533
 msgid "Remove course"
 msgstr "移除課程"
 
@@ -8273,10 +8280,10 @@ msgstr "回覆"
 msgid "Require comment moderation"
 msgstr "留言需要審核"
 
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:215
-#: js/src/components/teacher/TeacherTable/Filter/index.tsx:119
-#: js/src/components/user/UserTable/Filter/index.tsx:82
-#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:139
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:223
+#: js/src/components/teacher/TeacherTable/Filter/index.tsx:120
+#: js/src/components/user/UserTable/Filter/index.tsx:83
+#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:140
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/Filter/index.tsx:170
 msgid "Reset"
 msgstr "重設"
@@ -8316,7 +8323,7 @@ msgstr "撤銷「%s」後，使用此 Token 的 AI 客戶端將立即失效，�
 msgid "Revoking…"
 msgstr "撤銷中…"
 
-#: js/src/components/teacher/TeacherTable/Filter/index.tsx:67
+#: js/src/components/teacher/TeacherTable/Filter/index.tsx:68
 #: js/src/components/teacher/TeacherTable/utils/index.tsx:16
 #: js/src/components/user/StudentEditModal/Detail/Basic/index.tsx:142
 #: js/src/pages/admin/Teachers/Edit/Detail/Basic/index.tsx:89
@@ -8410,7 +8417,7 @@ msgstr "儲存銷售方案"
 msgid "Save chapter"
 msgstr "儲存章節"
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:112
+#: js/src/pages/admin/Emails/Edit/index.tsx:111
 msgid "Save email"
 msgstr "儲存信件"
 
@@ -8459,7 +8466,7 @@ msgid "Scope"
 msgstr "範圍"
 
 #: js/src/pages/admin/AccessPasses/components/ScopeFields/index.tsx:33
-#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:106
+#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:107
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:45
 #: js/src/pages/admin/AccessPasses/List/index.tsx:104
 msgid "Scope type"
@@ -8469,7 +8476,7 @@ msgstr "範圍類型"
 msgid "Search"
 msgstr "搜尋"
 
-#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:92
+#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:93
 msgid "Search by name"
 msgstr "依名稱搜尋"
 
@@ -8507,8 +8514,8 @@ msgid "Select chapter"
 msgstr "選擇章節"
 
 #: js/src/components/emails/SendCondition/Condition.tsx:223
-#: js/src/components/teacher/TeacherTable/Filter/index.tsx:84
-#: js/src/components/user/UserTable/index.tsx:545
+#: js/src/components/teacher/TeacherTable/Filter/index.tsx:85
+#: js/src/components/user/UserTable/index.tsx:551
 msgid "Select course"
 msgstr "選擇課程"
 
@@ -8526,7 +8533,7 @@ msgstr "選擇日期"
 msgid "Select product"
 msgstr "選擇商品"
 
-#: js/src/components/teacher/TeacherTable/Filter/index.tsx:72
+#: js/src/components/teacher/TeacherTable/Filter/index.tsx:73
 msgid "Select role"
 msgstr "選擇角色"
 
@@ -8700,7 +8707,7 @@ msgstr "在商品目錄顯示"
 msgid "Show introduction"
 msgstr "顯示介紹"
 
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:139
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:146
 msgid "Show more filters"
 msgstr "顯示更多篩選"
 
@@ -8724,7 +8731,7 @@ msgstr "顯示問答"
 msgid "Show reviews"
 msgstr "顯示評論"
 
-#: js/src/components/user/UserTable/index.tsx:481
+#: js/src/components/user/UserTable/index.tsx:487
 #: js/src/components/user/UserTable/SelectedUser/index.tsx:44
 msgid "Show selected users"
 msgstr "顯示已選用戶"
@@ -8769,7 +8776,7 @@ msgstr "簡單訂閱"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:269
 msgid "Site time zone is used. Future date triggers scheduled publish."
-msgstr "使用站台時區。設定為未來時間將觸發預約發佈。"
+msgstr "使用站台時區。設定為未來時間將觸發預約發布。"
 
 #: js/src/pages/admin/Settings/index.tsx:114
 msgid "Site-wide options for courses, the classroom, auto-grant and AI."
@@ -8856,16 +8863,16 @@ msgstr "開始時間"
 msgid "State"
 msgstr "縣市"
 
-#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:97
+#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:98
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:96
 #: js/src/pages/admin/AccessPasses/List/index.tsx:102
 #: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:110
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:92
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:138
-#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:67
+#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:66
 #: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:84
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:31
-#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:46
+#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:50
 msgid "Status"
 msgstr "狀態"
 
@@ -8881,7 +8888,7 @@ msgstr "行動版吸附對象"
 msgid "Sticky video and tabs on mobile"
 msgstr "行動版影片與分頁吸附"
 
-#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:102
+#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:101
 msgid "Stock"
 msgstr "庫存"
 
@@ -9012,7 +9019,7 @@ msgstr "系統"
 msgid "Tabs only"
 msgstr "只吸附分頁"
 
-#: js/src/components/teacher/TeacherTable/Filter/index.tsx:78
+#: js/src/components/teacher/TeacherTable/Filter/index.tsx:79
 #: js/src/components/teacher/TeacherTable/utils/index.tsx:18
 msgid "Taught courses"
 msgstr "負責課程"
@@ -9061,7 +9068,7 @@ msgstr "這個畫面太窄，放不下信件編輯器。上方的設定仍可修
 msgid "The selected products have no bound courses in common"
 msgstr "勾選的商品沒有共同綁定的課程"
 
-#: js/src/components/user/UserTable/index.tsx:553
+#: js/src/components/user/UserTable/index.tsx:559
 msgid "The selected users have no courses in common"
 msgstr "勾選的用戶沒有共同的課程"
 
@@ -9200,11 +9207,6 @@ msgstr "總營收"
 msgid "Total revenue (received amount) = Original sales (product price × quantity) - Coupon discount - Refunds + Shipping"
 msgstr "總營收（實收金額）= 原始銷售（商品價格 × 數量）- 折價券折扣 - 退款 + 運費"
 
-#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:87
-#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:57
-msgid "Total sales"
-msgstr "總銷售額"
-
 #: js/src/components/user/StudentEditModal/Detail/index.tsx:78
 msgid "Total spend"
 msgstr "總消費金額"
@@ -9270,6 +9272,11 @@ msgstr "單位"
 msgid "Unit: seconds. Recommended value is 5-10, too large will impact viewing experience."
 msgstr "單位：秒。建議值為 5-10，過大會影響觀看體驗。"
 
+#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:86
+#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:61
+msgid "Units sold"
+msgstr "銷售數量"
+
 #: js/src/components/product/ProductBoundCourses/index.tsx:67
 #: js/src/components/product/ProductBoundCourses/index.tsx:75
 #: js/src/components/product/ProductBoundCourses/index.tsx:79
@@ -9325,7 +9332,7 @@ msgstr "請使用 %1$s 換行，不要用 %2$s"
 msgid "Use <br /> for line breaks"
 msgstr "請使用 <br /> 換行"
 
-#: js/src/components/user/UserTable/index.tsx:465
+#: js/src/components/user/UserTable/index.tsx:471
 msgid "user"
 msgstr "用戶"
 
@@ -9547,7 +9554,7 @@ msgstr "啟用後，在行動版捲動課程銷售頁時，影片與分頁會吸
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:155
 msgid "When enabled, this course is hidden from the storefront listing but remains accessible via its direct URL. This differs from a draft, which is unpublished and not accessible at all."
-msgstr "開啟後，此課程不會顯示在前台列表，但仍可透過直接網址訪問。這與「草稿」不同——草稿是尚未發佈，完全無法訪問。"
+msgstr "開啟後，此課程不會顯示在前台列表，但仍可透過直接網址訪問。這與「草稿」不同——草稿是尚未發布，完全無法訪問。"
 
 #: js/src/pages/admin/Settings/General/index.tsx:55
 msgid "When enabled, whether comments and reviews need approval follows WordPress Settings > Discussion (manual approval, previously approved author, link count and moderation keywords). When disabled, comments are published immediately, but comments matching the disallowed keys still go to spam or trash."
@@ -9897,7 +9904,7 @@ msgctxt "assignment thread sender"
 msgid "Teacher"
 msgstr "老師"
 
-#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:132
+#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:131
 msgctxt "course start time column"
 msgid "Scheduled publish"
 msgstr "預計上架"
@@ -11202,7 +11209,7 @@ msgctxt "email schedule status"
 msgid "Waiting"
 msgstr "等待中"
 
-#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:78
+#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:77
 #: js/src/utils/constants.ts:23
 msgctxt "post status"
 msgid "Scheduled"
