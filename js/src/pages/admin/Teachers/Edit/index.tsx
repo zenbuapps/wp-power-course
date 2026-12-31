@@ -38,7 +38,12 @@ const EditComponent = () => {
 			redirect: false,
 			queryMeta: {
 				variables: {
-					meta_keys: ['is_teacher'],
+					// 後兩個是即時計算的欄位，要指定才會回傳（Issue #464）
+					meta_keys: [
+						'is_teacher',
+						'teacher_courses_count',
+						'teacher_students_count',
+					],
 				},
 			},
 		})
@@ -122,9 +127,10 @@ const EditComponent = () => {
 						)}
 					>
 						<Form {...formProps} onFinish={onFinish} layout="vertical">
-							<div className="flex justify-between pc-nav py-2">
+							<div className="flex flex-wrap justify-between gap-x-4 gap-y-2 pc-nav py-2">
 								{/* Issue #264：講師顯示公開名稱，與同頁 NameId 的 display_name 一致 */}
-								<div>
+								{/* 窄螢幕時按鈕換到下一行，過長的 Email 自動換行（Issue #468） */}
+								<div className="min-w-0" style={{ overflowWrap: 'anywhere' }}>
 									{record && (
 										<UserName record={record} nameField="display_name" />
 									)}

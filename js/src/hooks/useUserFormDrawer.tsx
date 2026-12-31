@@ -1,4 +1,5 @@
 import { useCreate, useUpdate, useInvalidate } from '@refinedev/core'
+import { useWindowSize } from '@uidotdev/usehooks'
 import { __ } from '@wordpress/i18n'
 import { DrawerProps, Button, FormInstance, Popconfirm, Form } from 'antd'
 import { toFormData } from 'antd-toolkit'
@@ -24,6 +25,7 @@ export function useUserFormDrawer({
 	const closeRef = useRef<HTMLDivElement>(null)
 	const [unsavedChangesCheck, setUnsavedChangesCheck] = useState(true) // 是否檢查有未儲存的變更
 	const invalidate = useInvalidate()
+	const { width } = useWindowSize()
 
 	const show = (theRecord?: TUserRecord) => () => {
 		setRecord({ ...theRecord } as TUserRecord)
@@ -138,12 +140,13 @@ export function useUserFormDrawer({
 	const mergedDrawerProps: DrawerProps = {
 		title: isUpdate
 			? __('Edit instructor', 'power-course')
-			: __('Add instructor', 'power-course'),
+			: __('Create instructor', 'power-course'),
 		forceRender: false,
 		push: false,
 		onClose: close,
 		open,
-		width: '50%',
+		// 手機用滿整個畫面，半個畫面放不下標題與輸入框（Issue #473）
+		width: (width || 1920) < 768 ? '100%' : '50%',
 		extra: (
 			<div className="flex">
 				<Popconfirm

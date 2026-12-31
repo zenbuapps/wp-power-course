@@ -177,7 +177,7 @@ msgid "Cannot add students to external courses"
 msgstr "外部コースには受講生を追加できません"
 
 #: inc/classes/Api/Course/UserTrait.php:114
-#: js/src/components/user/UserTable/index.tsx:251
+#: js/src/components/user/UserTable/index.tsx:264
 msgid "Students added successfully"
 msgstr "受講生を追加しました"
 
@@ -2276,7 +2276,7 @@ msgstr "バインドに成功しました"
 #: inc/classes/Api/Product.php:462
 #: inc/classes/Api/Product.php:985
 #: inc/classes/Api/User.php:216
-#: inc/classes/Api/User.php:845
+#: inc/classes/Api/User.php:849
 #: js/src/components/user/StudentEditModal/index.tsx:174
 msgid "Modified successfully"
 msgstr "変更に成功しました"
@@ -2357,93 +2357,93 @@ msgid "Sorry, you are not allowed to do that."
 msgstr "申し訳ありませんが、その操作は許可されていません。"
 
 #: inc/classes/Api/User.php:248
-#: inc/classes/Api/User.php:872
+#: inc/classes/Api/User.php:876
 msgid "User not found"
 msgstr ""
 
-#: inc/classes/Api/User.php:311
+#: inc/classes/Api/User.php:315
 #. translators: %s: 距今多久（例如 3 天）
 #, php-format
 msgid "%s ago"
 msgstr ""
 
-#: inc/classes/Api/User.php:499
+#: inc/classes/Api/User.php:503
 #. translators: %d: 商品 ID
 #, php-format
 msgid "Product #%d (deleted)"
 msgstr ""
 
-#: inc/classes/Api/User.php:845
+#: inc/classes/Api/User.php:849
 msgid "Modification failed"
 msgstr "変更に失敗しました"
 
-#: inc/classes/Api/User.php:885
+#: inc/classes/Api/User.php:889
 #: js/src/components/user/StudentEditModal/Detail/Basic/index.tsx:66
 msgid "Password reset email sent"
 msgstr ""
 
-#: inc/classes/Api/User.php:895
+#: inc/classes/Api/User.php:899
 #: js/src/components/user/StudentEditModal/Detail/Basic/index.tsx:70
 msgid "Failed to send password reset email"
 msgstr ""
 
-#: inc/classes/Api/User.php:1043
+#: inc/classes/Api/User.php:1051
 msgid "Note content cannot be empty"
 msgstr ""
 
-#: inc/classes/Api/User.php:1054
+#: inc/classes/Api/User.php:1062
 msgid "The specified user does not exist"
 msgstr ""
 
-#: inc/classes/Api/User.php:1080
+#: inc/classes/Api/User.php:1088
 msgid "Failed to create note"
 msgstr ""
 
-#: inc/classes/Api/User.php:1119
+#: inc/classes/Api/User.php:1127
 msgid "Note not found"
 msgstr ""
 
-#: inc/classes/Api/User.php:1131
+#: inc/classes/Api/User.php:1139
 msgid "Only contact notes can be deleted"
 msgstr ""
 
-#: inc/classes/Api/User.php:1180
-#: inc/classes/Api/User.php:1263
+#: inc/classes/Api/User.php:1188
+#: inc/classes/Api/User.php:1271
 msgid "user_ids is required"
 msgstr "user_ids は必須です"
 
-#: inc/classes/Api/User.php:1218
+#: inc/classes/Api/User.php:1226
 msgid "Failed to batch convert users to instructors"
 msgstr "ユーザーを講師に一括変換できませんでした"
 
-#: inc/classes/Api/User.php:1219
+#: inc/classes/Api/User.php:1227
 msgid "Users batch converted to instructors successfully"
 msgstr "ユーザーの講師への一括変換に成功しました"
 
-#: inc/classes/Api/User.php:1294
+#: inc/classes/Api/User.php:1302
 msgid "Failed to batch remove instructors"
 msgstr "講師の一括削除に失敗しました"
 
-#: inc/classes/Api/User.php:1295
+#: inc/classes/Api/User.php:1303
 msgid "Instructors batch removed successfully"
 msgstr "講師の一括削除に成功しました"
 
-#: inc/classes/Api/User.php:1327
+#: inc/classes/Api/User.php:1335
 msgid "Failed to read uploaded file"
 msgstr "アップロードされたファイルの読み込みに失敗しました"
 
-#: inc/classes/Api/User.php:1339
+#: inc/classes/Api/User.php:1347
 msgid "Failed to upload students"
 msgstr "受講生のアップロードに失敗しました"
 
-#: inc/classes/Api/User.php:1365
-#: inc/classes/Api/User.php:1420
+#: inc/classes/Api/User.php:1373
+#: inc/classes/Api/User.php:1428
 #. translators: %s: 錯誤訊息
 #, php-format
 msgid "Failed to upload students: %s"
 msgstr "受講生のアップロードに失敗しました: %s"
 
-#: inc/classes/Api/User.php:1378
+#: inc/classes/Api/User.php:1386
 #. translators: %d: 每批次筆數
 #, php-format
 msgid ""
@@ -2457,23 +2457,23 @@ msgstr ""
 "\n"
 ""
 
-#: inc/classes/Api/User.php:1407
+#: inc/classes/Api/User.php:1415
 msgid "Student upload scheduled successfully, results will be notified via email"
 msgstr "受講生アップロードのスケジュール登録に成功しました。結果はメールで通知されます"
 
-#: inc/classes/Api/User.php:1473
+#: inc/classes/Api/User.php:1481
 #. translators: 1: 錯誤訊息, 2: 用戶名稱, 3: 用戶信箱
 #, php-format
 msgid "Failed to create user: %1$s, username: %2$s, email: %3$s"
 msgstr "ユーザーの作成に失敗しました: %1$s、ユーザー名: %2$s、email: %3$s"
 
-#: inc/classes/Api/User.php:1490
+#: inc/classes/Api/User.php:1498
 #. translators: 1: 錯誤訊息, 2: 用戶名稱, 3: 用戶信箱
 #, php-format
 msgid "Failed to send password reset email: %1$s, username: %2$s, email: %3$s"
 msgstr "パスワードリセットメールの送信に失敗しました: %1$s、ユーザー名: %2$s、email: %3$s"
 
-#: inc/classes/Api/User.php:1517
+#: inc/classes/Api/User.php:1525
 #. translators: 1: 用戶 ID, 2: 課程 ID, 3: 到期日
 #, php-format
 msgid ""
@@ -2485,29 +2485,29 @@ msgstr ""
 "\n"
 ""
 
-#: inc/classes/Api/User.php:1532
+#: inc/classes/Api/User.php:1540
 #, php-format
 msgid "Attachment #%1$d %2$s CSV import is on the last batch, sending email and ending"
 msgstr "添付ファイル #%1$d %2$s の CSV インポートは最終バッチです。メールを送信して終了します"
 
-#: inc/classes/Api/User.php:1534
+#: inc/classes/Api/User.php:1542
 #, php-format
 msgid "Attachment #%1$d %2$s CSV import is not on the last batch, continuing"
 msgstr "添付ファイル #%1$d %2$s の CSV インポートは最終バッチではありません。継続します"
 
-#: inc/classes/Api/User.php:1567
+#: inc/classes/Api/User.php:1575
 #. translators: 1: 附件 ID, 2: 附件 URL, 3: 下次排程 action ID
 #, php-format
 msgid "Attachment #%1$d %2$s CSV import next scheduled as %3$d"
 msgstr "添付ファイル #%1$d %2$s の次回 CSV インポートは %3$d にスケジュールされました"
 
-#: inc/classes/Api/User.php:1594
+#: inc/classes/Api/User.php:1602
 #. translators: 1: 總筆數, 2: 批次數, 3: 每批筆數
 #, php-format
 msgid "CSV student import result: %1$d records total, %2$d batches, %3$d per batch"
 msgstr "CSV 受講生インポート結果: 合計 %1$d 件、%2$d バッチ、1バッチあたり %3$d 件"
 
-#: inc/classes/Api/User.php:1599
+#: inc/classes/Api/User.php:1607
 msgid "Download student course access details"
 msgstr "受講生のコースアクセス詳細をダウンロード"
 
@@ -3784,7 +3784,7 @@ msgid "Failed to get export count of all students, %s"
 msgstr "全受講生のエクスポート件数の取得に失敗しました、%s"
 
 #: inc/classes/Resources/Student/Core/Api.php:215
-#: js/src/components/user/UserTable/index.tsx:300
+#: js/src/components/user/UserTable/index.tsx:313
 msgid "Failed to get export count"
 msgstr "エクスポート件数の取得に失敗しました"
 
@@ -4511,9 +4511,9 @@ msgstr "それでも購入しますか？"
 #: js/src/components/general/PopconfirmDelete/index.tsx:29
 #: js/src/components/teacher/TeacherTable/BulkAction/RemoveRoleButton/index.tsx:129
 #: js/src/components/user/ContactRemarks/index.tsx:105
-#: js/src/components/user/StudentEditModal/index.tsx:220
-#: js/src/components/user/UserTable/index.tsx:327
-#: js/src/hooks/useUserFormDrawer.tsx:157
+#: js/src/components/user/StudentEditModal/index.tsx:222
+#: js/src/components/user/UserTable/index.tsx:340
+#: js/src/hooks/useUserFormDrawer.tsx:160
 #: js/src/pages/admin/AccessPasses/components/DeletePassModal/index.tsx:79
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:285
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:353
@@ -4528,7 +4528,7 @@ msgstr "それでも購入しますか？"
 #: js/src/pages/admin/Emails/List/JsonHealth/Item/index.tsx:81
 #: js/src/pages/admin/Settings/Ai/Tokens/CreateTokenModal.tsx:66
 #: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:42
-#: js/src/pages/admin/Teachers/Edit/index.tsx:116
+#: js/src/pages/admin/Teachers/Edit/index.tsx:121
 msgid "Cancel"
 msgstr "キャンセル"
 
@@ -4802,7 +4802,7 @@ msgstr "購入後 %1$s %2$s"
 msgid "%1$s chapters added successfully (%2$s). Check at the bottom."
 msgstr "%1$s チャプターを正常に追加しました（%2$s）。下部で確認してください。"
 
-#: js/src/components/user/AvlCoursesList/index.tsx:149
+#: js/src/components/user/AvlCoursesList/index.tsx:151
 #. 1: 已完成單元數, 2: 總單元數
 msgid "%1$s completed / %2$s lessons"
 msgstr "%1$s 完了 / %2$s レッスン"
@@ -4993,7 +4993,7 @@ msgstr "実際の受講生数 + "
 msgid "Add"
 msgstr "追加"
 
-#: js/src/components/user/UserTable/index.tsx:415
+#: js/src/components/user/UserTable/index.tsx:428
 #. %s: 勾選人數
 msgid "Add %s students to this course"
 msgstr "%s 名の受講生をこのコースに追加"
@@ -5031,13 +5031,9 @@ msgstr "現在のコース %s を追加"
 msgid "Add email"
 msgstr "メールを追加"
 
-#: js/src/hooks/useUserFormDrawer.tsx:141
-msgid "Add instructor"
-msgstr "講師を追加"
-
 #: js/src/components/user/GrantCourseAccess/index.tsx:89
-#: js/src/components/user/UserTable/index.tsx:475
-#: js/src/components/user/UserTable/index.tsx:496
+#: js/src/components/user/UserTable/index.tsx:488
+#: js/src/components/user/UserTable/index.tsx:509
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/AddOtherCourse/index.tsx:18
 msgid "Add other courses"
 msgstr "他のコースを追加"
@@ -5050,7 +5046,7 @@ msgstr "返信を追加"
 msgid "Add review"
 msgstr "レビューを追加"
 
-#: js/src/components/user/UserTable/index.tsx:418
+#: js/src/components/user/UserTable/index.tsx:431
 msgid "Add students to this course"
 msgstr "受講生をこのコースに追加"
 
@@ -5331,7 +5327,7 @@ msgstr "一括削除"
 msgid "Batch modify expire date successfully"
 msgstr "有効期限を一括変更しました"
 
-#: js/src/components/teacher/TeacherTable/index.tsx:165
+#: js/src/components/teacher/TeacherTable/index.tsx:162
 msgid "Batch operation"
 msgstr "一括操作"
 
@@ -5661,7 +5657,7 @@ msgstr "送信タイミングを設定"
 msgid "Confirm"
 msgstr "確認"
 
-#: js/src/hooks/useUserFormDrawer.tsx:156
+#: js/src/hooks/useUserFormDrawer.tsx:159
 msgid "Confirm close"
 msgstr "閉じる確認"
 
@@ -5683,7 +5679,7 @@ msgstr ""
 msgid "Confirm delete?"
 msgstr "削除を確認しますか？"
 
-#: js/src/components/user/UserTable/index.tsx:326
+#: js/src/components/user/UserTable/index.tsx:339
 #: js/src/pages/admin/Assignments/components/ExportButtons.tsx:60
 msgid "Confirm export"
 msgstr "エクスポート確認"
@@ -5893,7 +5889,8 @@ msgstr ""
 msgid "Create and manage courses, their chapters, prices and students."
 msgstr "コースを作成・管理し、チャプター・価格・受講生を設定します。"
 
-#: js/src/components/teacher/TeacherTable/AddTeacherArea/index.tsx:18
+#: js/src/components/teacher/TeacherTable/AddTeacherArea/index.tsx:19
+#: js/src/hooks/useUserFormDrawer.tsx:143
 msgid "Create instructor"
 msgstr "講師を作成"
 
@@ -6150,16 +6147,16 @@ msgstr "課題を編集"
 msgid "Edit course highlight description"
 msgstr "コースのハイライト説明を編集"
 
-#: js/src/hooks/useUserFormDrawer.tsx:140
+#: js/src/hooks/useUserFormDrawer.tsx:142
 msgid "Edit instructor"
 msgstr "講師を編集"
 
-#: js/src/components/user/StudentEditModal/index.tsx:210
+#: js/src/components/user/StudentEditModal/index.tsx:212
 msgid "Edit student"
 msgstr ""
 
-#: js/src/components/user/StudentEditModal/index.tsx:232
-#: js/src/pages/admin/Teachers/Edit/index.tsx:109
+#: js/src/components/user/StudentEditModal/index.tsx:234
+#: js/src/pages/admin/Teachers/Edit/index.tsx:114
 msgid "Edit user"
 msgstr "ユーザーを編集"
 
@@ -6305,7 +6302,7 @@ msgstr ""
 msgid "Error"
 msgstr "エラー"
 
-#: js/src/components/user/UserTable/index.tsx:316
+#: js/src/components/user/UserTable/index.tsx:329
 #. %s: 預估筆數
 msgid "Estimated %s records to export. Confirm to export?"
 msgstr "エクスポート予定のレコード数は約 %s 件です。エクスポートしてもよろしいですか？"
@@ -6346,7 +6343,7 @@ msgstr ""
 msgid "Expiration date"
 msgstr "有効期限"
 
-#: js/src/components/user/UserTable/index.tsx:423
+#: js/src/components/user/UserTable/index.tsx:436
 msgid "Expire date (applied to all selected)"
 msgstr "有効期限（選択したすべてに適用）"
 
@@ -6371,8 +6368,8 @@ msgstr "採点用 CSV をエクスポート"
 msgid "Export single assignment CSV"
 msgstr "単一課題 CSV をエクスポート"
 
-#: js/src/components/user/UserTable/index.tsx:311
-#: js/src/components/user/UserTable/index.tsx:379
+#: js/src/components/user/UserTable/index.tsx:324
+#: js/src/components/user/UserTable/index.tsx:392
 msgid "Export students as CSV"
 msgstr "受講生をCSVとしてエクスポート"
 
@@ -6452,7 +6449,7 @@ msgstr "メモの追加に失敗しました"
 msgid "Failed to add student"
 msgstr "受講生の追加に失敗しました"
 
-#: js/src/components/user/UserTable/index.tsx:244
+#: js/src/components/user/UserTable/index.tsx:257
 msgid "Failed to add students to course"
 msgstr "受講生のコースへの追加に失敗しました"
 
@@ -6665,9 +6662,9 @@ msgstr "サンプルファイルに入力し、CSV で保存します。"
 
 #: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:207
 #: js/src/components/teacher/TeacherTable/Filter/index.tsx:108
-#: js/src/components/teacher/TeacherTable/index.tsx:148
+#: js/src/components/teacher/TeacherTable/index.tsx:147
 #: js/src/components/user/UserTable/Filter/index.tsx:71
-#: js/src/components/user/UserTable/index.tsx:366
+#: js/src/components/user/UserTable/index.tsx:379
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:131
 #: js/src/pages/admin/AccessPasses/List/index.tsx:151
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/Filter/index.tsx:160
@@ -6763,7 +6760,7 @@ msgstr "一般"
 msgid "General settings"
 msgstr "一般設定"
 
-#: js/src/pages/admin/Teachers/Edit/index.tsx:138
+#: js/src/pages/admin/Teachers/Edit/index.tsx:144
 msgid "Go to classic user edit page"
 msgstr "クラシックなユーザー編集ページへ移動"
 
@@ -6775,7 +6772,7 @@ msgstr "コースへ移動"
 msgid "Go to enable"
 msgstr "有効化へ移動"
 
-#: js/src/components/user/StudentEditModal/index.tsx:269
+#: js/src/components/user/StudentEditModal/index.tsx:271
 msgid "Go to legacy user edit interface"
 msgstr ""
 
@@ -6804,8 +6801,8 @@ msgstr "アクセスパスを付与"
 msgid "Granted at"
 msgstr "付与日時"
 
-#: js/src/components/user/UserTable/hooks/useColumns.tsx:55
-#: js/src/components/user/UserTable/hooks/useColumns.tsx:70
+#: js/src/components/user/UserTable/hooks/useColumns.tsx:63
+#: js/src/components/user/UserTable/hooks/useColumns.tsx:78
 #: js/src/pages/admin/Teachers/Edit/Detail/Learning/index.tsx:26
 msgid "Granted courses"
 msgstr "付与済みコース"
@@ -6839,7 +6836,7 @@ msgstr "グループ商品"
 msgid "h"
 msgstr "時間"
 
-#: js/src/hooks/useUserFormDrawer.tsx:150
+#: js/src/hooks/useUserFormDrawer.tsx:153
 msgid "Have you saved?"
 msgstr "保存しましたか？"
 
@@ -7009,7 +7006,7 @@ msgstr "講師情報"
 msgid "Instructor saved"
 msgstr "講師を保存しました"
 
-#: js/src/components/teacher/TeacherTable/index.tsx:182
+#: js/src/components/teacher/TeacherTable/index.tsx:178
 #: js/src/pages/admin/Teachers/index.tsx:12
 #: js/src/resources/index.tsx:39
 msgid "Instructors"
@@ -7108,7 +7105,7 @@ msgstr ""
 msgid "later at"
 msgstr "後ほど"
 
-#: js/src/components/user/AvlCoursesList/index.tsx:129
+#: js/src/components/user/AvlCoursesList/index.tsx:131
 #: js/src/components/user/UserTable/HistoryDrawer/index.tsx:84
 msgid "Learning history"
 msgstr "学習履歴"
@@ -7125,7 +7122,7 @@ msgstr "空欄 = すべてのチャプターを選択"
 msgid "Leave empty = select all courses"
 msgstr "空欄 = すべてのコースを選択"
 
-#: js/src/components/user/UserTable/index.tsx:428
+#: js/src/components/user/UserTable/index.tsx:441
 msgid "Leave empty for permanent access"
 msgstr "永続的なアクセスにする場合は空欄のままにしてください"
 
@@ -7304,8 +7301,8 @@ msgstr "更新日"
 
 #: js/src/components/product/UpdateBoundCourses/index.tsx:74
 #: js/src/components/user/ModifyCourseExpireDate/index.tsx:84
-#: js/src/components/user/UserTable/index.tsx:481
-#: js/src/components/user/UserTable/index.tsx:515
+#: js/src/components/user/UserTable/index.tsx:494
+#: js/src/components/user/UserTable/index.tsx:528
 #: js/src/pages/admin/Products/ProductTable/Table/index.tsx:152
 #: js/src/pages/admin/Products/ProductTable/Table/index.tsx:209
 msgid "Modify expire date"
@@ -7460,7 +7457,7 @@ msgstr "バンドルがまだありません"
 msgid "No due date"
 msgstr "締切なし"
 
-#: js/src/components/user/AvlCoursesList/index.tsx:57
+#: js/src/components/user/AvlCoursesList/index.tsx:58
 msgid "No granted courses"
 msgstr "付与されたコースはありません"
 
@@ -7485,7 +7482,7 @@ msgstr "現在レコードがありません"
 msgid "No reviews yet"
 msgstr "まだレビューがありません"
 
-#: js/src/components/user/UserTable/index.tsx:322
+#: js/src/components/user/UserTable/index.tsx:335
 msgid "No student data under current filter conditions"
 msgstr "現在のフィルター条件では受講生データがありません"
 
@@ -7524,6 +7521,10 @@ msgstr "おすすめ商品ではない"
 #: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:95
 msgid "Not graded yet"
 msgstr "未採点"
+
+#: js/src/components/user/AvlCoursesList/index.tsx:59
+msgid "Not granted this course yet"
+msgstr "このコースはまだ受講許可されていません"
 
 #: js/src/pages/admin/Settings/Appearance/index.tsx:93
 msgid "Not ready to publish your course site? You can hide the My Courses menu in My Account."
@@ -7762,7 +7763,7 @@ msgstr ""
 
 #: js/src/components/teacher/TeacherTable/hooks/useColumns.tsx:38
 #: js/src/components/user/InfoTable/index.tsx:74
-#: js/src/components/user/UserTable/hooks/useColumns.tsx:95
+#: js/src/components/user/UserTable/hooks/useColumns.tsx:103
 msgid "Phone"
 msgstr "電話番号"
 
@@ -8113,13 +8114,13 @@ msgid "Refunded orders"
 msgstr "返金済み注文"
 
 #: js/src/components/teacher/TeacherTable/hooks/useColumns.tsx:83
-#: js/src/components/user/UserTable/hooks/useColumns.tsx:110
+#: js/src/components/user/UserTable/hooks/useColumns.tsx:119
 #. %s: 相對時間，如「3天前」
 msgid "Registered %s"
 msgstr "登録 %s"
 
 #: js/src/components/teacher/TeacherTable/hooks/useColumns.tsx:74
-#: js/src/components/user/UserTable/hooks/useColumns.tsx:102
+#: js/src/components/user/UserTable/hooks/useColumns.tsx:110
 #: js/src/pages/admin/Assignments/components/StudentOverview.tsx:42
 #: js/src/pages/admin/Teachers/Edit/Detail/index.tsx:75
 #: js/src/pages/admin/Teachers/Edit/Detail/index.tsx:76
@@ -8145,8 +8146,8 @@ msgid "Remove"
 msgstr "削除"
 
 #: js/src/components/user/RemoveCourseAccess/index.tsx:72
-#: js/src/components/user/UserTable/index.tsx:488
-#: js/src/components/user/UserTable/index.tsx:514
+#: js/src/components/user/UserTable/index.tsx:501
+#: js/src/components/user/UserTable/index.tsx:527
 msgid "Remove course"
 msgstr "コースを削除"
 
@@ -8305,12 +8306,12 @@ msgid "Sales volume (top 80%)"
 msgstr "販売数（上位80%）"
 
 #: js/src/components/chapters/Assignments/AssignmentFormModal.tsx:131
-#: js/src/components/user/StudentEditModal/index.tsx:223
-#: js/src/hooks/useUserFormDrawer.tsx:171
+#: js/src/components/user/StudentEditModal/index.tsx:225
+#: js/src/hooks/useUserFormDrawer.tsx:174
 #: js/src/pages/admin/AccessPasses/Edit/index.tsx:123
 #: js/src/pages/admin/Courses/Edit/index.tsx:364
 #: js/src/pages/admin/Settings/index.tsx:127
-#: js/src/pages/admin/Teachers/Edit/index.tsx:96
+#: js/src/pages/admin/Teachers/Edit/index.tsx:101
 msgid "Save"
 msgstr "保存"
 
@@ -8424,7 +8425,7 @@ msgstr "チャプターを選択"
 
 #: js/src/components/emails/SendCondition/Condition.tsx:223
 #: js/src/components/teacher/TeacherTable/Filter/index.tsx:84
-#: js/src/components/user/UserTable/index.tsx:532
+#: js/src/components/user/UserTable/index.tsx:545
 msgid "Select course"
 msgstr "コースを選択"
 
@@ -8575,11 +8576,11 @@ msgstr "「OO人がこのバンドルを購入しました」テキストを表�
 msgid "Show \"OO units remaining\" text"
 msgstr "「残りOO個」テキストを表示"
 
-#: js/src/components/user/UserTable/hooks/useColumns.tsx:60
+#: js/src/components/user/UserTable/hooks/useColumns.tsx:68
 msgid "Show all"
 msgstr "すべて表示"
 
-#: js/src/components/user/UserTable/hooks/useColumns.tsx:58
+#: js/src/components/user/UserTable/hooks/useColumns.tsx:66
 msgid "Show all courses granted to the user"
 msgstr "ユーザーに付与されたすべてのコースを表示"
 
@@ -8640,7 +8641,7 @@ msgstr "Q&Aを表示"
 msgid "Show reviews"
 msgstr "レビューを表示"
 
-#: js/src/components/user/UserTable/index.tsx:468
+#: js/src/components/user/UserTable/index.tsx:481
 #: js/src/components/user/UserTable/SelectedUser/index.tsx:44
 msgid "Show selected users"
 msgstr "選択したユーザーを表示"
@@ -8826,7 +8827,7 @@ msgstr "在庫十分"
 msgid "Store-wide threshold (%s)"
 msgstr "ストア全体のしきい値（%s）"
 
-#: js/src/components/user/UserTable/hooks/useColumns.tsx:75
+#: js/src/components/user/UserTable/hooks/useColumns.tsx:83
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:241
 #: js/src/pages/admin/Assignments/components/SubmissionThread.tsx:61
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:39
@@ -8970,7 +8971,7 @@ msgstr "保存済みコンテンツが破損しているため表示できませ
 msgid "The selected products have no bound courses in common"
 msgstr "選択した商品に共通して紐付けられたコースはありません"
 
-#: js/src/components/user/UserTable/index.tsx:540
+#: js/src/components/user/UserTable/index.tsx:553
 msgid "The selected users have no courses in common"
 msgstr "選択したユーザーに共通のコースはありません"
 
@@ -9182,8 +9183,8 @@ msgstr "単位：秒。推奨値は 5～10 で、大きすぎると視聴体験�
 #: js/src/components/product/ProductBoundCourses/index.tsx:67
 #: js/src/components/product/ProductBoundCourses/index.tsx:75
 #: js/src/components/product/ProductBoundCourses/index.tsx:79
-#: js/src/components/user/AvlCoursesList/index.tsx:105
-#: js/src/components/user/AvlCoursesList/index.tsx:88
+#: js/src/components/user/AvlCoursesList/index.tsx:107
+#: js/src/components/user/AvlCoursesList/index.tsx:90
 #: js/src/hooks/useGCDItems.tsx:47
 msgid "Unknown course name"
 msgstr "不明なコース名"
@@ -9238,7 +9239,7 @@ msgstr "改行には %2$s ではなく %1$s を使用してください"
 msgid "Use <br /> for line breaks"
 msgstr "改行には <br /> を使用してください"
 
-#: js/src/components/user/UserTable/index.tsx:452
+#: js/src/components/user/UserTable/index.tsx:465
 msgid "user"
 msgstr "ユーザー"
 
@@ -9250,7 +9251,7 @@ msgstr "コースに対するユーザーのコメントとレビューが削除
 msgid "User data"
 msgstr ""
 
-#: js/src/pages/admin/Teachers/Edit/index.tsx:74
+#: js/src/pages/admin/Teachers/Edit/index.tsx:79
 msgid "User is not an instructor"
 msgstr "ユーザーは講師ではありません"
 
@@ -9527,7 +9528,7 @@ msgstr "商品を追加せず、コース用のサブスクリプションバン
 msgid "Your browser does not support HLS streaming"
 msgstr "お使いのブラウザは HLS ストリーミングをサポートしていません"
 
-#: js/src/hooks/useUserFormDrawer.tsx:151
+#: js/src/hooks/useUserFormDrawer.tsx:154
 msgid "Your edits may be lost after closing. Please confirm."
 msgstr "閉じた後に編集内容が失われる場合があります。確認してください。"
 

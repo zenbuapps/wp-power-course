@@ -14,7 +14,6 @@ import {
 
 import { TTeacherRecord } from '../types'
 
-import { AddTeacherArea } from './AddTeacherArea'
 import { selectedTeacherIdsAtom } from './atom'
 import { BulkAction } from './BulkAction'
 import Filter, { TFilterValues } from './Filter'
@@ -26,7 +25,7 @@ import { keyLabelMapper } from './utils'
  *
  * 核心結構（對齊 Power Shop components/user/UserTable）：
  * - useTable 固定 permanent filter is_teacher=yes + computed field meta_keys
- * - Filter（6 欄）+ FilterTags + AddTeacherArea（Create + Add from WP user）
+ * - Filter（6 欄）+ FilterTags；「建立講師」在頁首（AddTeacherArea，Issue #496）
  * - BulkAction（ResetPass + RemoveRole）在有選取時才顯示
  * - 多選透過 selectedTeacherIdsAtom 跨頁保留
  */
@@ -157,8 +156,6 @@ const TeacherTableComponent = () => {
 			</Card>
 
 			<Card variant="borderless">
-				<AddTeacherArea />
-
 				{!!selectedTeacherIds.length && (
 					<div className="mb-4 flex items-center justify-between gap-4 flex-wrap">
 						<div className="text-sm text-gray-500">
@@ -171,7 +168,6 @@ const TeacherTableComponent = () => {
 				<Table
 					{...(defaultTableProps as unknown as TableProps<TTeacherRecord>)}
 					{...tableProps}
-					className="mt-4"
 					columns={columns}
 					rowSelection={rowSelection}
 					// Issue #425：窄螢幕改為表格內水平捲動，不壓縮欄寬
@@ -189,4 +185,5 @@ const TeacherTableComponent = () => {
 }
 
 export const TeacherTable = memo(TeacherTableComponent)
+export * from './AddTeacherArea'
 export * from './atom'

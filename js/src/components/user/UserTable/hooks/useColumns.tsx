@@ -23,6 +23,9 @@ const NARROW_MIN_WIDTH = {
 
 type TUseColumnsParams = {
 	onClick?: (_record: TUserRecord | undefined) => () => void
+	/** 「顯示全部」開關由外部控制時傳入（切換時需要重新查詢的表格用）；不傳則由本 hook 自行記錄 */
+	showAllCourses?: boolean
+	onShowAllCoursesChange?: (_checked: boolean) => void
 }
 
 const useColumns = (params?: TUseColumnsParams) => {
@@ -37,7 +40,9 @@ const useColumns = (params?: TUseColumnsParams) => {
 		params?.onClick ??
 		((record: TUserRecord | undefined) => () =>
 			setEditModal({ user_id: record?.id, open: true }))
-	const { id: currentCourseId } = useParsed()
+	// 通行證、信件編輯頁的網址也有 id，但那不是課程；只有課程頁才比對「目前這堂課」（Issue #472）
+	const { resource, id } = useParsed()
+	const currentCourseId = 'courses' === resource?.name ? id : undefined
 
 	/**
 	 * Issue #226：將「顯示全部」switch 上提到表頭，一次套用全部 row。
@@ -48,7 +53,10 @@ const useColumns = (params?: TUseColumnsParams) => {
 	 * - currentCourseId 不存在（/admin/students 全局頁）→ 表頭不渲染 switch；
 	 *   AvlCoursesList 內部會因 !currentCourseId fallback 永遠展全部，等同既有行為
 	 */
-	const [showAllCourses, setShowAllCourses] = useState(false)
+	const [innerShowAllCourses, setInnerShowAllCourses] = useState(false)
+	const showAllCourses = params?.showAllCourses ?? innerShowAllCourses
+	const setShowAllCourses =
+		params?.onShowAllCoursesChange ?? setInnerShowAllCourses
 
 	const grantedCoursesTitle = currentCourseId ? (
 		<div className="flex items-center justify-between gap-2 whitespace-nowrap">
@@ -104,14 +112,17 @@ const useColumns = (params?: TUseColumnsParams) => {
 			width: 180,
 			render: (user_registered, record) => (
 				<>
-					<p className="m-0">
+					{/* 兩行各自不折行，欄寬不夠時由表格橫向捲動（Issue #474） */}
+					<p className="m-0 whitespace-nowrap">
 						{sprintf(
 							// translators: %s: 相對時間，如「3天前」
 							__('Registered %s', 'power-course'),
 							record?.user_registered_human
 						)}
 					</p>
-					<p className="m-0 text-gray-400 text-xs">{user_registered}</p>
+					<p className="m-0 text-gray-400 text-xs whitespace-nowrap">
+						{user_registered}
+					</p>
 				</>
 			),
 		},
