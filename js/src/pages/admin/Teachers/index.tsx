@@ -2,7 +2,7 @@ import { List } from '@refinedev/antd'
 import { __ } from '@wordpress/i18n'
 
 import { PageTitle } from '@/components/general'
-import { TeacherTable } from '@/components/teacher'
+import { AddTeacherArea, TeacherTable } from '@/components/teacher'
 
 const Teachers = () => {
 	return (
@@ -16,7 +16,7 @@ const Teachers = () => {
 					)}
 				/>
 			}
-			headerButtons={() => null}
+			headerButtons={() => <AddTeacherArea />}
 		>
 			<TeacherTable />
 		</List>

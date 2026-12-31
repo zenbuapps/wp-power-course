@@ -1,0 +1,29 @@
+/*
+ * 課程編輯「問與答設定」頁籤（#477）
+ *
+ * 手機縮小外層與每一列的內距，寬度讓給問題欄位。
+ * 每一列的內距由 SortableList 以 inline style 帶入，所以用 CSS 變數調整。
+ */
+.pc-course-qa {
+	--pc-course-qa-item-padding: 16px;
+
+	padding: 1.5rem;
+}
+
+/* textarea 預設是 inline-block，下方會多出幾 px 的行高空隙 */
+.pc-course-qa .ant-collapse-header textarea.ant-input {
+	display: block;
+}
+
+@media (max-width: 767.98px) {
+	.pc-course-qa {
+		--pc-course-qa-item-padding: 4px 0;
+
+		padding: 1rem 0;
+	}
+
+	.pc-course-qa .ant-collapse .ant-collapse-header,
+	.pc-course-qa .ant-collapse .ant-collapse-content-box {
+		padding-inline: 4px;
+	}
+}

@@ -64,6 +64,12 @@ const UserTableComponent = ({
 	const [selectedUserIds, setSelectedUserIds] = useAtom(selectedUserIdsAtom)
 	const { id: courseId } = useParsed()
 
+	/**
+	 * 「選取要加入的學員」視窗的「顯示全部」開關（Issue #472）。
+	 * 全部課程要逐人逐堂計算進度，20 人的查詢會慢好幾倍，所以打開開關時才一起查。
+	 */
+	const [showAllCourses, setShowAllCourses] = useState(false)
+
 	const onSearchHandler = (values: TFilterValues) =>
 		Object.keys(values).map((key) => ({
 			field: key,
@@ -92,7 +98,11 @@ const UserTableComponent = ({
 							{
 								field: 'meta_keys',
 								operator: 'eq' as const,
-								value: ['formatted_name', 'billing_phone'],
+								value: [
+									'formatted_name',
+									'billing_phone',
+									...(showAllCourses ? ['avl_courses'] : []),
+								],
 							},
 						],
 					},
@@ -183,7 +193,10 @@ const UserTableComponent = ({
 		setSelectedUserIds([])
 	}, [])
 
-	const columns = useColumns()
+	const columns = useColumns({
+		showAllCourses,
+		onShowAllCoursesChange: setShowAllCourses,
+	})
 
 	const selectedAllAVLCourses = selectedRowKeys
 		.map((key) => {
@@ -384,10 +397,16 @@ const UserTableComponent = ({
 				{...cardProps}
 			>
 				<Filter formProps={searchFormProps} />
-				<FilterTags
-					form={searchFormProps.form as FormInstance}
-					keyLabelMapper={keyLabelMapper}
-				/>
+				<div className="mt-2">
+					{/* FilterTags 有 memo，屬性沒變就不會重畫；傳行內函式讓標籤跟著查詢結果更新（Issue #497） */}
+					<FilterTags
+						form={searchFormProps.form as FormInstance}
+						keyLabelMapper={keyLabelMapper}
+						valueLabelMapper={(value, key) =>
+							'avl_course_ids' === key ? `#${value}` : value
+						}
+					/>
+				</div>
 			</Card>
 			<Card variant="borderless" {...cardProps}>
 				{/* 全域學員頁的勾選狀態改由浮動批次列顯示（#347），這裡不再佔位 */}

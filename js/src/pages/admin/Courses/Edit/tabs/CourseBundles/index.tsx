@@ -11,9 +11,18 @@ import {
 import { __ } from '@wordpress/i18n'
 import { Button, Empty, message } from 'antd'
 import { toFormData } from 'antd-toolkit'
-import { useRef, memo, useState } from 'react'
+import {
+	useCallback,
+	useRef,
+	memo,
+	useState,
+	Dispatch,
+	SetStateAction,
+} from 'react'
 
+import { EditPanelPlaceholder } from '@/components/general'
 import { TBundleProductRecord } from '@/components/product/ProductTable/types'
+import { useEditPanelScroll } from '@/hooks'
 import { TCourseRecord } from '@/pages/admin/Courses/List/types'
 
 import { EditBundle } from './Edit'
@@ -117,6 +126,31 @@ const CourseBundlesComponent = () => {
 	const [selectedProduct, setSelectedProduct] =
 		useState<TBundleProductRecord | null>(null)
 
+	// 正在編輯的方案被刪除後不再顯示面板（#495）
+	const editingProduct =
+		selectedProduct &&
+		bundleProducts.some(({ id }) => id === selectedProduct.id)
+			? selectedProduct
+			: null
+
+	// 單欄時點方案要捲到編輯面板，關閉後回到原本的清單位置（#466）
+	const { panelRef, scrollToPanel, scrollBackToList } = useEditPanelScroll()
+
+	const handleSelectProduct = useCallback<
+		Dispatch<SetStateAction<TBundleProductRecord | null>>
+	>(
+		(product) => {
+			setSelectedProduct(product)
+			scrollToPanel()
+		},
+		[scrollToPanel]
+	)
+
+	const handleClosePanel = useCallback(() => {
+		setSelectedProduct(null)
+		scrollBackToList()
+	}, [scrollBackToList])
+
 	// 批次變更，排序用
 	const { mutate: sort } = useCustomMutation()
 	const apiUrl = useApiUrl('power-course')
@@ -169,19 +203,34 @@ const CourseBundlesComponent = () => {
 								<ListItem
 									record={item}
 									index={index}
-									setSelectedProduct={setSelectedProduct}
+									setSelectedProduct={handleSelectProduct}
 									selectedProduct={selectedProduct}
 								/>
 							)}
 							hideRemove
 						/>
 					)}
-					{selectedProduct && course && (
-						// Issue #309: 以方案 id 作為 key，切換方案時整個編輯器（含表單與 jotai store）重新 mount
-						<EditBundle
-							key={selectedProduct.id}
-							record={selectedProduct}
-							course={course}
+					{editingProduct && course && (
+						<div ref={panelRef}>
+							{/* Issue #309: 以方案 id 作為 key，切換方案時整個編輯器（含表單與 jotai store）重新 mount */}
+							<EditBundle
+								key={editingProduct.id}
+								record={editingProduct}
+								course={course}
+								onClose={handleClosePanel}
+							/>
+						</div>
+					)}
+					{!editingProduct && !isLoading && (
+						<EditPanelPlaceholder
+							text={
+								bundleProducts.length
+									? __(
+											'Click a bundle on the left to start editing',
+											'power-course'
+										)
+									: __('Add a bundle first', 'power-course')
+							}
 						/>
 					)}
 				</div>

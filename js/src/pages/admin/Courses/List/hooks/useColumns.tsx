@@ -6,19 +6,18 @@ import { DateTime } from 'antd-toolkit'
 import {
 	ProductName,
 	ProductPrice,
-	ProductTotalSales,
 	ProductCat,
 	ProductType,
 	ProductStock,
-	POST_STATUS,
 	isVariation,
 } from 'antd-toolkit/wp'
 
 import { SecondToStr } from '@/components/general'
-import { ProductAction } from '@/components/product'
+import { ProductAction, SalesQuantity } from '@/components/product'
 import useOptions from '@/components/product/ProductTable/hooks/useOptions'
 import { TTerm } from '@/components/product/ProductTable/types'
 import { TCourseBaseRecord } from '@/pages/admin/Courses/List/types'
+import { getPostStatus } from '@/utils'
 
 /**
  * 課程列表欄位定義 Hook
@@ -69,8 +68,8 @@ export const useColumns = () => {
 			width: 80,
 			align: 'center',
 			render: (_, record) => {
-				// Issue #256：排程課程（future）special-case——不依賴 POST_STATUS 是否含 future，
-				// 以橘色 Tag 顯示「排程中」與「已發佈」的藍色區隔；
+				// Issue #256：排程課程（future）special-case——getPostStatus 不含 future，
+				// 以橘色 Tag 顯示「排程中」與「已發布」的藍色區隔；
 				// 預計上架時間改由「課程開始時間」欄位呈現，此欄只留狀態本身
 				if (record?.status === 'future') {
 					return (
@@ -79,17 +78,17 @@ export const useColumns = () => {
 						</Tag>
 					)
 				}
-				const status = POST_STATUS.find((item) => item.value === record?.status)
-				return <Tag color={status?.color}>{status?.label}</Tag>
+				const status = getPostStatus(record?.status)
+				return <Tag color={status.color}>{status.label}</Tag>
 			},
 		},
 		{
-			title: __('Total sales', 'power-course'),
+			title: __('Units sold', 'power-course'),
 			dataIndex: 'total_sales',
 			width: 80,
 			align: 'center',
 			render: (_, record) => (
-				<ProductTotalSales record={record} max_sales={max_sales} />
+				<SalesQuantity value={record?.total_sales} max={max_sales} />
 			),
 		},
 		{

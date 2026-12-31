@@ -9,7 +9,7 @@ import { SendCondition } from '@/components/emails'
 import type { TEmailRecord, TFormValues } from '@/pages/admin/Emails/types'
 import { tryParseEmailContent } from '@/pages/admin/Emails/utils'
 
-import EmailEditor from './EmailEditor'
+import EmailEditor, { initBlock } from './EmailEditor'
 
 const { Item } = Form
 
@@ -45,7 +45,14 @@ const EmailsEdit = () => {
 		// 先還原為物件再「唯一一次」stringify：
 		// 編輯器 lazy chunk 尚未載入完時，short_description 仍是 DB 取回的字串，
 		// 直接 JSON.stringify(字串) 會造成雙重編碼，下次載入 parse 出字串 → 內容變空白
-		const content = tryParseEmailContent(values.short_description)
+		//
+		// 手機不載入編輯器（Issue #467），全新信件不會有編輯器帶入的空白內容，這裡補上，
+		// 否則連狀態、寄送時機都存不了。必須 DB 與表單都確定沒有內容才補，避免蓋掉既有內容
+		const isBlank =
+			'' === record?.short_description && !values.short_description
+		const content = isBlank
+			? initBlock
+			: tryParseEmailContent(values.short_description)
 		if (!content) {
 			message.error(
 				__(
@@ -96,8 +103,7 @@ const EmailsEdit = () => {
 				headerButtons={() => null}
 				title={
 					<>
-						{`${__('Edit', 'power-course')}: ${name}`}{' '}
-						<span className="text-gray-400 text-xs">#{id}</span>
+						{name} <span className="ml-1 text-gray-400 text-xs">#{id}</span>
 					</>
 				}
 				saveButtonProps={{

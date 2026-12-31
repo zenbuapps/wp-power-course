@@ -460,6 +460,38 @@ class StudentQuickEditDetailApiTest extends TestCase {
 		$this->assertContains( 'administrator', $values, 'roles 應含 administrator' );
 	}
 
+	/**
+	 * @test
+	 * @group happy
+	 * Rule: GET users/{id} 頂層要有姓名與 user_email，畫面才不會顯示 undefined（Issue #468）
+	 */
+	public function test_detail_has_top_level_name_and_email(): void {
+		$request       = new \WP_REST_Request( 'GET', '/power-course/users/' . $this->wang_id );
+		$request['id'] = $this->wang_id;
+		$data          = $this->api->get_users_with_id_callback( $request )->get_data();
+
+		$this->assertSame( '小明', $data['first_name'] );
+		$this->assertSame( '王', $data['last_name'] );
+		$this->assertSame( get_userdata( $this->wang_id )->user_email, $data['user_email'] );
+	}
+
+	/**
+	 * @test
+	 * @group happy
+	 * Rule: GET users/options 會載入後台語系檔，角色名稱才有翻譯（Issue #482）
+	 */
+	public function test_get_users_options_loads_admin_textdomain(): void {
+		$loaded  = [];
+		$capture = static function ( $domain, $mofile ) use ( &$loaded ): void {
+			$loaded[] = $domain . ':' . basename( (string) $mofile );
+		};
+		add_action( 'load_textdomain', $capture, 10, 2 );
+		$this->api->get_users_options_callback( new \WP_REST_Request( 'GET', '/power-course/users/options' ) );
+		remove_action( 'load_textdomain', $capture, 10 );
+
+		$this->assertContains( 'default:admin-' . determine_locale() . '.mo', $loaded );
+	}
+
 	// ========== Comments CRUD ==========
 
 	/**

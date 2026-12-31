@@ -54,7 +54,9 @@ export const AvlCoursesList: FC<{
 	if (!filtered_avl_courses.length) {
 		return (
 			<p className="m-0 text-gray-300 text-xs">
-				{__('No granted courses', 'power-course')}
+				{showAllCourses || !currentCourseId
+					? __('No granted courses', 'power-course')
+					: __('Not granted this course yet', 'power-course')}
 			</p>
 		)
 	}

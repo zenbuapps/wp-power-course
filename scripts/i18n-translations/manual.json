@@ -716,6 +716,12 @@
 		"msgstr_ja": "付与されたコースはありません"
 	},
 	{
+		"msgid": "Not granted this course yet",
+		"msgstr_zh_TW": "尚未開通此課程",
+		"msgstr_ja": "このコースはまだ受講許可されていません",
+		"context": "js/src/components/user/AvlCoursesList/index.tsx"
+	},
+	{
 		"msgid": "Show all",
 		"msgstr_zh_TW": "顯示用戶所有課程",
 		"msgstr_ja": "すべて表示"
@@ -4093,13 +4099,13 @@
 	},
 	{
 		"msgid": "%s category",
-		"msgstr_zh_TW": "%s 分類",
+		"msgstr_zh_TW": "%s分類",
 		"msgstr_ja": "%s カテゴリー",
 		"context": "js/src/components/product/ProductTable/utils/index.ts:19"
 	},
 	{
 		"msgid": "%s created date",
-		"msgstr_zh_TW": "%s 建立日期",
+		"msgstr_zh_TW": "%s建立日期",
 		"msgstr_ja": "%s 作成日",
 		"context": "js/src/components/product/ProductTable/utils/index.ts:41"
 	},
@@ -4117,7 +4123,7 @@
 	},
 	{
 		"msgid": "%s status",
-		"msgstr_zh_TW": "%s 狀態",
+		"msgstr_zh_TW": "%s狀態",
 		"msgstr_ja": "%s ステータス",
 		"context": "js/src/components/product/ProductTable/utils/index.ts:30"
 	},
@@ -4135,7 +4141,7 @@
 	},
 	{
 		"msgid": "%s tag",
-		"msgstr_zh_TW": "%s 標籤",
+		"msgstr_zh_TW": "%s標籤",
 		"msgstr_ja": "%s タグ",
 		"context": "js/src/components/product/ProductTable/utils/index.ts:24"
 	},
@@ -4270,6 +4276,16 @@
 		"msgstr_zh_TW": "確定要刪除此銷售方案嗎？",
 		"msgstr_ja": "このバンドルを削除してもよろしいですか？",
 		"context": "js/src/pages/admin/Courses/Edit/tabs/CourseBundles/ListItem/index.tsx:90"
+	},
+	{
+		"msgid": "Click a bundle on the left to start editing",
+		"msgstr_zh_TW": "點左邊的銷售方案開始編輯",
+		"msgstr_ja": "左の販売プランをクリックして編集を開始"
+	},
+	{
+		"msgid": "Add a bundle first",
+		"msgstr_zh_TW": "先新增銷售方案",
+		"msgstr_ja": "先に販売プランを追加してください"
 	},
 	{
 		"msgid": "Are you sure you want to delete this subtitle?",
@@ -4789,7 +4805,7 @@
 	},
 	{
 		"msgid": "Course Publishing",
-		"msgstr_zh_TW": "課程發佈",
+		"msgstr_zh_TW": "課程發布",
 		"msgstr_ja": "コース公開",
 		"context": "js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:102"
 	},
@@ -4924,6 +4940,41 @@
 		"msgstr_zh_TW": "刪除時會一併移除子小節",
 		"msgstr_ja": "削除すると子レッスンも削除されます",
 		"context": "js/src/components/course/SortableChapters/NodeRender/index.tsx:104"
+	},
+	{
+		"msgid": "Click a chapter on the left to start editing",
+		"msgstr_zh_TW": "點左邊的章節開始編輯",
+		"msgstr_ja": "左のチャプターをクリックして編集を開始"
+	},
+	{
+		"msgid": "Add a chapter first",
+		"msgstr_zh_TW": "先新增章節",
+		"msgstr_ja": "先にチャプターを追加してください"
+	},
+	{
+		"msgid": "Close and return to the list",
+		"msgstr_zh_TW": "關閉並回到清單",
+		"msgstr_ja": "閉じて一覧に戻る"
+	},
+	{
+		"msgid": "Discard unsaved changes?",
+		"msgstr_zh_TW": "要放棄尚未儲存的修改嗎？",
+		"msgstr_ja": "未保存の変更を破棄しますか？"
+	},
+	{
+		"msgid": "Changes you have not saved will be lost if you close now.",
+		"msgstr_zh_TW": "現在關閉的話，還沒儲存的修改會消失。",
+		"msgstr_ja": "今閉じると、保存していない変更は失われます。"
+	},
+	{
+		"msgid": "Discard changes",
+		"msgstr_zh_TW": "放棄修改",
+		"msgstr_ja": "変更を破棄"
+	},
+	{
+		"msgid": "Keep editing",
+		"msgstr_zh_TW": "繼續編輯",
+		"msgstr_ja": "編集を続ける"
 	},
 	{
 		"msgid": "Descending (DESC)",
@@ -5616,6 +5667,1886 @@
 		"context": "js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:19"
 	},
 	{
+		"msgid": "Wrapper",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "外層容器",
+		"msgstr_ja": "ラッパー",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Page",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "頁面",
+		"msgstr_ja": "ページ",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Section",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "區段",
+		"msgstr_ja": "セクション",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Column",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "欄",
+		"msgstr_ja": "カラム",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Text",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "文字",
+		"msgstr_ja": "テキスト",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Image",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "圖片",
+		"msgstr_ja": "画像",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Group",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "群組",
+		"msgstr_ja": "グループ",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Button",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "按鈕",
+		"msgstr_ja": "ボタン",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Divider",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "分隔線",
+		"msgstr_ja": "区切り線",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Spacer",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "留白",
+		"msgstr_ja": "余白",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Carousel",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "圖片輪播",
+		"msgstr_ja": "カルーセル",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Hero",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "主視覺",
+		"msgstr_ja": "ヒーロー",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Navbar",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "導覽列",
+		"msgstr_ja": "ナビゲーションバー",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Social",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "社群連結",
+		"msgstr_ja": "ソーシャル",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Raw",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "原始碼區塊",
+		"msgstr_ja": "Raw",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Template",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "範本",
+		"msgstr_ja": "テンプレート",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Accordion element",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "摺疊項目",
+		"msgstr_ja": "アコーディオン項目",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Accordion title",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "摺疊標題",
+		"msgstr_ja": "アコーディオンの見出し",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Accordion text",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "摺疊內容",
+		"msgstr_ja": "アコーディオンの本文",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Accordion",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "摺疊面板",
+		"msgstr_ja": "アコーディオン",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Table",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "表格",
+		"msgstr_ja": "表",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "undo",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "復原",
+		"msgstr_ja": "元に戻す",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "redo",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "重做",
+		"msgstr_ja": "やり直す",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Uploading...",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "上傳中…",
+		"msgstr_ja": "アップロード中…",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Upload failed",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "上傳失敗",
+		"msgstr_ja": "アップロードに失敗しました",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Preview",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "預覽",
+		"msgstr_ja": "プレビュー",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Remove",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "移除",
+		"msgstr_ja": "削除",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Tab",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "分頁",
+		"msgstr_ja": "タブ",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Item",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "項目",
+		"msgstr_ja": "項目",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Picker...",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "選擇…",
+		"msgstr_ja": "選択…",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Link",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "連結",
+		"msgstr_ja": "リンク",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Apply",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "套用",
+		"msgstr_ja": "適用",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Target",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "開啟方式",
+		"msgstr_ja": "リンクの開き方",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "blank",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "新分頁",
+		"msgstr_ja": "新しいタブ",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "self",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "目前分頁",
+		"msgstr_ja": "現在のタブ",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Underline",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "底線",
+		"msgstr_ja": "下線",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "off",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "關",
+		"msgstr_ja": "オフ",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "on",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "開",
+		"msgstr_ja": "オン",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Font family",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "字型",
+		"msgstr_ja": "フォント",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Import font",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "匯入字型",
+		"msgstr_ja": "フォントをインポート",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Points to a hosted css file",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "填入字型 CSS 檔的網址",
+		"msgstr_ja": "フォントの CSS ファイルの URL を入力",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Name",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "名稱",
+		"msgstr_ja": "名前",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Href",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "連結網址",
+		"msgstr_ja": "リンク URL",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "attributes",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "屬性",
+		"msgstr_ja": "の設定",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Email Setting",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "信件設定",
+		"msgstr_ja": "メール設定",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Subject",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "主旨",
+		"msgstr_ja": "件名",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "SubTitle",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "副標題",
+		"msgstr_ja": "サブタイトル",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Width",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "寬度",
+		"msgstr_ja": "幅",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Breakpoint",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "手機版切換寬度",
+		"msgstr_ja": "モバイル表示に切り替える幅",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Allows you to control on which breakpoint the layout should go desktop/mobile.",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "畫面窄於這個寬度時，信件改用手機版排版。",
+		"msgstr_ja": "画面がこの幅より狭いとき、メールをモバイル用レイアウトで表示します。",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Theme Setting",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "樣式設定",
+		"msgstr_ja": "テーマ設定",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Line height",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "行高",
+		"msgstr_ja": "行の高さ",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Font weight",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "字重",
+		"msgstr_ja": "フォントの太さ",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Text color",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "文字顏色",
+		"msgstr_ja": "文字色",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Background",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "背景",
+		"msgstr_ja": "背景",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Content background",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "內容背景",
+		"msgstr_ja": "コンテンツの背景",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "User style",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "自訂樣式",
+		"msgstr_ja": "カスタムスタイル",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Padding",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "內距",
+		"msgstr_ja": "内側の余白",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Top (px)",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "上 (px)",
+		"msgstr_ja": "上 (px)",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Left (px)",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "左 (px)",
+		"msgstr_ja": "左 (px)",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Bottom (px)",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "下 (px)",
+		"msgstr_ja": "下 (px)",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Right (px)",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "右 (px)",
+		"msgstr_ja": "右 (px)",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Background color",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "背景顏色",
+		"msgstr_ja": "背景色",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "No repeat",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "不重複",
+		"msgstr_ja": "繰り返しなし",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Repeat",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "重複",
+		"msgstr_ja": "繰り返し",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Repeat X",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "水平重複",
+		"msgstr_ja": "横方向に繰り返し",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Repeat Y",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "垂直重複",
+		"msgstr_ja": "縦方向に繰り返し",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Background image",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "背景圖片",
+		"msgstr_ja": "背景画像",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "The image suffix should be .jpg, jpeg, png, gif, etc. Otherwise, the picture may not be displayed normally.",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "圖片網址結尾需為 .jpg、.jpeg、.png、.gif 等格式，否則圖片可能無法正常顯示。",
+		"msgstr_ja": "画像 URL の末尾は .jpg、.jpeg、.png、.gif などにしてください。それ以外の場合、正しく表示されないことがあります。",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Background repeat",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "背景重複",
+		"msgstr_ja": "背景の繰り返し",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Background size",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "背景尺寸",
+		"msgstr_ja": "背景サイズ",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Border",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "框線",
+		"msgstr_ja": "枠線",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Border radius",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "圓角",
+		"msgstr_ja": "角丸",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Class name",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "CSS 類別名稱",
+		"msgstr_ja": "CSS クラス名",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Iteration",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "重複顯示",
+		"msgstr_ja": "繰り返し表示",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Data source",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "資料來源",
+		"msgstr_ja": "データソース",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Item name",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "項目名稱",
+		"msgstr_ja": "項目名",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Limit",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "數量上限",
+		"msgstr_ja": "上限数",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Mock quantity",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "預覽筆數",
+		"msgstr_ja": "プレビュー件数",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "At least one condition",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "至少需要一個條件",
+		"msgstr_ja": "条件を 1 つ以上指定してください",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Condition",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "條件",
+		"msgstr_ja": "条件",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Symbol",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "條件關係",
+		"msgstr_ja": "条件の関係",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "And",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "且",
+		"msgstr_ja": "かつ",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Or",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "或",
+		"msgstr_ja": "または",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Variable path",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "變數路徑",
+		"msgstr_ja": "変数パス",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Operator",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "運算子",
+		"msgstr_ja": "演算子",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Dimension",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "尺寸",
+		"msgstr_ja": "サイズ",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "True",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "是",
+		"msgstr_ja": "はい",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "False",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "否",
+		"msgstr_ja": "いいえ",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Full Width",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "滿版寬度",
+		"msgstr_ja": "全幅",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Extra",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "其他",
+		"msgstr_ja": "その他",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Column inside a group must have a width in percentage, not in pixel",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "群組內的欄寬必須使用百分比，不能使用像素",
+		"msgstr_ja": "グループ内のカラム幅は、ピクセルではなくパーセントで指定してください",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "top",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "靠上",
+		"msgstr_ja": "上",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "middle",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "置中",
+		"msgstr_ja": "中央",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "bottom",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "靠下",
+		"msgstr_ja": "下",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Vertical align",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "垂直對齊",
+		"msgstr_ja": "垂直方向の配置",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "left",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "靠左",
+		"msgstr_ja": "左",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "center",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "置中",
+		"msgstr_ja": "中央",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "right",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "靠右",
+		"msgstr_ja": "右",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Align",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "對齊",
+		"msgstr_ja": "配置",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Color",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "顏色",
+		"msgstr_ja": "色",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Height",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "高度",
+		"msgstr_ja": "高さ",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Left",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "左",
+		"msgstr_ja": "左",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Center",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "置中",
+		"msgstr_ja": "中央",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Right",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "右",
+		"msgstr_ja": "右",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Text align",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "文字對齊",
+		"msgstr_ja": "文字揃え",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Container background color",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "容器背景顏色",
+		"msgstr_ja": "コンテナの背景色",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Letter spacing",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "字距",
+		"msgstr_ja": "文字間隔",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "None",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "無",
+		"msgstr_ja": "なし",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Overline",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "上劃線",
+		"msgstr_ja": "上線",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Line through",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "刪除線",
+		"msgstr_ja": "取り消し線",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Blink",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "閃爍",
+		"msgstr_ja": "点滅",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Inherit",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "沿用上層設定",
+		"msgstr_ja": "継承",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Text decoration",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "文字裝飾",
+		"msgstr_ja": "文字装飾",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Opacity",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "不透明度",
+		"msgstr_ja": "不透明度",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "uppercase",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "全部大寫",
+		"msgstr_ja": "すべて大文字",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "lowercase",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "全部小寫",
+		"msgstr_ja": "すべて小文字",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "capitalize",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "字首大寫",
+		"msgstr_ja": "先頭を大文字",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Text transform",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "大小寫轉換",
+		"msgstr_ja": "大文字・小文字の変換",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "ltr",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "由左至右",
+		"msgstr_ja": "左から右",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "rtl",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "由右至左",
+		"msgstr_ja": "右から左",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Direction",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "排列方向",
+		"msgstr_ja": "並び方向",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Please select",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "請選擇",
+		"msgstr_ja": "選択してください",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "_self",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "目前分頁",
+		"msgstr_ja": "現在のタブ",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "_blank",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "新分頁",
+		"msgstr_ja": "新しいタブ",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Margin",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "外距",
+		"msgstr_ja": "外側の余白",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Top",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "上",
+		"msgstr_ja": "上",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Bottom",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "下",
+		"msgstr_ja": "下",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Font size (px)",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "字級 (px)",
+		"msgstr_ja": "文字サイズ (px)",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Dashed",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "虛線",
+		"msgstr_ja": "破線",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Dotted",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "點線",
+		"msgstr_ja": "点線",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Solid",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "實線",
+		"msgstr_ja": "実線",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "double",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "雙線",
+		"msgstr_ja": "二重線",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "ridge",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "凸起線",
+		"msgstr_ja": "稜線",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "groove",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "凹槽線",
+		"msgstr_ja": "溝線",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "inset",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "內嵌",
+		"msgstr_ja": "内側",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "outset",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "外凸",
+		"msgstr_ja": "外側",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Style",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "樣式",
+		"msgstr_ja": "スタイル",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Normal",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "一般",
+		"msgstr_ja": "標準",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Italic",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "斜體",
+		"msgstr_ja": "斜体",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Font style",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "字體樣式",
+		"msgstr_ja": "フォントスタイル",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Bold",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "粗體",
+		"msgstr_ja": "太字",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Html",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "HTML",
+		"msgstr_ja": "HTML",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Save",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "儲存",
+		"msgstr_ja": "保存",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Editor Loading...",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "編輯器載入中…",
+		"msgstr_ja": "エディターを読み込み中…",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Html mode",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "HTML 模式",
+		"msgstr_ja": "HTML モード",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Typography",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "文字排版",
+		"msgstr_ja": "文字設定",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Setting",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "設定",
+		"msgstr_ja": "設定",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "src",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "圖片網址",
+		"msgstr_ja": "画像 URL",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Full width on mobile",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "手機上滿版顯示",
+		"msgstr_ja": "モバイルで全幅表示",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "title",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "標題",
+		"msgstr_ja": "タイトル",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "alt",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "替代文字",
+		"msgstr_ja": "代替テキスト",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "class name",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "CSS 類別名稱",
+		"msgstr_ja": "CSS クラス名",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Content",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "內容",
+		"msgstr_ja": "コンテンツ",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Inner padding",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "按鈕內距",
+		"msgstr_ja": "ボタン内の余白",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Button color",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "按鈕顏色",
+		"msgstr_ja": "ボタンの色",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Background border radius",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "背景圓角",
+		"msgstr_ja": "背景の角丸",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Icon width",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "圖示寬度",
+		"msgstr_ja": "アイコンの幅",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Icon height",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "圖示高度",
+		"msgstr_ja": "アイコンの高さ",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Unwrapped icon",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "展開圖示",
+		"msgstr_ja": "展開アイコン",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Wrapped icon",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "收合圖示",
+		"msgstr_ja": "折りたたみアイコン",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Icon position",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "圖示位置",
+		"msgstr_ja": "アイコンの位置",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Icon align",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "圖示對齊",
+		"msgstr_ja": "アイコンの配置",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "hidden",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "隱藏",
+		"msgstr_ja": "非表示",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "visible",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "顯示",
+		"msgstr_ja": "表示",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Thumbnail width",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "縮圖寬度",
+		"msgstr_ja": "サムネイルの幅",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Thumbnails",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "縮圖",
+		"msgstr_ja": "サムネイル",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Images",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "圖片",
+		"msgstr_ja": "画像",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Icon",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "圖示",
+		"msgstr_ja": "アイコン",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Left icon",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "左側圖示",
+		"msgstr_ja": "左のアイコン",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Right icon",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "右側圖示",
+		"msgstr_ja": "右のアイコン",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Hovered border",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "滑鼠移入時的框線",
+		"msgstr_ja": "ホバー時の枠線",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Selected Border",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "選取時的框線",
+		"msgstr_ja": "選択時の枠線",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Border of the thumbnails",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "縮圖框線",
+		"msgstr_ja": "サムネイルの枠線",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Border radius of the thumbnails",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "縮圖圓角",
+		"msgstr_ja": "サムネイルの角丸",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Url",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "網址",
+		"msgstr_ja": "URL",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Title",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "標題",
+		"msgstr_ja": "タイトル",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Fluid height",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "高度隨內容調整",
+		"msgstr_ja": "内容に合わせた高さ",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Fixed height",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "固定高度",
+		"msgstr_ja": "固定の高さ",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Mode",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "模式",
+		"msgstr_ja": "モード",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Background width",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "背景寬度",
+		"msgstr_ja": "背景の幅",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Background height",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "背景高度",
+		"msgstr_ja": "背景の高さ",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Background position",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "背景位置",
+		"msgstr_ja": "背景の位置",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Layout",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "版面",
+		"msgstr_ja": "レイアウト",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Navbar links",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "導覽列連結",
+		"msgstr_ja": "ナビゲーションリンク",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Links",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "連結",
+		"msgstr_ja": "リンク",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "vertical",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "垂直",
+		"msgstr_ja": "縦",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "horizontal",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "水平",
+		"msgstr_ja": "横",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Social item",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "社群項目",
+		"msgstr_ja": "ソーシャル項目",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Icon padding",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "圖示內距",
+		"msgstr_ja": "アイコンの余白",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Text padding",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "文字內距",
+		"msgstr_ja": "テキストの余白",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Edit",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "編輯",
+		"msgstr_ja": "編集",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Decoration",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "裝飾",
+		"msgstr_ja": "装飾",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "No matching components",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "沒有符合的元件",
+		"msgstr_ja": "該当するコンポーネントがありません",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Merge tag",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "可用變數",
+		"msgstr_ja": "差し込みタグ",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Select parent block",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "選取上一層區塊",
+		"msgstr_ja": "親ブロックを選択",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Copy",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "複製",
+		"msgstr_ja": "コピー",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Add to collection",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "加入收藏",
+		"msgstr_ja": "コレクションに追加",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Delete",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "刪除",
+		"msgstr_ja": "削除",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Unlink",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "移除連結",
+		"msgstr_ja": "リンクを解除",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Strikethrough",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "刪除線",
+		"msgstr_ja": "取り消し線",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Font size",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "字級",
+		"msgstr_ja": "文字サイズ",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "No selectionRange",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "尚未選取文字",
+		"msgstr_ja": "テキストが選択されていません",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Not commonAncestorContainer",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "無法套用到選取的文字",
+		"msgstr_ja": "選択したテキストに適用できません",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Align left",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "靠左對齊",
+		"msgstr_ja": "左揃え",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Align center",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "置中對齊",
+		"msgstr_ja": "中央揃え",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Align right",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "靠右對齊",
+		"msgstr_ja": "右揃え",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Orderlist",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "編號清單",
+		"msgstr_ja": "番号付きリスト",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Unorderlist",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "項目符號清單",
+		"msgstr_ja": "箇条書き",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Line",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "水平線",
+		"msgstr_ja": "水平線",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Remove format",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "清除格式",
+		"msgstr_ja": "書式をクリア",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Title required!",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "請輸入標題",
+		"msgstr_ja": "タイトルを入力してください",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Description",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "說明",
+		"msgstr_ja": "説明",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Thumbnail",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "縮圖",
+		"msgstr_ja": "サムネイル",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Thumbnail required!",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "請上傳縮圖",
+		"msgstr_ja": "サムネイルをアップロードしてください",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Move up",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "上移",
+		"msgstr_ja": "上へ移動",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Move down",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "下移",
+		"msgstr_ja": "下へ移動",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "This block allows you to display text in your email",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "在信件中顯示文字。",
+		"msgstr_ja": "メールにテキストを表示します。",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Displays a responsive image in your email. It is similar to the HTML '&lt;img/&gt;' tag. Note that if no width is provided, the image will use the parent column width.",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "在信件中顯示圖片，並自動配合螢幕寬度。沒有設定寬度時，圖片會填滿所在的欄。",
+		"msgstr_ja": "メールに画像を表示し、画面幅に合わせて調整します。幅を指定しない場合は、カラムの幅いっぱいに表示されます。",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Displays a customizable button.",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "顯示可自訂樣式的按鈕。",
+		"msgstr_ja": "スタイルを変更できるボタンを表示します。",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "This block displays a hero image. It behaves like an 'section' with a single 'column'.",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "顯示一張主視覺圖片，可在上面放文字與按鈕。",
+		"msgstr_ja": "メインビジュアル画像を表示し、その上にテキストやボタンを配置できます。",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Displays a menu for navigation with an optional hamburger mode for mobile devices.",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "顯示導覽選單，手機上可改為收合的選單按鈕。",
+		"msgstr_ja": "ナビゲーションメニューを表示します。モバイルではハンバーガーメニューにできます。",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Displays a blank space.",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "插入一段空白。",
+		"msgstr_ja": "空白を挿入します。",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Displays a horizontal divider that can be customized like a HTML border.",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "顯示一條可自訂樣式的水平分隔線。",
+		"msgstr_ja": "スタイルを変更できる水平の区切り線を表示します。",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Accordion is an interactive component to stack content in tabs, so the information is collapsed and only the titles are visible. Readers can interact by clicking on the tabs to reveal the content, providing a great experience on mobile devices where space is scarce.",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "把內容收在可展開的標題下，讀者點標題才會看到內文，適合手機閱讀。",
+		"msgstr_ja": "内容を見出しの下に折りたたみ、見出しをタップすると本文が表示されます。モバイルでの閲覧に適しています。",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "This block displays a gallery of images or 'carousel'. Readers can interact by hovering and clicking on thumbnails depending on the email client they use.",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "顯示多張可切換的圖片，讀者可點縮圖切換（依收信軟體而定）。",
+		"msgstr_ja": "複数の画像を切り替えて表示します。サムネイルで切り替えられます（メールソフトにより異なります）。",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Displays calls-to-action for various social networks with their associated logo.",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "顯示各社群平台的圖示與連結。",
+		"msgstr_ja": "各 SNS のロゴとリンクを表示します。",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Wrapper enables to wrap multiple sections together. It\"s especially useful to achieve nested layouts with shared border or background images across sections.",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "把多個區段包在一起，可共用同一個框線或背景圖片。",
+		"msgstr_ja": "複数のセクションをまとめ、枠線や背景画像を共有できます。",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Sections are intended to be used as rows within your email. They will be used to structure the layout.",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "區段是信件中的一整列，用來安排版面。",
+		"msgstr_ja": "セクションはメールの行として、レイアウトを構成します。",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Sections cannot nest in sections. Columns can nest in sections; all content must be in a column.",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "區段內不能再放區段；區段內可以放欄，所有內容都必須放在欄裡。",
+		"msgstr_ja": "セクションの中にセクションは置けません。カラムを置き、内容はすべてカラムの中に入れてください。",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Group allows you to prevent columns from stacking on mobile. To do so, wrap the columns inside a group block, so they\"ll stay side by side on mobile.",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "手機上各欄預設會上下堆疊；把欄放進群組，就能維持左右並排。",
+		"msgstr_ja": "モバイルではカラムが縦に並びます。グループに入れると横並びのまま表示されます。",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Invalid content",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "內容格式不正確",
+		"msgstr_ja": "内容の形式が正しくありません",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Json source",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "JSON 原始碼",
+		"msgstr_ja": "JSON ソース",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "MJML source",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "MJML 原始碼",
+		"msgstr_ja": "MJML ソース",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Insert before",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "插入到前面",
+		"msgstr_ja": "前に挿入",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Insert after",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "插入到後面",
+		"msgstr_ja": "後に挿入",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Drag here",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "拖曳到這裡",
+		"msgstr_ja": "ここにドラッグ",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Drag to",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "拖曳到",
+		"msgstr_ja": "ドラッグ先",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Default value",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "預設值",
+		"msgstr_ja": "初期値",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "If a personalized text value isn\"t available, then a default value is shown.",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "沒有對應的個人化資料時，會顯示預設值。",
+		"msgstr_ja": "個人用の値がない場合は、初期値が表示されます。",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Configuration",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "設定",
+		"msgstr_ja": "設定",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Source code",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "原始碼",
+		"msgstr_ja": "ソースコード",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Block",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "元件",
+		"msgstr_ja": "ブロック",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Layer",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "圖層",
+		"msgstr_ja": "レイヤー",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "2 columns",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "2 欄",
+		"msgstr_ja": "2 カラム",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "3 columns",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "3 欄",
+		"msgstr_ja": "3 カラム",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "4 columns",
+		"msgctxt": "email editor",
+		"msgstr_zh_TW": "4 欄",
+		"msgstr_ja": "4 カラム",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts"
+	},
+	{
+		"msgid": "Waiting",
+		"msgctxt": "email schedule status",
+		"msgstr_zh_TW": "等待中",
+		"msgstr_ja": "待機中",
+		"context": "js/src/utils/functions/actionScheduler.tsx"
+	},
+	{
+		"msgid": "In progress",
+		"msgctxt": "email schedule status",
+		"msgstr_zh_TW": "執行中",
+		"msgstr_ja": "実行中",
+		"context": "js/src/utils/functions/actionScheduler.tsx"
+	},
+	{
+		"msgid": "Completed",
+		"msgctxt": "email schedule status",
+		"msgstr_zh_TW": "已完成",
+		"msgstr_ja": "完了",
+		"context": "js/src/utils/functions/actionScheduler.tsx"
+	},
+	{
+		"msgid": "Failed",
+		"msgctxt": "email schedule status",
+		"msgstr_zh_TW": "失敗",
+		"msgstr_ja": "失敗",
+		"context": "js/src/utils/functions/actionScheduler.tsx"
+	},
+	{
+		"msgid": "Cancelled",
+		"msgctxt": "email schedule status",
+		"msgstr_zh_TW": "已取消",
+		"msgstr_ja": "キャンセル済み",
+		"context": "js/src/utils/functions/actionScheduler.tsx"
+	},
+	{
+		"msgid": "Created",
+		"msgctxt": "email schedule log",
+		"msgstr_zh_TW": "已建立",
+		"msgstr_ja": "作成済み",
+		"context": "js/src/utils/functions/actionScheduler.tsx"
+	},
+	{
+		"msgid": "Started",
+		"msgctxt": "email schedule log",
+		"msgstr_zh_TW": "開始執行",
+		"msgstr_ja": "実行開始",
+		"context": "js/src/utils/functions/actionScheduler.tsx"
+	},
+	{
+		"msgid": "Completed",
+		"msgctxt": "email schedule log",
+		"msgstr_zh_TW": "執行完成",
+		"msgstr_ja": "実行完了",
+		"context": "js/src/utils/functions/actionScheduler.tsx"
+	},
+	{
+		"msgid": "Failed",
+		"msgctxt": "email schedule log",
+		"msgstr_zh_TW": "執行失敗",
+		"msgstr_ja": "実行失敗",
+		"context": "js/src/utils/functions/actionScheduler.tsx"
+	},
+	{
+		"msgid": "Cancelled",
+		"msgctxt": "email schedule log",
+		"msgstr_zh_TW": "已取消",
+		"msgstr_ja": "キャンセル済み",
+		"context": "js/src/utils/functions/actionScheduler.tsx"
+	},
+	{
+		"msgid": "Skipped",
+		"msgctxt": "email schedule log",
+		"msgstr_zh_TW": "已略過",
+		"msgstr_ja": "スキップ済み",
+		"context": "js/src/utils/functions/actionScheduler.tsx"
+	},
+	{
+		"msgid": "Reset",
+		"msgctxt": "email schedule log",
+		"msgstr_zh_TW": "已重設",
+		"msgstr_ja": "リセット済み",
+		"context": "js/src/utils/functions/actionScheduler.tsx"
+	},
+	{
+		"msgid": "Other",
+		"msgctxt": "email schedule log",
+		"msgstr_zh_TW": "其他",
+		"msgstr_ja": "その他",
+		"context": "js/src/utils/functions/actionScheduler.tsx"
+	},
+	{
+		"msgid": "Original execution log",
+		"msgstr_zh_TW": "執行紀錄原文",
+		"msgstr_ja": "実行ログの原文",
+		"context": "js/src/pages/admin/Emails/List/AsTable/index.tsx"
+	},
+	{
+		"msgid": "Recipients",
+		"msgstr_zh_TW": "收件人",
+		"msgstr_ja": "受信者",
+		"context": "js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx"
+	},
+	{
+		"msgid": "Execution log",
+		"msgstr_zh_TW": "執行紀錄",
+		"msgstr_ja": "実行ログ",
+		"context": "js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx"
+	},
+	{
+		"msgid": "#%s (deleted)",
+		"msgstr_zh_TW": "#%s（已刪除）",
+		"msgstr_ja": "#%s（削除済み）",
+		"context": "js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx"
+	},
+	{
+		"msgid": "and %1$s more, %2$s in total",
+		"msgstr_zh_TW": "另有 %1$s 人，共 %2$s 人",
+		"msgstr_ja": "ほか %1$s 人（合計 %2$s 人）",
+		"context": "js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx"
+	},
+	{
+		"msgid": "Schedule ID",
+		"msgstr_zh_TW": "排程編號",
+		"msgstr_ja": "スケジュール ID",
+		"context": "js/src/pages/admin/Emails/List/AsTable/index.tsx"
+	},
+	{
+		"msgid": "Please edit the email content on a computer",
+		"msgstr_zh_TW": "請用電腦編輯信件內容",
+		"msgstr_ja": "メール本文はパソコンで編集してください",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/index.tsx"
+	},
+	{
+		"msgid": "The screen is too narrow to show the editor. You can still change the settings above and save; the email content stays the same.",
+		"msgstr_zh_TW": "這個畫面太窄，放不下信件編輯器。上方的設定仍可修改並儲存，信件內容不會改變。",
+		"msgstr_ja": "画面の幅が狭いため、エディターを表示できません。上の設定は変更して保存できます。メール本文は変わりません。",
+		"context": "js/src/pages/admin/Emails/Edit/EmailEditor/index.tsx"
+	},
+	{
+		"msgid": "Export",
+		"msgstr_zh_TW": "匯出",
+		"msgstr_ja": "エクスポート",
+		"context": "js/src/pages/admin/Assignments/components/ExportButtons.tsx"
+	},
+	{
+		"msgid": "No attachments",
+		"msgstr_zh_TW": "沒有附件",
+		"msgstr_ja": "添付ファイルはありません",
+		"context": "js/src/pages/admin/Assignments/components/SubmissionDetail.tsx"
+	},
+	{
 		"msgid": "I understand the impact, confirm delete",
 		"msgstr_zh_TW": "我已了解影響範圍，確認刪除",
 		"msgstr_ja": "影響を理解しました、削除を確認",
@@ -5950,6 +7881,12 @@
 		"msgstr_zh_TW": "我的課程",
 		"msgstr_ja": "マイコース",
 		"context": "js/src/pages/admin/Shortcodes/General/MyCourses.tsx:52"
+	},
+	{
+		"msgid": "Filter conditions",
+		"msgstr_zh_TW": "篩選條件",
+		"msgstr_ja": "フィルター条件",
+		"context": "js/src/components/general/ResponsiveFilter/index.tsx"
 	},
 	{
 		"msgid": "Name",
@@ -7434,6 +9371,12 @@
 		"context": "js/src/pages/admin/Courses/Edit/tabs/CoursePrice/ProductPriceFields/Subscription.tsx:118"
 	},
 	{
+		"msgid": "Units sold",
+		"msgstr_zh_TW": "銷售數量",
+		"msgstr_ja": "販売数",
+		"context": "js/src/pages/admin/Courses/List/hooks/useColumns.tsx"
+	},
+	{
 		"msgid": "Unit: seconds. Recommended value is 5-10, too large will impact viewing experience.",
 		"msgstr_zh_TW": "單位：秒。建議值為 5-10，過大會影響觀看體驗。",
 		"msgstr_ja": "単位：秒。推奨値は 5～10 で、大きすぎると視聴体験に影響します。",
@@ -7482,10 +9425,10 @@
 		"context": "js/src/components/formItem/VideoInput/SubtitleManager.tsx:113"
 	},
 	{
-		"msgid": "URL slug",
-		"msgstr_zh_TW": "URL slug",
-		"msgstr_ja": "URL スラッグ",
-		"context": "js/src/components/chapters/Edit.tsx:117"
+		"msgid": "Chapter URL",
+		"msgstr_zh_TW": "章節網址",
+		"msgstr_ja": "チャプターURL",
+		"context": "js/src/components/chapters/Edit.tsx"
 	},
 	{
 		"msgid": "Use %1$s for line breaks, not %2$s",
@@ -8016,15 +9959,15 @@
 	},
 	{
 		"msgid": "Publish start time",
-		"msgstr_zh_TW": "發佈起始時間"
+		"msgstr_zh_TW": "發布起始時間"
 	},
 	{
 		"msgid": "Publish end time",
-		"msgstr_zh_TW": "發佈結束時間"
+		"msgstr_zh_TW": "發布結束時間"
 	},
 	{
 		"msgid": "Site time zone is used. Future date triggers scheduled publish.",
-		"msgstr_zh_TW": "使用站台時區。設定為未來時間將觸發預約發佈。"
+		"msgstr_zh_TW": "使用站台時區。設定為未來時間將觸發預約發布。"
 	},
 	{
 		"msgid": "Leave empty for permanent display. Must be later than the start time.",
@@ -8103,6 +10046,11 @@
 		"msgstr_zh_TW": "確定要將這則公告移到垃圾桶嗎？"
 	},
 	{
+		"msgid": "Restore this announcement?",
+		"msgstr_zh_TW": "確定要還原此公告？",
+		"msgstr_ja": "このお知らせを復元しますか？"
+	},
+	{
 		"msgid": "Announcement moved to trash",
 		"msgstr_zh_TW": "公告已移至垃圾桶"
 	},
@@ -8132,7 +10080,7 @@
 	},
 	{
 		"msgid": "No announcements yet. Click \"Add announcement\" to create one.",
-		"msgstr_zh_TW": "尚無公告，點擊「新增公告」發佈第一則課程動態。"
+		"msgstr_zh_TW": "尚無公告，點擊「新增公告」發布第一則課程動態。"
 	},
 	{
 		"msgid": "Show timely announcements above the course tabs on the sales page.",
@@ -8970,7 +10918,7 @@
 	{
 		"_comment": "=== Issue #260 / #261 / #262: 銷售方案可販售狀態一致性 ===",
 		"msgid": "The bundle has been set to draft and will be published automatically at the scheduled online time.",
-		"msgstr_zh_TW": "方案已轉為草稿，將於設定的上線時間自動發佈。",
+		"msgstr_zh_TW": "方案已轉為草稿，將於設定的上線時間自動發布。",
 		"msgstr_ja": "バンドルは下書きに変更され、設定した公開時間に自動で公開されます。",
 		"context": "inc/classes/Api/Product.php"
 	},
@@ -9048,7 +10996,7 @@
 	},
 	{
 		"msgid": "When enabled, this course is hidden from the storefront listing but remains accessible via its direct URL. This differs from a draft, which is unpublished and not accessible at all.",
-		"msgstr_zh_TW": "開啟後，此課程不會顯示在前台列表，但仍可透過直接網址訪問。這與「草稿」不同——草稿是尚未發佈，完全無法訪問。",
+		"msgstr_zh_TW": "開啟後，此課程不會顯示在前台列表，但仍可透過直接網址訪問。這與「草稿」不同——草稿是尚未發布，完全無法訪問。",
 		"msgstr_ja": "有効にすると、このコースはストアフロントの一覧に表示されませんが、直接URLからはアクセスできます。これは未公開でまったくアクセスできない「下書き」とは異なります。"
 	},
 	{
@@ -9389,7 +11337,7 @@
 	},
 	{
 		"msgid": "The publish date (Y-m-d H:i:s, site timezone).",
-		"msgstr_zh_TW": "發佈時間（Y-m-d H:i:s，站台時區）。",
+		"msgstr_zh_TW": "發布時間（Y-m-d H:i:s，站台時區）。",
 		"msgstr_ja": "公開日時（Y-m-d H:i:s、サイトのタイムゾーン）。",
 		"context": "inc/classes/Api/Mcp/Tools (Announcement/ContactRemark/StudentLog/Email)"
 	},
@@ -9455,7 +11403,7 @@
 	},
 	{
 		"msgid": "The publish date (Y-m-d H:i:s, site timezone). Defaults to now.",
-		"msgstr_zh_TW": "發佈時間（Y-m-d H:i:s，站台時區）。預設為現在。",
+		"msgstr_zh_TW": "發布時間（Y-m-d H:i:s，站台時區）。預設為現在。",
 		"msgstr_ja": "公開日時（Y-m-d H:i:s、サイトのタイムゾーン）。既定値は現在時刻。",
 		"context": "inc/classes/Api/Mcp/Tools (Announcement/ContactRemark/StudentLog/Email)"
 	},
@@ -9917,7 +11865,7 @@
 	},
 	{
 		"msgid": "Template status. Only published templates are triggered automatically.",
-		"msgstr_zh_TW": "模板狀態。只有已發佈的模板會自動觸發。",
+		"msgstr_zh_TW": "模板狀態。只有已發布的模板會自動觸發。",
 		"msgstr_ja": "テンプレートのステータス。公開済みのテンプレートのみ自動的にトリガーされます。",
 		"context": "inc/classes/Api/Mcp/Tools (Announcement/ContactRemark/StudentLog/Email)"
 	},

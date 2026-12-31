@@ -229,7 +229,7 @@ const AnalyticsFilter = () => {
 						]}
 					/>
 				</Item>
-				<Item label=" ">
+				<Item label=" " className="pc-analytics-submit">
 					<Button type="primary" onClick={handleSubmit} loading={isFetching}>
 						{__('Search', 'power-course')}
 					</Button>
