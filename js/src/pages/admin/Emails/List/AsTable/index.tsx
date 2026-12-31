@@ -9,6 +9,7 @@ import {
 	Table,
 	TableProps,
 } from 'antd'
+import { renderHTML } from 'antd-toolkit'
 import { memo } from 'react'
 
 import { TFilterProps } from '@/components/product/ProductTable/types'
@@ -53,6 +54,13 @@ const renderTechnicalDetails = (record: TAsRecord) => {
 			key: 'claim_id',
 			label: 'Claim Id',
 			children: record.claim_id,
+		},
+		{
+			key: 'log_entries_local',
+			label: __('Original execution log', 'power-course'),
+			children: (
+				<div className="break-all">{renderHTML(record.log_entries_local)}</div>
+			),
 		},
 	]
 

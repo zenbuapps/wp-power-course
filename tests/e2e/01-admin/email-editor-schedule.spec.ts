@@ -34,6 +34,10 @@ const STATUSES = [
 	['canceled', /已取消|Cancell?ed/],
 ] as const
 
+/** Action Scheduler 寫入的失敗原文，裡面帶著 hook 名稱 */
+const FAILED_REASON =
+	'action failed via WP Cron: Scheduled action for power_email_send_users will not be executed as no callbacks are registered.'
+
 const scheduledAction = (index: number, status: string) => ({
 	id: 9000 + index,
 	hook: 'power_email_send_users',
@@ -42,7 +46,11 @@ const scheduledAction = (index: number, status: string) => ({
 	args: { email_ids: [emailId], user_ids: [1] },
 	group: 'power_email',
 	log_entries: '<ol><li>UTC 時間</li></ol>',
-	log_entries_local: '<ol><li>網站時間</li></ol>',
+	log_entries_local: `<ol><li><strong>2026-04-20 10:00:05</strong><br/>${FAILED_REASON}</li></ol>`,
+	log_events: [
+		{ time: '2026-04-20 09:50:00', event: 'created' },
+		{ time: '2026-04-20 10:00:05', event: 'failed' },
+	],
 	claim_id: 0,
 	recurrence: 'Non-repeating',
 	schedule: '2026-04-20 02:00:00',
@@ -80,16 +88,17 @@ test('#465 #479 排程作業：看得懂寄什麼、寄給誰、何時寄', asyn
 	}
 	await expect(rows.first()).toContainText('王小明')
 	await expect(rows.first()).toContainText('2026-04-20 10:00:00')
-	await expect(rows.first()).toContainText('網站時間')
+	await expect(rows.first()).toContainText(/2026-04-20 09:50:00\s*(已建立|Created)/)
+	await expect(rows.first()).toContainText(/2026-04-20 10:00:05\s*(執行失敗|Failed)/)
 	await expect(rows.last()).toContainText('#777001')
 	await expect(rows.last()).toContainText('#777002')
 
-	// 程式名稱與參數只在展開列
-	for (const text of ['power_email_send_users', 'email_ids', 'Non-repeating', 'Claim']) {
+	// 程式名稱、參數與執行紀錄原文只在展開列
+	for (const text of ['power_email_send_users', 'action failed', 'email_ids', 'Non-repeating', 'Claim']) {
 		await expect(pane).not.toContainText(text)
 	}
 	await rows.first().locator('.ant-table-row-expand-icon').click()
-	await expect(pane).toContainText('power_email_send_users')
+	await expect(pane.locator('.ant-table-expanded-row')).toContainText(FAILED_REASON)
 
 	await rows.first().getByText('歡迎加入課程').click()
 	await expect(page).toHaveURL(new RegExp(`/emails/edit/${emailId}`))

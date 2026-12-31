@@ -924,6 +924,16 @@ components:
         log_entries_local:
           type: string
           description: 執行日誌（同 log_entries，時間為網站時區）
+        log_events:
+          type: array
+          description: 執行日誌的時間（網站時區）與事件代碼，供列表顯示；認不出來的原文為 other
+          items:
+            type: object
+            properties:
+              time: { type: string, example: "2026-04-20 10:00:00" }
+              event:
+                type: string
+                enum: [created, started, complete, failed, canceled, ignored, reset, other]
         emails:
           type: array
           description: 要寄的信件；name 為 null 代表信件已刪除或在垃圾桶

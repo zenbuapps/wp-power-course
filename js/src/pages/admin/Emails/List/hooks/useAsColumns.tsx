@@ -1,10 +1,9 @@
 import { useLink, useNavigation } from '@refinedev/core'
 import { __, sprintf } from '@wordpress/i18n'
 import { TableProps, Tag } from 'antd'
-import { renderHTML } from 'antd-toolkit'
 
 import { TAsRecord } from '@/pages/admin/Emails/types'
-import { getASStatus } from '@/utils'
+import { getASLogEvent, getASStatus } from '@/utils'
 
 /** 欄位沒有資料時的顯示 */
 const EMPTY_CELL = <span className="text-gray-300">-</span>
@@ -12,7 +11,7 @@ const EMPTY_CELL = <span className="text-gray-300">-</span>
 /**
  * 「排程作業」列表欄位（#465、#479）
  *
- * 只放站長需要的資訊；Hook 名稱、參數等技術資料收在展開列（見 AsTable）。
+ * 只放站長需要的資訊；Hook 名稱、參數、執行紀錄原文等技術資料收在展開列（見 AsTable）。
  */
 const useAsColumns = () => {
 	const Link = useLink()
@@ -103,9 +102,21 @@ const useAsColumns = () => {
 		},
 		{
 			title: __('Execution log', 'power-course'),
-			dataIndex: 'log_entries_local',
+			dataIndex: 'log_events',
 			width: 260,
-			render: (log_entries_local: string) => renderHTML(log_entries_local),
+			render: (log_events: TAsRecord['log_events']) =>
+				log_events.length
+					? log_events.map(({ time, event }, index) => (
+							<div key={index}>
+								{time}
+								<span
+									className={`ml-2 ${'failed' === event ? 'text-red-500' : ''}`}
+								>
+									{getASLogEvent(event)}
+								</span>
+							</div>
+						))
+					: EMPTY_CELL,
 		},
 	]
 

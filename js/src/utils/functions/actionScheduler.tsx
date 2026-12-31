@@ -39,3 +39,29 @@ export const getASStatus = (status: string) => {
 			}
 	}
 }
+
+/**
+ * Action Scheduler 執行紀錄的顯示文字
+ *
+ * @param event 後端回傳的事件代碼；認不出來的顯示「其他」，原文在展開列
+ */
+export const getASLogEvent = (event: string) => {
+	switch (event) {
+		case 'created':
+			return _x('Created', 'email schedule log', 'power-course')
+		case 'started':
+			return _x('Started', 'email schedule log', 'power-course')
+		case 'complete':
+			return _x('Completed', 'email schedule log', 'power-course')
+		case 'failed':
+			return _x('Failed', 'email schedule log', 'power-course')
+		case 'canceled':
+			return _x('Cancelled', 'email schedule log', 'power-course')
+		case 'ignored':
+			return _x('Skipped', 'email schedule log', 'power-course')
+		case 'reset':
+			return _x('Reset', 'email schedule log', 'power-course')
+		default:
+			return _x('Other', 'email schedule log', 'power-course')
+	}
+}

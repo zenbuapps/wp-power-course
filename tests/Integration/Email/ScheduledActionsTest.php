@@ -394,6 +394,62 @@ class ScheduledActionsTest extends TestCase {
 
 	/**
 	 * @test
+	 * Rule: 執行紀錄整理成時間＋事件代碼，原文（含失敗原因）保留
+	 */
+	public function test_執行紀錄_新增事件代碼且保留原文(): void {
+		\update_option( 'timezone_string', 'Asia/Taipei' );
+		$action_id = (int) \as_schedule_single_action( \time() + 600, At::SEND_USERS_HOOK, [ 'email_ids' => [ 1 ], 'user_ids' => [ 1 ] ], At::AS_GROUP );
+		$reason    = 'Scheduled action for power_email_send_users will not be executed as no callbacks are registered.';
+		$messages  = [
+			'action started via WP Cron'                    => 'started',
+			"action failed via WP Cron: {$reason}"          => 'failed',
+			'action failed: action complete'                => 'failed',
+			'action marked as failed after 300 seconds. Unknown error occurred. Check server, PHP and database error logs to diagnose cause.' => 'failed',
+			"unexpected shutdown: PHP Fatal error a\nb in /x.php on line 3" => 'failed',
+			'action complete via Async Request'             => 'complete',
+			'action canceled'                               => 'canceled',
+			'action ignored via WP Cron'                    => 'ignored',
+			'action reset'                                  => 'reset',
+			'其他外掛寫入的 action complete 紀錄'                  => 'other',
+		];
+		$time      = \time() + 60;
+		foreach ( \array_keys( $messages ) as $index => $message ) {
+			\ActionScheduler::logger()->log( $action_id, $message, new \DateTime( '@' . ( $time + $index ) ) );
+		}
+
+		$item = $this->get_item( $action_id );
+		$this->assertSame( [ 'created', ...\array_values( $messages ) ], \array_column( $item['log_events'], 'event' ) );
+		$this->assertSame( \gmdate( 'Y-m-d H:i:s', $time + 8 * HOUR_IN_SECONDS ), $item['log_events'][1]['time'], '時間為網站時區' );
+		$this->assertStringContainsString( $reason, $item['log_entries'], '既有欄位必須保留原文' );
+		$this->assertStringContainsString( '+0000', $item['log_entries'], '既有欄位必須維持 UTC' );
+		$this->assertStringContainsString( $reason, $item['log_entries_local'], '失敗原因必須看得到' );
+	}
+
+	/**
+	 * @test
+	 * Rule: 紀錄以網站語言寫入時，用譯文也認得出事件
+	 */
+	public function test_執行紀錄_譯文也能判斷事件(): void {
+		$translate = static function ( string $translation, string $text, string $domain ): string {
+			$map = [
+				'action failed via %1$s: %2$s' => '透過 %1$s 執行的動作已失敗：%2$s',
+				'action complete via %s'       => '透過 %s 執行的動作已完成',
+			];
+			return 'woocommerce' === $domain ? ( $map[ $text ] ?? $translation ) : $translation;
+		};
+		$action_id = (int) \as_schedule_single_action( \time() + 600, At::SEND_USERS_HOOK, [ 'email_ids' => [ 1 ], 'user_ids' => [ 1 ] ], At::AS_GROUP );
+		$time      = \time() + 60;
+		\ActionScheduler::logger()->log( $action_id, '透過 WP Cron 執行的動作已失敗：找不到信件', new \DateTime( "@{$time}" ) );
+		\ActionScheduler::logger()->log( $action_id, '透過 WP Cron 執行的動作已完成', new \DateTime( '@' . ( $time + 1 ) ) );
+
+		\add_filter( 'gettext', $translate, 10, 3 );
+		$item = $this->get_item( $action_id );
+		\remove_filter( 'gettext', $translate, 10 );
+		$this->assertSame( [ 'created', 'failed', 'complete' ], \array_column( $item['log_events'], 'event' ) );
+	}
+
+	/**
+	 * @test
 	 * Rule: 立即執行的排程沒有時間，schedule_local 為空字串而不報錯
 	 */
 	public function test_立即執行的排程_schedule_local為空字串(): void {

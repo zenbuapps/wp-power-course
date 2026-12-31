@@ -740,6 +740,7 @@ final class Api extends ApiBase {
 				// 後台畫面改讀網站時區的版本（Issue #465）。沒有排程時間（立即執行）為空字串
 				'schedule_local'    => (string) $schedule->get_date()?->setTimezone( \wp_timezone() )->format( 'Y-m-d H:i:s' ),
 				'log_entries_local' => $this->get_log_entries_html( $logs, \wp_timezone() ),
+				'log_events'        => self::get_log_events( $logs, \wp_timezone() ),
 			];
 		}
 
@@ -922,6 +923,84 @@ final class Api extends ApiBase {
 		$log_entries_html .= '</ol>';
 
 		return $log_entries_html;
+	}
+
+	/**
+	 * 把執行紀錄整理成「時間＋事件代碼」，讓列表顯示站長看得懂的結果（Issue #479）
+	 *
+	 * 原文（含失敗原因）仍完整保留在 log_entries / log_entries_local。
+	 *
+	 * @param array<int, \ActionScheduler_LogEntry> $logs Log entries.
+	 * @param \DateTimeZone                         $timezone 顯示時區.
+	 * @return list<array{time: string, event: string}>
+	 */
+	private static function get_log_events( array $logs, \DateTimeZone $timezone ): array {
+		$events = [];
+		foreach ( $logs as $log_entry ) {
+			$events[] = [
+				'time'  => $log_entry->get_date()->setTimezone( $timezone )->format( 'Y-m-d H:i:s' ),
+				'event' => self::get_log_event( (string) $log_entry->get_message() ),
+			];
+		}
+		return $events;
+	}
+
+	/**
+	 * 從 Action Scheduler 的紀錄原文判斷事件代碼
+	 *
+	 * 紀錄是用寫入當下的網站語言存進資料庫的，所以英文原文與目前語言的譯文都要比對。
+	 *
+	 * @param string $message 紀錄原文
+	 * @return string created | started | complete | failed | canceled | ignored | reset | other（認不出來）
+	 */
+	private static function get_log_event( string $message ): string {
+		// 失敗排最前面：失敗原因是任意文字，不能先被其他事件比對到
+		$templates = [
+			'failed'   => [
+				'action failed via %1$s: %2$s'      => __( 'action failed via %1$s: %2$s', 'woocommerce' ),
+				'action failed: %s'                 => __( 'action failed: %s', 'woocommerce' ),
+				'action marked as failed after %s seconds. Unknown error occurred. Check server, PHP and database error logs to diagnose cause.' => __( 'action marked as failed after %s seconds. Unknown error occurred. Check server, PHP and database error logs to diagnose cause.', 'woocommerce' ),
+				'unexpected shutdown: PHP Fatal error %1$s in %2$s on line %3$s' => __( 'unexpected shutdown: PHP Fatal error %1$s in %2$s on line %3$s', 'woocommerce' ),
+				'There was a failure fetching this action: %s' => __( 'There was a failure fetching this action: %s', 'woocommerce' ),
+				'There was a failure fetching this action' => __( 'There was a failure fetching this action', 'woocommerce' ),
+			],
+			'created'  => [
+				'action created' => __( 'action created', 'woocommerce' ),
+			],
+			'started'  => [
+				'action started via %s' => __( 'action started via %s', 'woocommerce' ),
+				'action started'        => __( 'action started', 'woocommerce' ),
+			],
+			'complete' => [
+				'action complete via %s' => __( 'action complete via %s', 'woocommerce' ),
+				'action complete'        => __( 'action complete', 'woocommerce' ),
+			],
+			'canceled' => [
+				'action canceled' => __( 'action canceled', 'woocommerce' ),
+			],
+			'ignored'  => [
+				'action ignored via %s' => __( 'action ignored via %s', 'woocommerce' ),
+				'action ignored'        => __( 'action ignored', 'woocommerce' ),
+			],
+			'reset'    => [
+				'action reset' => __( 'action reset', 'woocommerce' ),
+			],
+		];
+
+		foreach ( $templates as $event => $texts ) {
+			foreach ( $texts as $original => $translated ) {
+				foreach ( [ $original, $translated ] as $template ) {
+					// 佔位符（%s、%1$s）換成任意文字，其餘逐字比對
+					$parts = (array) \preg_split( '/%(?:\d+\$)?s/', $template );
+					$regex = \implode( '.*', \array_map( static fn( $part ): string => \preg_quote( (string) $part, '/' ), $parts ) );
+					if ( 1 === \preg_match( "/^{$regex}$/s", $message ) ) {
+						return $event;
+					}
+				}
+			}
+		}
+
+		return 'other';
 	}
 
 	/**

@@ -8,7 +8,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"POT-Creation-Date: 2026-12-31T04:14:42.591Z\n"
+"POT-Creation-Date: 2026-12-31T05:37:47.654Z\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: J7 <j7.dev.gg@gmail.com>\n"
 "Language-Team: J7 <j7.dev.gg@gmail.com>\n"
@@ -4923,11 +4923,11 @@ msgstr ""
 
 #: js/src/pages/admin/Assignments/components/StudentOverview.tsx:32
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:47
-#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:60
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:59
 msgid "(Deleted user)"
 msgstr ""
 
-#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:34
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:33
 #. %s: 已刪除的信件 ID
 msgid "#%s (deleted)"
 msgstr ""
@@ -5337,7 +5337,7 @@ msgstr ""
 msgid "Analytics"
 msgstr ""
 
-#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:74
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:73
 #. 1: 沒有列出的收件人數, 2: 收件人總數
 msgid "and %1$s more, %2$s in total"
 msgstr ""
@@ -5387,7 +5387,7 @@ msgstr ""
 msgid "Are you sure you want to remove these students?"
 msgstr ""
 
-#: js/src/pages/admin/Emails/List/AsTable/index.tsx:42
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:43
 msgid "Arguments"
 msgstr ""
 
@@ -6399,7 +6399,7 @@ msgid "Email is required"
 msgstr ""
 
 #: js/src/pages/admin/Emails/Edit/index.tsx:135
-#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:23
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:22
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:18
 msgid "Email name"
 msgstr ""
@@ -6536,7 +6536,7 @@ msgstr ""
 msgid "Exclude specific courses"
 msgstr ""
 
-#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:105
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:104
 msgid "Execution log"
 msgstr ""
 
@@ -7124,7 +7124,7 @@ msgstr ""
 msgid "Hold the handle and drag to reorder"
 msgstr ""
 
-#: js/src/pages/admin/Emails/List/AsTable/index.tsx:37
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:38
 msgid "Hook name"
 msgstr ""
 
@@ -7934,6 +7934,10 @@ msgstr ""
 msgid "Order total"
 msgstr ""
 
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:60
+msgid "Original execution log"
+msgstr ""
+
 #: js/src/components/user/StudentEditModal/Detail/index.tsx:31
 msgid "Other fields"
 msgstr ""
@@ -8353,7 +8357,7 @@ msgstr ""
 msgid "Recent orders"
 msgstr ""
 
-#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:46
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:45
 msgid "Recipients"
 msgstr ""
 
@@ -8361,7 +8365,7 @@ msgstr ""
 msgid "Recommended size"
 msgstr ""
 
-#: js/src/pages/admin/Emails/List/AsTable/index.tsx:49
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:50
 msgid "Recurrence"
 msgstr ""
 
@@ -8624,7 +8628,7 @@ msgstr ""
 msgid "Saving..."
 msgstr ""
 
-#: js/src/pages/admin/Emails/List/AsTable/index.tsx:32
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:33
 msgid "Schedule ID"
 msgstr ""
 
@@ -8632,12 +8636,12 @@ msgstr ""
 msgid "Schedule send"
 msgstr ""
 
-#: js/src/pages/admin/Emails/List/AsTable/index.tsx:93
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:101
 #: js/src/pages/admin/Emails/List/index.tsx:58
 msgid "Scheduled actions"
 msgstr ""
 
-#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:99
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:98
 msgid "Scheduled time"
 msgstr ""
 
@@ -9061,7 +9065,7 @@ msgstr ""
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:92
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:145
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:67
-#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:85
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:84
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:31
 #: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:46
 msgid "Status"
@@ -9645,7 +9649,7 @@ msgstr ""
 msgid "View students, grant or remove course access, and update expiry dates."
 msgstr ""
 
-#: js/src/pages/admin/Emails/List/AsTable/index.tsx:84
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:92
 msgid "View WooCommerce scheduled actions"
 msgstr ""
 
@@ -11447,6 +11451,46 @@ msgid ""
 "Wrapper enables to wrap multiple sections together. It\"s especially useful "
 "to achieve nested layouts with shared border or background images across "
 "sections."
+msgstr ""
+
+#: js/src/utils/functions/actionScheduler.tsx:59
+msgctxt "email schedule log"
+msgid "Cancelled"
+msgstr ""
+
+#: js/src/utils/functions/actionScheduler.tsx:55
+msgctxt "email schedule log"
+msgid "Completed"
+msgstr ""
+
+#: js/src/utils/functions/actionScheduler.tsx:51
+msgctxt "email schedule log"
+msgid "Created"
+msgstr ""
+
+#: js/src/utils/functions/actionScheduler.tsx:57
+msgctxt "email schedule log"
+msgid "Failed"
+msgstr ""
+
+#: js/src/utils/functions/actionScheduler.tsx:65
+msgctxt "email schedule log"
+msgid "Other"
+msgstr ""
+
+#: js/src/utils/functions/actionScheduler.tsx:63
+msgctxt "email schedule log"
+msgid "Reset"
+msgstr ""
+
+#: js/src/utils/functions/actionScheduler.tsx:61
+msgctxt "email schedule log"
+msgid "Skipped"
+msgstr ""
+
+#: js/src/utils/functions/actionScheduler.tsx:53
+msgctxt "email schedule log"
+msgid "Started"
 msgstr ""
 
 #: js/src/utils/functions/actionScheduler.tsx:32

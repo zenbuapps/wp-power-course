@@ -72,6 +72,14 @@ Feature: 查詢郵件排程動作
     Example: 立即執行的 action 沒有排程時間
       Then 該筆的 schedule_local 為空字串
 
+  Rule: 執行紀錄附上時間與事件代碼，原文維持在 log_entries / log_entries_local
+
+    Example: 排程執行失敗
+      Given 執行紀錄原文為 "action failed via WP Cron: Scheduled action for power_email_send_users will not be executed as no callbacks are registered."
+      Then log_events 的該筆為 { time（網站時區）, event: "failed" }
+      And log_entries_local 仍包含完整原文
+      And 列表只顯示時間與中文結果，原文在展開列
+
   Rule: 每筆 action 附上信件名稱與收件人
 
     Example: 信件與收件人都存在
