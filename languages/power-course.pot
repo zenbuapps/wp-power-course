@@ -8,7 +8,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"POT-Creation-Date: 2026-12-31T06:26:17.538Z\n"
+"POT-Creation-Date: 2026-12-31T06:26:53.634Z\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: J7 <j7.dev.gg@gmail.com>\n"
 "Language-Team: J7 <j7.dev.gg@gmail.com>\n"
@@ -2803,7 +2803,7 @@ msgid "Assignment due date"
 msgstr ""
 
 #: inc/classes/PowerEmail/Resources/Email/Replace/Chapter.php:36
-#: js/src/components/chapters/Edit.tsx:136
+#: js/src/components/chapters/Edit.tsx:160
 msgid "Chapter name"
 msgstr ""
 
@@ -4776,7 +4776,7 @@ msgid "Course start time"
 msgstr ""
 
 #: inc/templates/pages/course-product/body.php:94
-#: js/src/components/chapters/Edit.tsx:166
+#: js/src/components/chapters/Edit.tsx:190
 #: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:213
 msgid "Course duration"
 msgstr ""
@@ -4903,14 +4903,14 @@ msgstr ""
 msgid "Download the release package"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:224
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:256
 msgid ""
 ": By default, the course access duration will be tied to the subscription "
 "product in this bundle. Please make sure the access duration is already "
 "saved"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:217
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:249
 msgid ""
 ": You may leave this course unlinked. If this course is not linked, course "
 "access will not be granted automatically, and it can be used as an add-on "
@@ -5153,7 +5153,7 @@ msgstr ""
 
 #: js/src/components/course/SortableChapters/AddChapters/index.tsx:60
 #: js/src/components/user/ContactRemarks/index.tsx:190
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:129
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:163
 #: js/src/pages/admin/Courses/Edit/tabs/CourseQA/index.tsx:55
 msgid "Add"
 msgstr ""
@@ -5161,6 +5161,14 @@ msgstr ""
 #: js/src/components/user/UserTable/index.tsx:415
 #. %s: 勾選人數
 msgid "Add %s students to this course"
+msgstr ""
+
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:232
+msgid "Add a bundle first"
+msgstr ""
+
+#: js/src/components/course/SortableChapters/index.tsx:329
+msgid "Add a chapter first"
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/Create/index.tsx:70
@@ -5504,7 +5512,7 @@ msgstr ""
 msgid "Batch actions"
 msgstr ""
 
-#: js/src/components/course/SortableChapters/index.tsx:338
+#: js/src/components/course/SortableChapters/index.tsx:379
 msgid "Batch delete"
 msgstr ""
 
@@ -5568,7 +5576,7 @@ msgid "Brand"
 msgstr ""
 
 #: js/src/components/product/ProductType/index.tsx:88
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:100
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:109
 #: js/src/pages/admin/Shortcodes/Cart/Bundle.tsx:68
 msgid "Bundle"
 msgstr ""
@@ -5577,7 +5585,7 @@ msgstr ""
 msgid "Bundle added"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:216
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:248
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/utils/index.tsx:11
 msgid "Bundle deal"
 msgstr ""
@@ -5631,11 +5639,11 @@ msgstr ""
 msgid "Bundles"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:230
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:262
 msgid "Bundles are products themselves. You can go to"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:183
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:207
 msgid "Bundles are saved separately. Remember to save after editing"
 msgstr ""
 
@@ -5715,6 +5723,10 @@ msgstr ""
 msgid "Changes here take effect immediately, no save required"
 msgstr ""
 
+#: js/src/components/general/EditPanelClose/index.tsx:31
+msgid "Changes you have not saved will be lost if you close now."
+msgstr ""
+
 #: js/src/pages/admin/Courses/Edit/index.tsx:231
 msgid "Chapter management"
 msgstr ""
@@ -5727,12 +5739,12 @@ msgstr ""
 msgid "Chapter saved"
 msgstr ""
 
-#: js/src/components/course/SortableChapters/index.tsx:356
+#: js/src/components/course/SortableChapters/index.tsx:397
 #. %s: 以逗號分隔的章節 ID 列表，例如 "#12, #34"
 msgid "Chapters %s deleted successfully"
 msgstr ""
 
-#: js/src/components/chapters/Edit.tsx:97
+#: js/src/components/chapters/Edit.tsx:112
 msgid ""
 "Chapters and courses are saved separately. Please remember to save after "
 "editing."
@@ -5796,8 +5808,20 @@ msgstr ""
 msgid "Click \"Stream\" > your video library > \"Security\" > \"DRM\""
 msgstr ""
 
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:228
+msgid "Click a bundle on the left to start editing"
+msgstr ""
+
+#: js/src/components/course/SortableChapters/index.tsx:325
+msgid "Click a chapter on the left to start editing"
+msgstr ""
+
 #: js/src/components/general/Upload/index.tsx:19
 msgid "Click or drag a file here to upload"
+msgstr ""
+
+#: js/src/components/general/EditPanelClose/index.tsx:22
+msgid "Close and return to the list"
 msgstr ""
 
 #: js/src/components/layout/layout.tsx:47
@@ -5961,7 +5985,7 @@ msgstr ""
 msgid "Course access binding"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:236
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:268
 msgid "Course Access Binding"
 msgstr ""
 
@@ -6006,7 +6030,7 @@ msgstr ""
 msgid "Course Introduction Section"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:44
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:53
 #: js/src/pages/admin/Courses/List/index.tsx:15
 #: js/src/pages/admin/Shortcodes/General/Courses.tsx:93
 #: js/src/resources/index.tsx:22
@@ -6260,6 +6284,14 @@ msgstr ""
 msgid "Disabled"
 msgstr ""
 
+#: js/src/components/general/EditPanelClose/index.tsx:35
+msgid "Discard changes"
+msgstr ""
+
+#: js/src/components/general/EditPanelClose/index.tsx:30
+msgid "Discard unsaved changes?"
+msgstr ""
+
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:131
 msgid "Discussion"
 msgstr ""
@@ -6289,9 +6321,9 @@ msgstr ""
 msgid "Downloadable"
 msgstr ""
 
-#: js/src/components/chapters/Edit.tsx:106
-#: js/src/pages/admin/Courses/Edit/index.tsx:387
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:192
+#: js/src/components/chapters/Edit.tsx:121
+#: js/src/pages/admin/Courses/Edit/index.tsx:392
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:216
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:127
 #: js/src/utils/constants.ts:20
 #: js/src/utils/functions/post.tsx:12
@@ -6367,12 +6399,12 @@ msgstr ""
 msgid "Edit user"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:148
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:171
 #. %s: 銷售方案名稱
 msgid "Edit: %s"
 msgstr ""
 
-#: js/src/components/chapters/Edit.tsx:71
+#: js/src/components/chapters/Edit.tsx:85
 #. %s: 章節名稱
 msgid "Editing %s"
 msgstr ""
@@ -6523,7 +6555,7 @@ msgstr ""
 msgid "Every"
 msgstr ""
 
-#: js/src/components/course/SortableChapters/index.tsx:277
+#: js/src/components/course/SortableChapters/index.tsx:300
 msgid "Exceeded max depth, operation failed"
 msgstr ""
 
@@ -6713,7 +6745,7 @@ msgstr ""
 msgid "Failed to delete bundle"
 msgstr ""
 
-#: js/src/components/course/SortableChapters/index.tsx:173
+#: js/src/components/course/SortableChapters/index.tsx:178
 msgid "Failed to delete chapter"
 msgstr ""
 
@@ -6816,7 +6848,7 @@ msgid "Failed to save settings"
 msgstr ""
 
 #: js/src/components/chapters/Assignments/hooks/index.ts:142
-#: js/src/components/course/SortableChapters/index.tsx:174
+#: js/src/components/course/SortableChapters/index.tsx:179
 msgid "Failed to save sort order"
 msgstr ""
 
@@ -7115,7 +7147,7 @@ msgstr ""
 msgid "Hide this course in the storefront listing"
 msgstr ""
 
-#: js/src/components/course/SortableChapters/index.tsx:220
+#: js/src/components/course/SortableChapters/index.tsx:243
 msgid "Hold the ⋮⋮ handle and drag to nest it as a sub-chapter"
 msgstr ""
 
@@ -7292,6 +7324,10 @@ msgstr ""
 msgid ""
 "Its expiration is tied to a real subscription, so it cannot be granted "
 "manually. Students get it by purchasing the subscription product."
+msgstr ""
+
+#: js/src/components/general/EditPanelClose/index.tsx:36
+msgid "Keep editing"
 msgstr ""
 
 #: js/src/components/product/ProductTable/utils/index.ts:15
@@ -7710,7 +7746,7 @@ msgstr ""
 msgid "No attachments"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:166
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:200
 msgid "No bundles yet"
 msgstr ""
 
@@ -7806,7 +7842,7 @@ msgstr ""
 msgid "Note deleted"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:212
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:244
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/index.tsx:25
 msgid "Notes"
 msgstr ""
@@ -7882,7 +7918,7 @@ msgstr ""
 msgid "OO units remaining"
 msgstr ""
 
-#: js/src/components/course/SortableChapters/index.tsx:320
+#: js/src/components/course/SortableChapters/index.tsx:361
 #: js/src/pages/admin/Emails/List/Table/DeleteButton/index.tsx:36
 msgid "Oops, something went wrong, please try again"
 msgstr ""
@@ -7895,11 +7931,11 @@ msgstr ""
 msgid "Open Bunny media library"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:327
+#: js/src/pages/admin/Courses/Edit/index.tsx:332
 msgid "Open Classic Product Editor"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:347
+#: js/src/pages/admin/Courses/Edit/index.tsx:352
 msgid "Open Classroom"
 msgstr ""
 
@@ -8030,7 +8066,7 @@ msgstr ""
 msgid "Phone"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:137
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:160
 msgid "Please check if any fields are incomplete"
 msgstr ""
 
@@ -8125,7 +8161,7 @@ msgstr ""
 msgid "Please select at least one course"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:85
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:106
 msgid "Please select at least one product"
 msgstr ""
 
@@ -8180,7 +8216,7 @@ msgstr ""
 msgid "Prevent your hard-recorded videos from being pirated"
 msgstr ""
 
-#: js/src/components/chapters/Edit.tsx:120
+#: js/src/components/chapters/Edit.tsx:136
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:208
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:209
 msgid "Preview"
@@ -8289,7 +8325,7 @@ msgstr ""
 msgid "Public (everyone)"
 msgstr ""
 
-#: js/src/components/chapters/Edit.tsx:105
+#: js/src/components/chapters/Edit.tsx:120
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:232
 msgid "Publish"
 msgstr ""
@@ -8308,8 +8344,8 @@ msgstr ""
 msgid "Publish Time"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:386
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:191
+#: js/src/pages/admin/Courses/Edit/index.tsx:391
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:215
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:120
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:126
 #: js/src/utils/constants.ts:18
@@ -8591,7 +8627,7 @@ msgstr ""
 #: js/src/components/user/StudentEditModal/index.tsx:223
 #: js/src/hooks/useUserFormDrawer.tsx:171
 #: js/src/pages/admin/AccessPasses/Edit/index.tsx:123
-#: js/src/pages/admin/Courses/Edit/index.tsx:364
+#: js/src/pages/admin/Courses/Edit/index.tsx:369
 #: js/src/pages/admin/Settings/index.tsx:127
 #: js/src/pages/admin/Teachers/Edit/index.tsx:96
 msgid "Save"
@@ -8601,11 +8637,11 @@ msgstr ""
 msgid "Save as draft"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:171
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:195
 msgid "Save bundle"
 msgstr ""
 
-#: js/src/components/chapters/Edit.tsx:80
+#: js/src/components/chapters/Edit.tsx:95
 msgid "Save chapter"
 msgstr ""
 
@@ -8623,7 +8659,7 @@ msgid "Saved successfully"
 msgstr ""
 
 #: js/src/components/chapters/Assignments/hooks/index.ts:132
-#: js/src/components/course/SortableChapters/index.tsx:158
+#: js/src/components/course/SortableChapters/index.tsx:163
 msgid "Saving sort order..."
 msgstr ""
 
@@ -8873,7 +8909,7 @@ msgstr ""
 msgid "Show chapters"
 msgstr ""
 
-#: js/src/components/chapters/Edit.tsx:174
+#: js/src/components/chapters/Edit.tsx:198
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:333
 msgid "Show comments"
 msgstr ""
@@ -9007,12 +9043,12 @@ msgstr ""
 msgid "Sort order"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:155
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:189
 msgid "Sort order saved"
 msgstr ""
 
 #: js/src/components/chapters/Assignments/hooks/index.ts:149
-#: js/src/components/course/SortableChapters/index.tsx:183
+#: js/src/components/course/SortableChapters/index.tsx:188
 msgid "Sort order saved successfully"
 msgstr ""
 
@@ -9168,7 +9204,7 @@ msgid "Submitted at"
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:236
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:223
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:255
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/utils/index.tsx:25
 msgid "Subscription"
 msgstr ""
@@ -9319,7 +9355,7 @@ msgstr ""
 msgid "This course has no chapters and cannot enter the classroom"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:334
+#: js/src/pages/admin/Courses/Edit/index.tsx:339
 msgid "This course has no chapters yet, the classroom is unavailable."
 msgstr ""
 
@@ -9390,7 +9426,7 @@ msgstr ""
 msgid "Time interval"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:238
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:270
 msgid "to further adjust course access and viewing duration"
 msgstr ""
 
@@ -9548,7 +9584,7 @@ msgstr ""
 msgid "Update watch time limit"
 msgstr ""
 
-#: js/src/components/chapters/Edit.tsx:162
+#: js/src/components/chapters/Edit.tsx:186
 msgid "Upload course content"
 msgstr ""
 
@@ -9560,7 +9596,7 @@ msgstr ""
 msgid "Upload CSV file (please backup database first)"
 msgstr ""
 
-#: js/src/components/chapters/Edit.tsx:140
+#: js/src/components/chapters/Edit.tsx:164
 msgid "URL slug"
 msgstr ""
 
@@ -9641,7 +9677,7 @@ msgstr ""
 msgid "View details"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:358
+#: js/src/pages/admin/Courses/Edit/index.tsx:363
 msgid "View Sales Page"
 msgstr ""
 
