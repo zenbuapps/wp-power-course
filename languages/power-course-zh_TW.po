@@ -2690,7 +2690,7 @@ msgid "Assignment due date"
 msgstr "作業截止時間"
 
 #: inc/classes/PowerEmail/Resources/Email/Replace/Chapter.php:36
-#: js/src/components/chapters/Edit.tsx:136
+#: js/src/components/chapters/Edit.tsx:160
 msgid "Chapter name"
 msgstr "章節名稱"
 
@@ -4638,7 +4638,7 @@ msgid "Course start time"
 msgstr "課程開始時間"
 
 #: inc/templates/pages/course-product/body.php:94
-#: js/src/components/chapters/Edit.tsx:166
+#: js/src/components/chapters/Edit.tsx:190
 #: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:213
 msgid "Course duration"
 msgstr "課程時長"
@@ -4760,11 +4760,11 @@ msgstr "這通常代表外掛被換成了 GitHub 原始碼壓縮檔，而不是�
 msgid "Download the release package"
 msgstr "下載 release 打包檔"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:224
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:256
 msgid ": By default, the course access duration will be tied to the subscription product in this bundle. Please make sure the access duration is already saved"
 msgstr "：預設情況下，課程的存取期間將會跟隨此銷售方案中的訂閱商品。請確認存取期間已儲存"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:217
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:249
 msgid ": You may leave this course unlinked. If this course is not linked, course access will not be granted automatically, and it can be used as an add-on product"
 msgstr "：您可以選擇不連結此課程。若此課程未連結，將不會自動授予課程存取權，可作為附加商品使用"
 
@@ -4988,7 +4988,7 @@ msgstr "實際學員人數 + "
 
 #: js/src/components/course/SortableChapters/AddChapters/index.tsx:60
 #: js/src/components/user/ContactRemarks/index.tsx:190
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:129
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:163
 #: js/src/pages/admin/Courses/Edit/tabs/CourseQA/index.tsx:55
 msgid "Add"
 msgstr "新增"
@@ -4997,6 +4997,14 @@ msgstr "新增"
 #. %s: 勾選人數
 msgid "Add %s students to this course"
 msgstr "加入 %s 名學員到本課程"
+
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:232
+msgid "Add a bundle first"
+msgstr "先新增銷售方案"
+
+#: js/src/components/course/SortableChapters/index.tsx:329
+msgid "Add a chapter first"
+msgstr "先新增章節"
 
 #: js/src/pages/admin/AccessPasses/Create/index.tsx:70
 #: js/src/pages/admin/AccessPasses/List/index.tsx:147
@@ -5322,7 +5330,7 @@ msgstr "基本資料"
 msgid "Batch actions"
 msgstr "批次操作"
 
-#: js/src/components/course/SortableChapters/index.tsx:338
+#: js/src/components/course/SortableChapters/index.tsx:379
 msgid "Batch delete"
 msgstr "批次刪除"
 
@@ -5384,7 +5392,7 @@ msgid "Brand"
 msgstr "品牌"
 
 #: js/src/components/product/ProductType/index.tsx:88
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:100
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:109
 #: js/src/pages/admin/Shortcodes/Cart/Bundle.tsx:68
 msgid "Bundle"
 msgstr "銷售方案"
@@ -5393,7 +5401,7 @@ msgstr "銷售方案"
 msgid "Bundle added"
 msgstr "銷售方案已新增"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:216
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:248
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/utils/index.tsx:11
 msgid "Bundle deal"
 msgstr "銷售方案優惠"
@@ -5447,11 +5455,11 @@ msgstr "銷售方案類型顯示文字"
 msgid "Bundles"
 msgstr "銷售方案"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:230
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:262
 msgid "Bundles are products themselves. You can go to"
 msgstr "銷售方案本身就是商品。您可以前往"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:183
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:207
 msgid "Bundles are saved separately. Remember to save after editing"
 msgstr "銷售方案是分開儲存的，編輯後請記得儲存"
 
@@ -5529,6 +5537,10 @@ msgstr "直接修改密碼"
 msgid "Changes here take effect immediately, no save required"
 msgstr "此處變更會立即生效，無須儲存"
 
+#: js/src/components/general/EditPanelClose/index.tsx:31
+msgid "Changes you have not saved will be lost if you close now."
+msgstr "現在關閉的話，還沒儲存的修改會消失。"
+
 #: js/src/pages/admin/Courses/Edit/index.tsx:231
 msgid "Chapter management"
 msgstr "章節管理"
@@ -5541,12 +5553,12 @@ msgstr "章節尚未解鎖"
 msgid "Chapter saved"
 msgstr "章節已儲存"
 
-#: js/src/components/course/SortableChapters/index.tsx:356
+#: js/src/components/course/SortableChapters/index.tsx:397
 #. %s: 以逗號分隔的章節 ID 列表，例如 "#12, #34"
 msgid "Chapters %s deleted successfully"
 msgstr "章節 %s 已成功刪除"
 
-#: js/src/components/chapters/Edit.tsx:97
+#: js/src/components/chapters/Edit.tsx:112
 msgid "Chapters and courses are saved separately. Please remember to save after editing."
 msgstr "章節與課程是分開儲存的，編輯後請記得儲存。"
 
@@ -5604,9 +5616,21 @@ msgstr "清除選取"
 msgid "Click \"Stream\" > your video library > \"Security\" > \"DRM\""
 msgstr "點「Stream」> 你的影片庫 >「Security」>「DRM」"
 
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:228
+msgid "Click a bundle on the left to start editing"
+msgstr "點左邊的銷售方案開始編輯"
+
+#: js/src/components/course/SortableChapters/index.tsx:325
+msgid "Click a chapter on the left to start editing"
+msgstr "點左邊的章節開始編輯"
+
 #: js/src/components/general/Upload/index.tsx:19
 msgid "Click or drag a file here to upload"
 msgstr "點擊或拖曳檔案到這裡上傳"
+
+#: js/src/components/general/EditPanelClose/index.tsx:22
+msgid "Close and return to the list"
+msgstr "關閉並回到清單"
 
 #: js/src/components/layout/layout.tsx:47
 msgid "Close menu"
@@ -5766,7 +5790,7 @@ msgstr "優惠券數量"
 msgid "Course access binding"
 msgstr "課程存取綁定"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:236
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:268
 msgid "Course Access Binding"
 msgstr "課程存取綁定"
 
@@ -5811,7 +5835,7 @@ msgstr "課程資訊"
 msgid "Course Introduction Section"
 msgstr "課程介紹區塊"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:44
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:53
 #: js/src/pages/admin/Courses/List/index.tsx:15
 #: js/src/pages/admin/Shortcodes/General/Courses.tsx:93
 #: js/src/resources/index.tsx:22
@@ -6056,6 +6080,14 @@ msgstr "確定停用此課程通行證？"
 msgid "Disabled"
 msgstr "已停用"
 
+#: js/src/components/general/EditPanelClose/index.tsx:35
+msgid "Discard changes"
+msgstr "放棄修改"
+
+#: js/src/components/general/EditPanelClose/index.tsx:30
+msgid "Discard unsaved changes?"
+msgstr "要放棄尚未儲存的修改嗎？"
+
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:131
 msgid "Discussion"
 msgstr "討論"
@@ -6085,9 +6117,9 @@ msgstr "下載 CSV 範例檔"
 msgid "Downloadable"
 msgstr "可下載"
 
-#: js/src/components/chapters/Edit.tsx:106
-#: js/src/pages/admin/Courses/Edit/index.tsx:387
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:192
+#: js/src/components/chapters/Edit.tsx:121
+#: js/src/pages/admin/Courses/Edit/index.tsx:392
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:216
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:127
 #: js/src/utils/constants.ts:20
 #: js/src/utils/functions/post.tsx:12
@@ -6163,12 +6195,12 @@ msgstr "編輯學員"
 msgid "Edit user"
 msgstr "編輯用戶"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:148
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:171
 #. %s: 銷售方案名稱
 msgid "Edit: %s"
 msgstr "編輯：%s"
 
-#: js/src/components/chapters/Edit.tsx:71
+#: js/src/components/chapters/Edit.tsx:85
 #. %s: 章節名稱
 msgid "Editing %s"
 msgstr "正在編輯 %s"
@@ -6314,7 +6346,7 @@ msgstr "預估將匯出 %s 筆紀錄，確認匯出？"
 msgid "Every"
 msgstr "每"
 
-#: js/src/components/course/SortableChapters/index.tsx:277
+#: js/src/components/course/SortableChapters/index.tsx:300
 msgid "Exceeded max depth, operation failed"
 msgstr "已超過最大層級，操作失敗"
 
@@ -6490,7 +6522,7 @@ msgstr "刪除課程通行證失敗"
 msgid "Failed to delete bundle"
 msgstr "刪除銷售方案失敗"
 
-#: js/src/components/course/SortableChapters/index.tsx:173
+#: js/src/components/course/SortableChapters/index.tsx:178
 msgid "Failed to delete chapter"
 msgstr "刪除章節失敗"
 
@@ -6593,7 +6625,7 @@ msgid "Failed to save settings"
 msgstr "儲存設定失敗"
 
 #: js/src/components/chapters/Assignments/hooks/index.ts:142
-#: js/src/components/course/SortableChapters/index.tsx:174
+#: js/src/components/course/SortableChapters/index.tsx:179
 msgid "Failed to save sort order"
 msgstr "儲存排序失敗"
 
@@ -6879,7 +6911,7 @@ msgstr "隱藏單一課程購買"
 msgid "Hide this course in the storefront listing"
 msgstr "在前台列表中隱藏此課程"
 
-#: js/src/components/course/SortableChapters/index.tsx:220
+#: js/src/components/course/SortableChapters/index.tsx:243
 msgid "Hold the ⋮⋮ handle and drag to nest it as a sub-chapter"
 msgstr "可以按住 ⋮⋮ 符號拖曳變成子母章節"
 
@@ -7045,6 +7077,10 @@ msgstr "已售出數量"
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:308
 msgid "Its expiration is tied to a real subscription, so it cannot be granted manually. Students get it by purchasing the subscription product."
 msgstr "它的到期時間綁定一張真實訂閱，因此無法手動發放；學員需購買訂閱商品才能取得。"
+
+#: js/src/components/general/EditPanelClose/index.tsx:36
+msgid "Keep editing"
+msgstr "繼續編輯"
 
 #: js/src/components/product/ProductTable/utils/index.ts:15
 msgid "Keyword"
@@ -7452,7 +7488,7 @@ msgstr "尚無公告，點擊「新增公告」發佈第一則課程動態。"
 msgid "No assignments yet"
 msgstr "尚未建立作業"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:166
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:200
 msgid "No bundles yet"
 msgstr "尚無銷售方案"
 
@@ -7546,7 +7582,7 @@ msgstr "備註已新增"
 msgid "Note deleted"
 msgstr "備註已刪除"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:212
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:244
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/index.tsx:25
 msgid "Notes"
 msgstr "備註"
@@ -7622,7 +7658,7 @@ msgstr "僅支援 video/mp4 格式的檔案"
 msgid "OO units remaining"
 msgstr "剩餘 OO 件"
 
-#: js/src/components/course/SortableChapters/index.tsx:320
+#: js/src/components/course/SortableChapters/index.tsx:361
 #: js/src/pages/admin/Emails/List/Table/DeleteButton/index.tsx:36
 msgid "Oops, something went wrong, please try again"
 msgstr "糟糕，發生錯誤，請再試一次"
@@ -7635,11 +7671,11 @@ msgstr "糟糕，發生錯誤，請再試一次"
 msgid "Open Bunny media library"
 msgstr "開啟 Bunny 媒體庫"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:327
+#: js/src/pages/admin/Courses/Edit/index.tsx:332
 msgid "Open Classic Product Editor"
 msgstr "開啟傳統商品編輯器"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:347
+#: js/src/pages/admin/Courses/Edit/index.tsx:352
 msgid "Open Classroom"
 msgstr "開啟教室"
 
@@ -7766,7 +7802,7 @@ msgstr "確定要永久刪除這則公告嗎？"
 msgid "Phone"
 msgstr "手機"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:137
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:160
 msgid "Please check if any fields are incomplete"
 msgstr "請檢查是否有欄位未填寫完整"
 
@@ -7857,7 +7893,7 @@ msgstr "請至少選擇一個分類或標籤"
 msgid "Please select at least one course"
 msgstr "請至少選擇一門課程"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:85
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:106
 msgid "Please select at least one product"
 msgstr "請至少選擇一項商品"
 
@@ -7912,7 +7948,7 @@ msgstr "防止您的課程講義被外流"
 msgid "Prevent your hard-recorded videos from being pirated"
 msgstr "防止您辛苦錄製的影片被盜用"
 
-#: js/src/components/chapters/Edit.tsx:120
+#: js/src/components/chapters/Edit.tsx:136
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:208
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:209
 msgid "Preview"
@@ -8021,7 +8057,7 @@ msgstr "進度"
 msgid "Public (everyone)"
 msgstr "公開（所有人）"
 
-#: js/src/components/chapters/Edit.tsx:105
+#: js/src/components/chapters/Edit.tsx:120
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:232
 msgid "Publish"
 msgstr "發布"
@@ -8040,8 +8076,8 @@ msgstr "發佈起始時間"
 msgid "Publish Time"
 msgstr "發布時間"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:386
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:191
+#: js/src/pages/admin/Courses/Edit/index.tsx:391
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:215
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:120
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:126
 #: js/src/utils/constants.ts:18
@@ -8308,7 +8344,7 @@ msgstr "銷售量（前 80%）"
 #: js/src/components/user/StudentEditModal/index.tsx:223
 #: js/src/hooks/useUserFormDrawer.tsx:171
 #: js/src/pages/admin/AccessPasses/Edit/index.tsx:123
-#: js/src/pages/admin/Courses/Edit/index.tsx:364
+#: js/src/pages/admin/Courses/Edit/index.tsx:369
 #: js/src/pages/admin/Settings/index.tsx:127
 #: js/src/pages/admin/Teachers/Edit/index.tsx:96
 msgid "Save"
@@ -8318,11 +8354,11 @@ msgstr "儲存"
 msgid "Save as draft"
 msgstr "儲存為草稿"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:171
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:195
 msgid "Save bundle"
 msgstr "儲存銷售方案"
 
-#: js/src/components/chapters/Edit.tsx:80
+#: js/src/components/chapters/Edit.tsx:95
 msgid "Save chapter"
 msgstr "儲存章節"
 
@@ -8340,7 +8376,7 @@ msgid "Saved successfully"
 msgstr "儲存成功"
 
 #: js/src/components/chapters/Assignments/hooks/index.ts:132
-#: js/src/components/course/SortableChapters/index.tsx:158
+#: js/src/components/course/SortableChapters/index.tsx:163
 msgid "Saving sort order..."
 msgstr "儲存排序中..."
 
@@ -8587,7 +8623,7 @@ msgstr "顯示授予該用戶的所有課程"
 msgid "Show chapters"
 msgstr "顯示章節"
 
-#: js/src/components/chapters/Edit.tsx:174
+#: js/src/components/chapters/Edit.tsx:198
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:333
 msgid "Show comments"
 msgstr "顯示留言"
@@ -8719,12 +8755,12 @@ msgstr "排序方式"
 msgid "Sort order"
 msgstr "排序順序"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:155
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:189
 msgid "Sort order saved"
 msgstr "已儲存排序"
 
 #: js/src/components/chapters/Assignments/hooks/index.ts:149
-#: js/src/components/course/SortableChapters/index.tsx:183
+#: js/src/components/course/SortableChapters/index.tsx:188
 msgid "Sort order saved successfully"
 msgstr "排序順序已成功儲存"
 
@@ -8875,7 +8911,7 @@ msgid "Submitted at"
 msgstr "繳交時間"
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:236
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:223
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:255
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/utils/index.tsx:25
 msgid "Subscription"
 msgstr "訂閱"
@@ -9002,7 +9038,7 @@ msgstr "此章節尚未解鎖"
 msgid "This course has no chapters and cannot enter the classroom"
 msgstr "此課程沒有任何章節，無法進入教室"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:334
+#: js/src/pages/admin/Courses/Edit/index.tsx:339
 msgid "This course has no chapters yet, the classroom is unavailable."
 msgstr "此課程尚無章節，無法進入教室。"
 
@@ -9061,7 +9097,7 @@ msgstr "此 Token 專為 Power Course MCP 設計，不需使用 WordPress 應用
 msgid "Time interval"
 msgstr "時間間隔"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:238
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:270
 msgid "to further adjust course access and viewing duration"
 msgstr "進一步調整課程觀看權限與觀看時長"
 
@@ -9213,7 +9249,7 @@ msgstr "直到取消為止"
 msgid "Update watch time limit"
 msgstr "更新觀看時間限制"
 
-#: js/src/components/chapters/Edit.tsx:162
+#: js/src/components/chapters/Edit.tsx:186
 msgid "Upload course content"
 msgstr "上傳課程內容"
 
@@ -9225,7 +9261,7 @@ msgstr "上傳 CSV 檔案"
 msgid "Upload CSV file (please backup database first)"
 msgstr "上傳 CSV 檔案（請先備份資料庫）"
 
-#: js/src/components/chapters/Edit.tsx:140
+#: js/src/components/chapters/Edit.tsx:164
 msgid "URL slug"
 msgstr "URL slug"
 
@@ -9304,7 +9340,7 @@ msgstr "查看銷售方案"
 msgid "View details"
 msgstr "查看詳情"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:358
+#: js/src/pages/admin/Courses/Edit/index.tsx:363
 msgid "View Sales Page"
 msgstr "查看銷售頁"
 

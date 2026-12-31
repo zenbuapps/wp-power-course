@@ -3,17 +3,24 @@ import { Edit, useForm } from '@refinedev/antd'
 import { __, sprintf } from '@wordpress/i18n'
 import { Form, Input, Switch, Space, Button, Typography } from 'antd'
 import { toFormData, CopyText } from 'antd-toolkit'
-import { memo, useEffect } from 'react'
+import { memo, useEffect, useState } from 'react'
 
 import { ChapterAssignments } from '@/components/chapters/Assignments'
 import { EditorDrawer } from '@/components/editor/EditorDrawer'
 import { VideoInput, VideoLength, FiSwitch } from '@/components/formItem'
+import { EditPanelClose } from '@/components/general'
 import { TChapterRecord } from '@/pages/admin/Courses/List/types'
 
 const { Item } = Form
 const { Text } = Typography
 
-const ChapterEditComponent = ({ record }: { record: TChapterRecord }) => {
+type TChapterEditProps = {
+	record: TChapterRecord
+	/** 關閉編輯面板（單欄時才看得到關閉鈕，#466） */
+	onClose: () => void
+}
+
+const ChapterEditComponent = ({ record, onClose }: TChapterEditProps) => {
 	const { id, name, permalink, slug, editor: initEditor } = record
 
 	// 初始化資料
@@ -34,6 +41,9 @@ const ChapterEditComponent = ({ record }: { record: TChapterRecord }) => {
 	const watchStatus = Form.useWatch(['status'], form)
 	const watchSlug = Form.useWatch(['slug'], form)
 
+	// 有沒有還沒儲存的修改，關閉面板前用來決定要不要確認
+	const [isDirty, setIsDirty] = useState(false)
+
 	useEffect(() => {
 		form.setFieldsValue(record)
 	}, [record])
@@ -46,6 +56,10 @@ const ChapterEditComponent = ({ record }: { record: TChapterRecord }) => {
 		// @ts-ignore -- 刻意解構後不使用，僅用於從 rest 排除
 		const { description, short_description, ...rest } = values
 		onFinish(toFormData(rest))
+			.then(() => setIsDirty(false))
+			.catch(() => {
+				// 儲存失敗的通知已由 Refine 顯示
+			})
 	}
 
 	// 將 permalink 找出 slug 以外的剩餘字串
@@ -73,6 +87,7 @@ const ChapterEditComponent = ({ record }: { record: TChapterRecord }) => {
 						)}
 					</Text>
 					<span className="text-gray-400 text-xs shrink-0">#{id}</span>
+					<EditPanelClose isDirty={isDirty} onClose={onClose} />
 				</div>
 			}
 			saveButtonProps={{
@@ -107,6 +122,7 @@ const ChapterEditComponent = ({ record }: { record: TChapterRecord }) => {
 							value={watchStatus === 'publish'}
 							onChange={(checked) => {
 								form.setFieldValue(['status'], checked ? 'publish' : 'draft')
+								setIsDirty(true)
 							}}
 						/>
 						<Space.Compact>
@@ -132,7 +148,15 @@ const ChapterEditComponent = ({ record }: { record: TChapterRecord }) => {
 				},
 			}}
 		>
-			<Form {...formProps} onFinish={handleOnFinish} layout="vertical">
+			<Form
+				{...formProps}
+				onFinish={handleOnFinish}
+				onValuesChange={(changedValues, allValues) => {
+					formProps.onValuesChange?.(changedValues, allValues)
+					setIsDirty(true)
+				}}
+				layout="vertical"
+			>
 				<Item name={['name']} label={__('Chapter name', 'power-course')}>
 					<Input allowClear />
 				</Item>

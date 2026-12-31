@@ -13,10 +13,22 @@ import { __, sprintf } from '@wordpress/i18n'
 import { message, Typography } from 'antd'
 import { cn } from 'antd-toolkit'
 import { isEqual as _isEqual } from 'lodash-es'
-import { useState, useEffect, memo } from 'react'
+import {
+	useCallback,
+	useState,
+	useEffect,
+	memo,
+	Dispatch,
+	SetStateAction,
+} from 'react'
 
 import { ChapterEdit } from '@/components/chapters'
-import { FloatingBatchBar, PopconfirmDelete } from '@/components/general'
+import {
+	EditPanelPlaceholder,
+	FloatingBatchBar,
+	PopconfirmDelete,
+} from '@/components/general'
+import { useEditPanelScroll } from '@/hooks'
 import { TChapterRecord } from '@/pages/admin/Courses/List/types'
 import { getErrorNotification } from '@/utils'
 
@@ -121,16 +133,9 @@ const SortableChaptersComponent = ({
 			setOriginTree(chapterTree)
 
 			// 每次重新排序後，重新取得章節後，重新 set 選擇的章節
-			const flattenChapters = chapters.reduce((acc, c) => {
-				acc.push(c)
-				if (c?.chapters) {
-					acc.push(...c?.chapters)
-				}
-				return acc
-			}, [] as TChapterRecord[])
-
 			setSelectedChapter(
-				flattenChapters.find((c) => c.id === selectedChapter?.id) || null
+				flattenChapters(chapters).find((c) => c.id === selectedChapter?.id) ||
+					null
 			)
 
 			// Issue #426：已刪除的章節不再算進勾選，否則浮動批次列會殘留
@@ -208,6 +213,24 @@ const SortableChaptersComponent = ({
 		null
 	)
 
+	// 單欄時點章節要捲到編輯面板，關閉後回到原本的清單位置（#466）
+	const { panelRef, scrollToPanel, scrollBackToList } = useEditPanelScroll()
+
+	const handleSelectChapter = useCallback<
+		Dispatch<SetStateAction<TChapterRecord | null>>
+	>(
+		(chapter) => {
+			setSelectedChapter(chapter)
+			scrollToPanel()
+		},
+		[scrollToPanel]
+	)
+
+	const handleClosePanel = useCallback(() => {
+		setSelectedChapter(null)
+		scrollBackToList()
+	}, [scrollBackToList])
+
 	const [selectedIds, setSelectedIds] = useState<string[]>([]) // 批次刪除選中的 ids
 
 	const { mutate: deleteMany, isLoading: isDeleteManyLoading } = useDeleteMany()
@@ -258,7 +281,7 @@ const SortableChaptersComponent = ({
 							<NodeRender
 								node={node}
 								selectedChapter={selectedChapter}
-								setSelectedChapter={setSelectedChapter}
+								setSelectedChapter={handleSelectChapter}
 								selectedIds={selectedIds}
 								setSelectedIds={setSelectedIds}
 							/>
@@ -287,7 +310,25 @@ const SortableChaptersComponent = ({
 				  hidden 欄位（如 _elementor_edit_mode）殘留空值被送出。
 				*/}
 				{selectedChapter && (
-					<ChapterEdit key={selectedChapter.id} record={selectedChapter} />
+					<div ref={panelRef}>
+						<ChapterEdit
+							key={selectedChapter.id}
+							record={selectedChapter}
+							onClose={handleClosePanel}
+						/>
+					</div>
+				)}
+				{!selectedChapter && !isListLoading && (
+					<EditPanelPlaceholder
+						text={
+							chapters.length
+								? __(
+										'Click a chapter on the left to start editing',
+										'power-course'
+									)
+								: __('Add a chapter first', 'power-course')
+						}
+					/>
 				)}
 			</div>
 
@@ -356,6 +397,18 @@ function getDeletedMessage(ids: (string | number)[]) {
 		__('Chapters %s deleted successfully', 'power-course'),
 		ids.map((id) => `#${id}`).join(', ')
 	)
+}
+
+/**
+ * 遞迴攤平章節與所有子章節
+ * @param chapters 章節列表
+ * @return 含各層子章節的一維陣列
+ */
+function flattenChapters(chapters: TChapterRecord[]): TChapterRecord[] {
+	return chapters.flatMap((chapter) => [
+		chapter,
+		...flattenChapters(chapter?.chapters ?? []),
+	])
 }
 
 /**

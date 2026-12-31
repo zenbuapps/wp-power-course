@@ -2690,7 +2690,7 @@ msgid "Assignment due date"
 msgstr "課題の締め切り日時"
 
 #: inc/classes/PowerEmail/Resources/Email/Replace/Chapter.php:36
-#: js/src/components/chapters/Edit.tsx:136
+#: js/src/components/chapters/Edit.tsx:160
 msgid "Chapter name"
 msgstr "チャプター名"
 
@@ -4638,7 +4638,7 @@ msgid "Course start time"
 msgstr "コース開始時間"
 
 #: inc/templates/pages/course-product/body.php:94
-#: js/src/components/chapters/Edit.tsx:166
+#: js/src/components/chapters/Edit.tsx:190
 #: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:213
 msgid "Course duration"
 msgstr "コース時間"
@@ -4760,11 +4760,11 @@ msgstr "プラグインがリリースパッケージではなく GitHub のソ�
 msgid "Download the release package"
 msgstr "リリースパッケージをダウンロード"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:224
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:256
 msgid ": By default, the course access duration will be tied to the subscription product in this bundle. Please make sure the access duration is already saved"
 msgstr "：デフォルトでは、コースのアクセス期間はこのバンドル内のサブスクリプション商品に紐付けられます。アクセス期間がすでに保存されていることを確認してください"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:217
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:249
 msgid ": You may leave this course unlinked. If this course is not linked, course access will not be granted automatically, and it can be used as an add-on product"
 msgstr "：このコースはリンクしないままにすることもできます。リンクされていない場合、コースアクセスは自動的に付与されず、追加商品として使用できます"
 
@@ -4988,7 +4988,7 @@ msgstr "実際の受講生数 + "
 
 #: js/src/components/course/SortableChapters/AddChapters/index.tsx:60
 #: js/src/components/user/ContactRemarks/index.tsx:190
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:129
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:163
 #: js/src/pages/admin/Courses/Edit/tabs/CourseQA/index.tsx:55
 msgid "Add"
 msgstr "追加"
@@ -4997,6 +4997,14 @@ msgstr "追加"
 #. %s: 勾選人數
 msgid "Add %s students to this course"
 msgstr "%s 名の受講生をこのコースに追加"
+
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:232
+msgid "Add a bundle first"
+msgstr "先に販売プランを追加してください"
+
+#: js/src/components/course/SortableChapters/index.tsx:329
+msgid "Add a chapter first"
+msgstr "先にチャプターを追加してください"
 
 #: js/src/pages/admin/AccessPasses/Create/index.tsx:70
 #: js/src/pages/admin/AccessPasses/List/index.tsx:147
@@ -5322,7 +5330,7 @@ msgstr "基本情報"
 msgid "Batch actions"
 msgstr "一括操作"
 
-#: js/src/components/course/SortableChapters/index.tsx:338
+#: js/src/components/course/SortableChapters/index.tsx:379
 msgid "Batch delete"
 msgstr "一括削除"
 
@@ -5384,7 +5392,7 @@ msgid "Brand"
 msgstr "ブランド"
 
 #: js/src/components/product/ProductType/index.tsx:88
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:100
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:109
 #: js/src/pages/admin/Shortcodes/Cart/Bundle.tsx:68
 msgid "Bundle"
 msgstr "バンドル"
@@ -5393,7 +5401,7 @@ msgstr "バンドル"
 msgid "Bundle added"
 msgstr "バンドルを追加しました"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:216
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:248
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/utils/index.tsx:11
 msgid "Bundle deal"
 msgstr "バンドル取引"
@@ -5447,11 +5455,11 @@ msgstr "バンドルタイプ表示テキスト"
 msgid "Bundles"
 msgstr "バンドル"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:230
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:262
 msgid "Bundles are products themselves. You can go to"
 msgstr "バンドルはそれ自体が商品です。次の場所へ移動できます"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:183
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:207
 msgid "Bundles are saved separately. Remember to save after editing"
 msgstr "バンドルは別途保存されます。編集後は保存することを忘れないでください"
 
@@ -5529,6 +5537,10 @@ msgstr "パスワードを直接変更"
 msgid "Changes here take effect immediately, no save required"
 msgstr "ここでの変更はすぐに反映され、保存は不要です"
 
+#: js/src/components/general/EditPanelClose/index.tsx:31
+msgid "Changes you have not saved will be lost if you close now."
+msgstr "今閉じると、保存していない変更は失われます。"
+
 #: js/src/pages/admin/Courses/Edit/index.tsx:231
 msgid "Chapter management"
 msgstr "チャプター管理"
@@ -5541,12 +5553,12 @@ msgstr "チャプターはまだアンロックされていません"
 msgid "Chapter saved"
 msgstr "チャプターを保存しました"
 
-#: js/src/components/course/SortableChapters/index.tsx:356
+#: js/src/components/course/SortableChapters/index.tsx:397
 #. %s: 以逗號分隔的章節 ID 列表，例如 "#12, #34"
 msgid "Chapters %s deleted successfully"
 msgstr "チャプター %s が正常に削除されました"
 
-#: js/src/components/chapters/Edit.tsx:97
+#: js/src/components/chapters/Edit.tsx:112
 msgid "Chapters and courses are saved separately. Please remember to save after editing."
 msgstr "チャプターとコースは別途保存されます。編集後は保存することを忘れないでください。"
 
@@ -5604,9 +5616,21 @@ msgstr "選択をクリア"
 msgid "Click \"Stream\" > your video library > \"Security\" > \"DRM\""
 msgstr "「Stream」> 動画ライブラリ >「Security」>「DRM」をクリック"
 
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:228
+msgid "Click a bundle on the left to start editing"
+msgstr "左の販売プランをクリックして編集を開始"
+
+#: js/src/components/course/SortableChapters/index.tsx:325
+msgid "Click a chapter on the left to start editing"
+msgstr "左のチャプターをクリックして編集を開始"
+
 #: js/src/components/general/Upload/index.tsx:19
 msgid "Click or drag a file here to upload"
 msgstr "クリックまたはファイルをここにドラッグしてアップロード"
+
+#: js/src/components/general/EditPanelClose/index.tsx:22
+msgid "Close and return to the list"
+msgstr "閉じて一覧に戻る"
 
 #: js/src/components/layout/layout.tsx:47
 msgid "Close menu"
@@ -5766,7 +5790,7 @@ msgstr "クーポン数"
 msgid "Course access binding"
 msgstr "コースアクセスバインド"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:236
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:268
 msgid "Course Access Binding"
 msgstr "コースアクセスバインド"
 
@@ -5811,7 +5835,7 @@ msgstr "コース情報"
 msgid "Course Introduction Section"
 msgstr "コース紹介セクション"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:44
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:53
 #: js/src/pages/admin/Courses/List/index.tsx:15
 #: js/src/pages/admin/Shortcodes/General/Courses.tsx:93
 #: js/src/resources/index.tsx:22
@@ -6056,6 +6080,14 @@ msgstr "このアクセスパスを無効化しますか？"
 msgid "Disabled"
 msgstr "無効"
 
+#: js/src/components/general/EditPanelClose/index.tsx:35
+msgid "Discard changes"
+msgstr "変更を破棄"
+
+#: js/src/components/general/EditPanelClose/index.tsx:30
+msgid "Discard unsaved changes?"
+msgstr "未保存の変更を破棄しますか？"
+
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:131
 msgid "Discussion"
 msgstr "ディスカッション"
@@ -6085,9 +6117,9 @@ msgstr "サンプルCSVファイルをダウンロード"
 msgid "Downloadable"
 msgstr "ダウンロード可能"
 
-#: js/src/components/chapters/Edit.tsx:106
-#: js/src/pages/admin/Courses/Edit/index.tsx:387
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:192
+#: js/src/components/chapters/Edit.tsx:121
+#: js/src/pages/admin/Courses/Edit/index.tsx:392
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:216
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:127
 #: js/src/utils/constants.ts:20
 #: js/src/utils/functions/post.tsx:12
@@ -6163,12 +6195,12 @@ msgstr ""
 msgid "Edit user"
 msgstr "ユーザーを編集"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:148
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:171
 #. %s: 銷售方案名稱
 msgid "Edit: %s"
 msgstr "編集： %s"
 
-#: js/src/components/chapters/Edit.tsx:71
+#: js/src/components/chapters/Edit.tsx:85
 #. %s: 章節名稱
 msgid "Editing %s"
 msgstr "%s を編集中"
@@ -6314,7 +6346,7 @@ msgstr "エクスポート予定のレコード数は約 %s 件です。エク�
 msgid "Every"
 msgstr "毎"
 
-#: js/src/components/course/SortableChapters/index.tsx:277
+#: js/src/components/course/SortableChapters/index.tsx:300
 msgid "Exceeded max depth, operation failed"
 msgstr "最大深度を超えました、操作に失敗しました"
 
@@ -6490,7 +6522,7 @@ msgstr "アクセスパスの削除に失敗しました"
 msgid "Failed to delete bundle"
 msgstr "バンドルの削除に失敗しました"
 
-#: js/src/components/course/SortableChapters/index.tsx:173
+#: js/src/components/course/SortableChapters/index.tsx:178
 msgid "Failed to delete chapter"
 msgstr "チャプターの削除に失敗しました"
 
@@ -6593,7 +6625,7 @@ msgid "Failed to save settings"
 msgstr "設定の保存に失敗しました"
 
 #: js/src/components/chapters/Assignments/hooks/index.ts:142
-#: js/src/components/course/SortableChapters/index.tsx:174
+#: js/src/components/course/SortableChapters/index.tsx:179
 msgid "Failed to save sort order"
 msgstr "並び順の保存に失敗しました"
 
@@ -6879,7 +6911,7 @@ msgstr "単一コース購入を非表示"
 msgid "Hide this course in the storefront listing"
 msgstr "ストアフロントの一覧でこのコースを非表示にする"
 
-#: js/src/components/course/SortableChapters/index.tsx:220
+#: js/src/components/course/SortableChapters/index.tsx:243
 msgid "Hold the ⋮⋮ handle and drag to nest it as a sub-chapter"
 msgstr "⋮⋮ 記号を押したままドラッグするとサブチャプターになります"
 
@@ -7045,6 +7077,10 @@ msgstr "販売数"
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:308
 msgid "Its expiration is tied to a real subscription, so it cannot be granted manually. Students get it by purchasing the subscription product."
 msgstr "有効期限が実際のサブスクリプションに紐づくため、手動では付与できません。受講者はサブスクリプション商品を購入して取得します。"
+
+#: js/src/components/general/EditPanelClose/index.tsx:36
+msgid "Keep editing"
+msgstr "編集を続ける"
 
 #: js/src/components/product/ProductTable/utils/index.ts:15
 msgid "Keyword"
@@ -7452,7 +7488,7 @@ msgstr ""
 msgid "No assignments yet"
 msgstr "課題はまだありません"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:166
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:200
 msgid "No bundles yet"
 msgstr "バンドルがまだありません"
 
@@ -7546,7 +7582,7 @@ msgstr "メモを追加しました"
 msgid "Note deleted"
 msgstr "メモを削除しました"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:212
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:244
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/index.tsx:25
 msgid "Notes"
 msgstr "メモ"
@@ -7622,7 +7658,7 @@ msgstr "video/mp4 形式のファイルのみ対応しています"
 msgid "OO units remaining"
 msgstr "残りOO個"
 
-#: js/src/components/course/SortableChapters/index.tsx:320
+#: js/src/components/course/SortableChapters/index.tsx:361
 #: js/src/pages/admin/Emails/List/Table/DeleteButton/index.tsx:36
 msgid "Oops, something went wrong, please try again"
 msgstr "エラーが発生しました。もう一度お試しください"
@@ -7635,11 +7671,11 @@ msgstr "エラーが発生しました。もう一度お試しください"
 msgid "Open Bunny media library"
 msgstr "Bunnyメディアライブラリを開く"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:327
+#: js/src/pages/admin/Courses/Edit/index.tsx:332
 msgid "Open Classic Product Editor"
 msgstr "クラシック商品エディタを開く"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:347
+#: js/src/pages/admin/Courses/Edit/index.tsx:352
 msgid "Open Classroom"
 msgstr "教室を開く"
 
@@ -7766,7 +7802,7 @@ msgstr ""
 msgid "Phone"
 msgstr "電話番号"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:137
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:160
 msgid "Please check if any fields are incomplete"
 msgstr "未入力の項目がないかご確認ください"
 
@@ -7857,7 +7893,7 @@ msgstr "カテゴリーまたはタグを少なくとも1つ選択してくだ�
 msgid "Please select at least one course"
 msgstr "コースを少なくとも1つ選択してください"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:85
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:106
 msgid "Please select at least one product"
 msgstr "少なくとも1つの商品を選択してください"
 
@@ -7912,7 +7948,7 @@ msgstr "コース教材の流出を防ぐ"
 msgid "Prevent your hard-recorded videos from being pirated"
 msgstr "録画済み動画の海賊版を防止します"
 
-#: js/src/components/chapters/Edit.tsx:120
+#: js/src/components/chapters/Edit.tsx:136
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:208
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:209
 msgid "Preview"
@@ -8021,7 +8057,7 @@ msgstr ""
 msgid "Public (everyone)"
 msgstr ""
 
-#: js/src/components/chapters/Edit.tsx:105
+#: js/src/components/chapters/Edit.tsx:120
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:232
 msgid "Publish"
 msgstr "公開"
@@ -8040,8 +8076,8 @@ msgstr ""
 msgid "Publish Time"
 msgstr "公開時刻"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:386
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:191
+#: js/src/pages/admin/Courses/Edit/index.tsx:391
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:215
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:120
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:126
 #: js/src/utils/constants.ts:18
@@ -8308,7 +8344,7 @@ msgstr "販売数（上位80%）"
 #: js/src/components/user/StudentEditModal/index.tsx:223
 #: js/src/hooks/useUserFormDrawer.tsx:171
 #: js/src/pages/admin/AccessPasses/Edit/index.tsx:123
-#: js/src/pages/admin/Courses/Edit/index.tsx:364
+#: js/src/pages/admin/Courses/Edit/index.tsx:369
 #: js/src/pages/admin/Settings/index.tsx:127
 #: js/src/pages/admin/Teachers/Edit/index.tsx:96
 msgid "Save"
@@ -8318,11 +8354,11 @@ msgstr "保存"
 msgid "Save as draft"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:171
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:195
 msgid "Save bundle"
 msgstr "バンドルを保存"
 
-#: js/src/components/chapters/Edit.tsx:80
+#: js/src/components/chapters/Edit.tsx:95
 msgid "Save chapter"
 msgstr "チャプターを保存"
 
@@ -8340,7 +8376,7 @@ msgid "Saved successfully"
 msgstr "保存しました"
 
 #: js/src/components/chapters/Assignments/hooks/index.ts:132
-#: js/src/components/course/SortableChapters/index.tsx:158
+#: js/src/components/course/SortableChapters/index.tsx:163
 msgid "Saving sort order..."
 msgstr "並び順を保存中..."
 
@@ -8587,7 +8623,7 @@ msgstr "ユーザーに付与されたすべてのコースを表示"
 msgid "Show chapters"
 msgstr "チャプターを表示"
 
-#: js/src/components/chapters/Edit.tsx:174
+#: js/src/components/chapters/Edit.tsx:198
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:333
 msgid "Show comments"
 msgstr "コメントを表示"
@@ -8719,12 +8755,12 @@ msgstr "並び替え"
 msgid "Sort order"
 msgstr "並び順"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:155
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:189
 msgid "Sort order saved"
 msgstr "並び順を保存しました"
 
 #: js/src/components/chapters/Assignments/hooks/index.ts:149
-#: js/src/components/course/SortableChapters/index.tsx:183
+#: js/src/components/course/SortableChapters/index.tsx:188
 msgid "Sort order saved successfully"
 msgstr "並び順を保存しました"
 
@@ -8875,7 +8911,7 @@ msgid "Submitted at"
 msgstr "提出日時"
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:236
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:223
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:255
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/utils/index.tsx:25
 msgid "Subscription"
 msgstr "サブスクリプション"
@@ -9002,7 +9038,7 @@ msgstr "このチャプターはまだ解放されていません"
 msgid "This course has no chapters and cannot enter the classroom"
 msgstr "このコースにはチャプターがないため、教室に入れません"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:334
+#: js/src/pages/admin/Courses/Edit/index.tsx:339
 msgid "This course has no chapters yet, the classroom is unavailable."
 msgstr "このコースにはまだチャプターがないため、教室は利用できません。"
 
@@ -9061,7 +9097,7 @@ msgstr ""
 msgid "Time interval"
 msgstr "時間間隔"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:238
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:270
 msgid "to further adjust course access and viewing duration"
 msgstr "コースのアクセス権と視聴期間をさらに調整するには"
 
@@ -9213,7 +9249,7 @@ msgstr "キャンセルされるまで"
 msgid "Update watch time limit"
 msgstr "視聴時間制限を更新"
 
-#: js/src/components/chapters/Edit.tsx:162
+#: js/src/components/chapters/Edit.tsx:186
 msgid "Upload course content"
 msgstr "コースコンテンツをアップロード"
 
@@ -9225,7 +9261,7 @@ msgstr "CSV ファイルをアップロード"
 msgid "Upload CSV file (please backup database first)"
 msgstr "CSV ファイルをアップロード（先にデータベースをバックアップしてください）"
 
-#: js/src/components/chapters/Edit.tsx:140
+#: js/src/components/chapters/Edit.tsx:164
 msgid "URL slug"
 msgstr "URL スラッグ"
 
@@ -9304,7 +9340,7 @@ msgstr "バンドルを表示"
 msgid "View details"
 msgstr "詳細を見る"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:358
+#: js/src/pages/admin/Courses/Edit/index.tsx:363
 msgid "View Sales Page"
 msgstr "セールスページを表示"
 

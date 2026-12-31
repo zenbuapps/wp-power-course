@@ -10,7 +10,7 @@ import {
 	FormProps,
 	Space,
 } from 'antd'
-import { formatDateRangeData } from 'antd-toolkit'
+import { cn, formatDateRangeData } from 'antd-toolkit'
 import { TImage } from 'antd-toolkit/wp'
 import { memo, useMemo, useState } from 'react'
 
@@ -280,7 +280,12 @@ export const CoursesEdit = () => {
 		].includes(activeKey) && !isExternal
 
 	return (
-		<div className="sticky-card-actions sticky-tabs-nav" style={stickyTopStyle}>
+		<div
+			className={cn('sticky-card-actions sticky-tabs-nav', {
+				'pc-course-edit--no-footer': disableSaveButton,
+			})}
+			style={stickyTopStyle}
+		>
 			<ParseDataContext.Provider value={parseData}>
 				<RecordContext.Provider value={record}>
 					<Edit
@@ -393,6 +398,8 @@ export const CoursesEdit = () => {
 								</>
 							)
 						}
+						// Issue #478：沒有按鈕的頁籤連底部列一起拿掉，否則會留一條空白列蓋住清單
+						contentProps={disableSaveButton ? { actions: [] } : undefined}
 						isLoading={query?.isLoading}
 					>
 						<Tabs

@@ -7,8 +7,9 @@ import { toFormData, formatDateRangeData } from 'antd-toolkit'
 import { Dayjs } from 'dayjs'
 import { Provider, useAtom, useSetAtom, useAtomValue } from 'jotai'
 import { useHydrateAtoms } from 'jotai/utils'
-import { memo, useEffect } from 'react'
+import { memo, useEffect, useState } from 'react'
 
+import { EditPanelClose } from '@/components/general'
 import { TBundleProductRecord } from '@/components/product/ProductTable/types'
 import { TCourseRecord } from '@/pages/admin/Courses/List/types'
 
@@ -21,13 +22,14 @@ import {
 } from './atom'
 import BundleForm from './BundleForm'
 
-const EditBundleComponent = ({
-	record,
-	course,
-}: {
+type TEditBundleProps = {
 	record: TBundleProductRecord
 	course: TCourseRecord
-}) => {
+	/** 關閉編輯面板（單欄時才看得到關閉鈕，#466） */
+	onClose: () => void
+}
+
+const EditBundleComponent = ({ record, course, onClose }: TEditBundleProps) => {
 	// Issue #309: 首次 render 就以當前方案 / 課程初始化 store，避免第一次 render 讀到空值或舊值
 	useHydrateAtoms([
 		[courseAtom, course],
@@ -59,6 +61,25 @@ const EditBundleComponent = ({
 		})
 
 	const watchStatus = Form.useWatch(['status'], form)
+
+	// 有沒有還沒儲存的修改，關閉面板前用來決定要不要確認。
+	// 商品清單與數量存在 jotai，不會觸發 onValuesChange，另外跟初始化完成時的內容比對
+	const [isFormDirty, setIsFormDirty] = useState(false)
+	const productsKey = JSON.stringify([
+		selectedProducts.map(({ id: productId }) => String(productId)),
+		quantities,
+	])
+	const [savedProductsKey, setSavedProductsKey] = useState<string | null>(null)
+	useEffect(() => {
+		if (isProductsInitialized) {
+			setSavedProductsKey(productsKey)
+		}
+		// 只在初始化完成時記一次，之後由儲存成功更新
+		// eslint-disable-next-line react-hooks/exhaustive-deps
+	}, [isProductsInitialized])
+	const isDirty =
+		isFormDirty ||
+		(savedProductsKey !== null && savedProductsKey !== productsKey)
 
 	useEffect(() => {
 		form.setFieldsValue(record)
@@ -119,6 +140,8 @@ const EditBundleComponent = ({
 				// 儲存後若後端回傳 schedule_notice（設定過去時間立即上/下線），顯示提示
 				onFinish(toFormData(formattedValues))
 					.then((response) => {
+						setSavedProductsKey(productsKey)
+						setIsFormDirty(false)
 						const scheduleNotice = (
 							response as
 								| { data?: { schedule_notice?: string | null } }
@@ -164,6 +187,7 @@ const EditBundleComponent = ({
 						{editTitle}
 					</span>
 					<span className="ml-1 shrink-0 text-gray-400 text-xs">#{id}</span>
+					<EditPanelClose isDirty={isDirty} onClose={onClose} />
 				</div>
 			}
 			saveButtonProps={{
@@ -193,6 +217,7 @@ const EditBundleComponent = ({
 						value={watchStatus === 'publish'}
 						onChange={(checked) => {
 							form.setFieldValue(['status'], checked ? 'publish' : 'draft')
+							setIsFormDirty(true)
 						}}
 					/>
 					{defaultButtons}
@@ -206,7 +231,14 @@ const EditBundleComponent = ({
 				},
 			}}
 		>
-			<Form {...formProps} layout="vertical">
+			<Form
+				{...formProps}
+				onValuesChange={(changedValues, allValues) => {
+					formProps.onValuesChange?.(changedValues, allValues)
+					setIsFormDirty(true)
+				}}
+				layout="vertical"
+			>
 				<Alert
 					className="mb-4"
 					message={__('Notes', 'power-course')}
@@ -252,10 +284,7 @@ const EditBundleComponent = ({
 	)
 }
 
-const EditBundleWithStore = (props: {
-	record: TBundleProductRecord
-	course: TCourseRecord
-}) => (
+const EditBundleWithStore = (props: TEditBundleProps) => (
 	// Issue #309: 每個方案編輯器各自一個 jotai store（呼叫端以方案 id 作為 key remount），
 	// 切換方案或課程時整組狀態隨之丟棄，不會殘留上一筆方案的商品清單與數量
 	<Provider>
