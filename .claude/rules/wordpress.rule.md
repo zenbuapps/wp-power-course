@@ -350,6 +350,7 @@ submitted_at），不是新增版本，且會把 `status` 重置為 `pending` �
 - **欄位白名單**：只收 `comment_post_ID`、`comment_content`、`comment_type`（`comment|review`）、`comment_parent`、`rating`（僅 review，1–5）、訪客的 `comment_author` / `comment_author_email`。**禁止**再用 `WP::separator()` 把整包 body 拆成欄位 + meta——那會讓訪客寫入 `comment_approved`、`comment_date`、任意 comment meta
 - **必須走 `wp_new_comment( wp_slash( $data ), true )`，禁止 `wp_insert_comment()`**：後者預設 `approved = 1`，會跳過「設定 → 討論」的人工審核、黑名單、灌水間隔、重複留言檢查與 Akismet
 - **審核開關** `Settings::comment_moderation`（`yes` 預設 / `no`）：`yes` = 跟隨 WordPress 討論設定；`no` = 以 `pre_comment_approved` filter（`PHP_INT_MAX`，用完即移除）只把「待審」改成「核准」，spam / trash / WP_Error 原樣保留
+  - `migration_settings()` 每次更新都會跑，且會刪除和設定鍵同名的獨立選項。`comment_moderation` 和 WordPress 核心選項同名，列在 `Compatibility::MIGRATION_EXCLUDED_SETTINGS` 完全略過（Issue #510）；**新增 Settings 屬性時，鍵名不可和核心或其他外掛的選項相同**，無法避免就要加進這個清單
 - 未發佈商品只有可編輯者或已開通學員能留言；`comment_parent` 必須屬於同一商品，非管理者只能回覆已核准留言
 - 回應：非核准（含 spam / trash）一律回 200 + `data.status = 'unapproved'` +「等待審核」，不透露被判為垃圾
 - **GET 是公開端點**：非 `manage_woocommerce` / `moderate_comments` 者只接受 `number / paged / post_id / type / hierarchical`，`status` 強制 `approve`，否則訪客帶 `status=hold` 就能看到待審留言
