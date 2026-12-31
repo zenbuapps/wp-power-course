@@ -4069,29 +4069,29 @@ msgstr "このコースはすでにレビュー済みのため、再度レビュ
 msgid "Enroll now"
 msgstr "今すぐ申し込む"
 
-#: inc/classes/Utils/Course.php:698
+#: inc/classes/Utils/Course.php:732
 #. translators: %s: 訂閱編號
 #, php-format
 msgid "Subscription #%s has expired"
 msgstr "サブスクリプション #%s は期限切れです"
 
-#: inc/classes/Utils/Course.php:703
+#: inc/classes/Utils/Course.php:737
 #. translators: %s: 訂閱編號
 #, php-format
 msgid "Follows subscription #%s"
 msgstr "サブスクリプション #%s に従う"
 
-#: inc/classes/Utils/Course.php:711
+#: inc/classes/Utils/Course.php:745
 #. translators: %s: 到期時間
 #, php-format
 msgid "Your course access expired on %s"
 msgstr "コースへのアクセス権は %s に期限切れになりました"
 
-#: inc/classes/Utils/Course.php:717
+#: inc/classes/Utils/Course.php:751
 msgid "No expiration"
 msgstr "期限なし"
 
-#: inc/classes/Utils/Course.php:722
+#: inc/classes/Utils/Course.php:756
 #: js/src/components/product/ProductBoundCourses/index.tsx:45
 #. translators: %s: 到期時間
 #. %s: 到期時間（YYYY/MM/DD HH:mm）
@@ -4099,16 +4099,16 @@ msgstr "期限なし"
 msgid "Until %s"
 msgstr "%s まで"
 
-#: inc/classes/Utils/Course.php:745
+#: inc/classes/Utils/Course.php:779
 msgid "Not purchased"
 msgstr "未購入"
 
-#: inc/classes/Utils/Course.php:752
+#: inc/classes/Utils/Course.php:786
 #: inc/templates/pages/my-account/index.php:19
 msgid "Not started"
 msgstr "未開始"
 
-#: inc/classes/Utils/Course.php:759
+#: inc/classes/Utils/Course.php:793
 #: inc/templates/components/card/access-pass.php:48
 #: inc/templates/components/card/access-pass.php:81
 #: js/src/components/general/WatchStatusTag/index.tsx:29
@@ -4117,7 +4117,7 @@ msgstr "未開始"
 msgid "Expired"
 msgstr "期限切れ"
 
-#: inc/classes/Utils/Course.php:765
+#: inc/classes/Utils/Course.php:799
 msgid "Available"
 msgstr "利用可能"
 
@@ -4451,8 +4451,8 @@ msgid "%s sold"
 msgstr "%s 売れました"
 
 #: inc/templates/components/typography/paragraph/expandable.php:27
-#: inc/templates/pages/course-product/announcement.php:120
-#: inc/assets/src/events/announcementToggle.ts:87
+#: inc/templates/pages/course-product/announcement.php:125
+#: inc/assets/src/events/announcementToggle.ts:92
 msgid "Expand content"
 msgstr "コンテンツを展開"
 
@@ -4537,8 +4537,8 @@ msgid "Confirm purchase"
 msgstr "購入を確認"
 
 #: inc/templates/course-product-entry.php:101
-#: inc/templates/pages/classroom/body.php:202
-#: inc/templates/pages/classroom/body.php:203
+#: inc/templates/pages/classroom/body.php:211
+#: inc/templates/pages/classroom/body.php:212
 #: inc/assets/src/events/linearViewing.ts:77
 msgid "Close"
 msgstr "閉じる"
@@ -4561,7 +4561,7 @@ msgstr "メニュー"
 msgid "Admin preview mode"
 msgstr "管理者プレビューモード"
 
-#: inc/templates/pages/classroom/body.php:177
+#: inc/templates/pages/classroom/body.php:186
 #. translators: 1: 最後修改時間
 #, php-format
 msgid "Last modified: %1$s"
@@ -5612,7 +5612,7 @@ msgstr "クリックまたはファイルをここにドラッグしてアップ
 msgid "Close menu"
 msgstr "メニューを閉じる"
 
-#: inc/assets/src/events/announcementToggle.ts:86
+#: inc/assets/src/events/announcementToggle.ts:91
 #: inc/assets/src/events/toggleContent.ts:19
 msgid "Collapse"
 msgstr "折りたたむ"
