@@ -19,6 +19,16 @@ final class Compatibility {
 
 	const AS_COMPATIBILITY_ACTION = 'pc_compatibility_action_scheduler';
 
+	/**
+	 * 不處理的設定：migration_settings() 會略過（Issue #510）
+	 *
+	 * 設定搬移每次更新都會執行，並且會刪除和設定同名的獨立選項。
+	 * comment_moderation 是 1.8.17 才新增的設定，沒有舊選項要搬，而且和 WordPress 核心選項
+	 * 「設定 → 討論 → 留言必須經過人工審核」同名，處理它會清掉站長的 WordPress 設定。
+	 * 之後新增的設定如果和其他選項同名，也要加在這裡。
+	 */
+	const MIGRATION_EXCLUDED_SETTINGS = [ 'comment_moderation' ];
+
 	/** Constructor */
 	public function __construct() {
 		$scheduled_version = \get_option('pc_compatibility_action_scheduled');
@@ -180,13 +190,21 @@ final class Compatibility {
 	 */
 	private static function migration_settings(): void {
 		$settings = Settings::instance();
-		// 取得 $settings 的 public 屬性
-		$properties = get_object_vars($settings);
+		$stored   = \get_option( Settings::SETTINGS_OPTION_NAME );
+		$stored   = is_array( $stored ) ? $stored : [];
+
+		// 取得 $settings 的 public 屬性，略過不需要搬移的設定
+		$properties = array_diff_key( get_object_vars( $settings ), array_flip( self::MIGRATION_EXCLUDED_SETTINGS ) );
 		foreach ($properties as $property => $default_value) {
 			$original_value      = \get_option($property, $default_value);
 			$settings->$property = General::to_same_type($settings->$property, $original_value);
 		}
-		$settings->save();
+
+		// 略過的設定維持資料庫原值，沒存過就不寫入
+		$values = array_diff_key( $settings->to_array(), array_flip( self::MIGRATION_EXCLUDED_SETTINGS ) );
+		$values = array_merge( $values, array_intersect_key( $stored, array_flip( self::MIGRATION_EXCLUDED_SETTINGS ) ) );
+		\update_option( Settings::SETTINGS_OPTION_NAME, $values );
+
 		foreach ($properties as $property => $default_value) {
 			\delete_option($property);
 		}
