@@ -8,7 +8,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"POT-Creation-Date: 2026-12-31T06:24:57.240Z\n"
+"POT-Creation-Date: 2026-12-31T06:25:42.328Z\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: J7 <j7.dev.gg@gmail.com>\n"
 "Language-Team: J7 <j7.dev.gg@gmail.com>\n"
@@ -51,6 +51,7 @@ msgstr ""
 #: js/src/hooks/useEditorDrawer.tsx:18
 #: js/src/hooks/useEditorDrawer.tsx:31
 #: js/src/pages/admin/Analytics/Filter/index.tsx:191
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:95
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:63
 #: js/src/pages/admin/Courses/List/Table/index.tsx:107
 #: js/src/pages/admin/Settings/AutoGrant/index.tsx:82
@@ -140,7 +141,7 @@ msgstr ""
 
 #: inc/classes/Api/Course.php:1209
 #: inc/classes/Api/Product.php:359
-#: inc/classes/PowerEmail/Resources/Email/Api.php:393
+#: inc/classes/PowerEmail/Resources/Email/Api.php:396
 #: inc/classes/Resources/Chapter/Core/Api.php:272
 msgid "Updated successfully"
 msgstr ""
@@ -152,8 +153,8 @@ msgstr ""
 #: inc/classes/Api/Course.php:1248
 #: inc/classes/Api/Course.php:1280
 #: inc/classes/Api/Product.php:1035
-#: inc/classes/PowerEmail/Resources/Email/Api.php:569
-#: inc/classes/PowerEmail/Resources/Email/Api.php:592
+#: inc/classes/PowerEmail/Resources/Email/Api.php:572
+#: inc/classes/PowerEmail/Resources/Email/Api.php:595
 #: inc/classes/Resources/Chapter/Core/Api.php:297
 #: inc/classes/Resources/Chapter/Core/Api.php:480
 #: js/src/utils/notificationMessages.ts:86
@@ -1280,19 +1281,19 @@ msgid "Invalid trigger_at \"%1$s\". Allowed values: %2$s"
 msgstr ""
 
 #: inc/classes/Api/Mcp/Tools/Email/EmailCreateTool.php:146
-#: inc/classes/PowerEmail/Resources/Email/Api.php:280
+#: inc/classes/PowerEmail/Resources/Email/Api.php:283
 msgid "New Email"
 msgstr ""
 
 #: inc/classes/Api/Mcp/Tools/Email/EmailCreateTool.php:152
 #: inc/classes/Api/Mcp/Tools/Email/EmailUpdateTool.php:167
-#: inc/classes/PowerEmail/Resources/Email/Api.php:341
+#: inc/classes/PowerEmail/Resources/Email/Api.php:344
 msgid "The email HTML could not be processed. Save aborted to prevent data loss."
 msgstr ""
 
 #: inc/classes/Api/Mcp/Tools/Email/EmailCreateTool.php:178
 #: inc/classes/Api/Mcp/Tools/Email/EmailUpdateTool.php:180
-#: inc/classes/PowerEmail/Resources/Email/Api.php:326
+#: inc/classes/PowerEmail/Resources/Email/Api.php:329
 #: inc/classes/Utils/JsonString.php:70
 msgid "Content is not valid JSON. Save aborted to prevent data loss."
 msgstr ""
@@ -2692,45 +2693,45 @@ msgid ""
 "and try again."
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:297
+#: inc/classes/PowerEmail/Resources/Email/Api.php:300
 msgid "Created successfully"
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:355
+#: inc/classes/PowerEmail/Resources/Email/Api.php:358
 msgid ""
 "Trigger timing is required. Saving an empty value would silently prevent "
 "this email from ever being sent."
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:368
+#: inc/classes/PowerEmail/Resources/Email/Api.php:371
 #. translators: 1: 傳入的觸發時機點, 2: 允許的觸發時機點清單
 #, php-format
 msgid "Invalid trigger timing \"%1$s\". Allowed values: %2$s"
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:432
+#: inc/classes/PowerEmail/Resources/Email/Api.php:435
 #: js/src/pages/admin/Emails/List/JsonHealth/hooks/index.ts:105
 msgid "Email content repaired"
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:460
+#: inc/classes/PowerEmail/Resources/Email/Api.php:463
 msgid "Sent successfully"
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:492
+#: inc/classes/PowerEmail/Resources/Email/Api.php:495
 msgid "Scheduled successfully"
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:514
+#: inc/classes/PowerEmail/Resources/Email/Api.php:517
 msgid "email_ids and user_ids must both be arrays"
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:530
+#: inc/classes/PowerEmail/Resources/Email/Api.php:533
 #: inc/classes/PowerEmail/Resources/Email/Trigger/SendUsersQueue.php:122
 msgid "Failed to queue the email sending task. No email was sent."
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:559
+#: inc/classes/PowerEmail/Resources/Email/Api.php:562
 #. translators: %s: 電子郵件 ID
 #, php-format
 msgid "Failed to delete email data #%s"
@@ -3146,6 +3147,7 @@ msgid "Assignments"
 msgstr ""
 
 #: inc/classes/Resources/Assignment/Core/CPT.php:42
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:100
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:80
 msgid "Assignment"
 msgstr ""
@@ -3431,7 +3433,7 @@ msgstr ""
 #: js/src/components/product/ProductAction/index.tsx:43
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:47
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:200
-#: js/src/pages/admin/Emails/Edit/index.tsx:99
+#: js/src/pages/admin/Emails/Edit/index.tsx:106
 #: js/src/pages/admin/Emails/List/Table/EmailRowActions.tsx:29
 #: js/src/utils/i18nProvider.ts:19
 msgid "Edit"
@@ -4656,7 +4658,7 @@ msgstr ""
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:353
 #: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:83
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:37
-#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:61
+#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:95
 #: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/ConfirmModal.tsx:42
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:218
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:219
@@ -4738,7 +4740,6 @@ msgstr ""
 
 #: inc/templates/pages/classroom/header.php:123
 #: js/src/pages/admin/Settings/General/index.tsx:14
-#: js/src/utils/functions/actionScheduler.tsx:12
 #: js/src/utils/functions/order.tsx:33
 msgid "Completed"
 msgstr ""
@@ -4922,7 +4923,13 @@ msgstr ""
 
 #: js/src/pages/admin/Assignments/components/StudentOverview.tsx:32
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:47
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:59
 msgid "(Deleted user)"
+msgstr ""
+
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:33
+#. %s: 已刪除的信件 ID
+msgid "#%s (deleted)"
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:116
@@ -5330,6 +5337,11 @@ msgstr ""
 msgid "Analytics"
 msgstr ""
 
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:73
+#. 1: 沒有列出的收件人數, 2: 收件人總數
+msgid "and %1$s more, %2$s in total"
+msgstr ""
+
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:256
 msgid "Announcement content"
 msgstr ""
@@ -5375,7 +5387,7 @@ msgstr ""
 msgid "Are you sure you want to remove these students?"
 msgstr ""
 
-#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:43
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:43
 msgid "Arguments"
 msgstr ""
 
@@ -5412,7 +5424,7 @@ msgstr ""
 msgid "Attached products"
 msgstr ""
 
-#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:73
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:130
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:102
 msgid "Attachments"
 msgstr ""
@@ -5864,7 +5876,7 @@ msgid "Confirm delete?"
 msgstr ""
 
 #: js/src/components/user/UserTable/index.tsx:326
-#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:60
+#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:94
 msgid "Confirm export"
 msgstr ""
 
@@ -6234,7 +6246,7 @@ msgstr ""
 #: js/src/components/emails/SendCondition/Condition.tsx:444
 #: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:87
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:57
-#: js/src/pages/admin/Emails/Edit/index.tsx:114
+#: js/src/pages/admin/Emails/Edit/index.tsx:121
 msgid "Disable"
 msgstr ""
 
@@ -6376,7 +6388,7 @@ msgstr ""
 msgid "Email added"
 msgstr ""
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:51
+#: js/src/pages/admin/Emails/Edit/index.tsx:58
 msgid ""
 "Email content is invalid. Save aborted to prevent overwriting existing "
 "content."
@@ -6386,7 +6398,8 @@ msgstr ""
 msgid "Email is required"
 msgstr ""
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:128
+#: js/src/pages/admin/Emails/Edit/index.tsx:135
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:22
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:18
 msgid "Email name"
 msgstr ""
@@ -6407,12 +6420,12 @@ msgstr ""
 msgid "Email sent successfully"
 msgstr ""
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:144
+#: js/src/pages/admin/Emails/Edit/index.tsx:151
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:44
 msgid "Email subject"
 msgstr ""
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:146
+#: js/src/pages/admin/Emails/Edit/index.tsx:153
 msgid "Email subject, will be sent to users"
 msgstr ""
 
@@ -6432,7 +6445,7 @@ msgid "Emails %s deleted successfully"
 msgstr ""
 
 #: js/src/components/emails/SendCondition/Condition.tsx:443
-#: js/src/pages/admin/Emails/Edit/index.tsx:113
+#: js/src/pages/admin/Emails/Edit/index.tsx:120
 msgid "Enable"
 msgstr ""
 
@@ -6523,7 +6536,11 @@ msgstr ""
 msgid "Exclude specific courses"
 msgstr ""
 
-#: js/src/pages/admin/Emails/Edit/EmailEditor/index.tsx:177
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:104
+msgid "Execution log"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/index.tsx:217
 msgid "Existing email content could not be parsed"
 msgstr ""
 
@@ -6560,11 +6577,17 @@ msgstr ""
 msgid "Expiry date:"
 msgstr ""
 
-#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:50
+#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:77
+msgid "Export"
+msgstr ""
+
+#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:65
+#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:83
 msgid "Export grading CSV"
 msgstr ""
 
-#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:53
+#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:70
+#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:86
 msgid "Export single assignment CSV"
 msgstr ""
 
@@ -6745,7 +6768,7 @@ msgstr ""
 msgid "Failed to remove students"
 msgstr ""
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:75
+#: js/src/pages/admin/Emails/Edit/index.tsx:82
 msgid "Failed to render email HTML. Save aborted to prevent data loss."
 msgstr ""
 
@@ -6919,7 +6942,7 @@ msgid ""
 "and tabs will stick to the top with an offset of 64px."
 msgstr ""
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:130
+#: js/src/pages/admin/Emails/Edit/index.tsx:137
 msgid "For internal management only, will not be sent to users"
 msgstr ""
 
@@ -7101,7 +7124,7 @@ msgstr ""
 msgid "Hold the handle and drag to reorder"
 msgstr ""
 
-#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:18
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:38
 msgid "Hook name"
 msgstr ""
 
@@ -7313,7 +7336,7 @@ msgstr ""
 msgid "Last active"
 msgstr ""
 
-#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:94
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:156
 #. %s: 最後批改時間，未批改時為「尚未批改」
 msgid "Last graded at: %s"
 msgstr ""
@@ -7684,6 +7707,10 @@ msgstr ""
 msgid "No assignments yet"
 msgstr ""
 
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:134
+msgid "No attachments"
+msgstr ""
+
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:166
 msgid "No bundles yet"
 msgstr ""
@@ -7753,7 +7780,7 @@ msgstr ""
 msgid "Not featured product"
 msgstr ""
 
-#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:95
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:157
 msgid "Not graded yet"
 msgstr ""
 
@@ -7907,6 +7934,10 @@ msgstr ""
 msgid "Order total"
 msgstr ""
 
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:60
+msgid "Original execution log"
+msgstr ""
+
 #: js/src/components/user/StudentEditModal/Detail/index.tsx:31
 msgid "Other fields"
 msgstr ""
@@ -8008,6 +8039,10 @@ msgstr ""
 msgid "Please complete the previous chapters before viewing this content"
 msgstr ""
 
+#: js/src/pages/admin/Emails/Edit/EmailEditor/index.tsx:156
+msgid "Please edit the email content on a computer"
+msgstr ""
+
 #: js/src/components/formItem/VideoInput/Iframe.tsx:89
 #. %s: 影片平台名稱，例如 YOUTUBE、VIMEO
 msgid "Please enter %s video URL"
@@ -8034,7 +8069,7 @@ msgstr ""
 msgid "Please enter answer"
 msgstr ""
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:137
+#: js/src/pages/admin/Emails/Edit/index.tsx:144
 msgid "Please enter email name"
 msgstr ""
 
@@ -8079,7 +8114,7 @@ msgstr ""
 msgid "Please select a course"
 msgstr ""
 
-#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:71
+#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:105
 msgid "Please select an assignment"
 msgstr ""
 
@@ -8322,11 +8357,15 @@ msgstr ""
 msgid "Recent orders"
 msgstr ""
 
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:45
+msgid "Recipients"
+msgstr ""
+
 #: js/src/components/user/UserAvatarUpload/index.tsx:59
 msgid "Recommended size"
 msgstr ""
 
-#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:56
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:50
 msgid "Recurrence"
 msgstr ""
 
@@ -8566,7 +8605,7 @@ msgstr ""
 msgid "Save chapter"
 msgstr ""
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:105
+#: js/src/pages/admin/Emails/Edit/index.tsx:112
 msgid "Save email"
 msgstr ""
 
@@ -8589,20 +8628,20 @@ msgstr ""
 msgid "Saving..."
 msgstr ""
 
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:33
+msgid "Schedule ID"
+msgstr ""
+
 #: js/src/components/emails/SendCondition/Specific.tsx:141
 msgid "Schedule send"
 msgstr ""
 
-#: js/src/utils/functions/actionScheduler.tsx:7
-msgid "Scheduled"
-msgstr ""
-
-#: js/src/pages/admin/Emails/List/AsTable/index.tsx:48
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:101
 #: js/src/pages/admin/Emails/List/index.tsx:58
 msgid "Scheduled actions"
 msgstr ""
 
-#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:68
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:98
 msgid "Scheduled time"
 msgstr ""
 
@@ -8703,7 +8742,7 @@ msgstr ""
 msgid "Select students to grant"
 msgstr ""
 
-#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:58
+#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:92
 msgid "Select the assignment to export"
 msgstr ""
 
@@ -9022,10 +9061,11 @@ msgstr ""
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:97
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:94
 #: js/src/pages/admin/AccessPasses/List/index.tsx:102
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:110
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:92
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:145
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:67
-#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:32
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:84
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:31
 #: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:46
 msgid "Status"
@@ -9075,6 +9115,7 @@ msgstr ""
 
 #: js/src/components/user/UserTable/hooks/useColumns.tsx:75
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:241
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:81
 #: js/src/pages/admin/Assignments/components/SubmissionThread.tsx:61
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:39
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:260
@@ -9109,14 +9150,15 @@ msgstr ""
 msgid "Students taught"
 msgstr ""
 
-#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:66
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:123
 msgid "Submission content"
 msgstr ""
 
-#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:58
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:66
 msgid "Submission details"
 msgstr ""
 
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:105
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:87
 msgid "Submitted at"
 msgstr ""
@@ -9218,11 +9260,17 @@ msgstr ""
 msgid "The red small text above the bundle name"
 msgstr ""
 
-#: js/src/pages/admin/Emails/Edit/EmailEditor/index.tsx:181
+#: js/src/pages/admin/Emails/Edit/EmailEditor/index.tsx:221
 msgid ""
 "The saved content is corrupted and cannot be displayed. Saving now will NOT "
 "overwrite the original data unless you edit the content below. Please "
 "contact support if you need to recover it."
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/index.tsx:160
+msgid ""
+"The screen is too narrow to show the editor. You can still change the "
+"settings above and save; the email content stays the same."
 msgstr ""
 
 #: js/src/pages/admin/Products/ProductTable/Table/index.tsx:263
@@ -9601,7 +9649,7 @@ msgstr ""
 msgid "View students, grant or remove course access, and update expiry dates."
 msgstr ""
 
-#: js/src/pages/admin/Emails/List/AsTable/index.tsx:39
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:92
 msgid "View WooCommerce scheduled actions"
 msgstr ""
 
@@ -10137,6 +10185,1337 @@ msgstr ""
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:132
 msgctxt "course start time column"
 msgid "Scheduled publish"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:167
+msgctxt "email editor"
+msgid "_blank"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:166
+msgctxt "email editor"
+msgid "_self"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:395
+msgctxt "email editor"
+msgid "2 columns"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:396
+msgctxt "email editor"
+msgid "3 columns"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:397
+msgctxt "email editor"
+msgid "4 columns"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:32
+msgctxt "email editor"
+msgid "Accordion"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:29
+msgctxt "email editor"
+msgid "Accordion element"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:336
+msgctxt "email editor"
+msgid ""
+"Accordion is an interactive component to stack content in tabs, so the "
+"information is collapsed and only the titles are visible. Readers can "
+"interact by clicking on the tabs to reveal the content, providing a great "
+"experience on mobile devices where space is scarce."
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:31
+msgctxt "email editor"
+msgid "Accordion text"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:30
+msgctxt "email editor"
+msgid "Accordion title"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:268
+msgctxt "email editor"
+msgid "Add to collection"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:138
+msgctxt "email editor"
+msgid "Align"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:280
+msgctxt "email editor"
+msgid "Align center"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:279
+msgctxt "email editor"
+msgid "Align left"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:281
+msgctxt "email editor"
+msgid "Align right"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:67
+msgctxt "email editor"
+msgid ""
+"Allows you to control on which breakpoint the layout should go "
+"desktop/mobile."
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:198
+msgctxt "email editor"
+msgid "alt"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:117
+msgctxt "email editor"
+msgid "And"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:44
+msgctxt "email editor"
+msgid "Apply"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:110
+msgctxt "email editor"
+msgid "At least one condition"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:60
+msgctxt "email editor"
+msgid "attributes"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:76
+msgctxt "email editor"
+msgid "Background"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:203
+msgctxt "email editor"
+msgid "Background border radius"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:88
+msgctxt "email editor"
+msgid "Background color"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:240
+msgctxt "email editor"
+msgid "Background height"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:93
+msgctxt "email editor"
+msgid "Background image"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:241
+msgctxt "email editor"
+msgid "Background position"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:100
+msgctxt "email editor"
+msgid "Background repeat"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:101
+msgctxt "email editor"
+msgid "Background size"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:239
+msgctxt "email editor"
+msgid "Background width"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:46
+msgctxt "email editor"
+msgid "blank"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:154
+msgctxt "email editor"
+msgid "Blink"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:393
+msgctxt "email editor"
+msgid "Block"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:184
+msgctxt "email editor"
+msgid "Bold"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:102
+msgctxt "email editor"
+msgid "Border"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:224
+msgctxt "email editor"
+msgid "Border of the thumbnails"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:103
+msgctxt "email editor"
+msgid "Border radius"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:229
+msgctxt "email editor"
+msgid "Border radius of the thumbnails"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:133
+msgctxt "email editor"
+msgid "bottom"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:170
+msgctxt "email editor"
+msgid "Bottom"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:86
+msgctxt "email editor"
+msgid "Bottom (px)"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:65
+msgctxt "email editor"
+msgid "Breakpoint"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:20
+msgctxt "email editor"
+msgid "Button"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:202
+msgctxt "email editor"
+msgid "Button color"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:160
+msgctxt "email editor"
+msgid "capitalize"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:23
+msgctxt "email editor"
+msgid "Carousel"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:136
+msgctxt "email editor"
+msgid "center"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:142
+msgctxt "email editor"
+msgid "Center"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:199
+msgctxt "email editor"
+msgid "class name"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:104
+msgctxt "email editor"
+msgid "Class name"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:139
+msgctxt "email editor"
+msgid "Color"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:16
+msgctxt "email editor"
+msgid "Column"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:126
+msgctxt "email editor"
+msgid "Column inside a group must have a width in percentage, not in pixel"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:115
+msgctxt "email editor"
+msgid "Condition"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:391
+msgctxt "email editor"
+msgid "Configuration"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:145
+msgctxt "email editor"
+msgid "Container background color"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:200
+msgctxt "email editor"
+msgid "Content"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:77
+msgctxt "email editor"
+msgid "Content background"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:267
+msgctxt "email editor"
+msgid "Copy"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:172
+msgctxt "email editor"
+msgid "Dashed"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:106
+msgctxt "email editor"
+msgid "Data source"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:255
+msgctxt "email editor"
+msgid "Decoration"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:384
+msgctxt "email editor"
+msgid "Default value"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:269
+msgctxt "email editor"
+msgid "Delete"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:287
+msgctxt "email editor"
+msgid "Description"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:121
+msgctxt "email editor"
+msgid "Dimension"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:164
+msgctxt "email editor"
+msgid "Direction"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:324
+msgctxt "email editor"
+msgid "Displays a blank space."
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:307
+msgctxt "email editor"
+msgid "Displays a customizable button."
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:330
+msgctxt "email editor"
+msgid "Displays a horizontal divider that can be customized like a HTML border."
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:319
+msgctxt "email editor"
+msgid ""
+"Displays a menu for navigation with an optional hamburger mode for mobile "
+"devices."
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:302
+msgctxt "email editor"
+msgid ""
+"Displays a responsive image in your email. It is similar to the HTML "
+"'&lt;img/&gt;' tag. Note that if no width is provided, the image will use "
+"the parent column width."
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:348
+msgctxt "email editor"
+msgid ""
+"Displays calls-to-action for various social networks with their associated "
+"logo."
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:21
+msgctxt "email editor"
+msgid "Divider"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:173
+msgctxt "email editor"
+msgid "Dotted"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:175
+msgctxt "email editor"
+msgid "double"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:382
+msgctxt "email editor"
+msgid "Drag here"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:383
+msgctxt "email editor"
+msgid "Drag to"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:254
+msgctxt "email editor"
+msgid "Edit"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:187
+msgctxt "email editor"
+msgid "Editor Loading..."
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:61
+msgctxt "email editor"
+msgid "Email Setting"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:125
+msgctxt "email editor"
+msgid "Extra"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:123
+msgctxt "email editor"
+msgid "False"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:237
+msgctxt "email editor"
+msgid "Fixed height"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:236
+msgctxt "email editor"
+msgid "Fluid height"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:51
+msgctxt "email editor"
+msgid "Font family"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:272
+msgctxt "email editor"
+msgid "Font size"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:171
+msgctxt "email editor"
+msgid "Font size (px)"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:183
+msgctxt "email editor"
+msgid "Font style"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:74
+msgctxt "email editor"
+msgid "Font weight"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:124
+msgctxt "email editor"
+msgid "Full Width"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:192
+msgctxt "email editor"
+msgid "Full width on mobile"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:177
+msgctxt "email editor"
+msgid "groove"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:19
+msgctxt "email editor"
+msgid "Group"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:372
+msgctxt "email editor"
+msgid ""
+"Group allows you to prevent columns from stacking on mobile. To do so, wrap "
+"the columns inside a group block, so they\"ll stay side by side on mobile."
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:140
+msgctxt "email editor"
+msgid "Height"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:24
+msgctxt "email editor"
+msgid "Hero"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:214
+msgctxt "email editor"
+msgid "hidden"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:250
+msgctxt "email editor"
+msgid "horizontal"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:222
+msgctxt "email editor"
+msgid "Hovered border"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:59
+msgctxt "email editor"
+msgid "Href"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:185
+msgctxt "email editor"
+msgid "Html"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:188
+msgctxt "email editor"
+msgid "Html mode"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:219
+msgctxt "email editor"
+msgid "Icon"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:213
+msgctxt "email editor"
+msgid "Icon align"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:209
+msgctxt "email editor"
+msgid "Icon height"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:252
+msgctxt "email editor"
+msgid "Icon padding"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:212
+msgctxt "email editor"
+msgid "Icon position"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:208
+msgctxt "email editor"
+msgid "Icon width"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:386
+msgctxt "email editor"
+msgid ""
+"If a personalized text value isn\"t available, then a default value is "
+"shown."
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:18
+msgctxt "email editor"
+msgid "Image"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:218
+msgctxt "email editor"
+msgid "Images"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:52
+msgctxt "email editor"
+msgid "Import font"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:155
+msgctxt "email editor"
+msgid "Inherit"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:201
+msgctxt "email editor"
+msgid "Inner padding"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:381
+msgctxt "email editor"
+msgid "Insert after"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:380
+msgctxt "email editor"
+msgid "Insert before"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:178
+msgctxt "email editor"
+msgid "inset"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:377
+msgctxt "email editor"
+msgid "Invalid content"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:182
+msgctxt "email editor"
+msgid "Italic"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:41
+msgctxt "email editor"
+msgid "Item"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:107
+msgctxt "email editor"
+msgid "Item name"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:105
+msgctxt "email editor"
+msgid "Iteration"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:378
+msgctxt "email editor"
+msgid "Json source"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:394
+msgctxt "email editor"
+msgid "Layer"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:246
+msgctxt "email editor"
+msgid "Layout"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:135
+msgctxt "email editor"
+msgid "left"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:141
+msgctxt "email editor"
+msgid "Left"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:85
+msgctxt "email editor"
+msgid "Left (px)"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:220
+msgctxt "email editor"
+msgid "Left icon"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:150
+msgctxt "email editor"
+msgid "Letter spacing"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:108
+msgctxt "email editor"
+msgid "Limit"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:284
+msgctxt "email editor"
+msgid "Line"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:73
+msgctxt "email editor"
+msgid "Line height"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:153
+msgctxt "email editor"
+msgid "Line through"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:43
+msgctxt "email editor"
+msgid "Link"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:248
+msgctxt "email editor"
+msgid "Links"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:159
+msgctxt "email editor"
+msgid "lowercase"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:162
+msgctxt "email editor"
+msgid "ltr"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:168
+msgctxt "email editor"
+msgid "Margin"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:261
+msgctxt "email editor"
+msgid "Merge tag"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:132
+msgctxt "email editor"
+msgid "middle"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:379
+msgctxt "email editor"
+msgid "MJML source"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:109
+msgctxt "email editor"
+msgid "Mock quantity"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:238
+msgctxt "email editor"
+msgid "Mode"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:295
+msgctxt "email editor"
+msgid "Move down"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:294
+msgctxt "email editor"
+msgid "Move up"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:58
+msgctxt "email editor"
+msgid "Name"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:25
+msgctxt "email editor"
+msgid "Navbar"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:247
+msgctxt "email editor"
+msgid "Navbar links"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:256
+msgctxt "email editor"
+msgid "No matching components"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:89
+msgctxt "email editor"
+msgid "No repeat"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:273
+msgctxt "email editor"
+msgid "No selectionRange"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:151
+msgctxt "email editor"
+msgid "None"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:181
+msgctxt "email editor"
+msgid "Normal"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:274
+msgctxt "email editor"
+msgid "Not commonAncestorContainer"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:49
+msgctxt "email editor"
+msgid "off"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:50
+msgctxt "email editor"
+msgid "on"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:157
+msgctxt "email editor"
+msgid "Opacity"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:120
+msgctxt "email editor"
+msgid "Operator"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:118
+msgctxt "email editor"
+msgid "Or"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:282
+msgctxt "email editor"
+msgid "Orderlist"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:179
+msgctxt "email editor"
+msgid "outset"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:152
+msgctxt "email editor"
+msgid "Overline"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:83
+msgctxt "email editor"
+msgid "Padding"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:14
+msgctxt "email editor"
+msgid "Page"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:42
+msgctxt "email editor"
+msgid "Picker..."
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:165
+msgctxt "email editor"
+msgid "Please select"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:53
+msgctxt "email editor"
+msgid "Points to a hosted css file"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:38
+msgctxt "email editor"
+msgid "Preview"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:27
+msgctxt "email editor"
+msgid "Raw"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:35
+msgctxt "email editor"
+msgid "redo"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:39
+msgctxt "email editor"
+msgid "Remove"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:285
+msgctxt "email editor"
+msgid "Remove format"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:90
+msgctxt "email editor"
+msgid "Repeat"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:91
+msgctxt "email editor"
+msgid "Repeat X"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:92
+msgctxt "email editor"
+msgid "Repeat Y"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:176
+msgctxt "email editor"
+msgid "ridge"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:137
+msgctxt "email editor"
+msgid "right"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:143
+msgctxt "email editor"
+msgid "Right"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:87
+msgctxt "email editor"
+msgid "Right (px)"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:221
+msgctxt "email editor"
+msgid "Right icon"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:163
+msgctxt "email editor"
+msgid "rtl"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:186
+msgctxt "email editor"
+msgid "Save"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:15
+msgctxt "email editor"
+msgid "Section"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:360
+msgctxt "email editor"
+msgid ""
+"Sections are intended to be used as rows within your email. They will be "
+"used to structure the layout."
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:366
+msgctxt "email editor"
+msgid ""
+"Sections cannot nest in sections. Columns can nest in sections; all content "
+"must be in a column."
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:262
+msgctxt "email editor"
+msgid "Select parent block"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:223
+msgctxt "email editor"
+msgid "Selected Border"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:47
+msgctxt "email editor"
+msgid "self"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:190
+msgctxt "email editor"
+msgid "Setting"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:26
+msgctxt "email editor"
+msgid "Social"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:251
+msgctxt "email editor"
+msgid "Social item"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:174
+msgctxt "email editor"
+msgid "Solid"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:392
+msgctxt "email editor"
+msgid "Source code"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:22
+msgctxt "email editor"
+msgid "Spacer"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:191
+msgctxt "email editor"
+msgid "src"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:271
+msgctxt "email editor"
+msgid "Strikethrough"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:180
+msgctxt "email editor"
+msgid "Style"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:62
+msgctxt "email editor"
+msgid "Subject"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:63
+msgctxt "email editor"
+msgid "SubTitle"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:116
+msgctxt "email editor"
+msgid "Symbol"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:40
+msgctxt "email editor"
+msgid "Tab"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:33
+msgctxt "email editor"
+msgid "Table"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:45
+msgctxt "email editor"
+msgid "Target"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:28
+msgctxt "email editor"
+msgid "Template"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:17
+msgctxt "email editor"
+msgid "Text"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:144
+msgctxt "email editor"
+msgid "Text align"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:75
+msgctxt "email editor"
+msgid "Text color"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:156
+msgctxt "email editor"
+msgid "Text decoration"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:253
+msgctxt "email editor"
+msgid "Text padding"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:161
+msgctxt "email editor"
+msgid "Text transform"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:95
+msgctxt "email editor"
+msgid ""
+"The image suffix should be .jpg, jpeg, png, gif, etc. Otherwise, the "
+"picture may not be displayed normally."
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:72
+msgctxt "email editor"
+msgid "Theme Setting"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:296
+msgctxt "email editor"
+msgid "This block allows you to display text in your email"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:342
+msgctxt "email editor"
+msgid ""
+"This block displays a gallery of images or 'carousel'. Readers can interact "
+"by hovering and clicking on thumbnails depending on the email client they "
+"use."
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:313
+msgctxt "email editor"
+msgid ""
+"This block displays a hero image. It behaves like an 'section' with a "
+"single 'column'."
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:288
+msgctxt "email editor"
+msgid "Thumbnail"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:289
+msgctxt "email editor"
+msgid "Thumbnail required!"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:216
+msgctxt "email editor"
+msgid "Thumbnail width"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:217
+msgctxt "email editor"
+msgid "Thumbnails"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:197
+msgctxt "email editor"
+msgid "title"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:235
+msgctxt "email editor"
+msgid "Title"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:286
+msgctxt "email editor"
+msgid "Title required!"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:131
+msgctxt "email editor"
+msgid "top"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:169
+msgctxt "email editor"
+msgid "Top"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:84
+msgctxt "email editor"
+msgid "Top (px)"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:122
+msgctxt "email editor"
+msgid "True"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:189
+msgctxt "email editor"
+msgid "Typography"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:48
+msgctxt "email editor"
+msgid "Underline"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:34
+msgctxt "email editor"
+msgid "undo"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:270
+msgctxt "email editor"
+msgid "Unlink"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:283
+msgctxt "email editor"
+msgid "Unorderlist"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:210
+msgctxt "email editor"
+msgid "Unwrapped icon"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:37
+msgctxt "email editor"
+msgid "Upload failed"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:36
+msgctxt "email editor"
+msgid "Uploading..."
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:158
+msgctxt "email editor"
+msgid "uppercase"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:234
+msgctxt "email editor"
+msgid "Url"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:82
+msgctxt "email editor"
+msgid "User style"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:119
+msgctxt "email editor"
+msgid "Variable path"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:249
+msgctxt "email editor"
+msgid "vertical"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:134
+msgctxt "email editor"
+msgid "Vertical align"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:215
+msgctxt "email editor"
+msgid "visible"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:64
+msgctxt "email editor"
+msgid "Width"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:211
+msgctxt "email editor"
+msgid "Wrapped icon"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:13
+msgctxt "email editor"
+msgid "Wrapper"
+msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:354
+msgctxt "email editor"
+msgid ""
+"Wrapper enables to wrap multiple sections together. It\"s especially useful "
+"to achieve nested layouts with shared border or background images across "
+"sections."
+msgstr ""
+
+#: js/src/utils/functions/actionScheduler.tsx:59
+msgctxt "email schedule log"
+msgid "Cancelled"
+msgstr ""
+
+#: js/src/utils/functions/actionScheduler.tsx:55
+msgctxt "email schedule log"
+msgid "Completed"
+msgstr ""
+
+#: js/src/utils/functions/actionScheduler.tsx:51
+msgctxt "email schedule log"
+msgid "Created"
+msgstr ""
+
+#: js/src/utils/functions/actionScheduler.tsx:57
+msgctxt "email schedule log"
+msgid "Failed"
+msgstr ""
+
+#: js/src/utils/functions/actionScheduler.tsx:65
+msgctxt "email schedule log"
+msgid "Other"
+msgstr ""
+
+#: js/src/utils/functions/actionScheduler.tsx:63
+msgctxt "email schedule log"
+msgid "Reset"
+msgstr ""
+
+#: js/src/utils/functions/actionScheduler.tsx:61
+msgctxt "email schedule log"
+msgid "Skipped"
+msgstr ""
+
+#: js/src/utils/functions/actionScheduler.tsx:53
+msgctxt "email schedule log"
+msgid "Started"
+msgstr ""
+
+#: js/src/utils/functions/actionScheduler.tsx:32
+msgctxt "email schedule status"
+msgid "Cancelled"
+msgstr ""
+
+#: js/src/utils/functions/actionScheduler.tsx:22
+msgctxt "email schedule status"
+msgid "Completed"
+msgstr ""
+
+#: js/src/utils/functions/actionScheduler.tsx:27
+msgctxt "email schedule status"
+msgid "Failed"
+msgstr ""
+
+#: js/src/utils/functions/actionScheduler.tsx:17
+msgctxt "email schedule status"
+msgid "In progress"
+msgstr ""
+
+#: js/src/utils/functions/actionScheduler.tsx:12
+msgctxt "email schedule status"
+msgid "Waiting"
 msgstr ""
 
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:78
