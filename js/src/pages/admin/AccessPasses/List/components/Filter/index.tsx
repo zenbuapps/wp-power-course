@@ -3,6 +3,7 @@ import { __ } from '@wordpress/i18n'
 import { Form, Input, Select, Button, FormInstance } from 'antd'
 import { memo } from 'react'
 
+import { ResponsiveFilter } from '@/components/general'
 import { useLabels } from '@/pages/admin/AccessPasses/hooks'
 import {
 	TScopeType,
@@ -80,66 +81,67 @@ const Filter = ({ form, onFilter }: TFilterProps) => {
 	}
 
 	return (
-		<Form<TPassFilterValues>
-			form={form}
-			layout="vertical"
-			onFinish={onFilter}
-			className="antd-form-sm"
-		>
-			<div className="grid grid-cols-2 xl:grid-cols-4 gap-x-4">
-				<Item name="name" label={__('Name', 'power-course')}>
-					<Input
-						placeholder={__('Search by name', 'power-course')}
-						allowClear
-					/>
-				</Item>
+		<ResponsiveFilter>
+			<Form<TPassFilterValues>
+				form={form}
+				layout="vertical"
+				onFinish={onFilter}
+			>
+				<div className="grid grid-cols-2 xl:grid-cols-4 gap-x-4">
+					<Item name="name" label={__('Name', 'power-course')}>
+						<Input
+							placeholder={__('Search by name', 'power-course')}
+							allowClear
+						/>
+					</Item>
 
-				<Item name="status" label={__('Status', 'power-course')}>
-					<Select
-						options={statusOptions}
-						className="w-full"
-						allowClear
-						placeholder={__('All', 'power-course')}
-					/>
-				</Item>
+					<Item name="status" label={__('Status', 'power-course')}>
+						<Select
+							options={statusOptions}
+							className="w-full"
+							allowClear
+							placeholder={__('All', 'power-course')}
+						/>
+					</Item>
 
-				<Item name="scope_type" label={__('Scope type', 'power-course')}>
-					<Select
-						options={scopeOptions}
-						className="w-full"
-						allowClear
-						placeholder={__('All', 'power-course')}
-					/>
-				</Item>
+					<Item name="scope_type" label={__('Scope type', 'power-course')}>
+						<Select
+							options={scopeOptions}
+							className="w-full"
+							allowClear
+							placeholder={__('All', 'power-course')}
+						/>
+					</Item>
 
-				<Item name="limit_type" label={__('Access period', 'power-course')}>
-					<Select
-						options={limitTypeOptions}
+					<Item name="limit_type" label={__('Access period', 'power-course')}>
+						<Select
+							options={limitTypeOptions}
+							className="w-full"
+							allowClear
+							placeholder={__('All', 'power-course')}
+						/>
+					</Item>
+				</div>
+				<div className="grid grid-cols-2 xl:grid-cols-4 gap-x-4">
+					<Button
+						htmlType="submit"
+						type="primary"
 						className="w-full"
-						allowClear
-						placeholder={__('All', 'power-course')}
-					/>
-				</Item>
-			</div>
-			<div className="grid grid-cols-2 xl:grid-cols-4 gap-x-4 mt-4">
-				<Button
-					htmlType="submit"
-					type="primary"
-					className="w-full"
-					icon={<SearchOutlined />}
-				>
-					{__('Filter', 'power-course')}
-				</Button>
-				<Button
-					type="default"
-					className="w-full"
-					onClick={handleReset}
-					icon={<UndoOutlined />}
-				>
-					{__('Reset', 'power-course')}
-				</Button>
-			</div>
-		</Form>
+						icon={<SearchOutlined />}
+					>
+						{__('Filter', 'power-course')}
+					</Button>
+					<Button
+						type="default"
+						className="w-full"
+						onClick={handleReset}
+						icon={<UndoOutlined />}
+					>
+						{__('Reset', 'power-course')}
+					</Button>
+				</div>
+			</Form>
+		</ResponsiveFilter>
 	)
 }
 

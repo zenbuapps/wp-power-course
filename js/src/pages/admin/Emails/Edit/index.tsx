@@ -96,8 +96,7 @@ const EmailsEdit = () => {
 				headerButtons={() => null}
 				title={
 					<>
-						{`${__('Edit', 'power-course')}: ${name}`}{' '}
-						<span className="text-gray-400 text-xs">#{id}</span>
+						{name} <span className="ml-1 text-gray-400 text-xs">#{id}</span>
 					</>
 				}
 				saveButtonProps={{

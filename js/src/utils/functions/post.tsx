@@ -17,6 +17,11 @@ export const getPostStatus = (status: string) => {
 				label: __('Published', 'power-course'),
 				color: 'blue',
 			}
+		case 'private':
+			return {
+				label: __('Private', 'power-course'),
+				color: 'purple',
+			}
 
 		default:
 			return {

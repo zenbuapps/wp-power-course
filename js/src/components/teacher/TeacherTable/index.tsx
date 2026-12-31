@@ -19,7 +19,8 @@ import { selectedTeacherIdsAtom } from './atom'
 import { BulkAction } from './BulkAction'
 import Filter, { TFilterValues } from './Filter'
 import useColumns from './hooks/useColumns'
-import { keyLabelMapper } from './utils'
+import { useOptions } from './hooks/useOptions'
+import { keyLabelMapper, valueLabelMapper } from './utils'
 
 /**
  * 講師列表
@@ -141,6 +142,7 @@ const TeacherTableComponent = () => {
 	}, [])
 
 	const columns = useColumns()
+	const { roles } = useOptions()
 
 	return (
 		<>
@@ -150,10 +152,16 @@ const TeacherTableComponent = () => {
 				className="mb-4"
 			>
 				<Filter formProps={searchFormProps} />
-				<FilterTags
-					form={searchFormProps.form as FormInstance}
-					keyLabelMapper={keyLabelMapper}
-				/>
+				<div className="mt-2">
+					{/* FilterTags 有 memo，屬性沒變就不會重畫；傳行內函式讓標籤跟著查詢結果更新（Issue #497） */}
+					<FilterTags
+						form={searchFormProps.form as FormInstance}
+						keyLabelMapper={keyLabelMapper}
+						valueLabelMapper={(value, key) =>
+							valueLabelMapper(value, key, roles)
+						}
+					/>
+				</div>
 			</Card>
 
 			<Card variant="borderless">

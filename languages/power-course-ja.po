@@ -2850,7 +2850,7 @@ msgid "Access passes"
 msgstr "アクセスパス"
 
 #: inc/classes/Resources/AccessPass/Core/CPT.php:46
-#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:76
+#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:82
 msgid "Access pass"
 msgstr "アクセスパス"
 
@@ -2865,7 +2865,6 @@ msgid "Add new access pass"
 msgstr "アクセスパスを追加"
 
 #: inc/classes/Resources/AccessPass/Core/CPT.php:49
-#: js/src/pages/admin/AccessPasses/Edit/index.tsx:111
 msgid "Edit access pass"
 msgstr "アクセスパスを編集"
 
@@ -3312,7 +3311,6 @@ msgstr "新しい項目を追加"
 #: js/src/components/product/ProductAction/index.tsx:43
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:47
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:200
-#: js/src/pages/admin/Emails/Edit/index.tsx:99
 #: js/src/pages/admin/Emails/List/Table/EmailRowActions.tsx:29
 #: js/src/utils/i18nProvider.ts:19
 msgid "Edit"
@@ -3346,9 +3344,11 @@ msgid "Parent item"
 msgstr "親項目"
 
 #: inc/classes/Resources/Chapter/Core/CPT.php:38
-#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:102
-#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:111
-#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:120
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:33
+#: js/src/components/teacher/TeacherTable/Filter/index.tsx:31
+#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:103
+#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:112
+#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:121
 #: js/src/pages/admin/Assignments/components/CourseTabs.tsx:23
 #: js/src/pages/admin/Assignments/components/StatsCards.tsx:28
 #: js/src/pages/admin/Assignments/components/StatusFilter.tsx:31
@@ -3968,14 +3968,18 @@ msgstr "配送先住所 2"
 
 #: inc/classes/Resources/Student/Service/ExportAllCSV.php:192
 #: inc/classes/Resources/Student/Service/ExportCSV.php:152
-#: js/src/components/teacher/TeacherTable/Filter/index.tsx:31
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:34
+#: js/src/components/teacher/TeacherTable/Filter/index.tsx:32
+#: js/src/components/teacher/TeacherTable/utils/index.tsx:35
 #: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/StockFields/index.tsx:61
 msgid "Yes"
 msgstr "はい"
 
 #: inc/classes/Resources/Student/Service/ExportAllCSV.php:192
 #: inc/classes/Resources/Student/Service/ExportCSV.php:152
-#: js/src/components/teacher/TeacherTable/Filter/index.tsx:32
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:35
+#: js/src/components/teacher/TeacherTable/Filter/index.tsx:33
+#: js/src/components/teacher/TeacherTable/utils/index.tsx:36
 #: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/StockFields/index.tsx:62
 msgid "No"
 msgstr "いいえ"
@@ -4633,7 +4637,7 @@ msgstr "すべてのチャプターが公開済み"
 
 #: inc/templates/pages/course-product/body.php:88
 #: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:207
-#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:111
+#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:110
 msgid "Course start time"
 msgstr "コース開始時間"
 
@@ -4957,7 +4961,7 @@ msgid "Access pass saved"
 msgstr "アクセスパスを保存しました"
 
 #: js/src/pages/admin/AccessPasses/components/AccessPassFormFields/index.tsx:52
-#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:115
+#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:116
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:80
 #: js/src/pages/admin/AccessPasses/List/index.tsx:106
 #: js/src/pages/admin/Settings/AutoGrant/index.tsx:104
@@ -4967,7 +4971,7 @@ msgstr "アクセス期間"
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:274
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:111
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:190
-#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:166
+#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:165
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:70
 #: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:117
 msgid "Actions"
@@ -4993,7 +4997,7 @@ msgstr "実際の受講生数 + "
 msgid "Add"
 msgstr "追加"
 
-#: js/src/components/user/UserTable/index.tsx:415
+#: js/src/components/user/UserTable/index.tsx:421
 #. %s: 勾選人數
 msgid "Add %s students to this course"
 msgstr "%s 名の受講生をこのコースに追加"
@@ -5036,8 +5040,8 @@ msgid "Add instructor"
 msgstr "講師を追加"
 
 #: js/src/components/user/GrantCourseAccess/index.tsx:89
-#: js/src/components/user/UserTable/index.tsx:475
-#: js/src/components/user/UserTable/index.tsx:496
+#: js/src/components/user/UserTable/index.tsx:481
+#: js/src/components/user/UserTable/index.tsx:502
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/AddOtherCourse/index.tsx:18
 msgid "Add other courses"
 msgstr "他のコースを追加"
@@ -5050,7 +5054,7 @@ msgstr "返信を追加"
 msgid "Add review"
 msgstr "レビューを追加"
 
-#: js/src/components/user/UserTable/index.tsx:418
+#: js/src/components/user/UserTable/index.tsx:424
 msgid "Add students to this course"
 msgstr "受講生をこのコースに追加"
 
@@ -5331,7 +5335,7 @@ msgstr "一括削除"
 msgid "Batch modify expire date successfully"
 msgstr "有効期限を一括変更しました"
 
-#: js/src/components/teacher/TeacherTable/index.tsx:165
+#: js/src/components/teacher/TeacherTable/index.tsx:173
 msgid "Batch operation"
 msgstr "一括操作"
 
@@ -5375,7 +5379,7 @@ msgstr ""
 msgid "Both operator and value are required"
 msgstr ""
 
-#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:70
+#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:76
 msgid "Bound courses"
 msgstr "紐付けされたコース"
 
@@ -6041,7 +6045,7 @@ msgstr "価格が 0 に設定されています。「これは無料コースで
 #: js/src/components/emails/SendCondition/Condition.tsx:444
 #: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:87
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:57
-#: js/src/pages/admin/Emails/Edit/index.tsx:114
+#: js/src/pages/admin/Emails/Edit/index.tsx:113
 msgid "Disable"
 msgstr "無効化"
 
@@ -6123,7 +6127,7 @@ msgstr "コースを複製"
 msgid "Duplicate email"
 msgstr "メールを複製"
 
-#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:152
+#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:151
 msgid "Duration"
 msgstr "再生時間"
 
@@ -6191,7 +6195,7 @@ msgstr "メールコンテンツが不正です。既存コンテンツの上書
 msgid "Email is required"
 msgstr "メールアドレスは必須です"
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:128
+#: js/src/pages/admin/Emails/Edit/index.tsx:127
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:18
 msgid "Email name"
 msgstr "メール名"
@@ -6212,12 +6216,12 @@ msgstr "メールが正常にスケジュールされました"
 msgid "Email sent successfully"
 msgstr "メールが正常に送信されました"
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:144
+#: js/src/pages/admin/Emails/Edit/index.tsx:143
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:44
 msgid "Email subject"
 msgstr "メール件名"
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:146
+#: js/src/pages/admin/Emails/Edit/index.tsx:145
 msgid "Email subject, will be sent to users"
 msgstr "メール件名、ユーザーに送信されます"
 
@@ -6237,7 +6241,7 @@ msgid "Emails %s deleted successfully"
 msgstr "メール %s が正常に削除されました"
 
 #: js/src/components/emails/SendCondition/Condition.tsx:443
-#: js/src/pages/admin/Emails/Edit/index.tsx:113
+#: js/src/pages/admin/Emails/Edit/index.tsx:112
 msgid "Enable"
 msgstr "有効化"
 
@@ -6286,13 +6290,13 @@ msgstr "新しいパスワードを入力"
 msgid "Enter this"
 msgstr "入力する値"
 
-#: js/src/components/teacher/TeacherTable/Filter/index.tsx:95
-#: js/src/components/user/UserTable/Filter/index.tsx:53
+#: js/src/components/teacher/TeacherTable/Filter/index.tsx:96
+#: js/src/components/user/UserTable/Filter/index.tsx:54
 msgid "Enter user ID"
 msgstr "ユーザーIDを入力"
 
-#: js/src/components/teacher/TeacherTable/Filter/index.tsx:50
-#: js/src/components/user/UserTable/Filter/index.tsx:33
+#: js/src/components/teacher/TeacherTable/Filter/index.tsx:51
+#: js/src/components/user/UserTable/Filter/index.tsx:34
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/Filter/index.tsx:58
 msgid "Enter user ID, username, email or display name"
 msgstr "ユーザーID、ユーザー名、メール、または表示名を入力"
@@ -6346,7 +6350,7 @@ msgstr ""
 msgid "Expiration date"
 msgstr "有効期限"
 
-#: js/src/components/user/UserTable/index.tsx:423
+#: js/src/components/user/UserTable/index.tsx:429
 msgid "Expire date (applied to all selected)"
 msgstr "有効期限（選択したすべてに適用）"
 
@@ -6663,18 +6667,22 @@ msgstr "ファイル必須"
 msgid "Fill in the sample file and save it as CSV."
 msgstr "サンプルファイルに入力し、CSV で保存します。"
 
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:207
-#: js/src/components/teacher/TeacherTable/Filter/index.tsx:108
-#: js/src/components/teacher/TeacherTable/index.tsx:148
-#: js/src/components/user/UserTable/Filter/index.tsx:71
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:215
+#: js/src/components/teacher/TeacherTable/Filter/index.tsx:109
+#: js/src/components/teacher/TeacherTable/index.tsx:150
+#: js/src/components/user/UserTable/Filter/index.tsx:72
 #: js/src/components/user/UserTable/index.tsx:366
-#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:131
+#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:132
 #: js/src/pages/admin/AccessPasses/List/index.tsx:151
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/Filter/index.tsx:160
 #: js/src/pages/admin/Courses/List/Table/index.tsx:77
 #: js/src/pages/admin/Products/ProductTable/Table/index.tsx:161
 msgid "Filter"
 msgstr "フィルター"
+
+#: js/src/components/general/ResponsiveFilter/index.tsx:35
+msgid "Filter conditions"
+msgstr "フィルター条件"
 
 #: inc/assets/src/events/finishChapter.ts:74
 msgid "Finished"
@@ -6714,7 +6722,7 @@ msgstr "例えば「courses」と入力すると、ユーザーは courses/{slug
 msgid "For example, if your header height is 64px, enter 64. On mobile, the video and tabs will stick to the top with an offset of 64px."
 msgstr "例えばヘッダーの高さが64pxの場合、64と入力します。モバイルでは、動画とタブが64pxのオフセットで上部に固定されます。"
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:130
+#: js/src/pages/admin/Emails/Edit/index.tsx:129
 msgid "For internal management only, will not be sent to users"
 msgstr "内部管理用のみ、ユーザーには送信されません"
 
@@ -6750,8 +6758,8 @@ msgstr "フロントエンド表示販売数 = 実際の販売数 + 水増し販
 msgid "Frontend displayed student count = actual student count + padded student count"
 msgstr "フロントエンド表示受講生数 = 実際の受講生数 + 水増し受講生数"
 
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:195
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:80
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:203
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:86
 msgid "Fuzzy search"
 msgstr "あいまい検索"
 
@@ -6814,7 +6822,7 @@ msgstr "付与済みコース"
 msgid "Granted manually"
 msgstr "手動付与"
 
-#: js/src/components/user/UserTable/Filter/index.tsx:42
+#: js/src/components/user/UserTable/Filter/index.tsx:43
 #: js/src/components/user/UserTable/utils/index.tsx:6
 msgid "Granted specific courses"
 msgstr "特定のコースを付与"
@@ -6859,7 +6867,7 @@ msgstr "検索結果でコース商品を非表示にする"
 msgid "Hide course products on shop page"
 msgstr "ショップページでコース商品を非表示にする"
 
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:134
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:141
 msgid "Hide filters"
 msgstr "フィルターを非表示"
 
@@ -6971,9 +6979,10 @@ msgstr "サイト内コース"
 msgid "In-site course: courses watched directly on this site, with chapter/video/student management."
 msgstr "サイト内コース：本サイトで直接視聴するコース。チャプター・動画・受講生管理を含みます"
 
-#: js/src/components/teacher/TeacherTable/Filter/index.tsx:90
+#: js/src/components/teacher/TeacherTable/Filter/index.tsx:91
 #: js/src/components/teacher/TeacherTable/utils/index.tsx:20
-#: js/src/components/user/UserTable/Filter/index.tsx:49
+#: js/src/components/user/UserTable/Filter/index.tsx:50
+#: js/src/components/user/UserTable/utils/index.tsx:10
 msgid "Include specific users"
 msgstr "特定のユーザーを含める"
 
@@ -6982,7 +6991,7 @@ msgstr "特定のユーザーを含める"
 msgid "Included user IDs: %s"
 msgstr "含まれるユーザー ID：%s"
 
-#: js/src/components/teacher/TeacherTable/Filter/index.tsx:58
+#: js/src/components/teacher/TeacherTable/Filter/index.tsx:59
 #: js/src/components/teacher/TeacherTable/hooks/useColumns.tsx:25
 #: js/src/components/teacher/TeacherTable/utils/index.tsx:14
 #: js/src/components/user/UserName/index.tsx:46
@@ -7009,7 +7018,7 @@ msgstr "講師情報"
 msgid "Instructor saved"
 msgstr "講師を保存しました"
 
-#: js/src/components/teacher/TeacherTable/index.tsx:182
+#: js/src/components/teacher/TeacherTable/index.tsx:190
 #: js/src/pages/admin/Teachers/index.tsx:12
 #: js/src/resources/index.tsx:39
 msgid "Instructors"
@@ -7050,9 +7059,10 @@ msgstr "有効期限が実際のサブスクリプションに紐づくため、
 msgid "Keyword"
 msgstr "キーワード"
 
-#: js/src/components/teacher/TeacherTable/Filter/index.tsx:48
+#: js/src/components/teacher/TeacherTable/Filter/index.tsx:49
 #: js/src/components/teacher/TeacherTable/utils/index.tsx:12
-#: js/src/components/user/UserTable/Filter/index.tsx:31
+#: js/src/components/user/UserTable/Filter/index.tsx:32
+#: js/src/components/user/UserTable/utils/index.tsx:8
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/Filter/index.tsx:54
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/utils/index.tsx:53
 msgid "Keyword search"
@@ -7125,7 +7135,7 @@ msgstr "空欄 = すべてのチャプターを選択"
 msgid "Leave empty = select all courses"
 msgstr "空欄 = すべてのコースを選択"
 
-#: js/src/components/user/UserTable/index.tsx:428
+#: js/src/components/user/UserTable/index.tsx:434
 msgid "Leave empty for permanent access"
 msgstr "永続的なアクセスにする場合は空欄のままにしてください"
 
@@ -7304,8 +7314,8 @@ msgstr "更新日"
 
 #: js/src/components/product/UpdateBoundCourses/index.tsx:74
 #: js/src/components/user/ModifyCourseExpireDate/index.tsx:84
-#: js/src/components/user/UserTable/index.tsx:481
-#: js/src/components/user/UserTable/index.tsx:515
+#: js/src/components/user/UserTable/index.tsx:487
+#: js/src/components/user/UserTable/index.tsx:521
 #: js/src/pages/admin/Products/ProductTable/Table/index.tsx:152
 #: js/src/pages/admin/Products/ProductTable/Table/index.tsx:209
 msgid "Modify expire date"
@@ -7331,7 +7341,7 @@ msgstr "今月"
 msgid "More actions"
 msgstr "その他の操作"
 
-#: js/src/components/product/ProductTable/Filter/MobileFilter/index.tsx:23
+#: js/src/components/general/ResponsiveFilter/index.tsx:32
 msgid "More filter conditions"
 msgstr "その他のフィルター条件"
 
@@ -7355,11 +7365,11 @@ msgstr ""
 msgid "Moves around regularly, so it is hard to crop out"
 msgstr "定期的に位置が変わるため、切り取りにくくなります"
 
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:103
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:114
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:172
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:110
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:121
 #: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:180
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:187
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:188
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:195
 #: js/src/components/product/ProductTable/Filter/TermSelector/index.tsx:77
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:190
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:201
@@ -7389,7 +7399,7 @@ msgstr "マイコース"
 
 #: js/src/components/user/InfoTable/index.tsx:48
 #: js/src/components/user/StudentEditModal/Detail/Basic/index.tsx:81
-#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:90
+#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:91
 #: js/src/pages/admin/AccessPasses/List/index.tsx:100
 #: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:80
 #: js/src/pages/admin/Shortcodes/General/Courses.tsx:150
@@ -7800,7 +7810,7 @@ msgstr ""
 msgid "Please enter answer"
 msgstr "回答を入力してください"
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:137
+#: js/src/pages/admin/Emails/Edit/index.tsx:136
 msgid "Please enter email name"
 msgstr "メール名を入力してください"
 
@@ -7918,8 +7928,8 @@ msgstr "録画済み動画の海賊版を防止します"
 msgid "Preview"
 msgstr "プレビュー"
 
-#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:96
-#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:64
+#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:95
+#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:70
 msgid "Price"
 msgstr "価格"
 
@@ -7928,6 +7938,7 @@ msgid "Price range"
 msgstr "価格範囲"
 
 #: js/src/utils/constants.ts:21
+#: js/src/utils/functions/post.tsx:22
 msgid "Private"
 msgstr "プライベート"
 
@@ -7952,7 +7963,7 @@ msgstr "商品属性が選択されていません"
 msgid "Product attributes selected"
 msgstr "商品属性を選択済み"
 
-#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:158
+#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:157
 msgid "Product categories / Tags"
 msgstr "商品カテゴリー / タグ"
 
@@ -7961,17 +7972,13 @@ msgid "Product category"
 msgstr "商品カテゴリー"
 
 #: js/src/pages/admin/AccessPasses/components/ScopeFields/index.tsx:75
-#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:88
+#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:94
 msgid "Product category / Product tag"
 msgstr "商品カテゴリー / 商品タグ"
 
 #: js/src/utils/constants.ts:32
 msgid "Product created date"
 msgstr "商品作成日"
-
-#: js/src/components/product/ProductTable/Filter/MobileFilter/index.tsx:26
-msgid "Product filter conditions"
-msgstr "商品フィルター条件"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/Gallery.tsx:111
 msgid "Product Images"
@@ -7981,8 +7988,8 @@ msgstr "商品画像"
 msgid "Product modified date"
 msgstr "商品更新日"
 
-#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:43
-#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:26
+#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:42
+#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:30
 msgid "Product name"
 msgstr "商品名"
 
@@ -7994,8 +8001,8 @@ msgstr "商品を保存しました"
 msgid "Product tag"
 msgstr "商品タグ"
 
-#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:55
-#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:40
+#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:54
+#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:44
 msgid "Product type"
 msgstr "商品タイプ"
 
@@ -8145,8 +8152,8 @@ msgid "Remove"
 msgstr "削除"
 
 #: js/src/components/user/RemoveCourseAccess/index.tsx:72
-#: js/src/components/user/UserTable/index.tsx:488
-#: js/src/components/user/UserTable/index.tsx:514
+#: js/src/components/user/UserTable/index.tsx:494
+#: js/src/components/user/UserTable/index.tsx:520
 msgid "Remove course"
 msgstr "コースを削除"
 
@@ -8194,10 +8201,10 @@ msgstr "返信"
 msgid "Require comment moderation"
 msgstr "コメントの承認を必須にする"
 
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:215
-#: js/src/components/teacher/TeacherTable/Filter/index.tsx:119
-#: js/src/components/user/UserTable/Filter/index.tsx:82
-#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:139
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:223
+#: js/src/components/teacher/TeacherTable/Filter/index.tsx:120
+#: js/src/components/user/UserTable/Filter/index.tsx:83
+#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:140
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/Filter/index.tsx:170
 msgid "Reset"
 msgstr "リセット"
@@ -8232,7 +8239,7 @@ msgstr ""
 msgid "Revoking…"
 msgstr ""
 
-#: js/src/components/teacher/TeacherTable/Filter/index.tsx:67
+#: js/src/components/teacher/TeacherTable/Filter/index.tsx:68
 #: js/src/components/teacher/TeacherTable/utils/index.tsx:16
 #: js/src/components/user/StudentEditModal/Detail/Basic/index.tsx:142
 #: js/src/pages/admin/Teachers/Edit/Detail/Basic/index.tsx:89
@@ -8326,7 +8333,7 @@ msgstr "バンドルを保存"
 msgid "Save chapter"
 msgstr "チャプターを保存"
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:105
+#: js/src/pages/admin/Emails/Edit/index.tsx:104
 msgid "Save email"
 msgstr "メールを保存"
 
@@ -8375,7 +8382,7 @@ msgid "Scope"
 msgstr "範囲"
 
 #: js/src/pages/admin/AccessPasses/components/ScopeFields/index.tsx:33
-#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:106
+#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:107
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:43
 #: js/src/pages/admin/AccessPasses/List/index.tsx:104
 msgid "Scope type"
@@ -8385,7 +8392,7 @@ msgstr "範囲タイプ"
 msgid "Search"
 msgstr "検索"
 
-#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:92
+#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:93
 msgid "Search by name"
 msgstr "名前で検索"
 
@@ -8423,8 +8430,8 @@ msgid "Select chapter"
 msgstr "チャプターを選択"
 
 #: js/src/components/emails/SendCondition/Condition.tsx:223
-#: js/src/components/teacher/TeacherTable/Filter/index.tsx:84
-#: js/src/components/user/UserTable/index.tsx:532
+#: js/src/components/teacher/TeacherTable/Filter/index.tsx:85
+#: js/src/components/user/UserTable/index.tsx:538
 msgid "Select course"
 msgstr "コースを選択"
 
@@ -8442,7 +8449,7 @@ msgstr "日付を選択"
 msgid "Select product"
 msgstr "商品を選択"
 
-#: js/src/components/teacher/TeacherTable/Filter/index.tsx:72
+#: js/src/components/teacher/TeacherTable/Filter/index.tsx:73
 msgid "Select role"
 msgstr "ロールを選択"
 
@@ -8616,7 +8623,7 @@ msgstr "カタログに表示"
 msgid "Show introduction"
 msgstr "紹介を表示"
 
-#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:139
+#: js/src/components/product/ProductTable/Filter/FullFilter/index.tsx:146
 msgid "Show more filters"
 msgstr "フィルターをもっと表示"
 
@@ -8640,7 +8647,7 @@ msgstr "Q&Aを表示"
 msgid "Show reviews"
 msgstr "レビューを表示"
 
-#: js/src/components/user/UserTable/index.tsx:468
+#: js/src/components/user/UserTable/index.tsx:474
 #: js/src/components/user/UserTable/SelectedUser/index.tsx:44
 msgid "Show selected users"
 msgstr "選択したユーザーを表示"
@@ -8772,15 +8779,15 @@ msgstr "開始時刻"
 msgid "State"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:97
+#: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:98
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:94
 #: js/src/pages/admin/AccessPasses/List/index.tsx:102
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:92
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:145
-#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:67
+#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:66
 #: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:32
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:31
-#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:46
+#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:50
 msgid "Status"
 msgstr "ステータス"
 
@@ -8796,7 +8803,7 @@ msgstr "モバイルで固定表示する要素"
 msgid "Sticky video and tabs on mobile"
 msgstr "モバイルで動画とタブを固定表示"
 
-#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:102
+#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:101
 msgid "Stock"
 msgstr "在庫"
 
@@ -8925,7 +8932,7 @@ msgstr ""
 msgid "Tabs only"
 msgstr "タブのみ"
 
-#: js/src/components/teacher/TeacherTable/Filter/index.tsx:78
+#: js/src/components/teacher/TeacherTable/Filter/index.tsx:79
 #: js/src/components/teacher/TeacherTable/utils/index.tsx:18
 msgid "Taught courses"
 msgstr "担当コース"
@@ -8970,7 +8977,7 @@ msgstr "保存済みコンテンツが破損しているため表示できませ
 msgid "The selected products have no bound courses in common"
 msgstr "選択した商品に共通して紐付けられたコースはありません"
 
-#: js/src/components/user/UserTable/index.tsx:540
+#: js/src/components/user/UserTable/index.tsx:546
 msgid "The selected users have no courses in common"
 msgstr "選択したユーザーに共通のコースはありません"
 
@@ -9109,11 +9116,6 @@ msgstr "総売上"
 msgid "Total revenue (received amount) = Original sales (product price × quantity) - Coupon discount - Refunds + Shipping"
 msgstr "総売上（受領金額）= 元の売上（商品価格 × 数量）− クーポン割引 − 返金 + 送料"
 
-#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:87
-#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:57
-msgid "Total sales"
-msgstr "総販売数"
-
 #: js/src/components/user/StudentEditModal/Detail/index.tsx:78
 msgid "Total spend"
 msgstr ""
@@ -9179,6 +9181,11 @@ msgstr "単位"
 msgid "Unit: seconds. Recommended value is 5-10, too large will impact viewing experience."
 msgstr "単位：秒。推奨値は 5～10 で、大きすぎると視聴体験に影響します。"
 
+#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:86
+#: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:61
+msgid "Units sold"
+msgstr "販売数"
+
 #: js/src/components/product/ProductBoundCourses/index.tsx:67
 #: js/src/components/product/ProductBoundCourses/index.tsx:75
 #: js/src/components/product/ProductBoundCourses/index.tsx:79
@@ -9238,7 +9245,7 @@ msgstr "改行には %2$s ではなく %1$s を使用してください"
 msgid "Use <br /> for line breaks"
 msgstr "改行には <br /> を使用してください"
 
-#: js/src/components/user/UserTable/index.tsx:452
+#: js/src/components/user/UserTable/index.tsx:458
 msgid "user"
 msgstr "ユーザー"
 
@@ -9810,12 +9817,12 @@ msgctxt "assignment thread sender"
 msgid "Teacher"
 msgstr "先生"
 
-#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:132
+#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:131
 msgctxt "course start time column"
 msgid "Scheduled publish"
 msgstr ""
 
-#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:78
+#: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:77
 #: js/src/utils/constants.ts:23
 msgctxt "post status"
 msgid "Scheduled"

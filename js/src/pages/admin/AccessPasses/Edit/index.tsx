@@ -108,8 +108,8 @@ const AccessPassesEdit = () => {
 			recordItemId={id}
 			title={
 				<>
-					{`${__('Edit access pass', 'power-course')}: ${record?.name ?? ''}`}{' '}
-					<span className="text-gray-400 text-xs">#{id}</span>
+					{record?.name}{' '}
+					<span className="ml-1 text-gray-400 text-xs">#{id}</span>
 				</>
 			}
 			headerButtons={() => null}

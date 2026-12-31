@@ -4093,13 +4093,13 @@
 	},
 	{
 		"msgid": "%s category",
-		"msgstr_zh_TW": "%s 分類",
+		"msgstr_zh_TW": "%s分類",
 		"msgstr_ja": "%s カテゴリー",
 		"context": "js/src/components/product/ProductTable/utils/index.ts:19"
 	},
 	{
 		"msgid": "%s created date",
-		"msgstr_zh_TW": "%s 建立日期",
+		"msgstr_zh_TW": "%s建立日期",
 		"msgstr_ja": "%s 作成日",
 		"context": "js/src/components/product/ProductTable/utils/index.ts:41"
 	},
@@ -4117,7 +4117,7 @@
 	},
 	{
 		"msgid": "%s status",
-		"msgstr_zh_TW": "%s 狀態",
+		"msgstr_zh_TW": "%s狀態",
 		"msgstr_ja": "%s ステータス",
 		"context": "js/src/components/product/ProductTable/utils/index.ts:30"
 	},
@@ -4135,7 +4135,7 @@
 	},
 	{
 		"msgid": "%s tag",
-		"msgstr_zh_TW": "%s 標籤",
+		"msgstr_zh_TW": "%s標籤",
 		"msgstr_ja": "%s タグ",
 		"context": "js/src/components/product/ProductTable/utils/index.ts:24"
 	},
@@ -4771,7 +4771,7 @@
 	},
 	{
 		"msgid": "Course Publishing",
-		"msgstr_zh_TW": "課程發佈",
+		"msgstr_zh_TW": "課程發布",
 		"msgstr_ja": "コース公開",
 		"context": "js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:102"
 	},
@@ -5926,6 +5926,12 @@
 		"msgstr_zh_TW": "我的課程",
 		"msgstr_ja": "マイコース",
 		"context": "js/src/pages/admin/Shortcodes/General/MyCourses.tsx:52"
+	},
+	{
+		"msgid": "Filter conditions",
+		"msgstr_zh_TW": "篩選條件",
+		"msgstr_ja": "フィルター条件",
+		"context": "js/src/components/general/ResponsiveFilter/index.tsx"
 	},
 	{
 		"msgid": "Name",
@@ -7404,6 +7410,12 @@
 		"context": "js/src/pages/admin/Courses/Edit/tabs/CoursePrice/ProductPriceFields/Subscription.tsx:118"
 	},
 	{
+		"msgid": "Units sold",
+		"msgstr_zh_TW": "銷售數量",
+		"msgstr_ja": "販売数",
+		"context": "js/src/pages/admin/Courses/List/hooks/useColumns.tsx"
+	},
+	{
 		"msgid": "Unit: seconds. Recommended value is 5-10, too large will impact viewing experience.",
 		"msgstr_zh_TW": "單位：秒。建議值為 5-10，過大會影響觀看體驗。",
 		"msgstr_ja": "単位：秒。推奨値は 5～10 で、大きすぎると視聴体験に影響します。",
@@ -7986,15 +7998,15 @@
 	},
 	{
 		"msgid": "Publish start time",
-		"msgstr_zh_TW": "發佈起始時間"
+		"msgstr_zh_TW": "發布起始時間"
 	},
 	{
 		"msgid": "Publish end time",
-		"msgstr_zh_TW": "發佈結束時間"
+		"msgstr_zh_TW": "發布結束時間"
 	},
 	{
 		"msgid": "Site time zone is used. Future date triggers scheduled publish.",
-		"msgstr_zh_TW": "使用站台時區。設定為未來時間將觸發預約發佈。"
+		"msgstr_zh_TW": "使用站台時區。設定為未來時間將觸發預約發布。"
 	},
 	{
 		"msgid": "Leave empty for permanent display. Must be later than the start time.",
@@ -8102,7 +8114,7 @@
 	},
 	{
 		"msgid": "No announcements yet. Click \"Add announcement\" to create one.",
-		"msgstr_zh_TW": "尚無公告，點擊「新增公告」發佈第一則課程動態。"
+		"msgstr_zh_TW": "尚無公告，點擊「新增公告」發布第一則課程動態。"
 	},
 	{
 		"msgid": "Show timely announcements above the course tabs on the sales page.",
@@ -8940,7 +8952,7 @@
 	{
 		"_comment": "=== Issue #260 / #261 / #262: 銷售方案可販售狀態一致性 ===",
 		"msgid": "The bundle has been set to draft and will be published automatically at the scheduled online time.",
-		"msgstr_zh_TW": "方案已轉為草稿，將於設定的上線時間自動發佈。",
+		"msgstr_zh_TW": "方案已轉為草稿，將於設定的上線時間自動發布。",
 		"msgstr_ja": "バンドルは下書きに変更され、設定した公開時間に自動で公開されます。",
 		"context": "inc/classes/Api/Product.php"
 	},
@@ -9018,7 +9030,7 @@
 	},
 	{
 		"msgid": "When enabled, this course is hidden from the storefront listing but remains accessible via its direct URL. This differs from a draft, which is unpublished and not accessible at all.",
-		"msgstr_zh_TW": "開啟後，此課程不會顯示在前台列表，但仍可透過直接網址訪問。這與「草稿」不同——草稿是尚未發佈，完全無法訪問。",
+		"msgstr_zh_TW": "開啟後，此課程不會顯示在前台列表，但仍可透過直接網址訪問。這與「草稿」不同——草稿是尚未發布，完全無法訪問。",
 		"msgstr_ja": "有効にすると、このコースはストアフロントの一覧に表示されませんが、直接URLからはアクセスできます。これは未公開でまったくアクセスできない「下書き」とは異なります。"
 	},
 	{
@@ -9359,7 +9371,7 @@
 	},
 	{
 		"msgid": "The publish date (Y-m-d H:i:s, site timezone).",
-		"msgstr_zh_TW": "發佈時間（Y-m-d H:i:s，站台時區）。",
+		"msgstr_zh_TW": "發布時間（Y-m-d H:i:s，站台時區）。",
 		"msgstr_ja": "公開日時（Y-m-d H:i:s、サイトのタイムゾーン）。",
 		"context": "inc/classes/Api/Mcp/Tools (Announcement/ContactRemark/StudentLog/Email)"
 	},
@@ -9425,7 +9437,7 @@
 	},
 	{
 		"msgid": "The publish date (Y-m-d H:i:s, site timezone). Defaults to now.",
-		"msgstr_zh_TW": "發佈時間（Y-m-d H:i:s，站台時區）。預設為現在。",
+		"msgstr_zh_TW": "發布時間（Y-m-d H:i:s，站台時區）。預設為現在。",
 		"msgstr_ja": "公開日時（Y-m-d H:i:s、サイトのタイムゾーン）。既定値は現在時刻。",
 		"context": "inc/classes/Api/Mcp/Tools (Announcement/ContactRemark/StudentLog/Email)"
 	},
@@ -9887,7 +9899,7 @@
 	},
 	{
 		"msgid": "Template status. Only published templates are triggered automatically.",
-		"msgstr_zh_TW": "模板狀態。只有已發佈的模板會自動觸發。",
+		"msgstr_zh_TW": "模板狀態。只有已發布的模板會自動觸發。",
 		"msgstr_ja": "テンプレートのステータス。公開済みのテンプレートのみ自動的にトリガーされます。",
 		"context": "inc/classes/Api/Mcp/Tools (Announcement/ContactRemark/StudentLog/Email)"
 	},
