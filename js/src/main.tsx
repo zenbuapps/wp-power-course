@@ -25,6 +25,8 @@ import '@/styles/course-price.css'
 import '@/styles/student-table.css'
 import '@/styles/assignment-table.css'
 import '@/styles/slug-input.css'
+import '@/styles/course-qa.css'
+import '@/styles/analytics-filter.css'
 import '@/styles/admin-primary-color.css'
 
 import {
