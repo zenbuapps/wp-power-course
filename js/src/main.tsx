@@ -17,6 +17,7 @@ import '@/styles/edit-panel.css'
 import '@/styles/course-list-rows.css'
 import '@/styles/access-pass-form.css'
 import '@/styles/email-send-condition.css'
+import '@/styles/email-editor.css'
 // 編輯頁頁籤黏著位置要讓出窄螢幕選單列（#343）
 import '@/styles/sticky-tabs-offset.css'
 import '@/styles/course-edit-header.css'

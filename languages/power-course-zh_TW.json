@@ -1,5 +1,5 @@
 {
-	"translation-revision-date": "2026-12-31T04:18:04.782Z",
+	"translation-revision-date": "2026-12-31T06:26:54.978Z",
 	"generator": "power-course/i18n-make-json",
 	"domain": "messages",
 	"locale_data": {
@@ -3057,6 +3057,9 @@
 			"(Deleted user)": [
 				"（已刪除的使用者）"
 			],
+			"#%s (deleted)": [
+				"#%s（已刪除）"
+			],
 			"%1$d granted, %2$d failed": [
 				"成功發放 %1$d 筆，失敗 %2$d 筆"
 			],
@@ -3305,6 +3308,9 @@
 			],
 			"Analytics": [
 				"分析"
+			],
+			"and %1$s more, %2$s in total": [
+				"另有 %1$s 人，共 %2$s 人"
 			],
 			"Announcement content": [
 				"公告內容"
@@ -4125,6 +4131,9 @@
 			"Exclude specific courses": [
 				"排除特定課程"
 			],
+			"Execution log": [
+				"執行紀錄"
+			],
 			"Existing email content could not be parsed": [
 				"既有的 Email 內容無法解析"
 			],
@@ -4151,6 +4160,9 @@
 			],
 			"Expiry date:": [
 				"到期日："
+			],
+			"Export": [
+				"匯出"
 			],
 			"Export grading CSV": [
 				"匯出批改用 CSV"
@@ -4905,6 +4917,9 @@
 			"No assignments yet": [
 				"尚未建立作業"
 			],
+			"No attachments": [
+				"沒有附件"
+			],
 			"No bundles yet": [
 				"尚無銷售方案"
 			],
@@ -5061,6 +5076,9 @@
 			"Order total": [
 				"訂單總額"
 			],
+			"Original execution log": [
+				"執行紀錄原文"
+			],
 			"Other fields": [
 				"其他欄位"
 			],
@@ -5123,6 +5141,9 @@
 			],
 			"Please complete the previous chapters before viewing this content": [
 				"請先完成前面的章節後再觀看此內容"
+			],
+			"Please edit the email content on a computer": [
+				"請用電腦編輯信件內容"
 			],
 			"Please enter %s video URL": [
 				"請輸入 %s 影片網址"
@@ -5340,6 +5361,9 @@
 			"Recent orders": [
 				"最近訂單"
 			],
+			"Recipients": [
+				"收件人"
+			],
 			"Recommended size": [
 				"建議尺寸"
 			],
@@ -5414,6 +5438,9 @@
 			],
 			"Restore": [
 				"還原"
+			],
+			"Restore this announcement?": [
+				"確定要還原此公告？"
 			],
 			"Review student submissions across courses, grade them and reply to questions.": [
 				"跨課程查看學員繳交的作業、批改並回覆學員的提問。"
@@ -5511,11 +5538,11 @@
 			"Saving...": [
 				"儲存中..."
 			],
+			"Schedule ID": [
+				"排程編號"
+			],
 			"Schedule send": [
 				"排程寄送"
-			],
-			"Scheduled": [
-				"已排程"
 			],
 			"Scheduled actions": [
 				"排程作業"
@@ -5936,6 +5963,9 @@
 			],
 			"The saved content is corrupted and cannot be displayed. Saving now will NOT overwrite the original data unless you edit the content below. Please contact support if you need to recover it.": [
 				"已儲存的內容已損壞、無法顯示。在您實際編輯下方內容之前，現在儲存「不會」覆寫原始資料。如需復原請聯繫支援。"
+			],
+			"The screen is too narrow to show the editor. You can still change the settings above and save; the email content stays the same.": [
+				"這個畫面太窄，放不下信件編輯器。上方的設定仍可修改並儲存，信件內容不會改變。"
 			],
 			"The selected products have no bound courses in common": [
 				"勾選的商品沒有共同綁定的課程"
@@ -6482,6 +6512,786 @@
 			],
 			"course start time column\u0004Scheduled publish": [
 				"預計上架"
+			],
+			"email editor\u0004_blank": [
+				"新分頁"
+			],
+			"email editor\u0004_self": [
+				"目前分頁"
+			],
+			"email editor\u00042 columns": [
+				"2 欄"
+			],
+			"email editor\u00043 columns": [
+				"3 欄"
+			],
+			"email editor\u00044 columns": [
+				"4 欄"
+			],
+			"email editor\u0004Accordion": [
+				"摺疊面板"
+			],
+			"email editor\u0004Accordion element": [
+				"摺疊項目"
+			],
+			"email editor\u0004Accordion is an interactive component to stack content in tabs, so the information is collapsed and only the titles are visible. Readers can interact by clicking on the tabs to reveal the content, providing a great experience on mobile devices where space is scarce.": [
+				"把內容收在可展開的標題下，讀者點標題才會看到內文，適合手機閱讀。"
+			],
+			"email editor\u0004Accordion text": [
+				"摺疊內容"
+			],
+			"email editor\u0004Accordion title": [
+				"摺疊標題"
+			],
+			"email editor\u0004Add to collection": [
+				"加入收藏"
+			],
+			"email editor\u0004Align": [
+				"對齊"
+			],
+			"email editor\u0004Align center": [
+				"置中對齊"
+			],
+			"email editor\u0004Align left": [
+				"靠左對齊"
+			],
+			"email editor\u0004Align right": [
+				"靠右對齊"
+			],
+			"email editor\u0004Allows you to control on which breakpoint the layout should go desktop/mobile.": [
+				"畫面窄於這個寬度時，信件改用手機版排版。"
+			],
+			"email editor\u0004alt": [
+				"替代文字"
+			],
+			"email editor\u0004And": [
+				"且"
+			],
+			"email editor\u0004Apply": [
+				"套用"
+			],
+			"email editor\u0004At least one condition": [
+				"至少需要一個條件"
+			],
+			"email editor\u0004attributes": [
+				"屬性"
+			],
+			"email editor\u0004Background": [
+				"背景"
+			],
+			"email editor\u0004Background border radius": [
+				"背景圓角"
+			],
+			"email editor\u0004Background color": [
+				"背景顏色"
+			],
+			"email editor\u0004Background height": [
+				"背景高度"
+			],
+			"email editor\u0004Background image": [
+				"背景圖片"
+			],
+			"email editor\u0004Background position": [
+				"背景位置"
+			],
+			"email editor\u0004Background repeat": [
+				"背景重複"
+			],
+			"email editor\u0004Background size": [
+				"背景尺寸"
+			],
+			"email editor\u0004Background width": [
+				"背景寬度"
+			],
+			"email editor\u0004blank": [
+				"新分頁"
+			],
+			"email editor\u0004Blink": [
+				"閃爍"
+			],
+			"email editor\u0004Block": [
+				"元件"
+			],
+			"email editor\u0004Bold": [
+				"粗體"
+			],
+			"email editor\u0004Border": [
+				"框線"
+			],
+			"email editor\u0004Border of the thumbnails": [
+				"縮圖框線"
+			],
+			"email editor\u0004Border radius": [
+				"圓角"
+			],
+			"email editor\u0004Border radius of the thumbnails": [
+				"縮圖圓角"
+			],
+			"email editor\u0004bottom": [
+				"靠下"
+			],
+			"email editor\u0004Bottom": [
+				"下"
+			],
+			"email editor\u0004Bottom (px)": [
+				"下 (px)"
+			],
+			"email editor\u0004Breakpoint": [
+				"手機版切換寬度"
+			],
+			"email editor\u0004Button": [
+				"按鈕"
+			],
+			"email editor\u0004Button color": [
+				"按鈕顏色"
+			],
+			"email editor\u0004capitalize": [
+				"字首大寫"
+			],
+			"email editor\u0004Carousel": [
+				"圖片輪播"
+			],
+			"email editor\u0004center": [
+				"置中"
+			],
+			"email editor\u0004Center": [
+				"置中"
+			],
+			"email editor\u0004class name": [
+				"CSS 類別名稱"
+			],
+			"email editor\u0004Class name": [
+				"CSS 類別名稱"
+			],
+			"email editor\u0004Color": [
+				"顏色"
+			],
+			"email editor\u0004Column": [
+				"欄"
+			],
+			"email editor\u0004Column inside a group must have a width in percentage, not in pixel": [
+				"群組內的欄寬必須使用百分比，不能使用像素"
+			],
+			"email editor\u0004Condition": [
+				"條件"
+			],
+			"email editor\u0004Configuration": [
+				"設定"
+			],
+			"email editor\u0004Container background color": [
+				"容器背景顏色"
+			],
+			"email editor\u0004Content": [
+				"內容"
+			],
+			"email editor\u0004Content background": [
+				"內容背景"
+			],
+			"email editor\u0004Copy": [
+				"複製"
+			],
+			"email editor\u0004Dashed": [
+				"虛線"
+			],
+			"email editor\u0004Data source": [
+				"資料來源"
+			],
+			"email editor\u0004Decoration": [
+				"裝飾"
+			],
+			"email editor\u0004Default value": [
+				"預設值"
+			],
+			"email editor\u0004Delete": [
+				"刪除"
+			],
+			"email editor\u0004Description": [
+				"說明"
+			],
+			"email editor\u0004Dimension": [
+				"尺寸"
+			],
+			"email editor\u0004Direction": [
+				"排列方向"
+			],
+			"email editor\u0004Displays a blank space.": [
+				"插入一段空白。"
+			],
+			"email editor\u0004Displays a customizable button.": [
+				"顯示可自訂樣式的按鈕。"
+			],
+			"email editor\u0004Displays a horizontal divider that can be customized like a HTML border.": [
+				"顯示一條可自訂樣式的水平分隔線。"
+			],
+			"email editor\u0004Displays a menu for navigation with an optional hamburger mode for mobile devices.": [
+				"顯示導覽選單，手機上可改為收合的選單按鈕。"
+			],
+			"email editor\u0004Displays a responsive image in your email. It is similar to the HTML '&lt;img/&gt;' tag. Note that if no width is provided, the image will use the parent column width.": [
+				"在信件中顯示圖片，並自動配合螢幕寬度。沒有設定寬度時，圖片會填滿所在的欄。"
+			],
+			"email editor\u0004Displays calls-to-action for various social networks with their associated logo.": [
+				"顯示各社群平台的圖示與連結。"
+			],
+			"email editor\u0004Divider": [
+				"分隔線"
+			],
+			"email editor\u0004Dotted": [
+				"點線"
+			],
+			"email editor\u0004double": [
+				"雙線"
+			],
+			"email editor\u0004Drag here": [
+				"拖曳到這裡"
+			],
+			"email editor\u0004Drag to": [
+				"拖曳到"
+			],
+			"email editor\u0004Edit": [
+				"編輯"
+			],
+			"email editor\u0004Editor Loading...": [
+				"編輯器載入中…"
+			],
+			"email editor\u0004Email Setting": [
+				"信件設定"
+			],
+			"email editor\u0004Extra": [
+				"其他"
+			],
+			"email editor\u0004False": [
+				"否"
+			],
+			"email editor\u0004Fixed height": [
+				"固定高度"
+			],
+			"email editor\u0004Fluid height": [
+				"高度隨內容調整"
+			],
+			"email editor\u0004Font family": [
+				"字型"
+			],
+			"email editor\u0004Font size": [
+				"字級"
+			],
+			"email editor\u0004Font size (px)": [
+				"字級 (px)"
+			],
+			"email editor\u0004Font style": [
+				"字體樣式"
+			],
+			"email editor\u0004Font weight": [
+				"字重"
+			],
+			"email editor\u0004Full Width": [
+				"滿版寬度"
+			],
+			"email editor\u0004Full width on mobile": [
+				"手機上滿版顯示"
+			],
+			"email editor\u0004groove": [
+				"凹槽線"
+			],
+			"email editor\u0004Group": [
+				"群組"
+			],
+			"email editor\u0004Group allows you to prevent columns from stacking on mobile. To do so, wrap the columns inside a group block, so they\"ll stay side by side on mobile.": [
+				"手機上各欄預設會上下堆疊；把欄放進群組，就能維持左右並排。"
+			],
+			"email editor\u0004Height": [
+				"高度"
+			],
+			"email editor\u0004Hero": [
+				"主視覺"
+			],
+			"email editor\u0004hidden": [
+				"隱藏"
+			],
+			"email editor\u0004horizontal": [
+				"水平"
+			],
+			"email editor\u0004Hovered border": [
+				"滑鼠移入時的框線"
+			],
+			"email editor\u0004Href": [
+				"連結網址"
+			],
+			"email editor\u0004Html": [
+				"HTML"
+			],
+			"email editor\u0004Html mode": [
+				"HTML 模式"
+			],
+			"email editor\u0004Icon": [
+				"圖示"
+			],
+			"email editor\u0004Icon align": [
+				"圖示對齊"
+			],
+			"email editor\u0004Icon height": [
+				"圖示高度"
+			],
+			"email editor\u0004Icon padding": [
+				"圖示內距"
+			],
+			"email editor\u0004Icon position": [
+				"圖示位置"
+			],
+			"email editor\u0004Icon width": [
+				"圖示寬度"
+			],
+			"email editor\u0004If a personalized text value isn\"t available, then a default value is shown.": [
+				"沒有對應的個人化資料時，會顯示預設值。"
+			],
+			"email editor\u0004Image": [
+				"圖片"
+			],
+			"email editor\u0004Images": [
+				"圖片"
+			],
+			"email editor\u0004Import font": [
+				"匯入字型"
+			],
+			"email editor\u0004Inherit": [
+				"沿用上層設定"
+			],
+			"email editor\u0004Inner padding": [
+				"按鈕內距"
+			],
+			"email editor\u0004Insert after": [
+				"插入到後面"
+			],
+			"email editor\u0004Insert before": [
+				"插入到前面"
+			],
+			"email editor\u0004inset": [
+				"內嵌"
+			],
+			"email editor\u0004Invalid content": [
+				"內容格式不正確"
+			],
+			"email editor\u0004Italic": [
+				"斜體"
+			],
+			"email editor\u0004Item": [
+				"項目"
+			],
+			"email editor\u0004Item name": [
+				"項目名稱"
+			],
+			"email editor\u0004Iteration": [
+				"重複顯示"
+			],
+			"email editor\u0004Json source": [
+				"JSON 原始碼"
+			],
+			"email editor\u0004Layer": [
+				"圖層"
+			],
+			"email editor\u0004Layout": [
+				"版面"
+			],
+			"email editor\u0004left": [
+				"靠左"
+			],
+			"email editor\u0004Left": [
+				"左"
+			],
+			"email editor\u0004Left (px)": [
+				"左 (px)"
+			],
+			"email editor\u0004Left icon": [
+				"左側圖示"
+			],
+			"email editor\u0004Letter spacing": [
+				"字距"
+			],
+			"email editor\u0004Limit": [
+				"數量上限"
+			],
+			"email editor\u0004Line": [
+				"水平線"
+			],
+			"email editor\u0004Line height": [
+				"行高"
+			],
+			"email editor\u0004Line through": [
+				"刪除線"
+			],
+			"email editor\u0004Link": [
+				"連結"
+			],
+			"email editor\u0004Links": [
+				"連結"
+			],
+			"email editor\u0004lowercase": [
+				"全部小寫"
+			],
+			"email editor\u0004ltr": [
+				"由左至右"
+			],
+			"email editor\u0004Margin": [
+				"外距"
+			],
+			"email editor\u0004Merge tag": [
+				"可用變數"
+			],
+			"email editor\u0004middle": [
+				"置中"
+			],
+			"email editor\u0004MJML source": [
+				"MJML 原始碼"
+			],
+			"email editor\u0004Mock quantity": [
+				"預覽筆數"
+			],
+			"email editor\u0004Mode": [
+				"模式"
+			],
+			"email editor\u0004Move down": [
+				"下移"
+			],
+			"email editor\u0004Move up": [
+				"上移"
+			],
+			"email editor\u0004Name": [
+				"名稱"
+			],
+			"email editor\u0004Navbar": [
+				"導覽列"
+			],
+			"email editor\u0004Navbar links": [
+				"導覽列連結"
+			],
+			"email editor\u0004No matching components": [
+				"沒有符合的元件"
+			],
+			"email editor\u0004No repeat": [
+				"不重複"
+			],
+			"email editor\u0004No selectionRange": [
+				"尚未選取文字"
+			],
+			"email editor\u0004None": [
+				"無"
+			],
+			"email editor\u0004Normal": [
+				"一般"
+			],
+			"email editor\u0004Not commonAncestorContainer": [
+				"無法套用到選取的文字"
+			],
+			"email editor\u0004off": [
+				"關"
+			],
+			"email editor\u0004on": [
+				"開"
+			],
+			"email editor\u0004Opacity": [
+				"不透明度"
+			],
+			"email editor\u0004Operator": [
+				"運算子"
+			],
+			"email editor\u0004Or": [
+				"或"
+			],
+			"email editor\u0004Orderlist": [
+				"編號清單"
+			],
+			"email editor\u0004outset": [
+				"外凸"
+			],
+			"email editor\u0004Overline": [
+				"上劃線"
+			],
+			"email editor\u0004Padding": [
+				"內距"
+			],
+			"email editor\u0004Page": [
+				"頁面"
+			],
+			"email editor\u0004Picker...": [
+				"選擇…"
+			],
+			"email editor\u0004Please select": [
+				"請選擇"
+			],
+			"email editor\u0004Points to a hosted css file": [
+				"填入字型 CSS 檔的網址"
+			],
+			"email editor\u0004Preview": [
+				"預覽"
+			],
+			"email editor\u0004Raw": [
+				"原始碼區塊"
+			],
+			"email editor\u0004redo": [
+				"重做"
+			],
+			"email editor\u0004Remove": [
+				"移除"
+			],
+			"email editor\u0004Remove format": [
+				"清除格式"
+			],
+			"email editor\u0004Repeat": [
+				"重複"
+			],
+			"email editor\u0004Repeat X": [
+				"水平重複"
+			],
+			"email editor\u0004Repeat Y": [
+				"垂直重複"
+			],
+			"email editor\u0004ridge": [
+				"凸起線"
+			],
+			"email editor\u0004right": [
+				"靠右"
+			],
+			"email editor\u0004Right": [
+				"右"
+			],
+			"email editor\u0004Right (px)": [
+				"右 (px)"
+			],
+			"email editor\u0004Right icon": [
+				"右側圖示"
+			],
+			"email editor\u0004rtl": [
+				"由右至左"
+			],
+			"email editor\u0004Save": [
+				"儲存"
+			],
+			"email editor\u0004Section": [
+				"區段"
+			],
+			"email editor\u0004Sections are intended to be used as rows within your email. They will be used to structure the layout.": [
+				"區段是信件中的一整列，用來安排版面。"
+			],
+			"email editor\u0004Sections cannot nest in sections. Columns can nest in sections; all content must be in a column.": [
+				"區段內不能再放區段；區段內可以放欄，所有內容都必須放在欄裡。"
+			],
+			"email editor\u0004Select parent block": [
+				"選取上一層區塊"
+			],
+			"email editor\u0004Selected Border": [
+				"選取時的框線"
+			],
+			"email editor\u0004self": [
+				"目前分頁"
+			],
+			"email editor\u0004Setting": [
+				"設定"
+			],
+			"email editor\u0004Social": [
+				"社群連結"
+			],
+			"email editor\u0004Social item": [
+				"社群項目"
+			],
+			"email editor\u0004Solid": [
+				"實線"
+			],
+			"email editor\u0004Source code": [
+				"原始碼"
+			],
+			"email editor\u0004Spacer": [
+				"留白"
+			],
+			"email editor\u0004src": [
+				"圖片網址"
+			],
+			"email editor\u0004Strikethrough": [
+				"刪除線"
+			],
+			"email editor\u0004Style": [
+				"樣式"
+			],
+			"email editor\u0004Subject": [
+				"主旨"
+			],
+			"email editor\u0004SubTitle": [
+				"副標題"
+			],
+			"email editor\u0004Symbol": [
+				"條件關係"
+			],
+			"email editor\u0004Tab": [
+				"分頁"
+			],
+			"email editor\u0004Table": [
+				"表格"
+			],
+			"email editor\u0004Target": [
+				"開啟方式"
+			],
+			"email editor\u0004Template": [
+				"範本"
+			],
+			"email editor\u0004Text": [
+				"文字"
+			],
+			"email editor\u0004Text align": [
+				"文字對齊"
+			],
+			"email editor\u0004Text color": [
+				"文字顏色"
+			],
+			"email editor\u0004Text decoration": [
+				"文字裝飾"
+			],
+			"email editor\u0004Text padding": [
+				"文字內距"
+			],
+			"email editor\u0004Text transform": [
+				"大小寫轉換"
+			],
+			"email editor\u0004The image suffix should be .jpg, jpeg, png, gif, etc. Otherwise, the picture may not be displayed normally.": [
+				"圖片網址結尾需為 .jpg、.jpeg、.png、.gif 等格式，否則圖片可能無法正常顯示。"
+			],
+			"email editor\u0004Theme Setting": [
+				"樣式設定"
+			],
+			"email editor\u0004This block allows you to display text in your email": [
+				"在信件中顯示文字。"
+			],
+			"email editor\u0004This block displays a gallery of images or 'carousel'. Readers can interact by hovering and clicking on thumbnails depending on the email client they use.": [
+				"顯示多張可切換的圖片，讀者可點縮圖切換（依收信軟體而定）。"
+			],
+			"email editor\u0004This block displays a hero image. It behaves like an 'section' with a single 'column'.": [
+				"顯示一張主視覺圖片，可在上面放文字與按鈕。"
+			],
+			"email editor\u0004Thumbnail": [
+				"縮圖"
+			],
+			"email editor\u0004Thumbnail required!": [
+				"請上傳縮圖"
+			],
+			"email editor\u0004Thumbnail width": [
+				"縮圖寬度"
+			],
+			"email editor\u0004Thumbnails": [
+				"縮圖"
+			],
+			"email editor\u0004title": [
+				"標題"
+			],
+			"email editor\u0004Title": [
+				"標題"
+			],
+			"email editor\u0004Title required!": [
+				"請輸入標題"
+			],
+			"email editor\u0004top": [
+				"靠上"
+			],
+			"email editor\u0004Top": [
+				"上"
+			],
+			"email editor\u0004Top (px)": [
+				"上 (px)"
+			],
+			"email editor\u0004True": [
+				"是"
+			],
+			"email editor\u0004Typography": [
+				"文字排版"
+			],
+			"email editor\u0004Underline": [
+				"底線"
+			],
+			"email editor\u0004undo": [
+				"復原"
+			],
+			"email editor\u0004Unlink": [
+				"移除連結"
+			],
+			"email editor\u0004Unorderlist": [
+				"項目符號清單"
+			],
+			"email editor\u0004Unwrapped icon": [
+				"展開圖示"
+			],
+			"email editor\u0004Upload failed": [
+				"上傳失敗"
+			],
+			"email editor\u0004Uploading...": [
+				"上傳中…"
+			],
+			"email editor\u0004uppercase": [
+				"全部大寫"
+			],
+			"email editor\u0004Url": [
+				"網址"
+			],
+			"email editor\u0004User style": [
+				"自訂樣式"
+			],
+			"email editor\u0004Variable path": [
+				"變數路徑"
+			],
+			"email editor\u0004vertical": [
+				"垂直"
+			],
+			"email editor\u0004Vertical align": [
+				"垂直對齊"
+			],
+			"email editor\u0004visible": [
+				"顯示"
+			],
+			"email editor\u0004Width": [
+				"寬度"
+			],
+			"email editor\u0004Wrapped icon": [
+				"收合圖示"
+			],
+			"email editor\u0004Wrapper": [
+				"外層容器"
+			],
+			"email editor\u0004Wrapper enables to wrap multiple sections together. It\"s especially useful to achieve nested layouts with shared border or background images across sections.": [
+				"把多個區段包在一起，可共用同一個框線或背景圖片。"
+			],
+			"email schedule log\u0004Cancelled": [
+				"已取消"
+			],
+			"email schedule log\u0004Completed": [
+				"執行完成"
+			],
+			"email schedule log\u0004Created": [
+				"已建立"
+			],
+			"email schedule log\u0004Failed": [
+				"執行失敗"
+			],
+			"email schedule log\u0004Other": [
+				"其他"
+			],
+			"email schedule log\u0004Reset": [
+				"已重設"
+			],
+			"email schedule log\u0004Skipped": [
+				"已略過"
+			],
+			"email schedule log\u0004Started": [
+				"開始執行"
+			],
+			"email schedule status\u0004Cancelled": [
+				"已取消"
+			],
+			"email schedule status\u0004Completed": [
+				"已完成"
+			],
+			"email schedule status\u0004Failed": [
+				"失敗"
+			],
+			"email schedule status\u0004In progress": [
+				"執行中"
+			],
+			"email schedule status\u0004Waiting": [
+				"等待中"
 			],
 			"post status\u0004Scheduled": [
 				"排程中"
