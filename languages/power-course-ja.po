@@ -382,7 +382,7 @@ msgstr "id は必須で、正の整数である必要があります。"
 
 #: inc/classes/Api/Mcp/Tools/Announcement/AnnouncementDeleteTool.php:139
 #: inc/classes/Resources/Announcement/Core/Api.php:185
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:105
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:98
 #: js/src/utils/notificationMessages.ts:71
 msgid "Failed to delete announcement"
 msgstr "お知らせの削除に失敗しました"
@@ -2649,7 +2649,7 @@ msgstr "メールの内容を修復できませんでした。"
 
 #: inc/classes/PowerEmail/Resources/Email/Replace/AccessPass.php:48
 #: js/src/pages/admin/AccessPasses/components/AccessPassFormFields/index.tsx:26
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:31
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:32
 msgid "Access pass name"
 msgstr "パス名"
 
@@ -2937,12 +2937,12 @@ msgid "Announcements deleted"
 msgstr ""
 
 #: inc/classes/Resources/Announcement/Core/Api.php:240
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:130
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:123
 msgid "Failed to restore announcement"
 msgstr "お知らせの復元に失敗しました"
 
 #: inc/classes/Resources/Announcement/Core/Api.php:246
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:136
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:129
 msgid "Announcement restored"
 msgstr ""
 
@@ -3313,7 +3313,7 @@ msgstr "新しい項目を追加"
 #: inc/classes/Resources/Chapter/Core/CPT.php:30
 #: js/src/components/product/ProductAction/index.tsx:43
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:47
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:200
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:67
 #: js/src/pages/admin/Emails/Edit/index.tsx:106
 #: js/src/pages/admin/Emails/List/Table/EmailRowActions.tsx:29
 #: js/src/utils/i18nProvider.ts:19
@@ -3326,7 +3326,7 @@ msgstr "新規"
 
 #: inc/classes/Resources/Chapter/Core/CPT.php:32
 #: inc/classes/Resources/Chapter/Core/CPT.php:33
-#: js/src/pages/admin/Settings/Ai/Tokens/RevealTokenButton.tsx:39
+#: js/src/pages/admin/Settings/Ai/Tokens/TokenRowActions.tsx:52
 #: js/src/utils/i18nProvider.ts:20
 msgid "View"
 msgstr "表示"
@@ -4459,7 +4459,7 @@ msgid "Expand content"
 msgstr "コンテンツを展開"
 
 #: inc/templates/components/typography/title/index.php:8
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:160
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:153
 msgid "Title"
 msgstr "タイトル"
 
@@ -4524,12 +4524,12 @@ msgstr "それでも購入しますか？"
 #: js/src/pages/admin/Assignments/components/ExportButtons.tsx:95
 #: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/ConfirmModal.tsx:42
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:218
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:219
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:231
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:37
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:49
 #: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:48
 #: js/src/pages/admin/Emails/List/JsonHealth/Item/index.tsx:81
 #: js/src/pages/admin/Settings/Ai/Tokens/CreateTokenModal.tsx:66
-#: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:42
+#: js/src/pages/admin/Settings/Ai/Tokens/TokenRowActions.tsx:41
 #: js/src/pages/admin/Teachers/Edit/index.tsx:116
 msgid "Cancel"
 msgstr "キャンセル"
@@ -4827,7 +4827,7 @@ msgstr "%1$s 時間 %2$s 分 %3$s 秒"
 msgid "%1$s total: %2$s %3$s"
 msgstr "%1$s年 合計 %2$s %3$s"
 
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:69
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:71
 #. %d: 課程數量
 msgid "%d course(s)"
 msgstr "%d 個のコース"
@@ -4856,7 +4856,7 @@ msgid "%d selected"
 msgid_plural "%d selected"
 msgstr[0] "%d 件選択中"
 
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:55
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:57
 #. %d: 分類 / 標籤數量
 msgid "%d term(s)"
 msgstr "%d 個のターム"
@@ -4965,18 +4965,18 @@ msgstr "アクセスパスを保存しました"
 
 #: js/src/pages/admin/AccessPasses/components/AccessPassFormFields/index.tsx:52
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:115
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:80
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:82
 #: js/src/pages/admin/AccessPasses/List/index.tsx:106
 #: js/src/pages/admin/Settings/AutoGrant/index.tsx:104
 msgid "Access period"
 msgstr "アクセス期間"
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:274
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:111
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:190
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:113
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:183
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:166
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:70
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:117
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:124
 msgid "Actions"
 msgstr "操作"
 
@@ -5011,7 +5011,7 @@ msgid "Add access pass"
 msgstr "アクセスパスを追加"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:209
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:270
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:224
 msgid "Add announcement"
 msgstr ""
 
@@ -5061,7 +5061,7 @@ msgstr "レビューを追加"
 msgid "Add students to this course"
 msgstr "受講生をこのコースに追加"
 
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:143
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:146
 msgid "Add token"
 msgstr ""
 
@@ -5180,11 +5180,11 @@ msgstr "ほか %1$s 人（合計 %2$s 人）"
 msgid "Announcement content"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:114
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:107
 msgid "Announcement moved to trash"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:113
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:106
 msgid "Announcement permanently deleted"
 msgstr ""
 
@@ -5254,7 +5254,7 @@ msgstr "課題を保存しました"
 msgid "Assignment submitted"
 msgstr "課題を提出しました"
 
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:104
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:106
 msgid "Attached products"
 msgstr "紐付け商品数"
 
@@ -5678,8 +5678,7 @@ msgid "Confirm close"
 msgstr "閉じる確認"
 
 #: js/src/pages/admin/AccessPasses/components/DeletePassModal/index.tsx:78
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:218
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:230
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:48
 msgid "Confirm delete"
 msgstr ""
 
@@ -5705,7 +5704,7 @@ msgid "Confirm new password"
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:284
-#: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:41
+#: js/src/pages/admin/Settings/Ai/Tokens/TokenRowActions.tsx:40
 msgid "Confirm revoke"
 msgstr ""
 
@@ -5913,7 +5912,7 @@ msgstr "講師を作成"
 msgid "Create MCP token"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:86
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:93
 msgid "Created at"
 msgstr ""
 
@@ -6001,7 +6000,7 @@ msgstr "デフォルト 3"
 #: js/src/components/general/PopconfirmDelete/index.tsx:53
 #: js/src/components/general/PopconfirmDelete/index.tsx:68
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:64
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:235
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:77
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/ListItem/index.tsx:101
 #: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:32
 #: js/src/pages/admin/Emails/List/Table/DeleteButton/index.tsx:64
@@ -6018,7 +6017,7 @@ msgstr "課題を削除"
 msgid "Delete courses %s"
 msgstr "コース %s を削除"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:223
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:76
 msgid "Delete permanently"
 msgstr ""
 
@@ -6273,7 +6272,7 @@ msgid "End time"
 msgstr "終了時刻"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:309
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:170
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:163
 msgid "Enrolled students only"
 msgstr ""
 
@@ -6367,7 +6366,7 @@ msgstr "有効期限"
 msgid "Expire date (applied to all selected)"
 msgstr "有効期限（選択したすべてに適用）"
 
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:105
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:112
 msgid "Expires at"
 msgstr ""
 
@@ -7123,7 +7122,7 @@ msgstr "最終更新日"
 msgid "Last order"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:93
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:100
 msgid "Last used at"
 msgstr ""
 
@@ -7362,7 +7361,7 @@ msgstr "その他のフィルター条件"
 msgid "Move down"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:229
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:46
 msgid "Move this announcement to trash?"
 msgstr ""
 
@@ -7414,7 +7413,7 @@ msgstr "マイコース"
 #: js/src/components/user/StudentEditModal/Detail/Basic/index.tsx:81
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:90
 #: js/src/pages/admin/AccessPasses/List/index.tsx:100
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:80
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:87
 #: js/src/pages/admin/Shortcodes/General/Courses.tsx:150
 #: js/src/pages/admin/Teachers/Edit/Detail/Basic/index.tsx:45
 msgid "Name"
@@ -7437,11 +7436,11 @@ msgid "Net revenue = Total revenue - Shipping"
 msgstr "純売上 = 総売上 - 配送料"
 
 #: js/src/pages/admin/Settings/Ai/Tokens/CreateTokenModal.tsx:108
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:113
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:120
 msgid "Never expires"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:101
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:108
 msgid "Never used"
 msgstr ""
 
@@ -7467,7 +7466,7 @@ msgstr[0] "%d 秒後に次のチャプターを再生します"
 msgid "No access pass"
 msgstr "アクセスパスなし"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:283
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:237
 msgid "No announcements yet. Click \"Add announcement\" to create one."
 msgstr ""
 
@@ -7520,7 +7519,7 @@ msgstr "現在のフィルター条件では受講生データがありません
 msgid "No submissions"
 msgstr "提出記録はありません"
 
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:159
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:163
 msgid "No tokens yet. Click “Add token” to connect an AI client."
 msgstr ""
 
@@ -7787,7 +7786,7 @@ msgstr "レビュー待ち"
 msgid "people"
 msgstr "人"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:214
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:45
 msgid "Permanently delete this announcement?"
 msgstr ""
 
@@ -7872,7 +7871,7 @@ msgstr "メールアドレスを入力してください"
 msgid "Please enter your thoughts"
 msgstr "ご意見を入力してください"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:249
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:203
 msgid "Please save the course before adding announcements"
 msgstr ""
 
@@ -8052,7 +8051,7 @@ msgid "Progress"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:306
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:171
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:164
 msgid "Public (everyone)"
 msgstr ""
 
@@ -8062,12 +8061,12 @@ msgid "Publish"
 msgstr "公開"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:283
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:181
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:174
 msgid "Publish end time"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:267
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:174
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:167
 msgid "Publish start time"
 msgstr ""
 
@@ -8241,16 +8240,21 @@ msgstr "コメントの承認を必須にする"
 msgid "Reset"
 msgstr "リセット"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:211
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:36
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:61
 msgid "Restore"
 msgstr ""
+
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:34
+msgid "Restore this announcement?"
+msgstr "このお知らせを復元しますか？"
 
 #: js/src/pages/admin/Assignments/index.tsx:159
 msgid "Review student submissions across courses, grade them and reply to questions."
 msgstr "コースをまたいで受講生の提出物を確認し、採点や質問への返信を行います。"
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:290
-#: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:47
+#: js/src/pages/admin/Settings/Ai/Tokens/TokenRowActions.tsx:62
 msgid "Revoke"
 msgstr ""
 
@@ -8258,11 +8262,11 @@ msgstr ""
 msgid "Revoke this access pass?"
 msgstr "このアクセスパスを取り消しますか？"
 
-#: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:28
+#: js/src/pages/admin/Settings/Ai/Tokens/TokenRowActions.tsx:31
 msgid "Revoke this token?"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:33
+#: js/src/pages/admin/Settings/Ai/Tokens/TokenRowActions.tsx:34
 #. %s: Token 名稱
 msgid "Revoking “%s” will immediately invalidate any AI client using it. This cannot be undone."
 msgstr ""
@@ -8415,7 +8419,7 @@ msgstr "範囲"
 
 #: js/src/pages/admin/AccessPasses/components/ScopeFields/index.tsx:33
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:106
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:43
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:45
 #: js/src/pages/admin/AccessPasses/List/index.tsx:104
 msgid "Scope type"
 msgstr "範囲タイプ"
@@ -8429,7 +8433,7 @@ msgid "Search by name"
 msgstr "名前で検索"
 
 #: js/src/hooks/useCourseSelect.tsx:61
-#: js/src/pages/admin/AccessPasses/hooks/useCourseSelectOptions.tsx:43
+#: js/src/pages/admin/AccessPasses/hooks/useCourseSelectOptions.tsx:55
 msgid "Search course keyword"
 msgstr "コースキーワードを検索"
 
@@ -8684,7 +8688,7 @@ msgstr "レビューを表示"
 msgid "Show selected users"
 msgstr "選択したユーザーを表示"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:263
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:217
 msgid "Show timely announcements above the course tabs on the sales page."
 msgstr ""
 
@@ -8812,11 +8816,11 @@ msgid "State"
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:97
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:94
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:96
 #: js/src/pages/admin/AccessPasses/List/index.tsx:102
 #: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:110
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:92
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:145
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:138
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:67
 #: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:84
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:31
@@ -9099,7 +9103,7 @@ msgstr "この範囲は動的で、今後追加されるコースも含みます
 msgid "This time controls the course order in the list"
 msgstr "この時刻はリスト内のコースの並び順に影響します"
 
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:165
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:169
 msgid "This token is designed for Power Course MCP. You do not need a WordPress application password."
 msgstr ""
 
@@ -9385,7 +9389,7 @@ msgid "Virtual products are intangible and do not require shipping."
 msgstr "バーチャル商品は無形商品のため、配送設定は不要です。"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:300
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:165
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:158
 msgid "Visibility"
 msgstr ""
 
