@@ -1,0 +1,11 @@
+/*
+ * 分析頁篩選列（#476）
+ *
+ * 搜尋按鈕上方的空白標籤只用來在並排時跟其他欄位的底部對齊；
+ * 809px 以下改上下排列（Powerhouse 的 md 是 810px），空白標籤會多出一段空白，所以隱藏。
+ */
+@media (max-width: 809.98px) {
+	.pc-analytics-submit .ant-form-item-label {
+		display: none;
+	}
+}

@@ -1,5 +1,5 @@
 {
-	"translation-revision-date": "2026-12-31T04:26:26.201Z",
+	"translation-revision-date": "2026-12-31T06:28:48.807Z",
 	"generator": "power-course/i18n-make-json",
 	"domain": "messages",
 	"locale_data": {
@@ -2892,6 +2892,9 @@
 			"(Deleted user)": [
 				"（削除されたユーザー）"
 			],
+			"#%s (deleted)": [
+				"#%s（削除済み）"
+			],
 			"%1$d granted, %2$d failed": [
 				"%1$d 件成功、%2$d 件失敗"
 			],
@@ -3003,6 +3006,12 @@
 			"Add %s students to this course": [
 				"%s 名の受講生をこのコースに追加"
 			],
+			"Add a bundle first": [
+				"先に販売プランを追加してください"
+			],
+			"Add a chapter first": [
+				"先にチャプターを追加してください"
+			],
 			"Add access pass": [
 				"アクセスパスを追加"
 			],
@@ -3020,9 +3029,6 @@
 			],
 			"Add email": [
 				"メールを追加"
-			],
-			"Add instructor": [
-				"講師を追加"
 			],
 			"Add other courses": [
 				"他のコースを追加"
@@ -3089,6 +3095,9 @@
 			],
 			"Analytics": [
 				"分析"
+			],
+			"and %1$s more, %2$s in total": [
+				"ほか %1$s 人（合計 %2$s 人）"
 			],
 			"Appearance settings": [
 				"外観設定"
@@ -3315,6 +3324,9 @@
 			"Changes here take effect immediately, no save required": [
 				"ここでの変更はすぐに反映され、保存は不要です"
 			],
+			"Changes you have not saved will be lost if you close now.": [
+				"今閉じると、保存していない変更は失われます。"
+			],
 			"Chapter management": [
 				"チャプター管理"
 			],
@@ -3323,6 +3335,9 @@
 			],
 			"Chapter saved": [
 				"チャプターを保存しました"
+			],
+			"Chapter URL": [
+				"チャプターURL"
 			],
 			"Chapters %s deleted successfully": [
 				"チャプター %s が正常に削除されました"
@@ -3360,8 +3375,17 @@
 			"Click \"Stream\" > your video library > \"Security\" > \"DRM\"": [
 				"「Stream」> 動画ライブラリ >「Security」>「DRM」をクリック"
 			],
+			"Click a bundle on the left to start editing": [
+				"左の販売プランをクリックして編集を開始"
+			],
+			"Click a chapter on the left to start editing": [
+				"左のチャプターをクリックして編集を開始"
+			],
 			"Click or drag a file here to upload": [
 				"クリックまたはファイルをここにドラッグしてアップロード"
+			],
+			"Close and return to the list": [
+				"閉じて一覧に戻る"
 			],
 			"Close menu": [
 				"メニューを閉じる"
@@ -3597,6 +3621,12 @@
 			"Disabled": [
 				"無効"
 			],
+			"Discard changes": [
+				"変更を破棄"
+			],
+			"Discard unsaved changes?": [
+				"未保存の変更を破棄しますか？"
+			],
 			"Discussion": [
 				"ディスカッション"
 			],
@@ -3765,6 +3795,9 @@
 			"Exclude specific courses": [
 				"特定のコースを除外"
 			],
+			"Execution log": [
+				"実行ログ"
+			],
 			"Existing email content could not be parsed": [
 				"既存のメールコンテンツを解析できません"
 			],
@@ -3785,6 +3818,9 @@
 			],
 			"Expiry date:": [
 				"期限："
+			],
+			"Export": [
+				"エクスポート"
 			],
 			"Export grading CSV": [
 				"採点用 CSV をエクスポート"
@@ -4245,6 +4281,9 @@
 			"Its expiration is tied to a real subscription, so it cannot be granted manually. Students get it by purchasing the subscription product.": [
 				"有効期限が実際のサブスクリプションに紐づくため、手動では付与できません。受講者はサブスクリプション商品を購入して取得します。"
 			],
+			"Keep editing": [
+				"編集を続ける"
+			],
 			"Keyword": [
 				"キーワード"
 			],
@@ -4461,6 +4500,9 @@
 			"No assignments yet": [
 				"課題はまだありません"
 			],
+			"No attachments": [
+				"添付ファイルはありません"
+			],
 			"No bundles yet": [
 				"バンドルがまだありません"
 			],
@@ -4508,6 +4550,9 @@
 			],
 			"Not graded yet": [
 				"未採点"
+			],
+			"Not granted this course yet": [
+				"このコースはまだ受講許可されていません"
 			],
 			"Not ready to publish your course site? You can hide the My Courses menu in My Account.": [
 				"コースサイトを公開する準備ができていませんか？マイアカウントのマイコースメニューを非表示にできます。"
@@ -4602,6 +4647,9 @@
 			"Order total": [
 				"注文合計"
 			],
+			"Original execution log": [
+				"実行ログの原文"
+			],
 			"Other Settings": [
 				"その他の設定"
 			],
@@ -4655,6 +4703,9 @@
 			],
 			"Please complete the previous chapters before viewing this content": [
 				"このコンテンツを閲覧する前に、前のチャプターを完了してください"
+			],
+			"Please edit the email content on a computer": [
+				"メール本文はパソコンで編集してください"
 			],
 			"Please enter %s video URL": [
 				"%s 動画URLを入力してください"
@@ -4845,6 +4896,9 @@
 			"Recent orders": [
 				"最近の注文"
 			],
+			"Recipients": [
+				"受信者"
+			],
 			"Recommended size": [
 				"推奨サイズ"
 			],
@@ -4907,6 +4961,9 @@
 			],
 			"Reset": [
 				"リセット"
+			],
+			"Restore this announcement?": [
+				"このお知らせを復元しますか？"
 			],
 			"Review student submissions across courses, grade them and reply to questions.": [
 				"コースをまたいで受講生の提出物を確認し、採点や質問への返信を行います。"
@@ -4989,11 +5046,11 @@
 			"Saving...": [
 				"保存中..."
 			],
+			"Schedule ID": [
+				"スケジュール ID"
+			],
 			"Schedule send": [
 				"送信予約"
-			],
-			"Scheduled": [
-				"予約済み"
 			],
 			"Scheduled actions": [
 				"スケジュール済みアクション"
@@ -5397,6 +5454,9 @@
 			"The saved content is corrupted and cannot be displayed. Saving now will NOT overwrite the original data unless you edit the content below. Please contact support if you need to recover it.": [
 				"保存済みコンテンツが破損しているため表示できません。下のコンテンツを編集しない限り、保存しても元のデータは上書きされません。復元が必要な場合はサポートにお問い合わせください。"
 			],
+			"The screen is too narrow to show the editor. You can still change the settings above and save; the email content stays the same.": [
+				"画面の幅が狭いため、エディターを表示できません。上の設定は変更して保存できます。メール本文は変わりません。"
+			],
 			"The selected products have no bound courses in common": [
 				"選択した商品に共通して紐付けられたコースはありません"
 			],
@@ -5552,9 +5612,6 @@
 			],
 			"Upload CSV file (please backup database first)": [
 				"CSV ファイルをアップロード（先にデータベースをバックアップしてください）"
-			],
-			"URL slug": [
-				"URL スラッグ"
 			],
 			"Use %1$s for line breaks, not %2$s": [
 				"改行には %2$s ではなく %1$s を使用してください"
@@ -5900,6 +5957,786 @@
 			],
 			"assignment thread sender\u0004Teacher": [
 				"先生"
+			],
+			"email editor\u0004_blank": [
+				"新しいタブ"
+			],
+			"email editor\u0004_self": [
+				"現在のタブ"
+			],
+			"email editor\u00042 columns": [
+				"2 カラム"
+			],
+			"email editor\u00043 columns": [
+				"3 カラム"
+			],
+			"email editor\u00044 columns": [
+				"4 カラム"
+			],
+			"email editor\u0004Accordion": [
+				"アコーディオン"
+			],
+			"email editor\u0004Accordion element": [
+				"アコーディオン項目"
+			],
+			"email editor\u0004Accordion is an interactive component to stack content in tabs, so the information is collapsed and only the titles are visible. Readers can interact by clicking on the tabs to reveal the content, providing a great experience on mobile devices where space is scarce.": [
+				"内容を見出しの下に折りたたみ、見出しをタップすると本文が表示されます。モバイルでの閲覧に適しています。"
+			],
+			"email editor\u0004Accordion text": [
+				"アコーディオンの本文"
+			],
+			"email editor\u0004Accordion title": [
+				"アコーディオンの見出し"
+			],
+			"email editor\u0004Add to collection": [
+				"コレクションに追加"
+			],
+			"email editor\u0004Align": [
+				"配置"
+			],
+			"email editor\u0004Align center": [
+				"中央揃え"
+			],
+			"email editor\u0004Align left": [
+				"左揃え"
+			],
+			"email editor\u0004Align right": [
+				"右揃え"
+			],
+			"email editor\u0004Allows you to control on which breakpoint the layout should go desktop/mobile.": [
+				"画面がこの幅より狭いとき、メールをモバイル用レイアウトで表示します。"
+			],
+			"email editor\u0004alt": [
+				"代替テキスト"
+			],
+			"email editor\u0004And": [
+				"かつ"
+			],
+			"email editor\u0004Apply": [
+				"適用"
+			],
+			"email editor\u0004At least one condition": [
+				"条件を 1 つ以上指定してください"
+			],
+			"email editor\u0004attributes": [
+				"の設定"
+			],
+			"email editor\u0004Background": [
+				"背景"
+			],
+			"email editor\u0004Background border radius": [
+				"背景の角丸"
+			],
+			"email editor\u0004Background color": [
+				"背景色"
+			],
+			"email editor\u0004Background height": [
+				"背景の高さ"
+			],
+			"email editor\u0004Background image": [
+				"背景画像"
+			],
+			"email editor\u0004Background position": [
+				"背景の位置"
+			],
+			"email editor\u0004Background repeat": [
+				"背景の繰り返し"
+			],
+			"email editor\u0004Background size": [
+				"背景サイズ"
+			],
+			"email editor\u0004Background width": [
+				"背景の幅"
+			],
+			"email editor\u0004blank": [
+				"新しいタブ"
+			],
+			"email editor\u0004Blink": [
+				"点滅"
+			],
+			"email editor\u0004Block": [
+				"ブロック"
+			],
+			"email editor\u0004Bold": [
+				"太字"
+			],
+			"email editor\u0004Border": [
+				"枠線"
+			],
+			"email editor\u0004Border of the thumbnails": [
+				"サムネイルの枠線"
+			],
+			"email editor\u0004Border radius": [
+				"角丸"
+			],
+			"email editor\u0004Border radius of the thumbnails": [
+				"サムネイルの角丸"
+			],
+			"email editor\u0004bottom": [
+				"下"
+			],
+			"email editor\u0004Bottom": [
+				"下"
+			],
+			"email editor\u0004Bottom (px)": [
+				"下 (px)"
+			],
+			"email editor\u0004Breakpoint": [
+				"モバイル表示に切り替える幅"
+			],
+			"email editor\u0004Button": [
+				"ボタン"
+			],
+			"email editor\u0004Button color": [
+				"ボタンの色"
+			],
+			"email editor\u0004capitalize": [
+				"先頭を大文字"
+			],
+			"email editor\u0004Carousel": [
+				"カルーセル"
+			],
+			"email editor\u0004center": [
+				"中央"
+			],
+			"email editor\u0004Center": [
+				"中央"
+			],
+			"email editor\u0004class name": [
+				"CSS クラス名"
+			],
+			"email editor\u0004Class name": [
+				"CSS クラス名"
+			],
+			"email editor\u0004Color": [
+				"色"
+			],
+			"email editor\u0004Column": [
+				"カラム"
+			],
+			"email editor\u0004Column inside a group must have a width in percentage, not in pixel": [
+				"グループ内のカラム幅は、ピクセルではなくパーセントで指定してください"
+			],
+			"email editor\u0004Condition": [
+				"条件"
+			],
+			"email editor\u0004Configuration": [
+				"設定"
+			],
+			"email editor\u0004Container background color": [
+				"コンテナの背景色"
+			],
+			"email editor\u0004Content": [
+				"コンテンツ"
+			],
+			"email editor\u0004Content background": [
+				"コンテンツの背景"
+			],
+			"email editor\u0004Copy": [
+				"コピー"
+			],
+			"email editor\u0004Dashed": [
+				"破線"
+			],
+			"email editor\u0004Data source": [
+				"データソース"
+			],
+			"email editor\u0004Decoration": [
+				"装飾"
+			],
+			"email editor\u0004Default value": [
+				"初期値"
+			],
+			"email editor\u0004Delete": [
+				"削除"
+			],
+			"email editor\u0004Description": [
+				"説明"
+			],
+			"email editor\u0004Dimension": [
+				"サイズ"
+			],
+			"email editor\u0004Direction": [
+				"並び方向"
+			],
+			"email editor\u0004Displays a blank space.": [
+				"空白を挿入します。"
+			],
+			"email editor\u0004Displays a customizable button.": [
+				"スタイルを変更できるボタンを表示します。"
+			],
+			"email editor\u0004Displays a horizontal divider that can be customized like a HTML border.": [
+				"スタイルを変更できる水平の区切り線を表示します。"
+			],
+			"email editor\u0004Displays a menu for navigation with an optional hamburger mode for mobile devices.": [
+				"ナビゲーションメニューを表示します。モバイルではハンバーガーメニューにできます。"
+			],
+			"email editor\u0004Displays a responsive image in your email. It is similar to the HTML '&lt;img/&gt;' tag. Note that if no width is provided, the image will use the parent column width.": [
+				"メールに画像を表示し、画面幅に合わせて調整します。幅を指定しない場合は、カラムの幅いっぱいに表示されます。"
+			],
+			"email editor\u0004Displays calls-to-action for various social networks with their associated logo.": [
+				"各 SNS のロゴとリンクを表示します。"
+			],
+			"email editor\u0004Divider": [
+				"区切り線"
+			],
+			"email editor\u0004Dotted": [
+				"点線"
+			],
+			"email editor\u0004double": [
+				"二重線"
+			],
+			"email editor\u0004Drag here": [
+				"ここにドラッグ"
+			],
+			"email editor\u0004Drag to": [
+				"ドラッグ先"
+			],
+			"email editor\u0004Edit": [
+				"編集"
+			],
+			"email editor\u0004Editor Loading...": [
+				"エディターを読み込み中…"
+			],
+			"email editor\u0004Email Setting": [
+				"メール設定"
+			],
+			"email editor\u0004Extra": [
+				"その他"
+			],
+			"email editor\u0004False": [
+				"いいえ"
+			],
+			"email editor\u0004Fixed height": [
+				"固定の高さ"
+			],
+			"email editor\u0004Fluid height": [
+				"内容に合わせた高さ"
+			],
+			"email editor\u0004Font family": [
+				"フォント"
+			],
+			"email editor\u0004Font size": [
+				"文字サイズ"
+			],
+			"email editor\u0004Font size (px)": [
+				"文字サイズ (px)"
+			],
+			"email editor\u0004Font style": [
+				"フォントスタイル"
+			],
+			"email editor\u0004Font weight": [
+				"フォントの太さ"
+			],
+			"email editor\u0004Full Width": [
+				"全幅"
+			],
+			"email editor\u0004Full width on mobile": [
+				"モバイルで全幅表示"
+			],
+			"email editor\u0004groove": [
+				"溝線"
+			],
+			"email editor\u0004Group": [
+				"グループ"
+			],
+			"email editor\u0004Group allows you to prevent columns from stacking on mobile. To do so, wrap the columns inside a group block, so they\"ll stay side by side on mobile.": [
+				"モバイルではカラムが縦に並びます。グループに入れると横並びのまま表示されます。"
+			],
+			"email editor\u0004Height": [
+				"高さ"
+			],
+			"email editor\u0004Hero": [
+				"ヒーロー"
+			],
+			"email editor\u0004hidden": [
+				"非表示"
+			],
+			"email editor\u0004horizontal": [
+				"横"
+			],
+			"email editor\u0004Hovered border": [
+				"ホバー時の枠線"
+			],
+			"email editor\u0004Href": [
+				"リンク URL"
+			],
+			"email editor\u0004Html": [
+				"HTML"
+			],
+			"email editor\u0004Html mode": [
+				"HTML モード"
+			],
+			"email editor\u0004Icon": [
+				"アイコン"
+			],
+			"email editor\u0004Icon align": [
+				"アイコンの配置"
+			],
+			"email editor\u0004Icon height": [
+				"アイコンの高さ"
+			],
+			"email editor\u0004Icon padding": [
+				"アイコンの余白"
+			],
+			"email editor\u0004Icon position": [
+				"アイコンの位置"
+			],
+			"email editor\u0004Icon width": [
+				"アイコンの幅"
+			],
+			"email editor\u0004If a personalized text value isn\"t available, then a default value is shown.": [
+				"個人用の値がない場合は、初期値が表示されます。"
+			],
+			"email editor\u0004Image": [
+				"画像"
+			],
+			"email editor\u0004Images": [
+				"画像"
+			],
+			"email editor\u0004Import font": [
+				"フォントをインポート"
+			],
+			"email editor\u0004Inherit": [
+				"継承"
+			],
+			"email editor\u0004Inner padding": [
+				"ボタン内の余白"
+			],
+			"email editor\u0004Insert after": [
+				"後に挿入"
+			],
+			"email editor\u0004Insert before": [
+				"前に挿入"
+			],
+			"email editor\u0004inset": [
+				"内側"
+			],
+			"email editor\u0004Invalid content": [
+				"内容の形式が正しくありません"
+			],
+			"email editor\u0004Italic": [
+				"斜体"
+			],
+			"email editor\u0004Item": [
+				"項目"
+			],
+			"email editor\u0004Item name": [
+				"項目名"
+			],
+			"email editor\u0004Iteration": [
+				"繰り返し表示"
+			],
+			"email editor\u0004Json source": [
+				"JSON ソース"
+			],
+			"email editor\u0004Layer": [
+				"レイヤー"
+			],
+			"email editor\u0004Layout": [
+				"レイアウト"
+			],
+			"email editor\u0004left": [
+				"左"
+			],
+			"email editor\u0004Left": [
+				"左"
+			],
+			"email editor\u0004Left (px)": [
+				"左 (px)"
+			],
+			"email editor\u0004Left icon": [
+				"左のアイコン"
+			],
+			"email editor\u0004Letter spacing": [
+				"文字間隔"
+			],
+			"email editor\u0004Limit": [
+				"上限数"
+			],
+			"email editor\u0004Line": [
+				"水平線"
+			],
+			"email editor\u0004Line height": [
+				"行の高さ"
+			],
+			"email editor\u0004Line through": [
+				"取り消し線"
+			],
+			"email editor\u0004Link": [
+				"リンク"
+			],
+			"email editor\u0004Links": [
+				"リンク"
+			],
+			"email editor\u0004lowercase": [
+				"すべて小文字"
+			],
+			"email editor\u0004ltr": [
+				"左から右"
+			],
+			"email editor\u0004Margin": [
+				"外側の余白"
+			],
+			"email editor\u0004Merge tag": [
+				"差し込みタグ"
+			],
+			"email editor\u0004middle": [
+				"中央"
+			],
+			"email editor\u0004MJML source": [
+				"MJML ソース"
+			],
+			"email editor\u0004Mock quantity": [
+				"プレビュー件数"
+			],
+			"email editor\u0004Mode": [
+				"モード"
+			],
+			"email editor\u0004Move down": [
+				"下へ移動"
+			],
+			"email editor\u0004Move up": [
+				"上へ移動"
+			],
+			"email editor\u0004Name": [
+				"名前"
+			],
+			"email editor\u0004Navbar": [
+				"ナビゲーションバー"
+			],
+			"email editor\u0004Navbar links": [
+				"ナビゲーションリンク"
+			],
+			"email editor\u0004No matching components": [
+				"該当するコンポーネントがありません"
+			],
+			"email editor\u0004No repeat": [
+				"繰り返しなし"
+			],
+			"email editor\u0004No selectionRange": [
+				"テキストが選択されていません"
+			],
+			"email editor\u0004None": [
+				"なし"
+			],
+			"email editor\u0004Normal": [
+				"標準"
+			],
+			"email editor\u0004Not commonAncestorContainer": [
+				"選択したテキストに適用できません"
+			],
+			"email editor\u0004off": [
+				"オフ"
+			],
+			"email editor\u0004on": [
+				"オン"
+			],
+			"email editor\u0004Opacity": [
+				"不透明度"
+			],
+			"email editor\u0004Operator": [
+				"演算子"
+			],
+			"email editor\u0004Or": [
+				"または"
+			],
+			"email editor\u0004Orderlist": [
+				"番号付きリスト"
+			],
+			"email editor\u0004outset": [
+				"外側"
+			],
+			"email editor\u0004Overline": [
+				"上線"
+			],
+			"email editor\u0004Padding": [
+				"内側の余白"
+			],
+			"email editor\u0004Page": [
+				"ページ"
+			],
+			"email editor\u0004Picker...": [
+				"選択…"
+			],
+			"email editor\u0004Please select": [
+				"選択してください"
+			],
+			"email editor\u0004Points to a hosted css file": [
+				"フォントの CSS ファイルの URL を入力"
+			],
+			"email editor\u0004Preview": [
+				"プレビュー"
+			],
+			"email editor\u0004Raw": [
+				"Raw"
+			],
+			"email editor\u0004redo": [
+				"やり直す"
+			],
+			"email editor\u0004Remove": [
+				"削除"
+			],
+			"email editor\u0004Remove format": [
+				"書式をクリア"
+			],
+			"email editor\u0004Repeat": [
+				"繰り返し"
+			],
+			"email editor\u0004Repeat X": [
+				"横方向に繰り返し"
+			],
+			"email editor\u0004Repeat Y": [
+				"縦方向に繰り返し"
+			],
+			"email editor\u0004ridge": [
+				"稜線"
+			],
+			"email editor\u0004right": [
+				"右"
+			],
+			"email editor\u0004Right": [
+				"右"
+			],
+			"email editor\u0004Right (px)": [
+				"右 (px)"
+			],
+			"email editor\u0004Right icon": [
+				"右のアイコン"
+			],
+			"email editor\u0004rtl": [
+				"右から左"
+			],
+			"email editor\u0004Save": [
+				"保存"
+			],
+			"email editor\u0004Section": [
+				"セクション"
+			],
+			"email editor\u0004Sections are intended to be used as rows within your email. They will be used to structure the layout.": [
+				"セクションはメールの行として、レイアウトを構成します。"
+			],
+			"email editor\u0004Sections cannot nest in sections. Columns can nest in sections; all content must be in a column.": [
+				"セクションの中にセクションは置けません。カラムを置き、内容はすべてカラムの中に入れてください。"
+			],
+			"email editor\u0004Select parent block": [
+				"親ブロックを選択"
+			],
+			"email editor\u0004Selected Border": [
+				"選択時の枠線"
+			],
+			"email editor\u0004self": [
+				"現在のタブ"
+			],
+			"email editor\u0004Setting": [
+				"設定"
+			],
+			"email editor\u0004Social": [
+				"ソーシャル"
+			],
+			"email editor\u0004Social item": [
+				"ソーシャル項目"
+			],
+			"email editor\u0004Solid": [
+				"実線"
+			],
+			"email editor\u0004Source code": [
+				"ソースコード"
+			],
+			"email editor\u0004Spacer": [
+				"余白"
+			],
+			"email editor\u0004src": [
+				"画像 URL"
+			],
+			"email editor\u0004Strikethrough": [
+				"取り消し線"
+			],
+			"email editor\u0004Style": [
+				"スタイル"
+			],
+			"email editor\u0004Subject": [
+				"件名"
+			],
+			"email editor\u0004SubTitle": [
+				"サブタイトル"
+			],
+			"email editor\u0004Symbol": [
+				"条件の関係"
+			],
+			"email editor\u0004Tab": [
+				"タブ"
+			],
+			"email editor\u0004Table": [
+				"表"
+			],
+			"email editor\u0004Target": [
+				"リンクの開き方"
+			],
+			"email editor\u0004Template": [
+				"テンプレート"
+			],
+			"email editor\u0004Text": [
+				"テキスト"
+			],
+			"email editor\u0004Text align": [
+				"文字揃え"
+			],
+			"email editor\u0004Text color": [
+				"文字色"
+			],
+			"email editor\u0004Text decoration": [
+				"文字装飾"
+			],
+			"email editor\u0004Text padding": [
+				"テキストの余白"
+			],
+			"email editor\u0004Text transform": [
+				"大文字・小文字の変換"
+			],
+			"email editor\u0004The image suffix should be .jpg, jpeg, png, gif, etc. Otherwise, the picture may not be displayed normally.": [
+				"画像 URL の末尾は .jpg、.jpeg、.png、.gif などにしてください。それ以外の場合、正しく表示されないことがあります。"
+			],
+			"email editor\u0004Theme Setting": [
+				"テーマ設定"
+			],
+			"email editor\u0004This block allows you to display text in your email": [
+				"メールにテキストを表示します。"
+			],
+			"email editor\u0004This block displays a gallery of images or 'carousel'. Readers can interact by hovering and clicking on thumbnails depending on the email client they use.": [
+				"複数の画像を切り替えて表示します。サムネイルで切り替えられます（メールソフトにより異なります）。"
+			],
+			"email editor\u0004This block displays a hero image. It behaves like an 'section' with a single 'column'.": [
+				"メインビジュアル画像を表示し、その上にテキストやボタンを配置できます。"
+			],
+			"email editor\u0004Thumbnail": [
+				"サムネイル"
+			],
+			"email editor\u0004Thumbnail required!": [
+				"サムネイルをアップロードしてください"
+			],
+			"email editor\u0004Thumbnail width": [
+				"サムネイルの幅"
+			],
+			"email editor\u0004Thumbnails": [
+				"サムネイル"
+			],
+			"email editor\u0004title": [
+				"タイトル"
+			],
+			"email editor\u0004Title": [
+				"タイトル"
+			],
+			"email editor\u0004Title required!": [
+				"タイトルを入力してください"
+			],
+			"email editor\u0004top": [
+				"上"
+			],
+			"email editor\u0004Top": [
+				"上"
+			],
+			"email editor\u0004Top (px)": [
+				"上 (px)"
+			],
+			"email editor\u0004True": [
+				"はい"
+			],
+			"email editor\u0004Typography": [
+				"文字設定"
+			],
+			"email editor\u0004Underline": [
+				"下線"
+			],
+			"email editor\u0004undo": [
+				"元に戻す"
+			],
+			"email editor\u0004Unlink": [
+				"リンクを解除"
+			],
+			"email editor\u0004Unorderlist": [
+				"箇条書き"
+			],
+			"email editor\u0004Unwrapped icon": [
+				"展開アイコン"
+			],
+			"email editor\u0004Upload failed": [
+				"アップロードに失敗しました"
+			],
+			"email editor\u0004Uploading...": [
+				"アップロード中…"
+			],
+			"email editor\u0004uppercase": [
+				"すべて大文字"
+			],
+			"email editor\u0004Url": [
+				"URL"
+			],
+			"email editor\u0004User style": [
+				"カスタムスタイル"
+			],
+			"email editor\u0004Variable path": [
+				"変数パス"
+			],
+			"email editor\u0004vertical": [
+				"縦"
+			],
+			"email editor\u0004Vertical align": [
+				"垂直方向の配置"
+			],
+			"email editor\u0004visible": [
+				"表示"
+			],
+			"email editor\u0004Width": [
+				"幅"
+			],
+			"email editor\u0004Wrapped icon": [
+				"折りたたみアイコン"
+			],
+			"email editor\u0004Wrapper": [
+				"ラッパー"
+			],
+			"email editor\u0004Wrapper enables to wrap multiple sections together. It\"s especially useful to achieve nested layouts with shared border or background images across sections.": [
+				"複数のセクションをまとめ、枠線や背景画像を共有できます。"
+			],
+			"email schedule log\u0004Cancelled": [
+				"キャンセル済み"
+			],
+			"email schedule log\u0004Completed": [
+				"実行完了"
+			],
+			"email schedule log\u0004Created": [
+				"作成済み"
+			],
+			"email schedule log\u0004Failed": [
+				"実行失敗"
+			],
+			"email schedule log\u0004Other": [
+				"その他"
+			],
+			"email schedule log\u0004Reset": [
+				"リセット済み"
+			],
+			"email schedule log\u0004Skipped": [
+				"スキップ済み"
+			],
+			"email schedule log\u0004Started": [
+				"実行開始"
+			],
+			"email schedule status\u0004Cancelled": [
+				"キャンセル済み"
+			],
+			"email schedule status\u0004Completed": [
+				"完了"
+			],
+			"email schedule status\u0004Failed": [
+				"失敗"
+			],
+			"email schedule status\u0004In progress": [
+				"実行中"
+			],
+			"email schedule status\u0004Waiting": [
+				"待機中"
 			]
 		}
 	}

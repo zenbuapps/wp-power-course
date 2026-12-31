@@ -74,5 +74,18 @@ export type TAsRecord = {
 	log_entries: any
 	recurrence: string
 	claim_id: number
-	schedule: string
+	/** 排程時間（UTC）；立即執行的動作為 null */
+	schedule: string | null
+	/** 排程時間（網站時區）；沒有排程時間為空字串 */
+	schedule_local: string
+	/** 執行紀錄原文 HTML（網站時區），含失敗原因 */
+	log_entries_local: string
+	/** 執行紀錄的時間（網站時區）與事件代碼，文字見 getASLogEvent */
+	log_events: { time: string; event: string }[]
+	/** 要寄的信件，name 為 null 代表信件已刪除 */
+	emails: { id: number; name: string | null }[]
+	/** 收件者（只帶前幾位），name 為 null 代表帳號已刪除 */
+	recipients: { id: number; name: string | null; email: string | null }[]
+	/** 收件者總數 */
+	recipients_total: number
 }

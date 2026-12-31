@@ -6,15 +6,7 @@ import {
 } from '@refinedev/core'
 import { useWindowSize } from '@uidotdev/usehooks'
 import { __ } from '@wordpress/i18n'
-import {
-	Button,
-	Table,
-	Space,
-	Popconfirm,
-	Empty,
-	message,
-	Typography,
-} from 'antd'
+import { Button, Table, Empty, message, Typography } from 'antd'
 import { ColumnsType } from 'antd/es/table'
 import dayjs from 'dayjs'
 import { useContext, useMemo, useState } from 'react'
@@ -24,6 +16,7 @@ import { TCourseRecord } from '@/pages/admin/Courses/List/types'
 import { getErrorNotification } from '@/utils'
 
 import { AnnouncementForm } from './AnnouncementForm'
+import { AnnouncementRowActions } from './AnnouncementRowActions'
 import { StatusTag } from './StatusTag'
 import { TAnnouncement } from './types'
 
@@ -188,57 +181,18 @@ export const CourseAnnouncement = () => {
 		},
 		{
 			title: __('Actions', 'power-course'),
-			width: 220,
+			width: 160,
+			align: 'center',
 			// 手機（< 576）不固定：表格只剩約 270px，固定欄會把標題整個蓋住（Issue #434，比照課程列表）
 			fixed: (width || 400) >= 576 ? 'right' : undefined,
-			render: (_text, row) => {
-				const isTrashed = row.post_status === 'trash'
-				return (
-					<Space>
-						{!isTrashed && (
-							<Button size="small" onClick={() => handleEdit(row)}>
-								{__('Edit', 'power-course')}
-							</Button>
-						)}
-						{isTrashed ? (
-							<>
-								<Button
-									size="small"
-									type="primary"
-									ghost
-									onClick={() => handleRestore(row)}
-								>
-									{__('Restore', 'power-course')}
-								</Button>
-								<Popconfirm
-									title={__(
-										'Permanently delete this announcement?',
-										'power-course'
-									)}
-									okText={__('Confirm delete', 'power-course')}
-									cancelText={__('Cancel', 'power-course')}
-									onConfirm={() => handleDelete(row, true)}
-								>
-									<Button size="small" danger>
-										{__('Delete permanently', 'power-course')}
-									</Button>
-								</Popconfirm>
-							</>
-						) : (
-							<Popconfirm
-								title={__('Move this announcement to trash?', 'power-course')}
-								okText={__('Confirm delete', 'power-course')}
-								cancelText={__('Cancel', 'power-course')}
-								onConfirm={() => handleDelete(row, false)}
-							>
-								<Button size="small" danger>
-									{__('Delete', 'power-course')}
-								</Button>
-							</Popconfirm>
-						)}
-					</Space>
-				)
-			},
+			render: (_text, row) => (
+				<AnnouncementRowActions
+					record={row}
+					onEdit={handleEdit}
+					onDelete={handleDelete}
+					onRestore={handleRestore}
+				/>
+			),
 		},
 	]
 

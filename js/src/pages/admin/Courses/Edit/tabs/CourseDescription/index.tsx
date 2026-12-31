@@ -30,6 +30,7 @@ import {
 import { TUserRecord } from '@/components/user/types'
 import { useEnv } from '@/hooks'
 import { useParseData, useRecord } from '@/pages/admin/Courses/Edit/hooks'
+import { decodeSlug } from '@/utils'
 
 const { Item } = Form
 
@@ -106,10 +107,15 @@ const CourseDescriptionComponent = ({
 			<div className="mb-12">
 				<Heading>{__('Course Publishing', 'power-course')}</Heading>
 
-				<Item name={['slug']} label={__('Sales URL', 'power-course')}>
+				{/* 只在顯示時還原中文；沒改過的話，表單值與存檔內容維持原本的編碼（#481） */}
+				<Item
+					name={['slug']}
+					label={__('Sales URL', 'power-course')}
+					getValueProps={(value) => ({ value: decodeSlug(value) })}
+				>
 					<Input
 						className="pc-slug-input"
-						addonBefore={productUrl}
+						addonBefore={decodeSlug(productUrl)}
 						addonAfter={<CopyText text={`${productUrl}${course?.slug}`} />}
 					/>
 				</Item>

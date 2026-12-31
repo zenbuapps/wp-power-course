@@ -98,6 +98,13 @@ const button = (scope: Page | Locator, name: RegExp) =>
 	scope.getByRole('button', { name }).locator('visible=true')
 const confirmPopup = (page: Page) =>
 	page.locator('.ant-popconfirm:visible .ant-popconfirm-buttons button').last().click()
+/** 列表操作欄「⋯」選單裡的動作，點了會開確認視窗（#494） */
+const openRowMenuAction = async (page: Page, row: Locator, name: string) => {
+	await button(row, /更多操作/).click()
+	await page.locator('.ant-dropdown:visible').getByText(name).click()
+}
+const confirmModal = (page: Page) =>
+	page.locator('.ant-modal-confirm:visible .ant-modal-confirm-btns button').last().click()
 const rowOf = (scope: Page | Locator, text: string) =>
 	scope.locator('.ant-table-row').filter({ hasText: text }).first()
 const activeTab = (page: Page) => page.locator('.ant-tabs-tabpane-active').first()
@@ -404,16 +411,19 @@ const operations: TOperation[] = [
 		url: /power-course\/announcements/,
 		open: async (page) => {
 			await openCourseTab(page, '課程公告')
-			await button(rowOf(activeTab(page), '公告甲'), /刪\s?除/).click()
+			await openRowMenuAction(page, rowOf(activeTab(page), '公告甲'), '刪除')
 		},
-		act: confirmPopup,
+		act: confirmModal,
 	},
 	{
 		name: '還原公告',
 		title: '還原公告失敗',
 		url: /announcements\/\d+\/restore/,
-		open: (page) => openCourseTab(page, '課程公告'),
-		act: (page) => button(rowOf(activeTab(page), '公告乙'), /還\s?原/).click(),
+		open: async (page) => {
+			await openCourseTab(page, '課程公告')
+			await button(rowOf(activeTab(page), '公告乙'), /還\s?原/).click()
+		},
+		act: confirmModal,
 	},
 	{
 		name: '切換課程類型',
@@ -535,9 +545,9 @@ const operations: TOperation[] = [
 		url: /mcp\/tokens\/\d+/,
 		open: async (page) => {
 			await openAiTab(page)
-			await button(rowOf(page, TOKEN), /撤\s?銷/).click()
+			await openRowMenuAction(page, rowOf(page, TOKEN), '撤銷')
 		},
-		act: confirmPopup,
+		act: confirmModal,
 	},
 ]
 

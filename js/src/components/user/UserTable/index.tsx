@@ -64,6 +64,12 @@ const UserTableComponent = ({
 	const [selectedUserIds, setSelectedUserIds] = useAtom(selectedUserIdsAtom)
 	const { id: courseId } = useParsed()
 
+	/**
+	 * 「選取要加入的學員」視窗的「顯示全部」開關（Issue #472）。
+	 * 全部課程要逐人逐堂計算進度，20 人的查詢會慢好幾倍，所以打開開關時才一起查。
+	 */
+	const [showAllCourses, setShowAllCourses] = useState(false)
+
 	const onSearchHandler = (values: TFilterValues) =>
 		Object.keys(values).map((key) => ({
 			field: key,
@@ -92,7 +98,11 @@ const UserTableComponent = ({
 							{
 								field: 'meta_keys',
 								operator: 'eq' as const,
-								value: ['formatted_name', 'billing_phone'],
+								value: [
+									'formatted_name',
+									'billing_phone',
+									...(showAllCourses ? ['avl_courses'] : []),
+								],
 							},
 						],
 					},
@@ -183,7 +193,10 @@ const UserTableComponent = ({
 		setSelectedUserIds([])
 	}, [])
 
-	const columns = useColumns()
+	const columns = useColumns({
+		showAllCourses,
+		onShowAllCoursesChange: setShowAllCourses,
+	})
 
 	const selectedAllAVLCourses = selectedRowKeys
 		.map((key) => {

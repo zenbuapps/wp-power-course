@@ -5,6 +5,7 @@ import { Button, Form, FormInstance } from 'antd'
 import { UserDrawer } from '@/components/user'
 import { useUserFormDrawer } from '@/hooks'
 
+/** 「建立講師」按鈕與表單抽屜，放在講師列表的頁首右側（Issue #496） */
 export const AddTeacherArea = () => {
 	const [form] = Form.useForm<FormInstance>()
 	const { show, drawerProps } = useUserFormDrawer({
@@ -13,7 +14,7 @@ export const AddTeacherArea = () => {
 	})
 
 	return (
-		<div className="flex gap-4 items-center mb-4">
+		<>
 			<Button type="primary" icon={<PlusOutlined />} onClick={show()}>
 				{__('Create instructor', 'power-course')}
 			</Button>
@@ -21,6 +22,6 @@ export const AddTeacherArea = () => {
 			<Form layout="vertical" form={form}>
 				<UserDrawer {...drawerProps} />
 			</Form>
-		</div>
+		</>
 	)
 }

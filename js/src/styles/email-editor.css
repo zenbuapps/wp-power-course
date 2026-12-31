@@ -1,0 +1,15 @@
+/*
+ * 信件編輯器窄版（視窗 < 1300，#467）
+ *
+ * easy-email 把左右側欄寬度寫死在 inline style，只能用 !important 覆寫；
+ * 寬度由 Emails/Edit/EmailEditor/useEditorZoom 依可用空間算出。
+ */
+.pc-email-editor--compact .arco-layout > .arco-layout-sider:first-child {
+	width: var(--pc-email-editor-left) !important;
+	min-width: var(--pc-email-editor-left) !important;
+}
+
+.pc-email-editor--compact .arco-layout > .arco-layout-sider:last-child {
+	width: var(--pc-email-editor-right) !important;
+	min-width: var(--pc-email-editor-right) !important;
+}

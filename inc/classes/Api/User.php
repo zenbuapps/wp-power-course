@@ -296,6 +296,10 @@ final class User extends ApiBase {
 				'name'                  => $user->display_name,
 				'display_name'          => $user->display_name,
 				'email'                 => $user->user_email,
+				// 基本資料 Tab 直接讀頂層欄位，缺少時會顯示「undefined undefined」與空白 Email（Issue #468）。
+				'user_email'            => $user->user_email,
+				'first_name'            => $meta_data['first_name'],
+				'last_name'             => $meta_data['last_name'],
 				'meta_data'             => $meta_data,
 				// --- 消費數據（鏡像 TUserBaseRecord）---
 				'total_spend'           => $stats['total_spend'],
@@ -976,6 +980,10 @@ final class User extends ApiBase {
 	 */
 	public function get_users_options_callback( \WP_REST_Request $request ): \WP_REST_Response {
 		\nocache_headers();
+
+		// 角色名稱的翻譯在後台專用語系檔，REST 請求不會自動載入（Issue #482）。
+		$locale = \determine_locale();
+		\load_textdomain( 'default', WP_LANG_DIR . "/admin-{$locale}.mo", $locale );
 
 		$roles = [];
 		foreach ( \wp_roles()->get_names() as $slug => $label ) {

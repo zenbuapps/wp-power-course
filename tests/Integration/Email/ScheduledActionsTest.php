@@ -331,4 +331,206 @@ class ScheduledActionsTest extends TestCase {
 			$this->assertContains( (string) $id, $all_actions, "action_id {$id} 應出現在結果中" );
 		}
 	}
+
+	// ========== 後台排程列表用的新增欄位（Issue #465、#479）==========
+
+	/**
+	 * 取得指定排程在 REST 回傳中的那一筆
+	 *
+	 * @param int $action_id 排程編號
+	 * @return array<string, mixed>
+	 */
+	private function get_item( int $action_id ): array {
+		\wp_set_current_user( $this->admin_id );
+		$request = new \WP_REST_Request( 'GET', '/power-email/emails/scheduled-actions' );
+		$request->set_query_params( [ 'posts_per_page' => 100 ] );
+		$response = EmailApi::instance()->get_emails_scheduled_actions_callback( $request );
+		foreach ( (array) $response->get_data() as $item ) {
+			if ( $action_id === (int) $item['id'] ) {
+				return $item;
+			}
+		}
+		$this->fail( "回傳中找不到排程 {$action_id}" );
+	}
+
+	/**
+	 * 建立一封信件
+	 *
+	 * @param string $title 信件名稱
+	 * @return int
+	 */
+	private function create_email( string $title ): int {
+		return $this->factory()->post->create(
+			[
+				'post_type'   => 'pe_email',
+				'post_title'  => $title,
+				'post_status' => 'publish',
+			]
+		);
+	}
+
+	/**
+	 * @test
+	 * Rule: schedule 維持 UTC，schedule_local 依網站時區
+	 */
+	public function test_排程時間_新增網站時區欄位且原欄位維持UTC(): void {
+		\update_option( 'timezone_string', 'Asia/Taipei' );
+		$timestamp = \time() + 600;
+		$action_id = (int) \as_schedule_single_action( $timestamp, At::SEND_USERS_HOOK, [ 'email_ids' => [ 1 ], 'user_ids' => [ 1 ] ], At::AS_GROUP );
+
+		$item = $this->get_item( $action_id );
+		$this->assertSame( \gmdate( 'Y-m-d H:i:s', $timestamp ), $item['schedule'], '既有欄位必須維持 UTC' );
+		$this->assertSame( \gmdate( 'Y-m-d H:i:s', $timestamp + 8 * HOUR_IN_SECONDS ), $item['schedule_local'] );
+		$this->assertStringContainsString( '+0000', $item['log_entries'], '既有欄位必須維持 UTC' );
+		$this->assertStringNotContainsString( '+0000', $item['log_entries_local'] );
+
+		// 換成 UTC-5 的城市，只有新欄位跟著變
+		\update_option( 'timezone_string', '' );
+		\update_option( 'gmt_offset', -5 );
+		$item = $this->get_item( $action_id );
+		$this->assertSame( \gmdate( 'Y-m-d H:i:s', $timestamp ), $item['schedule'] );
+		$this->assertSame( \gmdate( 'Y-m-d H:i:s', $timestamp - 5 * HOUR_IN_SECONDS ), $item['schedule_local'] );
+	}
+
+	/**
+	 * @test
+	 * Rule: 執行紀錄整理成時間＋事件代碼，原文（含失敗原因）保留
+	 */
+	public function test_執行紀錄_新增事件代碼且保留原文(): void {
+		\update_option( 'timezone_string', 'Asia/Taipei' );
+		$action_id = (int) \as_schedule_single_action( \time() + 600, At::SEND_USERS_HOOK, [ 'email_ids' => [ 1 ], 'user_ids' => [ 1 ] ], At::AS_GROUP );
+		$reason    = 'Scheduled action for power_email_send_users will not be executed as no callbacks are registered.';
+		$messages  = [
+			'action started via WP Cron'                    => 'started',
+			"action failed via WP Cron: {$reason}"          => 'failed',
+			'action failed: action complete'                => 'failed',
+			'action marked as failed after 300 seconds. Unknown error occurred. Check server, PHP and database error logs to diagnose cause.' => 'failed',
+			"unexpected shutdown: PHP Fatal error a\nb in /x.php on line 3" => 'failed',
+			'action complete via Async Request'             => 'complete',
+			'action canceled'                               => 'canceled',
+			'action ignored via WP Cron'                    => 'ignored',
+			'action reset'                                  => 'reset',
+			'其他外掛寫入的 action complete 紀錄'                  => 'other',
+		];
+		$time      = \time() + 60;
+		foreach ( \array_keys( $messages ) as $index => $message ) {
+			\ActionScheduler::logger()->log( $action_id, $message, new \DateTime( '@' . ( $time + $index ) ) );
+		}
+
+		$item = $this->get_item( $action_id );
+		$this->assertSame( [ 'created', ...\array_values( $messages ) ], \array_column( $item['log_events'], 'event' ) );
+		$this->assertSame( \gmdate( 'Y-m-d H:i:s', $time + 8 * HOUR_IN_SECONDS ), $item['log_events'][1]['time'], '時間為網站時區' );
+		$this->assertStringContainsString( $reason, $item['log_entries'], '既有欄位必須保留原文' );
+		$this->assertStringContainsString( '+0000', $item['log_entries'], '既有欄位必須維持 UTC' );
+		$this->assertStringContainsString( $reason, $item['log_entries_local'], '失敗原因必須看得到' );
+	}
+
+	/**
+	 * @test
+	 * Rule: 紀錄以網站語言寫入時，用譯文也認得出事件
+	 */
+	public function test_執行紀錄_譯文也能判斷事件(): void {
+		$translate = static function ( string $translation, string $text, string $domain ): string {
+			$map = [
+				'action failed via %1$s: %2$s' => '透過 %1$s 執行的動作已失敗：%2$s',
+				'action complete via %s'       => '透過 %s 執行的動作已完成',
+			];
+			return 'woocommerce' === $domain ? ( $map[ $text ] ?? $translation ) : $translation;
+		};
+		$action_id = (int) \as_schedule_single_action( \time() + 600, At::SEND_USERS_HOOK, [ 'email_ids' => [ 1 ], 'user_ids' => [ 1 ] ], At::AS_GROUP );
+		$time      = \time() + 60;
+		\ActionScheduler::logger()->log( $action_id, '透過 WP Cron 執行的動作已失敗：找不到信件', new \DateTime( "@{$time}" ) );
+		\ActionScheduler::logger()->log( $action_id, '透過 WP Cron 執行的動作已完成', new \DateTime( '@' . ( $time + 1 ) ) );
+
+		\add_filter( 'gettext', $translate, 10, 3 );
+		$item = $this->get_item( $action_id );
+		\remove_filter( 'gettext', $translate, 10 );
+		$this->assertSame( [ 'created', 'failed', 'complete' ], \array_column( $item['log_events'], 'event' ) );
+	}
+
+	/**
+	 * @test
+	 * Rule: 立即執行的排程沒有時間，schedule_local 為空字串而不報錯
+	 */
+	public function test_立即執行的排程_schedule_local為空字串(): void {
+		$action_id = (int) \as_enqueue_async_action( At::SEND_USERS_HOOK, [ 'email_ids' => [ 1 ], 'user_ids' => [ 1 ] ], At::AS_GROUP );
+		$this->assertSame( '', $this->get_item( $action_id )['schedule_local'] );
+	}
+
+	/**
+	 * @test
+	 * Rule: 手動寄送的參數解讀成信件與收件人，收件人最多列 3 位
+	 */
+	public function test_手動寄送_回傳信件名稱與收件人(): void {
+		$email_id = $this->create_email( '歡迎加入課程' );
+		$user_ids = $this->factory()->user->create_many( 5 );
+		$args     = [
+			'email_ids' => [ $email_id ],
+			'user_ids'  => $user_ids,
+		];
+		$item     = $this->get_item( (int) \as_schedule_single_action( \time() + 600, At::SEND_USERS_HOOK, $args, At::AS_GROUP ) );
+
+		$this->assertSame( [ [ 'id' => $email_id, 'name' => '歡迎加入課程' ] ], $item['emails'] );
+		$this->assertCount( 3, $item['recipients'] );
+		$user = \get_userdata( $user_ids[0] );
+		$this->assertSame( [ 'id' => $user_ids[0], 'name' => $user->display_name, 'email' => $user->user_email ], $item['recipients'][0] );
+		$this->assertSame( 5, $item['recipients_total'] );
+		$this->assertSame( $args, $item['args'], '既有欄位 args 不變' );
+	}
+
+	/**
+	 * @test
+	 * Rule: 自動觸發的參數是 [ [ email_id, user_id ] ]，也要能解讀
+	 */
+	public function test_自動觸發_回傳信件名稱與收件人(): void {
+		$email_id = $this->create_email( '課程即將開始' );
+		$item     = $this->get_item(
+			(int) \as_schedule_single_action(
+				\time() + 600,
+				'power_email_send_course_granted',
+				[ [ 'email_id' => $email_id, 'user_id' => $this->admin_id ] ],
+				At::AS_GROUP
+			)
+		);
+		$this->assertSame( $email_id, $item['emails'][0]['id'] );
+		$this->assertSame( '課程即將開始', $item['emails'][0]['name'] );
+		$this->assertSame( $this->admin_id, $item['recipients'][0]['id'] );
+		$this->assertSame( 1, $item['recipients_total'] );
+	}
+
+	/**
+	 * @test
+	 * Rule: 信件在垃圾桶、已刪除、或編號不是信件時 name 為 null；使用者已刪除時 name / email 為 null
+	 */
+	public function test_信件或使用者已刪除_名稱為null(): void {
+		$trashed = $this->create_email( '垃圾桶裡的信' );
+		\wp_trash_post( $trashed );
+		$not_email = $this->factory()->post->create();
+		$item      = $this->get_item(
+			(int) \as_schedule_single_action(
+				\time() + 600,
+				At::SEND_USERS_HOOK,
+				[
+					'email_ids' => [ $trashed, 99999991, $not_email ],
+					'user_ids'  => [ 99999992 ],
+				],
+				At::AS_GROUP
+			)
+		);
+		$this->assertSame( [ null, null, null ], \array_column( $item['emails'], 'name' ) );
+		$this->assertSame( [ [ 'id' => 99999992, 'name' => null, 'email' => null ] ], $item['recipients'] );
+	}
+
+	/**
+	 * @test
+	 * Rule: 參數形狀不符預期時回傳空清單，不報錯
+	 */
+	public function test_參數形狀異常_回傳空清單(): void {
+		foreach ( [ [], [ 'foo' ], [ 'email_ids' => 'abc', 'user_ids' => null ] ] as $i => $args ) {
+			$item = $this->get_item( (int) \as_schedule_single_action( \time() + 600 + $i, At::SEND_USERS_HOOK, $args, At::AS_GROUP ) );
+			$this->assertSame( [], $item['emails'] );
+			$this->assertSame( [], $item['recipients'] );
+			$this->assertSame( 0, $item['recipients_total'] );
+		}
+	}
 }
