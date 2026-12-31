@@ -46,9 +46,10 @@ export const onSearch = (
 			value: values.featured,
 		},
 		{
+			// 選「全部」時不送這個參數：後端收到空字串會當成「否」，只列出非課程商品（Issue #492）
 			field: 'is_course',
 			operator: 'eq',
-			value: values.is_course,
+			value: values.is_course || undefined,
 		},
 		{
 			field: 'downloadable',

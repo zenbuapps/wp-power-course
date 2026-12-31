@@ -4,7 +4,7 @@
  * 驗證商品綁定頁面正確渲染
  */
 
-import { test, expect } from '@playwright/test'
+import { test, expect, type Locator } from '@playwright/test'
 import { navigateToAdmin, waitForTableLoaded } from '../helpers/admin-page'
 import { setupApiFromBrowser } from '../helpers/api-client'
 
@@ -21,6 +21,83 @@ test.describe('商品綁定', () => {
 		await navigateToAdmin(page, '/products')
 		await waitForTableLoaded(page)
 		await expect(page.locator('.ant-table-thead')).toBeVisible()
+	})
+
+	// Issue #492：選「全部」或重設時不送 is_course，課程與非課程商品都要列出
+	test('是否為課程商品：全部與重設不篩選，是與否維持原本結果', async ({
+		page,
+		browser,
+	}) => {
+		const { api, dispose } = await setupApiFromBrowser(browser)
+		const name = `E2E492-${Date.now()}`
+		const courseId = await api.createCourse(`${name} 課程`)
+		const product = await api.wcPost<{ id: number }>('products', {
+			name: `${name} 商品`,
+			type: 'simple',
+			regular_price: '10',
+			status: 'publish',
+			// 後端的「否」只比對 _is_course = no，WC API 建立的商品不會自帶這個值
+			meta_data: [{ key: '_is_course', value: 'no' }],
+		})
+		const productId = (product.data as { id: number }).id
+
+		try {
+			const course = page.locator(`tr[data-row-key="${courseId}"]`)
+			const simple = page.locator(`tr[data-row-key="${productId}"]`)
+			const radio = page.locator('.ant-radio-group').first().locator('label')
+
+			const filterButton = page.locator('.ant-form button[type="submit"]')
+			const resetButton = page.getByRole('button', { name: /重\s*設|Reset/ })
+
+			/** 送出篩選並回傳這次請求帶的 is_course（沒帶為 null） */
+			const submit = async (button: Locator) => {
+				const request = page.waitForRequest((req) =>
+					/\/power-course\/products\?/.test(req.url())
+				)
+				await button.click()
+				return new URL((await request).url()).searchParams.get('is_course')
+			}
+
+			// 第一次進頁面：兩種商品都在
+			const first = page.waitForRequest((req) =>
+				/\/power-course\/products\?/.test(req.url())
+			)
+			await navigateToAdmin(page, '/products')
+			expect(new URL((await first).url()).searchParams.get('is_course')).toBe(
+				null
+			)
+			await waitForTableLoaded(page)
+			await expect(course).toBeVisible()
+			await expect(simple).toBeVisible()
+
+			await page.locator('#s').fill(name)
+			// 選項順序：全部、是、否
+			await radio.nth(1).click()
+			expect(await submit(filterButton)).toBe('1')
+			await expect(simple).toHaveCount(0)
+			await expect(course).toBeVisible()
+
+			await radio.nth(2).click()
+			expect(await submit(filterButton)).toBe('0')
+			await expect(course).toHaveCount(0)
+			await expect(simple).toBeVisible()
+
+			await radio.nth(0).click()
+			expect(await submit(filterButton)).toBe(null)
+			await expect(course).toBeVisible()
+			await expect(simple).toBeVisible()
+
+			await radio.nth(2).click()
+			// 以下條件前面都查過，可能直接用快取而沒有新請求，所以只看結果
+			await filterButton.click()
+			await expect(course).toHaveCount(0)
+			await resetButton.click()
+			await expect(course).toBeVisible()
+			await expect(simple).toBeVisible()
+		} finally {
+			await api.deleteCourses([courseId, productId])
+			await dispose()
+		}
 	})
 
 	// Issue #442：批次操作改為勾選後才從底部浮出
