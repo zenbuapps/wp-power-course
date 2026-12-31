@@ -138,6 +138,16 @@ the_content();
 echo '</div>';
 
 
+// 子章節清單：放在章節文字之後、作業與留言之前，留言再多也不會把它往下推（Issue #483）
+// 沒有子章節時模板不輸出任何內容，分隔線也跟著不輸出
+ob_start();
+Powerhouse::load_template('related-posts/children');
+$children_html = trim( (string) ob_get_clean() );
+if ( '' !== $children_html ) {
+	// 模板輸出的 HTML，內容由 Powerhouse 組成
+	echo '<div class="pc-divider my-6"></div>' . $children_html; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+}
+
 // 教室作業區塊（Issue #131 P8）：章節內容下方、留言之前（計劃 §4 DEC-15）
 Plugin::load_template(
 	'assignment/section',
@@ -164,7 +174,6 @@ if ($enable_comment) {
 
 echo /*html*/'<div class="pc-divider my-6"></div>';
 
-Powerhouse::load_template('related-posts/children');
 Plugin::load_template('related-posts/prev-next');
 
 echo /*html*/'<div class="pc-divider mt-6"></div>';

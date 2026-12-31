@@ -1,0 +1,43 @@
+/*
+ * 課程編輯「章節管理」「銷售方案」的編輯面板（#466 #495）
+ *
+ * 1280px 以上左右並排：沒選項目時右欄顯示提示，不需要關閉鈕。
+ * 以下單欄：不顯示提示，面板標題列有關閉鈕。
+ * 斷點與 hooks/useEditPanelScroll.tsx 相同，要改就一起改。
+ */
+.pc-edit-panel-placeholder {
+	display: none;
+}
+
+.pc-edit-panel-close {
+	flex-shrink: 0;
+	align-self: center;
+	margin-left: auto;
+}
+
+@media (min-width: 1280px) {
+	.pc-edit-panel-placeholder {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		min-height: 240px;
+		padding: 1.5rem;
+		border: 1px dashed #d9d9d9;
+		border-radius: 0.5rem;
+		align-self: start;
+	}
+
+	.pc-edit-panel-close.ant-btn {
+		display: none;
+	}
+}
+
+/*
+ * 沒有底部儲存列的頁籤（#478）
+ *
+ * Powerhouse 讓面板的儲存列停在離底邊 1.5rem 的位置，好讓出課程的儲存列；
+ * 課程的儲存列不顯示時要貼齊底邊，否則下方會露出一截表單內容。
+ */
+.pc-course-edit--no-footer.sticky-card-actions .ant-card .ant-card ul.ant-card-actions {
+	bottom: 0;
+}
