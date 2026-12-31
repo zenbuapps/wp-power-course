@@ -1,6 +1,9 @@
+import { List } from '@refinedev/antd'
 import { __ } from '@wordpress/i18n'
 import { Tabs, TabsProps } from 'antd'
 import { memo } from 'react'
+
+import { PageTitle } from '@/components/general'
 
 import Cart from './Cart'
 import General from './General'
@@ -19,7 +22,22 @@ const Shortcodes = () => {
 		},
 	]
 
-	return <Tabs defaultActiveKey="general" items={items} />
+	return (
+		<List
+			title={
+				<PageTitle
+					title={__('Shortcodes', 'power-course')}
+					description={__(
+						'Copy a shortcode to show courses or sales cards on any page.',
+						'power-course'
+					)}
+				/>
+			}
+			headerButtons={() => null}
+		>
+			<Tabs defaultActiveKey="general" items={items} />
+		</List>
+	)
 }
 
 export default memo(Shortcodes)

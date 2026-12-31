@@ -4071,7 +4071,7 @@ msgstr "您已評價過此課程，無法再次評價"
 
 #: inc/classes/Utils/Course.php:53
 #: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:150
-#: js/src/pages/admin/Settings/Appearance/index.tsx:84
+#: js/src/pages/admin/Settings/Appearance/index.tsx:81
 msgid "Enroll now"
 msgstr "立即報名"
 
@@ -4606,7 +4606,7 @@ msgid "Go to next chapter"
 msgstr "前往下一個章節"
 
 #: inc/templates/pages/classroom/header.php:123
-#: js/src/pages/admin/Settings/General/index.tsx:14
+#: js/src/pages/admin/Settings/General/index.tsx:22
 #: js/src/utils/functions/order.tsx:33
 msgid "Completed"
 msgstr "已完成"
@@ -4920,7 +4920,7 @@ msgstr "%s 上傳成功，處理完成後將以 Email 通知管理員"
 msgid "※ A mistyped date (e.g. 2025.1.1) means forever, and imports cannot be undone. Test with 2–3 rows first."
 msgstr "※ 日期打錯（如 2025.1.1）會變成永久可看，且匯入無法復原，請先用 2～3 筆試。"
 
-#: js/src/pages/admin/Settings/General/index.tsx:285
+#: js/src/pages/admin/Settings/General/index.tsx:186
 msgid "※ Do this for every library with course videos. Menu names may differ; follow the Bunny dashboard."
 msgstr "※ 每個放課程影片的影片庫都要關；選單名稱以 Bunny 後台為準。"
 
@@ -5174,6 +5174,7 @@ msgstr "發生錯誤"
 msgid "An error occurred. Please try again later"
 msgstr "發生錯誤，請稍後再試"
 
+#: js/src/pages/admin/Analytics/index.tsx:59
 #: js/src/pages/admin/Courses/Edit/index.tsx:262
 #: js/src/resources/index.tsx:97
 msgid "Analytics"
@@ -5308,12 +5309,12 @@ msgstr "可使用至 %s"
 msgid "Available variables"
 msgstr "可用變數"
 
-#: js/src/pages/admin/Settings/General/index.tsx:194
+#: js/src/pages/admin/Settings/General/index.tsx:237
 #. %s: 換行符號 \n
 msgid "Available variables: {display_name} {email} {ip} {username} {post_title}. Also supports %s for line breaks."
 msgstr "可用變數：{display_name} {email} {ip} {username} {post_title}。也支援 %s 換行。"
 
-#: js/src/pages/admin/Settings/General/index.tsx:119
+#: js/src/pages/admin/Settings/General/index.tsx:122
 msgid "Available variables: {display_name} {email} {ip} {username} {post_title}. Also supports <br /> for line breaks."
 msgstr "可用變數：{display_name} {email} {ip} {username} {post_title}。也支援 <br /> 換行。"
 
@@ -5475,6 +5476,7 @@ msgstr "銷售方案本身就是商品。您可以前往"
 msgid "Bundles are saved separately. Remember to save after editing"
 msgstr "銷售方案是分開儲存的，編輯後請記得儲存"
 
+#: js/src/pages/admin/BunnyMediaLibraryPage/index.tsx:14
 #: js/src/resources/index.tsx:122
 msgid "Bunny media library"
 msgstr "Bunny 媒體庫"
@@ -5495,7 +5497,7 @@ msgstr "依季"
 msgid "By week"
 msgstr "依週"
 
-#: js/src/pages/admin/Settings/General/index.tsx:251
+#: js/src/pages/admin/Settings/General/index.tsx:153
 msgid "Can't see the video watermark?"
 msgstr "看不到影片浮水印？"
 
@@ -5590,7 +5592,11 @@ msgstr "結帳草稿"
 msgid "Choose the file to start importing in the background. The admin gets an email when done. <a>Check progress</a>"
 msgstr "選好檔案就會在背景匯入，完成後寄信通知管理員。<a>查看進度</a>"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:42
+#: js/src/pages/admin/Products/index.tsx:13
+msgid "Choose which courses customers can access after buying each product."
+msgstr "設定買了哪個商品，就能觀看哪些課程。"
+
+#: js/src/pages/admin/Settings/Appearance/index.tsx:39
 msgid "Choose which elements stick to the top on mobile. Sticking only the tabs leaves more vertical space for the content."
 msgstr "選擇行動版捲動時要吸附在頂端的元素。只吸附分頁可以保留更多垂直空間給內容。"
 
@@ -5606,11 +5612,11 @@ msgstr "教室"
 msgid "Classroom Settings"
 msgstr "教室設定"
 
-#: js/src/pages/admin/Settings/General/index.tsx:63
+#: js/src/pages/admin/Settings/General/index.tsx:67
 msgid "Classroom video watermark settings"
 msgstr "教室影片浮水印設定"
 
-#: js/src/pages/admin/Settings/General/index.tsx:86
+#: js/src/pages/admin/Settings/General/index.tsx:89
 msgid "Classroom videos only, not sales page videos"
 msgstr "只在教室影片顯示，銷售頁影片不會有"
 
@@ -5628,7 +5634,7 @@ msgstr "Claude Code（JSON）"
 msgid "Clear selection"
 msgstr "清除選取"
 
-#: js/src/pages/admin/Settings/General/index.tsx:277
+#: js/src/pages/admin/Settings/General/index.tsx:178
 msgid "Click \"Stream\" > your video library > \"Security\" > \"DRM\""
 msgstr "點「Stream」> 你的影片庫 >「Security」>「DRM」"
 
@@ -5669,7 +5675,7 @@ msgstr "欄位"
 msgid "Comment hidden"
 msgstr "評論已隱藏"
 
-#: js/src/pages/admin/Settings/General/index.tsx:49
+#: js/src/pages/admin/Settings/General/index.tsx:54
 msgid "Comments and reviews"
 msgstr "留言與評價"
 
@@ -5776,6 +5782,10 @@ msgstr "已複製 %s"
 msgid "Copied to clipboard"
 msgstr "已複製到剪貼簿"
 
+#: js/src/pages/admin/Shortcodes/index.tsx:30
+msgid "Copy a shortcode to show courses or sales cards on any page."
+msgstr "複製短代碼，就能在任何頁面顯示課程或銷售卡片。"
+
 #: js/src/pages/admin/Settings/Ai/Tokens/PlaintextTokenModal.tsx:106
 #: js/src/pages/admin/Settings/Ai/Tokens/PlaintextTokenModal.tsx:54
 msgid "Copy failed, please select the text manually"
@@ -5801,6 +5811,7 @@ msgstr "優惠券金額"
 msgid "Coupon count"
 msgstr "優惠券數量"
 
+#: js/src/pages/admin/Products/index.tsx:12
 #: js/src/resources/index.tsx:63
 msgid "Course access binding"
 msgstr "課程存取綁定"
@@ -5809,7 +5820,7 @@ msgstr "課程存取綁定"
 msgid "Course Access Binding"
 msgstr "課程存取綁定"
 
-#: js/src/pages/admin/Settings/General/index.tsx:37
+#: js/src/pages/admin/Settings/General/index.tsx:43
 msgid "Course access trigger"
 msgstr "課程存取觸發條件"
 
@@ -5857,7 +5868,7 @@ msgstr "課程介紹區塊"
 msgid "Course list"
 msgstr "課程列表"
 
-#: js/src/pages/admin/Settings/General/index.tsx:151
+#: js/src/pages/admin/Settings/General/index.tsx:194
 msgid "Course material PDF watermark settings"
 msgstr "課程教材 PDF 浮水印設定"
 
@@ -5881,7 +5892,7 @@ msgstr "課程商品類型"
 msgid "Course Publishing"
 msgstr "課程發布"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:23
+#: js/src/pages/admin/Settings/Appearance/index.tsx:21
 msgid "Course sales page"
 msgstr "課程銷售頁"
 
@@ -6012,8 +6023,8 @@ msgstr "日期區間"
 msgid "day"
 msgstr "天"
 
-#: js/src/pages/admin/Settings/General/index.tsx:140
-#: js/src/pages/admin/Settings/General/index.tsx:222
+#: js/src/pages/admin/Settings/General/index.tsx:143
+#: js/src/pages/admin/Settings/General/index.tsx:265
 msgid "Default"
 msgstr "預設"
 
@@ -6142,7 +6153,7 @@ msgstr "可下載"
 msgid "Draft"
 msgstr "草稿"
 
-#: js/src/pages/admin/Settings/General/index.tsx:254
+#: js/src/pages/admin/Settings/General/index.tsx:155
 msgid "DRM on a Bunny video library blocks the watermark. Turn it off:"
 msgstr "Bunny 影片庫開了 DRM 會擋住浮水印，請關掉："
 
@@ -6179,7 +6190,7 @@ msgstr "時長"
 msgid "e.g. Claude Code — my laptop"
 msgstr "例如：Claude Code — 我的筆電"
 
-#: js/src/pages/admin/Settings/General/index.tsx:246
+#: js/src/pages/admin/Settings/General/index.tsx:292
 msgid "e.g., courses"
 msgstr "例如：courses"
 
@@ -6313,8 +6324,8 @@ msgstr "結束時間"
 msgid "Enrolled students only"
 msgstr "僅限已購學員"
 
-#: js/src/pages/admin/Settings/General/index.tsx:181
-#: js/src/pages/admin/Settings/General/index.tsx:99
+#: js/src/pages/admin/Settings/General/index.tsx:102
+#: js/src/pages/admin/Settings/General/index.tsx:224
 msgid "Enter 0 to disable watermark. Recommended count is 3-10, too many will impact viewing experience."
 msgstr "輸入 0 可停用浮水印。建議數量為 3-10，過多會影響觀看體驗。"
 
@@ -6439,11 +6450,11 @@ msgstr "匯出學員為 CSV"
 msgid "Export students CSV"
 msgstr "匯出學員 CSV"
 
-#: js/src/pages/admin/Settings/General/index.tsx:233
+#: js/src/pages/admin/Settings/General/index.tsx:276
 msgid "Extend course sales page permalink settings"
 msgstr "延伸課程銷售頁固定網址設定"
 
-#: js/src/pages/admin/Settings/General/index.tsx:237
+#: js/src/pages/admin/Settings/General/index.tsx:283
 msgid "Extend the permalink structure of the course sales page"
 msgstr "延伸課程銷售頁的固定網址結構"
 
@@ -6769,11 +6780,11 @@ msgstr "跟隨訂閱 #%s"
 msgid "Follows subscription #123; stops when it ends"
 msgstr "跟著訂閱 #123，停訂就不能看"
 
-#: js/src/pages/admin/Settings/General/index.tsx:241
+#: js/src/pages/admin/Settings/General/index.tsx:287
 msgid "For example, if you enter 'courses', users visiting courses/{slug} can also see the course sales page."
 msgstr "例如：若您輸入「courses」，使用者拜訪 courses/{slug} 也能看到該課程銷售頁。"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:63
+#: js/src/pages/admin/Settings/Appearance/index.tsx:60
 msgid "For example, if your header height is 64px, enter 64. On mobile, the video and tabs will stick to the top with an offset of 64px."
 msgstr "例如：若您的頁首高度為 64px，請輸入 64。在行動裝置上，影片與分頁將會以 64px 偏移量黏附於頂端。"
 
@@ -6818,7 +6829,7 @@ msgstr "前台顯示學員數 = 實際學員數 + 灌水學員數"
 msgid "Fuzzy search"
 msgstr "模糊搜尋"
 
-#: js/src/pages/admin/Shortcodes/index.tsx:12
+#: js/src/pages/admin/Shortcodes/index.tsx:15
 msgid "General"
 msgstr "一般"
 
@@ -6914,11 +6925,11 @@ msgstr "隱藏"
 msgid "Hide"
 msgstr "隱藏"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:115
+#: js/src/pages/admin/Settings/Appearance/index.tsx:112
 msgid "Hide course products in search results"
 msgstr "於搜尋結果隱藏課程商品"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:105
+#: js/src/pages/admin/Settings/Appearance/index.tsx:102
 msgid "Hide course products on shop page"
 msgstr "於商店頁隱藏課程商品"
 
@@ -6930,7 +6941,7 @@ msgstr "隱藏篩選條件"
 msgid "Hide from catalog"
 msgstr "在商品目錄隱藏"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:92
+#: js/src/pages/admin/Settings/Appearance/index.tsx:89
 msgid "Hide My Courses menu in My Account"
 msgstr "於我的帳號頁面隱藏「我的課程」選單"
 
@@ -7264,7 +7275,7 @@ msgstr "載入 Token 中…"
 msgid "Loading..."
 msgstr "載入中..."
 
-#: js/src/pages/admin/Settings/General/index.tsx:262
+#: js/src/pages/admin/Settings/General/index.tsx:163
 msgid "Log in to <a>dash.bunny.net</a>"
 msgstr "登入 <a>dash.bunny.net</a>"
 
@@ -7341,6 +7352,7 @@ msgstr "媒體檔案已刪除"
 msgid "Media file saved"
 msgstr "媒體檔案已儲存"
 
+#: js/src/pages/admin/MediaLibraryPage/index.tsx:16
 #: js/src/resources/index.tsx:114
 msgid "Media library"
 msgstr "媒體庫"
@@ -7420,7 +7432,7 @@ msgstr "移至垃圾桶"
 msgid "Move up"
 msgstr "上移"
 
-#: js/src/pages/admin/Settings/General/index.tsx:80
+#: js/src/pages/admin/Settings/General/index.tsx:83
 msgid "Moves around regularly, so it is hard to crop out"
 msgstr "會定時換位置，難以裁掉"
 
@@ -7448,7 +7460,7 @@ msgstr "支援多選，可關鍵字搜尋"
 msgid "Multiple selection, searchable by keyword"
 msgstr "可多選，支援關鍵字搜尋"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:88
+#: js/src/pages/admin/Settings/Appearance/index.tsx:85
 msgid "My Account"
 msgstr "我的帳戶"
 
@@ -7602,7 +7614,7 @@ msgstr "尚未批改"
 msgid "Not granted this course yet"
 msgstr "尚未開通此課程"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:93
+#: js/src/pages/admin/Settings/Appearance/index.tsx:90
 msgid "Not ready to publish your course site? You can hide the My Courses menu in My Account."
 msgstr "尚未準備好發布您的課程站？您可以在「我的帳戶」中隱藏「我的課程」選單。"
 
@@ -7650,7 +7662,7 @@ msgstr "新台幣"
 msgid "Off"
 msgstr "停用"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:62
+#: js/src/pages/admin/Settings/Appearance/index.tsx:59
 msgid "Offset distance"
 msgstr "偏移距離"
 
@@ -7679,7 +7691,7 @@ msgstr "保留中"
 msgid "Only include specific courses"
 msgstr "僅包含特定課程"
 
-#: js/src/pages/admin/Settings/General/index.tsx:168
+#: js/src/pages/admin/Settings/General/index.tsx:211
 msgid "Only PDFs uploaded inside the classroom will show the watermark"
 msgstr "僅在教室內上傳的 PDF 才會顯示浮水印"
 
@@ -7989,11 +8001,11 @@ msgstr "熱門課程"
 msgid "Postcode"
 msgstr "郵遞區號"
 
-#: js/src/pages/admin/Settings/General/index.tsx:155
+#: js/src/pages/admin/Settings/General/index.tsx:198
 msgid "Prevent your course materials from being leaked"
 msgstr "防止您的課程講義被外流"
 
-#: js/src/pages/admin/Settings/General/index.tsx:67
+#: js/src/pages/admin/Settings/General/index.tsx:70
 msgid "Prevent your hard-recorded videos from being pirated"
 msgstr "防止您辛苦錄製的影片被盜用"
 
@@ -8017,7 +8029,7 @@ msgstr "價格範圍"
 msgid "Private"
 msgstr "私密"
 
-#: js/src/pages/admin/Settings/General/index.tsx:15
+#: js/src/pages/admin/Settings/General/index.tsx:23
 #: js/src/utils/functions/order.tsx:8
 msgid "Processing"
 msgstr "處理中"
@@ -8136,7 +8148,7 @@ msgid "Published date"
 msgstr "發布日期"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:140
-#: js/src/pages/admin/Settings/Appearance/index.tsx:74
+#: js/src/pages/admin/Settings/Appearance/index.tsx:71
 msgid "Purchase button text"
 msgstr "購買按鈕文字"
 
@@ -8276,7 +8288,7 @@ msgstr "重看本章"
 msgid "Reply"
 msgstr "回覆"
 
-#: js/src/pages/admin/Settings/General/index.tsx:54
+#: js/src/pages/admin/Settings/General/index.tsx:58
 msgid "Require comment moderation"
 msgstr "留言需要審核"
 
@@ -8371,7 +8383,7 @@ msgstr "特價排程"
 msgid "Sale start date"
 msgstr "特價開始日期"
 
-#: js/src/pages/admin/Shortcodes/index.tsx:17
+#: js/src/pages/admin/Shortcodes/index.tsx:20
 msgid "Sales cards"
 msgstr "銷售卡片"
 
@@ -8611,7 +8623,7 @@ msgstr "分開檢視"
 msgid "Set as Cover"
 msgstr "設為封面"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:75
+#: js/src/pages/admin/Settings/Appearance/index.tsx:72
 msgid "Set the site-wide default purchase button text shown on course sales pages. Individual courses can override this on their edit page. Leave empty to display the default \"Enroll now\"."
 msgstr "設定全站預設的購買按鈕文字，顯示於課程銷售頁。個別課程可於課程編輯頁覆蓋此設定。留空則顯示預設的「立即報名」。"
 
@@ -8633,7 +8645,7 @@ msgstr "運送"
 msgid "Shipping info"
 msgstr "收件資料"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:101
+#: js/src/pages/admin/Settings/Appearance/index.tsx:98
 msgid "Shop page"
 msgstr "商店頁面"
 
@@ -8641,6 +8653,7 @@ msgstr "商店頁面"
 msgid "Short Description"
 msgstr "簡短描述"
 
+#: js/src/pages/admin/Shortcodes/index.tsx:29
 #: js/src/resources/index.tsx:81
 msgid "Shortcodes"
 msgstr "短代碼"
@@ -8753,7 +8766,7 @@ msgstr "顯示觀看時間"
 msgid "Showing %1$s ~ %2$s of %3$s %4$s"
 msgstr "顯示第 %1$s ~ %2$s 筆，共 %3$s 筆"
 
-#: js/src/pages/admin/Settings/General/index.tsx:74
+#: js/src/pages/admin/Settings/General/index.tsx:77
 msgid "Shows the student's name, email, etc. on the video. Set the content in \"Watermark text\" below."
 msgstr "影片上會顯示學員名稱、Email 等資料，內容在下方「浮水印文字」設定"
 
@@ -8842,7 +8855,7 @@ msgstr "指定時間"
 msgid "Stacked comparison"
 msgstr "堆疊比較"
 
-#: js/src/pages/admin/Settings/General/index.tsx:162
+#: js/src/pages/admin/Settings/General/index.tsx:205
 msgid "Stamps the student's name, email, etc. on downloaded PDFs. Set the content in \"Watermark text\" below."
 msgstr "學員下載的 PDF 會蓋上名稱、Email 等資料，內容在下方「浮水印文字」設定"
 
@@ -8880,11 +8893,11 @@ msgstr "狀態"
 msgid "Sticky bundles on desktop (>= 810px)"
 msgstr "桌面版（>= 810px）銷售方案吸附"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:41
+#: js/src/pages/admin/Settings/Appearance/index.tsx:38
 msgid "Sticky elements on mobile"
 msgstr "行動版吸附對象"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:28
+#: js/src/pages/admin/Settings/Appearance/index.tsx:25
 msgid "Sticky video and tabs on mobile"
 msgstr "行動版影片與分頁吸附"
 
@@ -9015,7 +9028,7 @@ msgstr "已切換為站內課程"
 msgid "System"
 msgstr "系統"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:51
+#: js/src/pages/admin/Settings/Appearance/index.tsx:48
 msgid "Tabs only"
 msgstr "只吸附分頁"
 
@@ -9220,7 +9233,7 @@ msgstr "試看影片 #%d"
 msgid "Trigger condition"
 msgstr "觸發條件"
 
-#: js/src/pages/admin/Settings/General/index.tsx:41
+#: js/src/pages/admin/Settings/General/index.tsx:46
 msgid "Trigger course access when the order reaches this status"
 msgstr "當訂單到達此狀態時觸發課程開通"
 
@@ -9232,7 +9245,7 @@ msgstr "觸發時機"
 msgid "Trigger timing is required"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:282
+#: js/src/pages/admin/Settings/General/index.tsx:183
 msgid "Turn off \"MediaCage Basic DRM\""
 msgstr "關掉「MediaCage Basic DRM」"
 
@@ -9268,7 +9281,7 @@ msgstr "未完成"
 msgid "Unit"
 msgstr "單位"
 
-#: js/src/pages/admin/Settings/General/index.tsx:109
+#: js/src/pages/admin/Settings/General/index.tsx:112
 msgid "Unit: seconds. Recommended value is 5-10, too large will impact viewing experience."
 msgstr "單位：秒。建議值為 5-10，過大會影響觀看體驗。"
 
@@ -9311,6 +9324,14 @@ msgstr "直到取消為止"
 msgid "Update watch time limit"
 msgstr "更新觀看時間限制"
 
+#: js/src/pages/admin/BunnyMediaLibraryPage/index.tsx:15
+msgid "Upload and manage the course videos stored on Bunny."
+msgstr "上傳與管理存放在 Bunny 的課程影片。"
+
+#: js/src/pages/admin/MediaLibraryPage/index.tsx:17
+msgid "Upload and manage the images and files used on your site."
+msgstr "上傳與管理網站使用的圖片與檔案。"
+
 #: js/src/components/chapters/Edit.tsx:194
 msgid "Upload course content"
 msgstr "上傳課程內容"
@@ -9323,12 +9344,12 @@ msgstr "上傳 CSV 檔案"
 msgid "Upload CSV file (please backup database first)"
 msgstr "上傳 CSV 檔案（請先備份資料庫）"
 
-#: js/src/pages/admin/Settings/General/index.tsx:202
+#: js/src/pages/admin/Settings/General/index.tsx:245
 #. 1: 換行符號 \n，2: HTML 換行標籤 <br />
 msgid "Use %1$s for line breaks, not %2$s"
 msgstr "請使用 %1$s 換行，不要用 %2$s"
 
-#: js/src/pages/admin/Settings/General/index.tsx:123
+#: js/src/pages/admin/Settings/General/index.tsx:126
 msgid "Use <br /> for line breaks"
 msgstr "請使用 <br /> 換行"
 
@@ -9372,7 +9393,7 @@ msgstr "變化型商品"
 msgid "Variable subscription"
 msgstr "變化型訂閱"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:50
+#: js/src/pages/admin/Settings/Appearance/index.tsx:47
 msgid "Video and tabs"
 msgstr "影片與分頁"
 
@@ -9380,7 +9401,7 @@ msgstr "影片與分頁"
 msgid "Video deleted"
 msgstr "影片已刪除"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:52
+#: js/src/pages/admin/Settings/Appearance/index.tsx:49
 msgid "Video only"
 msgstr "只吸附影片"
 
@@ -9392,6 +9413,10 @@ msgstr "影片播放器"
 #: js/src/pages/admin/Analytics/Filter/index.tsx:202
 msgid "View bundles"
 msgstr "查看銷售方案"
+
+#: js/src/pages/admin/Analytics/index.tsx:60
+msgid "View course revenue, orders and student trends over time."
+msgstr "查看課程營收、訂單與學員人數的變化。"
 
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:151
 #: js/src/pages/admin/Emails/List/JsonHealth/index.tsx:42
@@ -9457,22 +9482,22 @@ msgstr "觀看時間限制"
 msgid "Watch time limit updated successfully"
 msgstr "觀看時間限制更新成功"
 
-#: js/src/pages/admin/Settings/General/index.tsx:133
-#: js/src/pages/admin/Settings/General/index.tsx:215
+#: js/src/pages/admin/Settings/General/index.tsx:136
+#: js/src/pages/admin/Settings/General/index.tsx:258
 msgid "Watermark color"
 msgstr "浮水印顏色"
 
-#: js/src/pages/admin/Settings/General/index.tsx:180
-#: js/src/pages/admin/Settings/General/index.tsx:98
+#: js/src/pages/admin/Settings/General/index.tsx:101
+#: js/src/pages/admin/Settings/General/index.tsx:223
 msgid "Watermark count"
 msgstr "浮水印數量"
 
-#: js/src/pages/admin/Settings/General/index.tsx:118
-#: js/src/pages/admin/Settings/General/index.tsx:191
+#: js/src/pages/admin/Settings/General/index.tsx:121
+#: js/src/pages/admin/Settings/General/index.tsx:234
 msgid "Watermark text"
 msgstr "浮水印文字"
 
-#: js/src/pages/admin/Settings/General/index.tsx:108
+#: js/src/pages/admin/Settings/General/index.tsx:111
 msgid "Watermark update interval"
 msgstr "浮水印更新間隔"
 
@@ -9532,11 +9557,11 @@ msgstr "啟用後，AI 可以建立、更新、排序、複製課程、章節、
 msgid "When enabled, AI can delete courses, chapters, remove students, and reset learning progress."
 msgstr "啟用後，AI 可以刪除課程、章節、移除學員，並重置學習進度。"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:106
+#: js/src/pages/admin/Settings/Appearance/index.tsx:103
 msgid "When enabled, course products will not be displayed on the shop page or archive pages. Use the Power Course shortcode to display course lists."
 msgstr "啟用後，課程商品不會顯示在商店頁或彙整頁上。請改用 Power Course 短代碼來顯示課程列表。"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:116
+#: js/src/pages/admin/Settings/Appearance/index.tsx:113
 msgid "When enabled, course products will not be found in search results."
 msgstr "啟用後，課程商品將不會出現在搜尋結果中。"
 
@@ -9548,7 +9573,7 @@ msgstr "啟用後，若課程介紹過長，側邊的銷售方案會吸附在畫
 msgid "When enabled, students must complete chapters in order. The next chapter will only unlock after the current one is completed."
 msgstr "啟用後，學員必須依序完成章節。當前章節完成後，下一章節才會解鎖。"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:29
+#: js/src/pages/admin/Settings/Appearance/index.tsx:26
 msgid "When enabled, the video and tabs will stick to the top on mobile when scrolling down the course sales page. This may cover a fixed header."
 msgstr "啟用後，在行動版捲動課程銷售頁時，影片與分頁會吸附在頂部。這可能會蓋住固定式頁首。"
 
@@ -9556,7 +9581,7 @@ msgstr "啟用後，在行動版捲動課程銷售頁時，影片與分頁會吸
 msgid "When enabled, this course is hidden from the storefront listing but remains accessible via its direct URL. This differs from a draft, which is unpublished and not accessible at all."
 msgstr "開啟後，此課程不會顯示在前台列表，但仍可透過直接網址訪問。這與「草稿」不同——草稿是尚未發布，完全無法訪問。"
 
-#: js/src/pages/admin/Settings/General/index.tsx:55
+#: js/src/pages/admin/Settings/General/index.tsx:59
 msgid "When enabled, whether comments and reviews need approval follows WordPress Settings > Discussion (manual approval, previously approved author, link count and moderation keywords). When disabled, comments are published immediately, but comments matching the disallowed keys still go to spam or trash."
 msgstr "開啟時，留言與評價是否需要審核依照 WordPress「設定 → 討論」決定（人工審核、留言者需有已核准的留言、連結數量與審核關鍵字）。關閉時，留言會直接公開，但命中「禁止使用的留言關鍵字」的留言仍會進入垃圾留言或垃圾桶。"
 

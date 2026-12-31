@@ -1,9 +1,9 @@
 import { __ } from '@wordpress/i18n'
-import { Form, Input, InputNumber, Radio } from 'antd'
+import { Card, Form, Input, InputNumber, Radio } from 'antd'
 import { memo, useEffect } from 'react'
 
 import { FiSwitch } from '@/components/formItem'
-import { Heading } from '@/components/general'
+
 const { Item } = Form
 
 const Appearance = () => {
@@ -17,11 +17,8 @@ const Appearance = () => {
 	}, [watchFVT])
 
 	return (
-		<div className="flex flex-col md:flex-row gap-8">
-			<div className="w-full max-w-[400px]">
-				<Heading className="mt-8">
-					{__('Course sales page', 'power-course')}
-				</Heading>
+		<div className="flex flex-col gap-6 max-w-[960px]">
+			<Card title={__('Course sales page', 'power-course')}>
 				<FiSwitch
 					formItemProps={{
 						name: ['fix_video_and_tabs_mobile'],
@@ -84,8 +81,8 @@ const Appearance = () => {
 						placeholder={__('Enroll now', 'power-course')}
 					/>
 				</Item>
-
-				<Heading className="mt-8">{__('My Account', 'power-course')}</Heading>
+			</Card>
+			<Card title={__('My Account', 'power-course')}>
 				<FiSwitch
 					formItemProps={{
 						name: ['hide_myaccount_courses'],
@@ -97,8 +94,8 @@ const Appearance = () => {
 						initialValue: 'no',
 					}}
 				/>
-
-				<Heading className="mt-8">{__('Shop page', 'power-course')}</Heading>
+			</Card>
+			<Card title={__('Shop page', 'power-course')}>
 				<FiSwitch
 					formItemProps={{
 						name: ['hide_courses_in_main_query'],
@@ -119,8 +116,7 @@ const Appearance = () => {
 						),
 					}}
 				/>
-			</div>
-			<div className="flex-1 h-auto md:h-[calc(100%-5.375rem)] md:overflow-y-auto"></div>
+			</Card>
 		</div>
 	)
 }
