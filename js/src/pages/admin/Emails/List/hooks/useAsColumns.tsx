@@ -1,74 +1,111 @@
-import { useNavigation } from '@refinedev/core'
-import { __ } from '@wordpress/i18n'
-import { Table, TableProps, Tag } from 'antd'
+import { useLink, useNavigation } from '@refinedev/core'
+import { __, sprintf } from '@wordpress/i18n'
+import { TableProps, Tag } from 'antd'
 import { renderHTML } from 'antd-toolkit'
 
-import { ProductName } from '@/components/product'
 import { TAsRecord } from '@/pages/admin/Emails/types'
 import { getASStatus } from '@/utils'
 
-const useAsColumns = () => {
-	const { edit } = useNavigation()
-	const onClick = (record: TAsRecord) => () => {
-		edit('emails', record.id)
-	}
-	const columns: TableProps<TAsRecord>['columns'] = [
-		Table.SELECTION_COLUMN,
-		{
-			title: __('Hook name', 'power-course'),
-			dataIndex: 'hook',
-			width: 180,
-			render: (hook: string, record) => (
-				<ProductName<TAsRecord & any>
-					record={record}
-					hideImage
-					onClick={onClick(record)}
-					label={hook}
-				/>
-			),
-		},
+/** 欄位沒有資料時的顯示 */
+const EMPTY_CELL = <span className="text-gray-300">-</span>
 
+/**
+ * 「排程作業」列表欄位（#465、#479）
+ *
+ * 只放站長需要的資訊；Hook 名稱、參數等技術資料收在展開列（見 AsTable）。
+ */
+const useAsColumns = () => {
+	const Link = useLink()
+	const { editUrl } = useNavigation()
+
+	const columns: TableProps<TAsRecord>['columns'] = [
+		{
+			title: __('Email name', 'power-course'),
+			dataIndex: 'emails',
+			width: 220,
+			render: (emails: TAsRecord['emails']) =>
+				emails.length
+					? emails.map(({ id, name }) => (
+							<div key={id}>
+								{null === name ? (
+									<span className="text-gray-400">
+										{sprintf(
+											// translators: %s: 已刪除的信件 ID
+											__('#%s (deleted)', 'power-course'),
+											id
+										)}
+									</span>
+								) : (
+									<Link to={editUrl('emails', id)}>{name || `#${id}`}</Link>
+								)}
+							</div>
+						))
+					: EMPTY_CELL,
+		},
+		{
+			title: __('Recipients', 'power-course'),
+			dataIndex: 'recipients',
+			width: 240,
+			render: (recipients: TAsRecord['recipients'], { recipients_total }) => {
+				if (!recipients_total) {
+					return EMPTY_CELL
+				}
+				const rest = recipients_total - recipients.length
+				return (
+					<>
+						{recipients.map(({ id, name, email }) => (
+							<div key={id}>
+								{name || email || (
+									<span className="text-gray-400">
+										{__('(Deleted user)', 'power-course')} #{id}
+									</span>
+								)}
+								{!!name && !!email && (
+									<span className="text-xs text-gray-400 ml-2 break-all">
+										{email}
+									</span>
+								)}
+							</div>
+						))}
+						{rest > 0 && (
+							<div className="text-gray-400">
+								{sprintf(
+									// translators: 1: 沒有列出的收件人數, 2: 收件人總數
+									__('and %1$s more, %2$s in total', 'power-course'),
+									rest,
+									recipients_total
+								)}
+							</div>
+						)}
+					</>
+				)
+			},
+		},
 		{
 			title: __('Status', 'power-course'),
-			width: 64,
+			width: 88,
 			align: 'center',
 			dataIndex: 'status_name',
-			render: (status_name: string) => (
-				<Tag color={getASStatus(status_name).color}>
-					{getASStatus(status_name).label}
-				</Tag>
-			),
-		},
-		{
-			title: __('Arguments', 'power-course'),
-			width: 240,
-			align: 'center',
-			dataIndex: 'args',
-			render: (args) => JSON.stringify(args),
-		},
-		{
-			title: <p className="text-center m-0">Log</p>,
-			width: 240,
-			dataIndex: 'log_entries',
-			render: (log_entries) => renderHTML(log_entries),
-		},
-		{
-			title: __('Recurrence', 'power-course'),
-			width: 120,
-			align: 'center',
-			dataIndex: 'recurrence',
-		},
-		{
-			title: 'Claim Id',
-			width: 60,
-			align: 'center',
-			dataIndex: 'claim_id',
+			render: (status_name: string) => {
+				const { label, color } = getASStatus(status_name)
+				return (
+					<Tag className="m-0" color={color}>
+						{label}
+					</Tag>
+				)
+			},
 		},
 		{
 			title: __('Scheduled time', 'power-course'),
-			align: 'right',
-			dataIndex: 'schedule',
-			width: 160,
+			dataIndex: 'schedule_local',
+			width: 170,
+			render: (schedule_local: string) => schedule_local || EMPTY_CELL,
+		},
+		{
+			title: __('Execution log', 'power-course'),
+			dataIndex: 'log_entries_local',
+			width: 260,
+			render: (log_entries_local: string) => renderHTML(log_entries_local),
 		},
 	]
 

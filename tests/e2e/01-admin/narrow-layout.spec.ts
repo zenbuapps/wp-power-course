@@ -282,4 +282,75 @@ test.describe('後台窄螢幕版面', () => {
 			await expect(page.locator('.ant-drawer-open')).toBeVisible()
 		})
 	}
+
+	for (const width of [1024, 1440]) {
+		test(`#475 作業批改 ${width}：說明一行、按鈕同一排不超出內容區`, async ({
+			page,
+		}) => {
+			await page.setViewportSize({ width, height: 1000 })
+			await navigateToAdmin(page, '/assignments')
+			const description = page.getByText(/跨課程查看|across courses/i).first()
+			await expect(description).toBeVisible()
+			expect((await textMetrics(description)).lines).toBe(1)
+
+			const buttons = page.getByRole('button', { name: /匯出|匯入|Export|Import/ })
+			await expect(buttons).toHaveCount(width === 1024 ? 2 : 3)
+			const boxes = await Promise.all((await buttons.all()).map(box))
+			expect(new Set(boxes.map(({ y }) => Math.round(y))).size).toBe(1)
+			const card = await box(page.locator('.ant-card').first())
+			for (const button of boxes) {
+				expect(right(button)).toBeLessThanOrEqual(right(card) + 1)
+			}
+
+			// 收進「匯出」選單後，原本的兩種匯出都還在
+			if (width === 1024) {
+				await buttons.first().click()
+				await expect(page.locator('.ant-dropdown-menu-item')).toHaveCount(2)
+			}
+		})
+	}
+
+	test('#491 作業詳情：最上方看得到誰、哪門課、哪份作業', async ({ page }) => {
+		const submission = {
+			id: 1,
+			assignment_id: 1,
+			user_id: 1,
+			customer_name: '王小明',
+			customer_email: 'student@example.test',
+			assignment_title: LONG_ASSIGNMENT,
+			course_id: courseId,
+			course_title: 'E2E 窄螢幕版面課程',
+			submitted_at: '2026-12-01 10:00:00',
+			status: 'pending',
+			text_body: '作業內容',
+			feedback: '',
+			attachments: [],
+			unread_count: 0,
+		}
+		await page.route(/power-course\/assignment-submissions(\?|&|$)/, (route) =>
+			route.fulfill({ json: { items: [submission], total: 1 } }),
+		)
+		await page.setViewportSize({ width: 390, height: 1000 })
+		await navigateToAdmin(page, '/assignments')
+		await page
+			.getByRole('button', { name: /查看詳情|View details/ })
+			.first()
+			.evaluate((element: HTMLElement) => element.click())
+
+		const summary = page.locator('.pc-assignment-detail__summary')
+		for (const text of [
+			'王小明',
+			'student@example.test',
+			'E2E 窄螢幕版面課程',
+			LONG_ASSIGNMENT,
+			'2026-12-01 10:00:00',
+		]) {
+			await expect(summary).toContainText(text)
+		}
+		const detail = page.locator('.pc-assignment-detail')
+		await expect(detail).toContainText(/沒有附件|No attachments/)
+		expect((await box(summary)).y).toBeLessThan(
+			(await box(detail.getByText('作業內容'))).y,
+		)
+	})
 })

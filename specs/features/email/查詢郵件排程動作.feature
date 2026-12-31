@@ -57,3 +57,26 @@ Feature: 查詢郵件排程動作
         | schedule    |
       And 非週期 action 的 recurrence 為 "Non-repeating"
       And log_entries 為 "<ol>" 標籤包裹的日誌 HTML 片段
+
+  # ========== 後台畫面用的欄位（#465、#479）==========
+
+  Rule: 時間欄位同時提供 UTC 與網站時區兩種，既有的 UTC 欄位不變
+
+    Example: 網站時區為 Asia/Taipei
+      Given action 的 schedule 為 "2026-04-20 02:00:00"（UTC）
+      When 管理員 "Admin" 呼叫 GET /emails/scheduled-actions
+      Then 該筆的 schedule 為 "2026-04-20 02:00:00"
+      And 該筆的 schedule_local 為 "2026-04-20 10:00:00"
+      And log_entries_local 的時間為網站時區，且不帶時差標示
+
+    Example: 立即執行的 action 沒有排程時間
+      Then 該筆的 schedule_local 為空字串
+
+  Rule: 每筆 action 附上信件名稱與收件人
+
+    Example: 信件與收件人都存在
+      Then emails 為 [{ id, name }]
+      And recipients 最多列出 3 位 [{ id, name, email }]，總人數為 recipients_total
+
+    Example: 信件或使用者已刪除
+      Then 對應的 name（與 email）為 null，id 照常回傳

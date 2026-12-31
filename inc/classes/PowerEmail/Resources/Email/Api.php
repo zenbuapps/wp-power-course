@@ -108,6 +108,9 @@ final class Api extends ApiBase {
 	];
 
 
+	/** @var int 排程動作列表每筆最多帶幾位收件者的姓名與 Email */
+	private const RECIPIENTS_PREVIEW = 3;
+
 	/**
 	 * Copied from ActionScheduler_ListTable
 	 *
@@ -723,18 +726,24 @@ final class Api extends ApiBase {
 			$log_entries = $this->get_log_entries_html( $logs );
 
 			$items[ $action_id ] = [
-				'id'          => $action_id,
-				'hook'        => $action->get_hook(),
-				'status_name' => $store->get_status( $action_id ),
-				'status'      => $status_labels[ $store->get_status( $action_id ) ],
-				'args'        => $action->get_args(),
-				'group'       => $action->get_group(),
-				'log_entries' => $log_entries,
-				'claim_id'    => $store->get_claim_id( $action_id ),
-				'recurrence'  => $this->get_recurrence( $action ),
-				'schedule'    => $schedule_text,
+				'id'                => $action_id,
+				'hook'              => $action->get_hook(),
+				'status_name'       => $store->get_status( $action_id ),
+				'status'            => $status_labels[ $store->get_status( $action_id ) ],
+				'args'              => $action->get_args(),
+				'group'             => $action->get_group(),
+				'log_entries'       => $log_entries,
+				'claim_id'          => $store->get_claim_id( $action_id ),
+				'recurrence'        => $this->get_recurrence( $action ),
+				'schedule'          => $schedule_text,
+				// 以下為新增欄位：上面的 schedule / log_entries 是 UTC 時間，對外欄位維持不變，
+				// 後台畫面改讀網站時區的版本（Issue #465）。沒有排程時間（立即執行）為空字串
+				'schedule_local'    => (string) $schedule->get_date()?->setTimezone( \wp_timezone() )->format( 'Y-m-d H:i:s' ),
+				'log_entries_local' => $this->get_log_entries_html( $logs, \wp_timezone() ),
 			];
 		}
+
+		$items = $this->with_emails_and_recipients( $items );
 
 		$per_page = (int) $args['per_page'];
 		return [
@@ -745,6 +754,89 @@ final class Api extends ApiBase {
 		];
 	}
 
+
+	/**
+	 * 補上「寄哪封信、寄給誰」（Issue #479）
+	 *
+	 * 新增 emails / recipients / recipients_total 三個欄位，讓後台不必自己解讀 args：
+	 *   - emails：name 為 null 代表信件已刪除（含在垃圾桶）
+	 *   - recipients：只帶前 RECIPIENTS_PREVIEW 位，總數看 recipients_total；name 為 null 代表帳號已刪除
+	 *
+	 * 先收集整頁的 ID 再一次載入快取，避免逐列查詢。
+	 *
+	 * @param array<int, array<string, mixed>> $items 排程動作
+	 * @return array<int, array<string, mixed>>
+	 */
+	private function with_emails_and_recipients( array $items ): array {
+		$targets = \array_map( static fn( array $item ): array => self::get_action_targets( $item['args'] ), $items );
+
+		$all_email_ids = \array_merge( [], ...\array_column( $targets, 'email_ids' ) );
+		$preview_ids   = \array_map( static fn( array $target ): array => \array_slice( $target['user_ids'], 0, self::RECIPIENTS_PREVIEW ), $targets );
+		\_prime_post_caches( \array_values( \array_unique( $all_email_ids ) ), false, false );
+		\cache_users( \array_values( \array_unique( \array_merge( [], ...\array_values( $preview_ids ) ) ) ) );
+
+		foreach ( $items as $action_id => $item ) {
+			$item['emails'] = \array_map(
+				static function ( int $email_id ): array {
+					$post   = \get_post( $email_id );
+					$exists = $post instanceof \WP_Post && EmailCPT::POST_TYPE === $post->post_type && 'trash' !== $post->post_status;
+					return [
+						'id'   => $email_id,
+						'name' => $exists ? $post->post_title : null,
+					];
+				},
+				$targets[ $action_id ]['email_ids']
+			);
+
+			$item['recipients'] = \array_map(
+				static function ( int $user_id ): array {
+					$user = \get_userdata( $user_id );
+					return [
+						'id'    => $user_id,
+						'name'  => $user ? $user->display_name : null,
+						'email' => $user ? $user->user_email : null,
+					];
+				},
+				$preview_ids[ $action_id ]
+			);
+
+			$item['recipients_total'] = \count( $targets[ $action_id ]['user_ids'] );
+			$items[ $action_id ]      = $item;
+		}
+
+		return $items;
+	}
+
+	/**
+	 * 從排程參數取出信件與收件者 ID
+	 *
+	 * 參數有兩種形狀：手動寄送是 [ 'email_ids' => [], 'user_ids' => [] ]，
+	 * 自動觸發是 [ [ 'email_id' => 1, 'user_id' => 2, ... ] ]。其他形狀一律視為沒有資料。
+	 *
+	 * @param mixed $args 排程參數
+	 * @return array{email_ids: list<int>, user_ids: list<int>}
+	 */
+	private static function get_action_targets( $args ): array {
+		$args  = \is_array( $args ) ? $args : [];
+		$first = \is_array( $args[0] ?? null ) ? $args[0] : [];
+
+		$to_ids = static fn( $ids ): array => \array_values(
+			\array_unique(
+				\array_filter(
+					\array_map(
+						static fn( $id ): int => \is_numeric( $id ) ? (int) $id : 0,
+						\is_array( $ids ) ? $ids : [ $ids ]
+					),
+					static fn( int $id ): bool => $id > 0
+				)
+			)
+		);
+
+		return [
+			'email_ids' => $to_ids( $args['email_ids'] ?? $first['email_id'] ?? [] ),
+			'user_ids'  => $to_ids( $args['user_ids'] ?? $first['user_id'] ?? [] ),
+		];
+	}
 
 	/**
 	 * Returns the recurrence of an action or 'Non-repeating'. The output is human readable.
@@ -812,16 +904,19 @@ final class Api extends ApiBase {
 	 * Prints the logs entries inline. We do so to avoid loading Javascript and other hacks to show it in a modal.
 	 *
 	 * @param array<int, \ActionScheduler_LogEntry> $logs Log entries.
+	 * @param \DateTimeZone|null                    $timezone 顯示時區，預設 UTC（既有行為）。
 	 * @return string
 	 */
-	public function get_log_entries_html( array $logs ) {
+	public function get_log_entries_html( array $logs, ?\DateTimeZone $timezone = null ) {
 
 		$log_entries_html = '<ol>';
 
-		$timezone = new \DateTimezone( 'UTC' );
+		// 有指定時區時畫面上都是同一個時區，不另外標示時差
+		$format   = $timezone ? 'Y-m-d H:i:s' : 'Y-m-d H:i:s O';
+		$timezone = $timezone ?? new \DateTimeZone( 'UTC' );
 
 		foreach ( $logs as $log_entry ) {
-			$log_entries_html .= $this->get_log_entry_html( $log_entry, $timezone );
+			$log_entries_html .= $this->get_log_entry_html( $log_entry, $timezone, $format );
 		}
 
 		$log_entries_html .= '</ol>';
@@ -834,11 +929,12 @@ final class Api extends ApiBase {
 	 *
 	 * @param \ActionScheduler_LogEntry $log_entry Log entry object.
 	 * @param \DateTimezone             $timezone Timestamp.
+	 * @param string                    $format 時間格式.
 	 * @return string
 	 */
-	protected function get_log_entry_html( \ActionScheduler_LogEntry $log_entry, \DateTimezone $timezone ) {
+	protected function get_log_entry_html( \ActionScheduler_LogEntry $log_entry, \DateTimezone $timezone, string $format = 'Y-m-d H:i:s O' ) {
 		$date = $log_entry->get_date();
 		$date->setTimezone( $timezone );
-		return sprintf( '<li><strong>%s</strong><br/>%s</li>', esc_html( $date->format( 'Y-m-d H:i:s O' ) ), esc_html( $log_entry->get_message() ) );
+		return sprintf( '<li><strong>%s</strong><br/>%s</li>', esc_html( $date->format( $format ) ), esc_html( $log_entry->get_message() ) );
 	}
 }

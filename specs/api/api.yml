@@ -915,8 +915,35 @@ components:
           description: 週期設定（Non-repeating 或 Every xxx）
         schedule:
           type: string
-          description: 排程時間（Y-m-d H:i:s）
+          description: 排程時間（Y-m-d H:i:s，UTC）
+          example: "2026-04-20 02:00:00"
+        schedule_local:
+          type: string
+          description: 排程時間（Y-m-d H:i:s，網站時區）；立即執行的 action 為空字串
           example: "2026-04-20 10:00:00"
+        log_entries_local:
+          type: string
+          description: 執行日誌（同 log_entries，時間為網站時區）
+        emails:
+          type: array
+          description: 要寄的信件；name 為 null 代表信件已刪除或在垃圾桶
+          items:
+            type: object
+            properties:
+              id: { type: integer }
+              name: { type: string, nullable: true }
+        recipients:
+          type: array
+          description: 收件人，最多 3 位，總數見 recipients_total；帳號已刪除時 name / email 為 null
+          items:
+            type: object
+            properties:
+              id: { type: integer }
+              name: { type: string, nullable: true }
+              email: { type: string, nullable: true }
+        recipients_total:
+          type: integer
+          description: 收件人總數
 
     RevenueStats:
       type: object

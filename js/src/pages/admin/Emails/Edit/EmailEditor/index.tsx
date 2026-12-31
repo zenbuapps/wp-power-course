@@ -9,13 +9,15 @@ import {
 	type EmailEditorProviderProps,
 } from 'j7-easy-email-editor'
 import type { ExtensionProps } from 'j7-easy-email-extensions'
-import React, { memo, lazy, Suspense } from 'react'
+import React, { memo, lazy, Suspense, useState } from 'react'
 
 import { useEnv } from '@/hooks'
 import type { TEmailRecord, TFormValues } from '@/pages/admin/Emails/types'
 import { tryParseEmailContent } from '@/pages/admin/Emails/utils'
 
+import { getEmailEditorLocale } from './locale'
 import { useEditorZoom } from './useEditorZoom'
+import { useIsPhone } from './useIsPhone'
 
 const EmailEditor = lazy(() =>
 	Promise.all([
@@ -57,7 +59,13 @@ const StandardLayout = lazy(() =>
 	}))
 )
 
-const initBlock = BlockManager.getBlockByType(BasicType.PAGE)!.create({})
+// 參考必須固定：套件的 LanguageProvider 以它當 effect 依賴，每次 render 換新物件會讓編輯器一直重掛
+const EDITOR_LOCALE = getEmailEditorLocale()
+
+/** 全新信件的預設空白內容 */
+export const initBlock: IBlockData = BlockManager.getBlockByType(
+	BasicType.PAGE
+)!.create({})
 
 /**
  * 取得編輯器初始內容
@@ -126,10 +134,41 @@ const CustomEmailEditor = (
 
 	const { AXIOS_INSTANCE } = useEnv()
 
-	// 視窗寬度不足時等比例縮小整個編輯器，避免中間畫布被左右側欄蓋掉
-	const { wrapRef, style: zoomStyle } = useEditorZoom()
+	// 視窗寬度不足時縮小整個編輯器與左右側欄，三欄都留在卡片內
+	const {
+		wrapRef,
+		className: zoomClassName,
+		style: zoomStyle,
+	} = useEditorZoom()
 
-	return (
+	// 手機放不下三欄，改為提示。開過編輯器後才縮窄（例如轉向）時只隱藏、不卸載，保留復原紀錄；
+	// 沒開過就不掛載，表單維持 DB 取回的內容，儲存其他設定不會動到信件內容
+	const isPhone = useIsPhone()
+	const [isEditorMounted, setIsEditorMounted] = useState(!isPhone)
+	if (!isPhone && !isEditorMounted) {
+		setIsEditorMounted(true)
+	}
+
+	const phoneNotice = isPhone && (
+		<Alert
+			type="info"
+			showIcon
+			message={__(
+				'Please edit the email content on a computer',
+				'power-course'
+			)}
+			description={__(
+				'The screen is too narrow to show the editor. You can still change the settings above and save; the email content stays the same.',
+				'power-course'
+			)}
+		/>
+	)
+
+	if (!isEditorMounted) {
+		return <>{phoneNotice}</>
+	}
+
+	const editor = (
 		<Suspense
 			fallback={
 				<div className="w-full h-full flex justify-center items-center">
@@ -140,6 +179,7 @@ const CustomEmailEditor = (
 			<EmailEditorProvider
 				data={initialValues}
 				dashed={false}
+				locale={EDITOR_LOCALE}
 				onUploadImage={async (file) => {
 					const res = await AXIOS_INSTANCE.post(
 						`${apiUrl}/upload`,
@@ -184,13 +224,8 @@ const CustomEmailEditor = (
 									)}
 								/>
 							)}
-							<div ref={wrapRef} className="overflow-x-auto overflow-y-hidden">
-								<div
-									style={{
-										zoom: zoomStyle.zoom,
-										minWidth: zoomStyle.minWidth || undefined,
-									}}
-								>
+							<div ref={wrapRef} className="overflow-hidden">
+								<div className={zoomClassName} style={zoomStyle}>
 									<StandardLayout showSourceCode={false}>
 										<EmailEditor />
 									</StandardLayout>
@@ -201,6 +236,13 @@ const CustomEmailEditor = (
 				}}
 			</EmailEditorProvider>
 		</Suspense>
+	)
+
+	return (
+		<>
+			{phoneNotice}
+			<div style={{ display: isPhone ? 'none' : undefined }}>{editor}</div>
+		</>
 	)
 }
 
