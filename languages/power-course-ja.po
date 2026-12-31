@@ -52,6 +52,7 @@ msgstr "コース管理 | %s"
 #: js/src/hooks/useEditorDrawer.tsx:18
 #: js/src/hooks/useEditorDrawer.tsx:31
 #: js/src/pages/admin/Analytics/Filter/index.tsx:191
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:95
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:63
 #: js/src/pages/admin/Courses/List/Table/index.tsx:107
 #: js/src/pages/admin/Settings/AutoGrant/index.tsx:82
@@ -139,7 +140,7 @@ msgstr ""
 
 #: inc/classes/Api/Course.php:1209
 #: inc/classes/Api/Product.php:359
-#: inc/classes/PowerEmail/Resources/Email/Api.php:393
+#: inc/classes/PowerEmail/Resources/Email/Api.php:396
 #: inc/classes/Resources/Chapter/Core/Api.php:272
 msgid "Updated successfully"
 msgstr "更新しました"
@@ -151,8 +152,8 @@ msgstr "コースデータの削除に失敗しました"
 #: inc/classes/Api/Course.php:1248
 #: inc/classes/Api/Course.php:1280
 #: inc/classes/Api/Product.php:1035
-#: inc/classes/PowerEmail/Resources/Email/Api.php:569
-#: inc/classes/PowerEmail/Resources/Email/Api.php:592
+#: inc/classes/PowerEmail/Resources/Email/Api.php:572
+#: inc/classes/PowerEmail/Resources/Email/Api.php:595
 #: inc/classes/Resources/Chapter/Core/Api.php:297
 #: inc/classes/Resources/Chapter/Core/Api.php:480
 #: js/src/utils/notificationMessages.ts:86
@@ -381,7 +382,7 @@ msgstr "id は必須で、正の整数である必要があります。"
 
 #: inc/classes/Api/Mcp/Tools/Announcement/AnnouncementDeleteTool.php:139
 #: inc/classes/Resources/Announcement/Core/Api.php:185
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:105
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:98
 #: js/src/utils/notificationMessages.ts:71
 msgid "Failed to delete announcement"
 msgstr "お知らせの削除に失敗しました"
@@ -1239,19 +1240,19 @@ msgid "Invalid trigger_at \"%1$s\". Allowed values: %2$s"
 msgstr "無効な trigger_at「%1$s」です。許可される値：%2$s"
 
 #: inc/classes/Api/Mcp/Tools/Email/EmailCreateTool.php:146
-#: inc/classes/PowerEmail/Resources/Email/Api.php:280
+#: inc/classes/PowerEmail/Resources/Email/Api.php:283
 msgid "New Email"
 msgstr "新規メール"
 
 #: inc/classes/Api/Mcp/Tools/Email/EmailCreateTool.php:152
 #: inc/classes/Api/Mcp/Tools/Email/EmailUpdateTool.php:167
-#: inc/classes/PowerEmail/Resources/Email/Api.php:341
+#: inc/classes/PowerEmail/Resources/Email/Api.php:344
 msgid "The email HTML could not be processed. Save aborted to prevent data loss."
 msgstr "メールの HTML を処理できませんでした。データの損失を防ぐため、保存を中止しました。"
 
 #: inc/classes/Api/Mcp/Tools/Email/EmailCreateTool.php:178
 #: inc/classes/Api/Mcp/Tools/Email/EmailUpdateTool.php:180
-#: inc/classes/PowerEmail/Resources/Email/Api.php:326
+#: inc/classes/PowerEmail/Resources/Email/Api.php:329
 #: inc/classes/Utils/JsonString.php:70
 msgid "Content is not valid JSON. Save aborted to prevent data loss."
 msgstr "コンテンツが有効なJSONではありません。データ損失を防ぐため保存を中止しました。"
@@ -2582,43 +2583,43 @@ msgstr "「%s」は販売終了のため、カートから削除されました�
 msgid "\"%s\" is no longer available for purchase. Please remove it from your cart and try again."
 msgstr "「%s」は販売終了です。カートから削除してからもう一度お試しください。"
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:297
+#: inc/classes/PowerEmail/Resources/Email/Api.php:300
 msgid "Created successfully"
 msgstr "作成に成功しました"
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:355
+#: inc/classes/PowerEmail/Resources/Email/Api.php:358
 msgid "Trigger timing is required. Saving an empty value would silently prevent this email from ever being sent."
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:368
+#: inc/classes/PowerEmail/Resources/Email/Api.php:371
 #. translators: 1: 傳入的觸發時機點, 2: 允許的觸發時機點清單
 #, php-format
 msgid "Invalid trigger timing \"%1$s\". Allowed values: %2$s"
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:432
+#: inc/classes/PowerEmail/Resources/Email/Api.php:435
 #: js/src/pages/admin/Emails/List/JsonHealth/hooks/index.ts:105
 msgid "Email content repaired"
 msgstr "メールの内容を修復しました"
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:460
+#: inc/classes/PowerEmail/Resources/Email/Api.php:463
 msgid "Sent successfully"
 msgstr "送信に成功しました"
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:492
+#: inc/classes/PowerEmail/Resources/Email/Api.php:495
 msgid "Scheduled successfully"
 msgstr "スケジュール登録に成功しました"
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:514
+#: inc/classes/PowerEmail/Resources/Email/Api.php:517
 msgid "email_ids and user_ids must both be arrays"
 msgstr "email_ids と user_ids は配列で指定してください"
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:530
+#: inc/classes/PowerEmail/Resources/Email/Api.php:533
 #: inc/classes/PowerEmail/Resources/Email/Trigger/SendUsersQueue.php:122
 msgid "Failed to queue the email sending task. No email was sent."
 msgstr "メール送信タスクの登録に失敗しました。メールは送信されていません。"
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:559
+#: inc/classes/PowerEmail/Resources/Email/Api.php:562
 #. translators: %s: 電子郵件 ID
 #, php-format
 msgid "Failed to delete email data #%s"
@@ -2648,7 +2649,7 @@ msgstr "メールの内容を修復できませんでした。"
 
 #: inc/classes/PowerEmail/Resources/Email/Replace/AccessPass.php:48
 #: js/src/pages/admin/AccessPasses/components/AccessPassFormFields/index.tsx:26
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:31
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:32
 msgid "Access pass name"
 msgstr "パス名"
 
@@ -2690,7 +2691,7 @@ msgid "Assignment due date"
 msgstr "課題の締め切り日時"
 
 #: inc/classes/PowerEmail/Resources/Email/Replace/Chapter.php:36
-#: js/src/components/chapters/Edit.tsx:137
+#: js/src/components/chapters/Edit.tsx:161
 msgid "Chapter name"
 msgstr "チャプター名"
 
@@ -2936,12 +2937,12 @@ msgid "Announcements deleted"
 msgstr ""
 
 #: inc/classes/Resources/Announcement/Core/Api.php:240
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:130
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:123
 msgid "Failed to restore announcement"
 msgstr "お知らせの復元に失敗しました"
 
 #: inc/classes/Resources/Announcement/Core/Api.php:246
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:136
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:129
 msgid "Announcement restored"
 msgstr ""
 
@@ -3034,6 +3035,7 @@ msgid "Assignments"
 msgstr "課題"
 
 #: inc/classes/Resources/Assignment/Core/CPT.php:42
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:100
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:80
 msgid "Assignment"
 msgstr "課題"
@@ -3311,8 +3313,8 @@ msgstr "新しい項目を追加"
 #: inc/classes/Resources/Chapter/Core/CPT.php:30
 #: js/src/components/product/ProductAction/index.tsx:43
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:47
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:200
-#: js/src/pages/admin/Emails/Edit/index.tsx:99
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:67
+#: js/src/pages/admin/Emails/Edit/index.tsx:106
 #: js/src/pages/admin/Emails/List/Table/EmailRowActions.tsx:29
 #: js/src/utils/i18nProvider.ts:19
 msgid "Edit"
@@ -3324,7 +3326,7 @@ msgstr "新規"
 
 #: inc/classes/Resources/Chapter/Core/CPT.php:32
 #: inc/classes/Resources/Chapter/Core/CPT.php:33
-#: js/src/pages/admin/Settings/Ai/Tokens/RevealTokenButton.tsx:39
+#: js/src/pages/admin/Settings/Ai/Tokens/TokenRowActions.tsx:52
 #: js/src/utils/i18nProvider.ts:20
 msgid "View"
 msgstr "表示"
@@ -4069,29 +4071,29 @@ msgstr "このコースはすでにレビュー済みのため、再度レビュ
 msgid "Enroll now"
 msgstr "今すぐ申し込む"
 
-#: inc/classes/Utils/Course.php:698
+#: inc/classes/Utils/Course.php:732
 #. translators: %s: 訂閱編號
 #, php-format
 msgid "Subscription #%s has expired"
 msgstr "サブスクリプション #%s は期限切れです"
 
-#: inc/classes/Utils/Course.php:703
+#: inc/classes/Utils/Course.php:737
 #. translators: %s: 訂閱編號
 #, php-format
 msgid "Follows subscription #%s"
 msgstr "サブスクリプション #%s に従う"
 
-#: inc/classes/Utils/Course.php:711
+#: inc/classes/Utils/Course.php:745
 #. translators: %s: 到期時間
 #, php-format
 msgid "Your course access expired on %s"
 msgstr "コースへのアクセス権は %s に期限切れになりました"
 
-#: inc/classes/Utils/Course.php:717
+#: inc/classes/Utils/Course.php:751
 msgid "No expiration"
 msgstr "期限なし"
 
-#: inc/classes/Utils/Course.php:722
+#: inc/classes/Utils/Course.php:756
 #: js/src/components/product/ProductBoundCourses/index.tsx:45
 #. translators: %s: 到期時間
 #. %s: 到期時間（YYYY/MM/DD HH:mm）
@@ -4099,16 +4101,16 @@ msgstr "期限なし"
 msgid "Until %s"
 msgstr "%s まで"
 
-#: inc/classes/Utils/Course.php:745
+#: inc/classes/Utils/Course.php:779
 msgid "Not purchased"
 msgstr "未購入"
 
-#: inc/classes/Utils/Course.php:752
+#: inc/classes/Utils/Course.php:786
 #: inc/templates/pages/my-account/index.php:19
 msgid "Not started"
 msgstr "未開始"
 
-#: inc/classes/Utils/Course.php:759
+#: inc/classes/Utils/Course.php:793
 #: inc/templates/components/card/access-pass.php:48
 #: inc/templates/components/card/access-pass.php:81
 #: js/src/components/general/WatchStatusTag/index.tsx:29
@@ -4117,7 +4119,7 @@ msgstr "未開始"
 msgid "Expired"
 msgstr "期限切れ"
 
-#: inc/classes/Utils/Course.php:765
+#: inc/classes/Utils/Course.php:799
 msgid "Available"
 msgstr "利用可能"
 
@@ -4451,13 +4453,13 @@ msgid "%s sold"
 msgstr "%s 売れました"
 
 #: inc/templates/components/typography/paragraph/expandable.php:27
-#: inc/templates/pages/course-product/announcement.php:120
-#: inc/assets/src/events/announcementToggle.ts:87
+#: inc/templates/pages/course-product/announcement.php:125
+#: inc/assets/src/events/announcementToggle.ts:92
 msgid "Expand content"
 msgstr "コンテンツを展開"
 
 #: inc/templates/components/typography/title/index.php:8
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:160
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:153
 msgid "Title"
 msgstr "タイトル"
 
@@ -4519,15 +4521,15 @@ msgstr "それでも購入しますか？"
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:353
 #: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:83
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:37
-#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:61
+#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:95
 #: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/ConfirmModal.tsx:42
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:218
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:219
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:231
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:37
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:49
 #: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:48
 #: js/src/pages/admin/Emails/List/JsonHealth/Item/index.tsx:81
 #: js/src/pages/admin/Settings/Ai/Tokens/CreateTokenModal.tsx:66
-#: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:42
+#: js/src/pages/admin/Settings/Ai/Tokens/TokenRowActions.tsx:41
 #: js/src/pages/admin/Teachers/Edit/index.tsx:116
 msgid "Cancel"
 msgstr "キャンセル"
@@ -4537,8 +4539,8 @@ msgid "Confirm purchase"
 msgstr "購入を確認"
 
 #: inc/templates/course-product-entry.php:101
-#: inc/templates/pages/classroom/body.php:202
-#: inc/templates/pages/classroom/body.php:203
+#: inc/templates/pages/classroom/body.php:211
+#: inc/templates/pages/classroom/body.php:212
 #: inc/assets/src/events/linearViewing.ts:77
 msgid "Close"
 msgstr "閉じる"
@@ -4561,7 +4563,7 @@ msgstr "メニュー"
 msgid "Admin preview mode"
 msgstr "管理者プレビューモード"
 
-#: inc/templates/pages/classroom/body.php:177
+#: inc/templates/pages/classroom/body.php:186
 #. translators: 1: 最後修改時間
 #, php-format
 msgid "Last modified: %1$s"
@@ -4601,7 +4603,6 @@ msgstr "次のチャプターへ"
 
 #: inc/templates/pages/classroom/header.php:123
 #: js/src/pages/admin/Settings/General/index.tsx:14
-#: js/src/utils/functions/actionScheduler.tsx:12
 #: js/src/utils/functions/order.tsx:33
 msgid "Completed"
 msgstr "完了"
@@ -4638,7 +4639,7 @@ msgid "Course start time"
 msgstr "コース開始時間"
 
 #: inc/templates/pages/course-product/body.php:94
-#: js/src/components/chapters/Edit.tsx:174
+#: js/src/components/chapters/Edit.tsx:198
 #: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:213
 msgid "Course duration"
 msgstr "コース時間"
@@ -4760,11 +4761,11 @@ msgstr "プラグインがリリースパッケージではなく GitHub のソ�
 msgid "Download the release package"
 msgstr "リリースパッケージをダウンロード"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:224
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:256
 msgid ": By default, the course access duration will be tied to the subscription product in this bundle. Please make sure the access duration is already saved"
 msgstr "：デフォルトでは、コースのアクセス期間はこのバンドル内のサブスクリプション商品に紐付けられます。アクセス期間がすでに保存されていることを確認してください"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:217
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:249
 msgid ": You may leave this course unlinked. If this course is not linked, course access will not be granted automatically, and it can be used as an add-on product"
 msgstr "：このコースはリンクしないままにすることもできます。リンクされていない場合、コースアクセスは自動的に付与されず、追加商品として使用できます"
 
@@ -4774,8 +4775,14 @@ msgstr "（削除されたコース）"
 
 #: js/src/pages/admin/Assignments/components/StudentOverview.tsx:32
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:47
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:59
 msgid "(Deleted user)"
 msgstr "（削除されたユーザー）"
+
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:33
+#. %s: 已刪除的信件 ID
+msgid "#%s (deleted)"
+msgstr "#%s（削除済み）"
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:116
 #. 1: 成功筆數, 2: 失敗筆數
@@ -4820,7 +4827,7 @@ msgstr "%1$s 時間 %2$s 分 %3$s 秒"
 msgid "%1$s total: %2$s %3$s"
 msgstr "%1$s年 合計 %2$s %3$s"
 
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:69
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:71
 #. %d: 課程數量
 msgid "%d course(s)"
 msgstr "%d 個のコース"
@@ -4849,7 +4856,7 @@ msgid "%d selected"
 msgid_plural "%d selected"
 msgstr[0] "%d 件選択中"
 
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:55
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:57
 #. %d: 分類 / 標籤數量
 msgid "%d term(s)"
 msgstr "%d 個のターム"
@@ -4958,18 +4965,18 @@ msgstr "アクセスパスを保存しました"
 
 #: js/src/pages/admin/AccessPasses/components/AccessPassFormFields/index.tsx:52
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:115
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:80
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:82
 #: js/src/pages/admin/AccessPasses/List/index.tsx:106
 #: js/src/pages/admin/Settings/AutoGrant/index.tsx:104
 msgid "Access period"
 msgstr "アクセス期間"
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:274
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:111
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:190
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:113
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:183
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:166
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:70
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:117
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:124
 msgid "Actions"
 msgstr "操作"
 
@@ -4988,7 +4995,7 @@ msgstr "実際の受講生数 + "
 
 #: js/src/components/course/SortableChapters/AddChapters/index.tsx:60
 #: js/src/components/user/ContactRemarks/index.tsx:190
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:129
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:163
 #: js/src/pages/admin/Courses/Edit/tabs/CourseQA/index.tsx:55
 msgid "Add"
 msgstr "追加"
@@ -4998,13 +5005,21 @@ msgstr "追加"
 msgid "Add %s students to this course"
 msgstr "%s 名の受講生をこのコースに追加"
 
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:232
+msgid "Add a bundle first"
+msgstr "先に販売プランを追加してください"
+
+#: js/src/components/course/SortableChapters/index.tsx:329
+msgid "Add a chapter first"
+msgstr "先にチャプターを追加してください"
+
 #: js/src/pages/admin/AccessPasses/Create/index.tsx:70
 #: js/src/pages/admin/AccessPasses/List/index.tsx:147
 msgid "Add access pass"
 msgstr "アクセスパスを追加"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:209
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:270
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:224
 msgid "Add announcement"
 msgstr ""
 
@@ -5054,7 +5069,7 @@ msgstr "レビューを追加"
 msgid "Add students to this course"
 msgstr "受講生をこのコースに追加"
 
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:143
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:146
 msgid "Add token"
 msgstr ""
 
@@ -5164,15 +5179,20 @@ msgstr "エラーが発生しました。後でもう一度お試しください
 msgid "Analytics"
 msgstr "分析"
 
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:73
+#. 1: 沒有列出的收件人數, 2: 收件人總數
+msgid "and %1$s more, %2$s in total"
+msgstr "ほか %1$s 人（合計 %2$s 人）"
+
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:256
 msgid "Announcement content"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:114
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:107
 msgid "Announcement moved to trash"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:113
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:106
 msgid "Announcement permanently deleted"
 msgstr ""
 
@@ -5209,7 +5229,7 @@ msgstr "この操作を実行してもよろしいですか？"
 msgid "Are you sure you want to remove these students?"
 msgstr "これらの受講生を削除してもよろしいですか？"
 
-#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:43
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:43
 msgid "Arguments"
 msgstr "引数"
 
@@ -5242,11 +5262,11 @@ msgstr "課題を保存しました"
 msgid "Assignment submitted"
 msgstr "課題を提出しました"
 
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:104
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:106
 msgid "Attached products"
 msgstr "紐付け商品数"
 
-#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:73
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:130
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:102
 msgid "Attachments"
 msgstr "添付ファイル"
@@ -5322,7 +5342,7 @@ msgstr "基本情報"
 msgid "Batch actions"
 msgstr "一括操作"
 
-#: js/src/components/course/SortableChapters/index.tsx:338
+#: js/src/components/course/SortableChapters/index.tsx:379
 msgid "Batch delete"
 msgstr "一括削除"
 
@@ -5384,7 +5404,7 @@ msgid "Brand"
 msgstr "ブランド"
 
 #: js/src/components/product/ProductType/index.tsx:88
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:100
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:109
 #: js/src/pages/admin/Shortcodes/Cart/Bundle.tsx:68
 msgid "Bundle"
 msgstr "バンドル"
@@ -5393,7 +5413,7 @@ msgstr "バンドル"
 msgid "Bundle added"
 msgstr "バンドルを追加しました"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:216
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:248
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/utils/index.tsx:11
 msgid "Bundle deal"
 msgstr "バンドル取引"
@@ -5447,11 +5467,11 @@ msgstr "バンドルタイプ表示テキスト"
 msgid "Bundles"
 msgstr "バンドル"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:230
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:262
 msgid "Bundles are products themselves. You can go to"
 msgstr "バンドルはそれ自体が商品です。次の場所へ移動できます"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:183
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:207
 msgid "Bundles are saved separately. Remember to save after editing"
 msgstr "バンドルは別途保存されます。編集後は保存することを忘れないでください"
 
@@ -5529,6 +5549,10 @@ msgstr "パスワードを直接変更"
 msgid "Changes here take effect immediately, no save required"
 msgstr "ここでの変更はすぐに反映され、保存は不要です"
 
+#: js/src/components/general/EditPanelClose/index.tsx:31
+msgid "Changes you have not saved will be lost if you close now."
+msgstr "今閉じると、保存していない変更は失われます。"
+
 #: js/src/pages/admin/Courses/Edit/index.tsx:231
 msgid "Chapter management"
 msgstr "チャプター管理"
@@ -5541,16 +5565,16 @@ msgstr "チャプターはまだアンロックされていません"
 msgid "Chapter saved"
 msgstr "チャプターを保存しました"
 
-#: js/src/components/chapters/Edit.tsx:144
+#: js/src/components/chapters/Edit.tsx:168
 msgid "Chapter URL"
 msgstr "チャプターURL"
 
-#: js/src/components/course/SortableChapters/index.tsx:356
+#: js/src/components/course/SortableChapters/index.tsx:397
 #. %s: 以逗號分隔的章節 ID 列表，例如 "#12, #34"
 msgid "Chapters %s deleted successfully"
 msgstr "チャプター %s が正常に削除されました"
 
-#: js/src/components/chapters/Edit.tsx:98
+#: js/src/components/chapters/Edit.tsx:113
 msgid "Chapters and courses are saved separately. Please remember to save after editing."
 msgstr "チャプターとコースは別途保存されます。編集後は保存することを忘れないでください。"
 
@@ -5608,15 +5632,27 @@ msgstr "選択をクリア"
 msgid "Click \"Stream\" > your video library > \"Security\" > \"DRM\""
 msgstr "「Stream」> 動画ライブラリ >「Security」>「DRM」をクリック"
 
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:228
+msgid "Click a bundle on the left to start editing"
+msgstr "左の販売プランをクリックして編集を開始"
+
+#: js/src/components/course/SortableChapters/index.tsx:325
+msgid "Click a chapter on the left to start editing"
+msgstr "左のチャプターをクリックして編集を開始"
+
 #: js/src/components/general/Upload/index.tsx:19
 msgid "Click or drag a file here to upload"
 msgstr "クリックまたはファイルをここにドラッグしてアップロード"
+
+#: js/src/components/general/EditPanelClose/index.tsx:22
+msgid "Close and return to the list"
+msgstr "閉じて一覧に戻る"
 
 #: js/src/components/layout/layout.tsx:47
 msgid "Close menu"
 msgstr "メニューを閉じる"
 
-#: inc/assets/src/events/announcementToggle.ts:86
+#: inc/assets/src/events/announcementToggle.ts:91
 #: inc/assets/src/events/toggleContent.ts:19
 msgid "Collapse"
 msgstr "折りたたむ"
@@ -5670,8 +5706,7 @@ msgid "Confirm close"
 msgstr "閉じる確認"
 
 #: js/src/pages/admin/AccessPasses/components/DeletePassModal/index.tsx:78
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:218
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:230
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:48
 msgid "Confirm delete"
 msgstr ""
 
@@ -5688,7 +5723,7 @@ msgid "Confirm delete?"
 msgstr "削除を確認しますか？"
 
 #: js/src/components/user/UserTable/index.tsx:326
-#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:60
+#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:94
 msgid "Confirm export"
 msgstr "エクスポート確認"
 
@@ -5697,7 +5732,7 @@ msgid "Confirm new password"
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:284
-#: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:41
+#: js/src/pages/admin/Settings/Ai/Tokens/TokenRowActions.tsx:40
 msgid "Confirm revoke"
 msgstr ""
 
@@ -5770,7 +5805,7 @@ msgstr "クーポン数"
 msgid "Course access binding"
 msgstr "コースアクセスバインド"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:236
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:268
 msgid "Course Access Binding"
 msgstr "コースアクセスバインド"
 
@@ -5815,7 +5850,7 @@ msgstr "コース情報"
 msgid "Course Introduction Section"
 msgstr "コース紹介セクション"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:44
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:53
 #: js/src/pages/admin/Courses/List/index.tsx:15
 #: js/src/pages/admin/Shortcodes/General/Courses.tsx:93
 #: js/src/resources/index.tsx:22
@@ -5905,7 +5940,7 @@ msgstr "講師を作成"
 msgid "Create MCP token"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:86
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:93
 msgid "Created at"
 msgstr ""
 
@@ -5993,7 +6028,7 @@ msgstr "デフォルト 3"
 #: js/src/components/general/PopconfirmDelete/index.tsx:53
 #: js/src/components/general/PopconfirmDelete/index.tsx:68
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:64
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:235
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:77
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/ListItem/index.tsx:101
 #: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:32
 #: js/src/pages/admin/Emails/List/Table/DeleteButton/index.tsx:64
@@ -6010,7 +6045,7 @@ msgstr "課題を削除"
 msgid "Delete courses %s"
 msgstr "コース %s を削除"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:223
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:76
 msgid "Delete permanently"
 msgstr ""
 
@@ -6045,7 +6080,7 @@ msgstr "価格が 0 に設定されています。「これは無料コースで
 #: js/src/components/emails/SendCondition/Condition.tsx:444
 #: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:87
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:57
-#: js/src/pages/admin/Emails/Edit/index.tsx:114
+#: js/src/pages/admin/Emails/Edit/index.tsx:121
 msgid "Disable"
 msgstr "無効化"
 
@@ -6059,6 +6094,14 @@ msgstr "このアクセスパスを無効化しますか？"
 #: js/src/pages/admin/Emails/List/JsonHealth/Item/index.tsx:32
 msgid "Disabled"
 msgstr "無効"
+
+#: js/src/components/general/EditPanelClose/index.tsx:35
+msgid "Discard changes"
+msgstr "変更を破棄"
+
+#: js/src/components/general/EditPanelClose/index.tsx:30
+msgid "Discard unsaved changes?"
+msgstr "未保存の変更を破棄しますか？"
 
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:131
 msgid "Discussion"
@@ -6089,9 +6132,9 @@ msgstr "サンプルCSVファイルをダウンロード"
 msgid "Downloadable"
 msgstr "ダウンロード可能"
 
-#: js/src/components/chapters/Edit.tsx:107
-#: js/src/pages/admin/Courses/Edit/index.tsx:387
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:192
+#: js/src/components/chapters/Edit.tsx:122
+#: js/src/pages/admin/Courses/Edit/index.tsx:392
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:216
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:133
 #: js/src/utils/constants.ts:20
 #: js/src/utils/functions/post.tsx:12
@@ -6167,12 +6210,12 @@ msgstr ""
 msgid "Edit user"
 msgstr "ユーザーを編集"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:148
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:171
 #. %s: 銷售方案名稱
 msgid "Edit: %s"
 msgstr "編集： %s"
 
-#: js/src/components/chapters/Edit.tsx:72
+#: js/src/components/chapters/Edit.tsx:86
 #. %s: 章節名稱
 msgid "Editing %s"
 msgstr "%s を編集中"
@@ -6187,7 +6230,7 @@ msgstr "メール"
 msgid "Email added"
 msgstr "メールを追加しました"
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:51
+#: js/src/pages/admin/Emails/Edit/index.tsx:58
 msgid "Email content is invalid. Save aborted to prevent overwriting existing content."
 msgstr "メールコンテンツが不正です。既存コンテンツの上書きを防ぐため保存を中止しました。"
 
@@ -6195,7 +6238,8 @@ msgstr "メールコンテンツが不正です。既存コンテンツの上書
 msgid "Email is required"
 msgstr "メールアドレスは必須です"
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:128
+#: js/src/pages/admin/Emails/Edit/index.tsx:135
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:22
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:18
 msgid "Email name"
 msgstr "メール名"
@@ -6216,12 +6260,12 @@ msgstr "メールが正常にスケジュールされました"
 msgid "Email sent successfully"
 msgstr "メールが正常に送信されました"
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:144
+#: js/src/pages/admin/Emails/Edit/index.tsx:151
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:44
 msgid "Email subject"
 msgstr "メール件名"
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:146
+#: js/src/pages/admin/Emails/Edit/index.tsx:153
 msgid "Email subject, will be sent to users"
 msgstr "メール件名、ユーザーに送信されます"
 
@@ -6241,7 +6285,7 @@ msgid "Emails %s deleted successfully"
 msgstr "メール %s が正常に削除されました"
 
 #: js/src/components/emails/SendCondition/Condition.tsx:443
-#: js/src/pages/admin/Emails/Edit/index.tsx:113
+#: js/src/pages/admin/Emails/Edit/index.tsx:120
 msgid "Enable"
 msgstr "有効化"
 
@@ -6264,7 +6308,7 @@ msgid "End time"
 msgstr "終了時刻"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:309
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:170
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:163
 msgid "Enrolled students only"
 msgstr ""
 
@@ -6318,7 +6362,7 @@ msgstr "エクスポート予定のレコード数は約 %s 件です。エク�
 msgid "Every"
 msgstr "毎"
 
-#: js/src/components/course/SortableChapters/index.tsx:277
+#: js/src/components/course/SortableChapters/index.tsx:300
 msgid "Exceeded max depth, operation failed"
 msgstr "最大深度を超えました、操作に失敗しました"
 
@@ -6330,7 +6374,11 @@ msgstr "付与済みコースを除外"
 msgid "Exclude specific courses"
 msgstr "特定のコースを除外"
 
-#: js/src/pages/admin/Emails/Edit/EmailEditor/index.tsx:177
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:104
+msgid "Execution log"
+msgstr "実行ログ"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/index.tsx:217
 msgid "Existing email content could not be parsed"
 msgstr "既存のメールコンテンツを解析できません"
 
@@ -6354,7 +6402,7 @@ msgstr "有効期限"
 msgid "Expire date (applied to all selected)"
 msgstr "有効期限（選択したすべてに適用）"
 
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:105
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:112
 msgid "Expires at"
 msgstr ""
 
@@ -6367,11 +6415,17 @@ msgstr "有効期限 %s"
 msgid "Expiry date:"
 msgstr "期限："
 
-#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:50
+#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:77
+msgid "Export"
+msgstr "エクスポート"
+
+#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:65
+#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:83
 msgid "Export grading CSV"
 msgstr "採点用 CSV をエクスポート"
 
-#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:53
+#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:70
+#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:86
 msgid "Export single assignment CSV"
 msgstr "単一課題 CSV をエクスポート"
 
@@ -6494,7 +6548,7 @@ msgstr "アクセスパスの削除に失敗しました"
 msgid "Failed to delete bundle"
 msgstr "バンドルの削除に失敗しました"
 
-#: js/src/components/course/SortableChapters/index.tsx:173
+#: js/src/components/course/SortableChapters/index.tsx:178
 msgid "Failed to delete chapter"
 msgstr "チャプターの削除に失敗しました"
 
@@ -6548,7 +6602,7 @@ msgstr "講師ロールの削除に失敗しました"
 msgid "Failed to remove students"
 msgstr "受講生の削除に失敗しました"
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:75
+#: js/src/pages/admin/Emails/Edit/index.tsx:82
 msgid "Failed to render email HTML. Save aborted to prevent data loss."
 msgstr "メールHTMLの変換に失敗しました。データ損失を防ぐため保存を中止しました。"
 
@@ -6597,7 +6651,7 @@ msgid "Failed to save settings"
 msgstr "設定の保存に失敗しました"
 
 #: js/src/components/chapters/Assignments/hooks/index.ts:142
-#: js/src/components/course/SortableChapters/index.tsx:174
+#: js/src/components/course/SortableChapters/index.tsx:179
 msgid "Failed to save sort order"
 msgstr "並び順の保存に失敗しました"
 
@@ -6718,7 +6772,7 @@ msgstr "例えば「courses」と入力すると、ユーザーは courses/{slug
 msgid "For example, if your header height is 64px, enter 64. On mobile, the video and tabs will stick to the top with an offset of 64px."
 msgstr "例えばヘッダーの高さが64pxの場合、64と入力します。モバイルでは、動画とタブが64pxのオフセットで上部に固定されます。"
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:130
+#: js/src/pages/admin/Emails/Edit/index.tsx:137
 msgid "For internal management only, will not be sent to users"
 msgstr "内部管理用のみ、ユーザーには送信されません"
 
@@ -6883,7 +6937,7 @@ msgstr "単一コース購入を非表示"
 msgid "Hide this course in the storefront listing"
 msgstr "ストアフロントの一覧でこのコースを非表示にする"
 
-#: js/src/components/course/SortableChapters/index.tsx:220
+#: js/src/components/course/SortableChapters/index.tsx:243
 msgid "Hold the ⋮⋮ handle and drag to nest it as a sub-chapter"
 msgstr "⋮⋮ 記号を押したままドラッグするとサブチャプターになります"
 
@@ -6891,7 +6945,7 @@ msgstr "⋮⋮ 記号を押したままドラッグするとサブチャプタ�
 msgid "Hold the handle and drag to reorder"
 msgstr "ハンドルをドラッグして並び替え"
 
-#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:18
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:38
 msgid "Hook name"
 msgstr "フック名"
 
@@ -7050,6 +7104,10 @@ msgstr "販売数"
 msgid "Its expiration is tied to a real subscription, so it cannot be granted manually. Students get it by purchasing the subscription product."
 msgstr "有効期限が実際のサブスクリプションに紐づくため、手動では付与できません。受講者はサブスクリプション商品を購入して取得します。"
 
+#: js/src/components/general/EditPanelClose/index.tsx:36
+msgid "Keep editing"
+msgstr "編集を続ける"
+
 #: js/src/components/product/ProductTable/utils/index.ts:15
 msgid "Keyword"
 msgstr "キーワード"
@@ -7091,7 +7149,7 @@ msgstr "過去90日間"
 msgid "Last active"
 msgstr "最終アクティブ日時"
 
-#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:94
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:156
 #. %s: 最後批改時間，未批改時為「尚未批改」
 msgid "Last graded at: %s"
 msgstr "最終採点日時：%s"
@@ -7104,7 +7162,7 @@ msgstr "最終更新日"
 msgid "Last order"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:93
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:100
 msgid "Last used at"
 msgstr ""
 
@@ -7343,7 +7401,7 @@ msgstr "その他のフィルター条件"
 msgid "Move down"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:229
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:46
 msgid "Move this announcement to trash?"
 msgstr ""
 
@@ -7395,7 +7453,7 @@ msgstr "マイコース"
 #: js/src/components/user/StudentEditModal/Detail/Basic/index.tsx:81
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:90
 #: js/src/pages/admin/AccessPasses/List/index.tsx:100
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:80
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:87
 #: js/src/pages/admin/Shortcodes/General/Courses.tsx:150
 #: js/src/pages/admin/Teachers/Edit/Detail/Basic/index.tsx:45
 msgid "Name"
@@ -7418,11 +7476,11 @@ msgid "Net revenue = Total revenue - Shipping"
 msgstr "純売上 = 総売上 - 配送料"
 
 #: js/src/pages/admin/Settings/Ai/Tokens/CreateTokenModal.tsx:108
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:113
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:120
 msgid "Never expires"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:101
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:108
 msgid "Never used"
 msgstr ""
 
@@ -7448,7 +7506,7 @@ msgstr[0] "%d 秒後に次のチャプターを再生します"
 msgid "No access pass"
 msgstr "アクセスパスなし"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:283
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:237
 msgid "No announcements yet. Click \"Add announcement\" to create one."
 msgstr ""
 
@@ -7456,7 +7514,11 @@ msgstr ""
 msgid "No assignments yet"
 msgstr "課題はまだありません"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:166
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:134
+msgid "No attachments"
+msgstr "添付ファイルはありません"
+
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:200
 msgid "No bundles yet"
 msgstr "バンドルがまだありません"
 
@@ -7497,7 +7559,7 @@ msgstr "現在のフィルター条件では受講生データがありません
 msgid "No submissions"
 msgstr "提出記録はありません"
 
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:159
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:163
 msgid "No tokens yet. Click “Add token” to connect an AI client."
 msgstr ""
 
@@ -7525,7 +7587,7 @@ msgstr "未期限切れ"
 msgid "Not featured product"
 msgstr "おすすめ商品ではない"
 
-#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:95
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:157
 msgid "Not graded yet"
 msgstr "未採点"
 
@@ -7550,7 +7612,7 @@ msgstr "メモを追加しました"
 msgid "Note deleted"
 msgstr "メモを削除しました"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:212
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:244
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/index.tsx:25
 msgid "Notes"
 msgstr "メモ"
@@ -7626,7 +7688,7 @@ msgstr "video/mp4 形式のファイルのみ対応しています"
 msgid "OO units remaining"
 msgstr "残りOO個"
 
-#: js/src/components/course/SortableChapters/index.tsx:320
+#: js/src/components/course/SortableChapters/index.tsx:361
 #: js/src/pages/admin/Emails/List/Table/DeleteButton/index.tsx:36
 msgid "Oops, something went wrong, please try again"
 msgstr "エラーが発生しました。もう一度お試しください"
@@ -7639,11 +7701,11 @@ msgstr "エラーが発生しました。もう一度お試しください"
 msgid "Open Bunny media library"
 msgstr "Bunnyメディアライブラリを開く"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:327
+#: js/src/pages/admin/Courses/Edit/index.tsx:332
 msgid "Open Classic Product Editor"
 msgstr "クラシック商品エディタを開く"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:347
+#: js/src/pages/admin/Courses/Edit/index.tsx:352
 msgid "Open Classroom"
 msgstr "教室を開く"
 
@@ -7676,6 +7738,10 @@ msgstr "注文記録"
 #: js/src/pages/admin/Teachers/Edit/Detail/Orders/index.tsx:137
 msgid "Order total"
 msgstr "注文合計"
+
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:60
+msgid "Original execution log"
+msgstr "実行ログの原文"
 
 #: js/src/components/user/StudentEditModal/Detail/index.tsx:31
 msgid "Other fields"
@@ -7760,7 +7826,7 @@ msgstr "レビュー待ち"
 msgid "people"
 msgstr "人"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:214
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:45
 msgid "Permanently delete this announcement?"
 msgstr ""
 
@@ -7770,13 +7836,17 @@ msgstr ""
 msgid "Phone"
 msgstr "電話番号"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:137
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:160
 msgid "Please check if any fields are incomplete"
 msgstr "未入力の項目がないかご確認ください"
 
 #: inc/assets/src/events/linearViewing.ts:76
 msgid "Please complete the previous chapters before viewing this content"
 msgstr "このコンテンツを閲覧する前に、前のチャプターを完了してください"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/index.tsx:156
+msgid "Please edit the email content on a computer"
+msgstr "メール本文はパソコンで編集してください"
 
 #: js/src/components/formItem/VideoInput/Iframe.tsx:89
 #. %s: 影片平台名稱，例如 YOUTUBE、VIMEO
@@ -7804,7 +7874,7 @@ msgstr ""
 msgid "Please enter answer"
 msgstr "回答を入力してください"
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:137
+#: js/src/pages/admin/Emails/Edit/index.tsx:144
 msgid "Please enter email name"
 msgstr "メール名を入力してください"
 
@@ -7841,7 +7911,7 @@ msgstr "メールアドレスを入力してください"
 msgid "Please enter your thoughts"
 msgstr "ご意見を入力してください"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:249
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:203
 msgid "Please save the course before adding announcements"
 msgstr ""
 
@@ -7849,7 +7919,7 @@ msgstr ""
 msgid "Please select a course"
 msgstr "コースを選択してください"
 
-#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:71
+#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:105
 msgid "Please select an assignment"
 msgstr "課題を選択してください"
 
@@ -7861,7 +7931,7 @@ msgstr "カテゴリーまたはタグを少なくとも1つ選択してくだ�
 msgid "Please select at least one course"
 msgstr "コースを少なくとも1つ選択してください"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:85
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:106
 msgid "Please select at least one product"
 msgstr "少なくとも1つの商品を選択してください"
 
@@ -7916,7 +7986,7 @@ msgstr "コース教材の流出を防ぐ"
 msgid "Prevent your hard-recorded videos from being pirated"
 msgstr "録画済み動画の海賊版を防止します"
 
-#: js/src/components/chapters/Edit.tsx:121
+#: js/src/components/chapters/Edit.tsx:137
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:208
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:209
 msgid "Preview"
@@ -8021,22 +8091,22 @@ msgid "Progress"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:306
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:171
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:164
 msgid "Public (everyone)"
 msgstr ""
 
-#: js/src/components/chapters/Edit.tsx:106
+#: js/src/components/chapters/Edit.tsx:121
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:232
 msgid "Publish"
 msgstr "公開"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:283
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:181
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:174
 msgid "Publish end time"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:267
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:174
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:167
 msgid "Publish start time"
 msgstr ""
 
@@ -8044,8 +8114,8 @@ msgstr ""
 msgid "Publish Time"
 msgstr "公開時刻"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:386
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:191
+#: js/src/pages/admin/Courses/Edit/index.tsx:391
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:215
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:126
 #: js/src/pages/admin/Courses/Edit/tabs/CourseDescription/index.tsx:132
 #: js/src/utils/constants.ts:18
@@ -8092,11 +8162,15 @@ msgstr "ランダム"
 msgid "Recent orders"
 msgstr "最近の注文"
 
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:45
+msgid "Recipients"
+msgstr "受信者"
+
 #: js/src/components/user/UserAvatarUpload/index.tsx:59
 msgid "Recommended size"
 msgstr "推奨サイズ"
 
-#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:56
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:50
 msgid "Recurrence"
 msgstr "繰り返し"
 
@@ -8206,16 +8280,21 @@ msgstr "コメントの承認を必須にする"
 msgid "Reset"
 msgstr "リセット"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:211
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:36
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:61
 msgid "Restore"
 msgstr ""
+
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:34
+msgid "Restore this announcement?"
+msgstr "このお知らせを復元しますか？"
 
 #: js/src/pages/admin/Assignments/index.tsx:159
 msgid "Review student submissions across courses, grade them and reply to questions."
 msgstr "コースをまたいで受講生の提出物を確認し、採点や質問への返信を行います。"
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:290
-#: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:47
+#: js/src/pages/admin/Settings/Ai/Tokens/TokenRowActions.tsx:62
 msgid "Revoke"
 msgstr ""
 
@@ -8223,11 +8302,11 @@ msgstr ""
 msgid "Revoke this access pass?"
 msgstr "このアクセスパスを取り消しますか？"
 
-#: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:28
+#: js/src/pages/admin/Settings/Ai/Tokens/TokenRowActions.tsx:31
 msgid "Revoke this token?"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:33
+#: js/src/pages/admin/Settings/Ai/Tokens/TokenRowActions.tsx:34
 #. %s: Token 名稱
 msgid "Revoking “%s” will immediately invalidate any AI client using it. This cannot be undone."
 msgstr ""
@@ -8312,7 +8391,7 @@ msgstr "販売数（上位80%）"
 #: js/src/components/user/StudentEditModal/index.tsx:223
 #: js/src/hooks/useUserFormDrawer.tsx:171
 #: js/src/pages/admin/AccessPasses/Edit/index.tsx:123
-#: js/src/pages/admin/Courses/Edit/index.tsx:364
+#: js/src/pages/admin/Courses/Edit/index.tsx:369
 #: js/src/pages/admin/Settings/index.tsx:127
 #: js/src/pages/admin/Teachers/Edit/index.tsx:96
 msgid "Save"
@@ -8322,15 +8401,15 @@ msgstr "保存"
 msgid "Save as draft"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:171
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:195
 msgid "Save bundle"
 msgstr "バンドルを保存"
 
-#: js/src/components/chapters/Edit.tsx:81
+#: js/src/components/chapters/Edit.tsx:96
 msgid "Save chapter"
 msgstr "チャプターを保存"
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:105
+#: js/src/pages/admin/Emails/Edit/index.tsx:112
 msgid "Save email"
 msgstr "メールを保存"
 
@@ -8344,7 +8423,7 @@ msgid "Saved successfully"
 msgstr "保存しました"
 
 #: js/src/components/chapters/Assignments/hooks/index.ts:132
-#: js/src/components/course/SortableChapters/index.tsx:158
+#: js/src/components/course/SortableChapters/index.tsx:163
 msgid "Saving sort order..."
 msgstr "並び順を保存中..."
 
@@ -8353,20 +8432,20 @@ msgstr "並び順を保存中..."
 msgid "Saving..."
 msgstr "保存中..."
 
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:33
+msgid "Schedule ID"
+msgstr "スケジュール ID"
+
 #: js/src/components/emails/SendCondition/Specific.tsx:141
 msgid "Schedule send"
 msgstr "送信予約"
 
-#: js/src/utils/functions/actionScheduler.tsx:7
-msgid "Scheduled"
-msgstr "予約済み"
-
-#: js/src/pages/admin/Emails/List/AsTable/index.tsx:48
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:101
 #: js/src/pages/admin/Emails/List/index.tsx:58
 msgid "Scheduled actions"
 msgstr "スケジュール済みアクション"
 
-#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:68
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:98
 msgid "Scheduled time"
 msgstr "予約時刻"
 
@@ -8380,7 +8459,7 @@ msgstr "範囲"
 
 #: js/src/pages/admin/AccessPasses/components/ScopeFields/index.tsx:33
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:106
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:43
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:45
 #: js/src/pages/admin/AccessPasses/List/index.tsx:104
 msgid "Scope type"
 msgstr "範囲タイプ"
@@ -8394,7 +8473,7 @@ msgid "Search by name"
 msgstr "名前で検索"
 
 #: js/src/hooks/useCourseSelect.tsx:61
-#: js/src/pages/admin/AccessPasses/hooks/useCourseSelectOptions.tsx:43
+#: js/src/pages/admin/AccessPasses/hooks/useCourseSelectOptions.tsx:55
 msgid "Search course keyword"
 msgstr "コースキーワードを検索"
 
@@ -8467,7 +8546,7 @@ msgstr "追加する受講生を選択"
 msgid "Select students to grant"
 msgstr "付与する受講者を選択"
 
-#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:58
+#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:92
 msgid "Select the assignment to export"
 msgstr "エクスポートする課題を選択"
 
@@ -8591,7 +8670,7 @@ msgstr "ユーザーに付与されたすべてのコースを表示"
 msgid "Show chapters"
 msgstr "チャプターを表示"
 
-#: js/src/components/chapters/Edit.tsx:182
+#: js/src/components/chapters/Edit.tsx:206
 #: js/src/pages/admin/Courses/Edit/tabs/CourseOther/index.tsx:333
 msgid "Show comments"
 msgstr "コメントを表示"
@@ -8649,7 +8728,7 @@ msgstr "レビューを表示"
 msgid "Show selected users"
 msgstr "選択したユーザーを表示"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:263
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:217
 msgid "Show timely announcements above the course tabs on the sales page."
 msgstr ""
 
@@ -8723,12 +8802,12 @@ msgstr "並び替え"
 msgid "Sort order"
 msgstr "並び順"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:155
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:189
 msgid "Sort order saved"
 msgstr "並び順を保存しました"
 
 #: js/src/components/chapters/Assignments/hooks/index.ts:149
-#: js/src/components/course/SortableChapters/index.tsx:183
+#: js/src/components/course/SortableChapters/index.tsx:188
 msgid "Sort order saved successfully"
 msgstr "並び順を保存しました"
 
@@ -8777,12 +8856,13 @@ msgid "State"
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:97
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:94
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:96
 #: js/src/pages/admin/AccessPasses/List/index.tsx:102
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:110
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:92
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:145
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:138
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:67
-#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:32
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:84
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:31
 #: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:46
 msgid "Status"
@@ -8832,6 +8912,7 @@ msgstr "ストア全体のしきい値（%s）"
 
 #: js/src/components/user/UserTable/hooks/useColumns.tsx:75
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:241
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:81
 #: js/src/pages/admin/Assignments/components/SubmissionThread.tsx:61
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:39
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:260
@@ -8866,20 +8947,21 @@ msgstr "受講生数"
 msgid "Students taught"
 msgstr "担当受講生"
 
-#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:66
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:123
 msgid "Submission content"
 msgstr "提出内容"
 
-#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:58
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:66
 msgid "Submission details"
 msgstr "提出の詳細"
 
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:105
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:87
 msgid "Submitted at"
 msgstr "提出日時"
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:236
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:223
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:255
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/utils/index.tsx:25
 msgid "Subscription"
 msgstr "サブスクリプション"
@@ -8966,9 +9048,13 @@ msgstr "以下は前回読み込みに成功した時点の権限で、最新で
 msgid "The red small text above the bundle name"
 msgstr "バンドル名の上に表示される赤色の小さなテキスト"
 
-#: js/src/pages/admin/Emails/Edit/EmailEditor/index.tsx:181
+#: js/src/pages/admin/Emails/Edit/EmailEditor/index.tsx:221
 msgid "The saved content is corrupted and cannot be displayed. Saving now will NOT overwrite the original data unless you edit the content below. Please contact support if you need to recover it."
 msgstr "保存済みコンテンツが破損しているため表示できません。下のコンテンツを編集しない限り、保存しても元のデータは上書きされません。復元が必要な場合はサポートにお問い合わせください。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/index.tsx:160
+msgid "The screen is too narrow to show the editor. You can still change the settings above and save; the email content stays the same."
+msgstr "画面の幅が狭いため、エディターを表示できません。上の設定は変更して保存できます。メール本文は変わりません。"
 
 #: js/src/pages/admin/Products/ProductTable/Table/index.tsx:263
 msgid "The selected products have no bound courses in common"
@@ -9006,7 +9092,7 @@ msgstr "このチャプターはまだ解放されていません"
 msgid "This course has no chapters and cannot enter the classroom"
 msgstr "このコースにはチャプターがないため、教室に入れません"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:334
+#: js/src/pages/admin/Courses/Edit/index.tsx:339
 msgid "This course has no chapters yet, the classroom is unavailable."
 msgstr "このコースにはまだチャプターがないため、教室は利用できません。"
 
@@ -9057,7 +9143,7 @@ msgstr "この範囲は動的で、今後追加されるコースも含みます
 msgid "This time controls the course order in the list"
 msgstr "この時刻はリスト内のコースの並び順に影響します"
 
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:165
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:169
 msgid "This token is designed for Power Course MCP. You do not need a WordPress application password."
 msgstr ""
 
@@ -9065,7 +9151,7 @@ msgstr ""
 msgid "Time interval"
 msgstr "時間間隔"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:238
+#: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/Edit/index.tsx:270
 msgid "to further adjust course access and viewing duration"
 msgstr "コースのアクセス権と視聴期間をさらに調整するには"
 
@@ -9217,7 +9303,7 @@ msgstr "キャンセルされるまで"
 msgid "Update watch time limit"
 msgstr "視聴時間制限を更新"
 
-#: js/src/components/chapters/Edit.tsx:170
+#: js/src/components/chapters/Edit.tsx:194
 msgid "Upload course content"
 msgstr "コースコンテンツをアップロード"
 
@@ -9304,7 +9390,7 @@ msgstr "バンドルを表示"
 msgid "View details"
 msgstr "詳細を見る"
 
-#: js/src/pages/admin/Courses/Edit/index.tsx:358
+#: js/src/pages/admin/Courses/Edit/index.tsx:363
 msgid "View Sales Page"
 msgstr "セールスページを表示"
 
@@ -9316,7 +9402,7 @@ msgstr "特定のコース／商品を表示"
 msgid "View students, grant or remove course access, and update expiry dates."
 msgstr "受講生を確認し、コースの受講権限の付与・削除や有効期限の変更を行います。"
 
-#: js/src/pages/admin/Emails/List/AsTable/index.tsx:39
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:92
 msgid "View WooCommerce scheduled actions"
 msgstr "WooCommerce のスケジュール済みアクションを表示"
 
@@ -9339,7 +9425,7 @@ msgid "Virtual products are intangible and do not require shipping."
 msgstr "バーチャル商品は無形商品のため、配送設定は不要です。"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:300
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:165
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:158
 msgid "Visibility"
 msgstr ""
 
@@ -9814,6 +9900,1306 @@ msgstr "先生"
 msgctxt "course start time column"
 msgid "Scheduled publish"
 msgstr ""
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:167
+msgctxt "email editor"
+msgid "_blank"
+msgstr "新しいタブ"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:166
+msgctxt "email editor"
+msgid "_self"
+msgstr "現在のタブ"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:395
+msgctxt "email editor"
+msgid "2 columns"
+msgstr "2 カラム"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:396
+msgctxt "email editor"
+msgid "3 columns"
+msgstr "3 カラム"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:397
+msgctxt "email editor"
+msgid "4 columns"
+msgstr "4 カラム"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:32
+msgctxt "email editor"
+msgid "Accordion"
+msgstr "アコーディオン"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:29
+msgctxt "email editor"
+msgid "Accordion element"
+msgstr "アコーディオン項目"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:336
+msgctxt "email editor"
+msgid "Accordion is an interactive component to stack content in tabs, so the information is collapsed and only the titles are visible. Readers can interact by clicking on the tabs to reveal the content, providing a great experience on mobile devices where space is scarce."
+msgstr "内容を見出しの下に折りたたみ、見出しをタップすると本文が表示されます。モバイルでの閲覧に適しています。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:31
+msgctxt "email editor"
+msgid "Accordion text"
+msgstr "アコーディオンの本文"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:30
+msgctxt "email editor"
+msgid "Accordion title"
+msgstr "アコーディオンの見出し"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:268
+msgctxt "email editor"
+msgid "Add to collection"
+msgstr "コレクションに追加"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:138
+msgctxt "email editor"
+msgid "Align"
+msgstr "配置"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:280
+msgctxt "email editor"
+msgid "Align center"
+msgstr "中央揃え"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:279
+msgctxt "email editor"
+msgid "Align left"
+msgstr "左揃え"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:281
+msgctxt "email editor"
+msgid "Align right"
+msgstr "右揃え"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:67
+msgctxt "email editor"
+msgid "Allows you to control on which breakpoint the layout should go desktop/mobile."
+msgstr "画面がこの幅より狭いとき、メールをモバイル用レイアウトで表示します。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:198
+msgctxt "email editor"
+msgid "alt"
+msgstr "代替テキスト"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:117
+msgctxt "email editor"
+msgid "And"
+msgstr "かつ"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:44
+msgctxt "email editor"
+msgid "Apply"
+msgstr "適用"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:110
+msgctxt "email editor"
+msgid "At least one condition"
+msgstr "条件を 1 つ以上指定してください"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:60
+msgctxt "email editor"
+msgid "attributes"
+msgstr "の設定"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:76
+msgctxt "email editor"
+msgid "Background"
+msgstr "背景"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:203
+msgctxt "email editor"
+msgid "Background border radius"
+msgstr "背景の角丸"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:88
+msgctxt "email editor"
+msgid "Background color"
+msgstr "背景色"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:240
+msgctxt "email editor"
+msgid "Background height"
+msgstr "背景の高さ"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:93
+msgctxt "email editor"
+msgid "Background image"
+msgstr "背景画像"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:241
+msgctxt "email editor"
+msgid "Background position"
+msgstr "背景の位置"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:100
+msgctxt "email editor"
+msgid "Background repeat"
+msgstr "背景の繰り返し"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:101
+msgctxt "email editor"
+msgid "Background size"
+msgstr "背景サイズ"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:239
+msgctxt "email editor"
+msgid "Background width"
+msgstr "背景の幅"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:46
+msgctxt "email editor"
+msgid "blank"
+msgstr "新しいタブ"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:154
+msgctxt "email editor"
+msgid "Blink"
+msgstr "点滅"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:393
+msgctxt "email editor"
+msgid "Block"
+msgstr "ブロック"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:184
+msgctxt "email editor"
+msgid "Bold"
+msgstr "太字"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:102
+msgctxt "email editor"
+msgid "Border"
+msgstr "枠線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:224
+msgctxt "email editor"
+msgid "Border of the thumbnails"
+msgstr "サムネイルの枠線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:103
+msgctxt "email editor"
+msgid "Border radius"
+msgstr "角丸"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:229
+msgctxt "email editor"
+msgid "Border radius of the thumbnails"
+msgstr "サムネイルの角丸"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:133
+msgctxt "email editor"
+msgid "bottom"
+msgstr "下"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:170
+msgctxt "email editor"
+msgid "Bottom"
+msgstr "下"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:86
+msgctxt "email editor"
+msgid "Bottom (px)"
+msgstr "下 (px)"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:65
+msgctxt "email editor"
+msgid "Breakpoint"
+msgstr "モバイル表示に切り替える幅"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:20
+msgctxt "email editor"
+msgid "Button"
+msgstr "ボタン"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:202
+msgctxt "email editor"
+msgid "Button color"
+msgstr "ボタンの色"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:160
+msgctxt "email editor"
+msgid "capitalize"
+msgstr "先頭を大文字"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:23
+msgctxt "email editor"
+msgid "Carousel"
+msgstr "カルーセル"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:136
+msgctxt "email editor"
+msgid "center"
+msgstr "中央"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:142
+msgctxt "email editor"
+msgid "Center"
+msgstr "中央"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:199
+msgctxt "email editor"
+msgid "class name"
+msgstr "CSS クラス名"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:104
+msgctxt "email editor"
+msgid "Class name"
+msgstr "CSS クラス名"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:139
+msgctxt "email editor"
+msgid "Color"
+msgstr "色"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:16
+msgctxt "email editor"
+msgid "Column"
+msgstr "カラム"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:126
+msgctxt "email editor"
+msgid "Column inside a group must have a width in percentage, not in pixel"
+msgstr "グループ内のカラム幅は、ピクセルではなくパーセントで指定してください"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:115
+msgctxt "email editor"
+msgid "Condition"
+msgstr "条件"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:391
+msgctxt "email editor"
+msgid "Configuration"
+msgstr "設定"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:145
+msgctxt "email editor"
+msgid "Container background color"
+msgstr "コンテナの背景色"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:200
+msgctxt "email editor"
+msgid "Content"
+msgstr "コンテンツ"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:77
+msgctxt "email editor"
+msgid "Content background"
+msgstr "コンテンツの背景"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:267
+msgctxt "email editor"
+msgid "Copy"
+msgstr "コピー"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:172
+msgctxt "email editor"
+msgid "Dashed"
+msgstr "破線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:106
+msgctxt "email editor"
+msgid "Data source"
+msgstr "データソース"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:255
+msgctxt "email editor"
+msgid "Decoration"
+msgstr "装飾"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:384
+msgctxt "email editor"
+msgid "Default value"
+msgstr "初期値"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:269
+msgctxt "email editor"
+msgid "Delete"
+msgstr "削除"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:287
+msgctxt "email editor"
+msgid "Description"
+msgstr "説明"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:121
+msgctxt "email editor"
+msgid "Dimension"
+msgstr "サイズ"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:164
+msgctxt "email editor"
+msgid "Direction"
+msgstr "並び方向"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:324
+msgctxt "email editor"
+msgid "Displays a blank space."
+msgstr "空白を挿入します。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:307
+msgctxt "email editor"
+msgid "Displays a customizable button."
+msgstr "スタイルを変更できるボタンを表示します。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:330
+msgctxt "email editor"
+msgid "Displays a horizontal divider that can be customized like a HTML border."
+msgstr "スタイルを変更できる水平の区切り線を表示します。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:319
+msgctxt "email editor"
+msgid "Displays a menu for navigation with an optional hamburger mode for mobile devices."
+msgstr "ナビゲーションメニューを表示します。モバイルではハンバーガーメニューにできます。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:302
+msgctxt "email editor"
+msgid "Displays a responsive image in your email. It is similar to the HTML '&lt;img/&gt;' tag. Note that if no width is provided, the image will use the parent column width."
+msgstr "メールに画像を表示し、画面幅に合わせて調整します。幅を指定しない場合は、カラムの幅いっぱいに表示されます。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:348
+msgctxt "email editor"
+msgid "Displays calls-to-action for various social networks with their associated logo."
+msgstr "各 SNS のロゴとリンクを表示します。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:21
+msgctxt "email editor"
+msgid "Divider"
+msgstr "区切り線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:173
+msgctxt "email editor"
+msgid "Dotted"
+msgstr "点線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:175
+msgctxt "email editor"
+msgid "double"
+msgstr "二重線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:382
+msgctxt "email editor"
+msgid "Drag here"
+msgstr "ここにドラッグ"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:383
+msgctxt "email editor"
+msgid "Drag to"
+msgstr "ドラッグ先"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:254
+msgctxt "email editor"
+msgid "Edit"
+msgstr "編集"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:187
+msgctxt "email editor"
+msgid "Editor Loading..."
+msgstr "エディターを読み込み中…"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:61
+msgctxt "email editor"
+msgid "Email Setting"
+msgstr "メール設定"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:125
+msgctxt "email editor"
+msgid "Extra"
+msgstr "その他"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:123
+msgctxt "email editor"
+msgid "False"
+msgstr "いいえ"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:237
+msgctxt "email editor"
+msgid "Fixed height"
+msgstr "固定の高さ"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:236
+msgctxt "email editor"
+msgid "Fluid height"
+msgstr "内容に合わせた高さ"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:51
+msgctxt "email editor"
+msgid "Font family"
+msgstr "フォント"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:272
+msgctxt "email editor"
+msgid "Font size"
+msgstr "文字サイズ"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:171
+msgctxt "email editor"
+msgid "Font size (px)"
+msgstr "文字サイズ (px)"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:183
+msgctxt "email editor"
+msgid "Font style"
+msgstr "フォントスタイル"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:74
+msgctxt "email editor"
+msgid "Font weight"
+msgstr "フォントの太さ"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:124
+msgctxt "email editor"
+msgid "Full Width"
+msgstr "全幅"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:192
+msgctxt "email editor"
+msgid "Full width on mobile"
+msgstr "モバイルで全幅表示"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:177
+msgctxt "email editor"
+msgid "groove"
+msgstr "溝線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:19
+msgctxt "email editor"
+msgid "Group"
+msgstr "グループ"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:372
+msgctxt "email editor"
+msgid "Group allows you to prevent columns from stacking on mobile. To do so, wrap the columns inside a group block, so they\"ll stay side by side on mobile."
+msgstr "モバイルではカラムが縦に並びます。グループに入れると横並びのまま表示されます。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:140
+msgctxt "email editor"
+msgid "Height"
+msgstr "高さ"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:24
+msgctxt "email editor"
+msgid "Hero"
+msgstr "ヒーロー"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:214
+msgctxt "email editor"
+msgid "hidden"
+msgstr "非表示"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:250
+msgctxt "email editor"
+msgid "horizontal"
+msgstr "横"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:222
+msgctxt "email editor"
+msgid "Hovered border"
+msgstr "ホバー時の枠線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:59
+msgctxt "email editor"
+msgid "Href"
+msgstr "リンク URL"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:185
+msgctxt "email editor"
+msgid "Html"
+msgstr "HTML"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:188
+msgctxt "email editor"
+msgid "Html mode"
+msgstr "HTML モード"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:219
+msgctxt "email editor"
+msgid "Icon"
+msgstr "アイコン"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:213
+msgctxt "email editor"
+msgid "Icon align"
+msgstr "アイコンの配置"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:209
+msgctxt "email editor"
+msgid "Icon height"
+msgstr "アイコンの高さ"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:252
+msgctxt "email editor"
+msgid "Icon padding"
+msgstr "アイコンの余白"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:212
+msgctxt "email editor"
+msgid "Icon position"
+msgstr "アイコンの位置"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:208
+msgctxt "email editor"
+msgid "Icon width"
+msgstr "アイコンの幅"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:386
+msgctxt "email editor"
+msgid "If a personalized text value isn\"t available, then a default value is shown."
+msgstr "個人用の値がない場合は、初期値が表示されます。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:18
+msgctxt "email editor"
+msgid "Image"
+msgstr "画像"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:218
+msgctxt "email editor"
+msgid "Images"
+msgstr "画像"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:52
+msgctxt "email editor"
+msgid "Import font"
+msgstr "フォントをインポート"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:155
+msgctxt "email editor"
+msgid "Inherit"
+msgstr "継承"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:201
+msgctxt "email editor"
+msgid "Inner padding"
+msgstr "ボタン内の余白"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:381
+msgctxt "email editor"
+msgid "Insert after"
+msgstr "後に挿入"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:380
+msgctxt "email editor"
+msgid "Insert before"
+msgstr "前に挿入"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:178
+msgctxt "email editor"
+msgid "inset"
+msgstr "内側"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:377
+msgctxt "email editor"
+msgid "Invalid content"
+msgstr "内容の形式が正しくありません"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:182
+msgctxt "email editor"
+msgid "Italic"
+msgstr "斜体"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:41
+msgctxt "email editor"
+msgid "Item"
+msgstr "項目"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:107
+msgctxt "email editor"
+msgid "Item name"
+msgstr "項目名"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:105
+msgctxt "email editor"
+msgid "Iteration"
+msgstr "繰り返し表示"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:378
+msgctxt "email editor"
+msgid "Json source"
+msgstr "JSON ソース"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:394
+msgctxt "email editor"
+msgid "Layer"
+msgstr "レイヤー"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:246
+msgctxt "email editor"
+msgid "Layout"
+msgstr "レイアウト"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:135
+msgctxt "email editor"
+msgid "left"
+msgstr "左"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:141
+msgctxt "email editor"
+msgid "Left"
+msgstr "左"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:85
+msgctxt "email editor"
+msgid "Left (px)"
+msgstr "左 (px)"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:220
+msgctxt "email editor"
+msgid "Left icon"
+msgstr "左のアイコン"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:150
+msgctxt "email editor"
+msgid "Letter spacing"
+msgstr "文字間隔"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:108
+msgctxt "email editor"
+msgid "Limit"
+msgstr "上限数"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:284
+msgctxt "email editor"
+msgid "Line"
+msgstr "水平線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:73
+msgctxt "email editor"
+msgid "Line height"
+msgstr "行の高さ"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:153
+msgctxt "email editor"
+msgid "Line through"
+msgstr "取り消し線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:43
+msgctxt "email editor"
+msgid "Link"
+msgstr "リンク"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:248
+msgctxt "email editor"
+msgid "Links"
+msgstr "リンク"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:159
+msgctxt "email editor"
+msgid "lowercase"
+msgstr "すべて小文字"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:162
+msgctxt "email editor"
+msgid "ltr"
+msgstr "左から右"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:168
+msgctxt "email editor"
+msgid "Margin"
+msgstr "外側の余白"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:261
+msgctxt "email editor"
+msgid "Merge tag"
+msgstr "差し込みタグ"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:132
+msgctxt "email editor"
+msgid "middle"
+msgstr "中央"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:379
+msgctxt "email editor"
+msgid "MJML source"
+msgstr "MJML ソース"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:109
+msgctxt "email editor"
+msgid "Mock quantity"
+msgstr "プレビュー件数"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:238
+msgctxt "email editor"
+msgid "Mode"
+msgstr "モード"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:295
+msgctxt "email editor"
+msgid "Move down"
+msgstr "下へ移動"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:294
+msgctxt "email editor"
+msgid "Move up"
+msgstr "上へ移動"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:58
+msgctxt "email editor"
+msgid "Name"
+msgstr "名前"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:25
+msgctxt "email editor"
+msgid "Navbar"
+msgstr "ナビゲーションバー"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:247
+msgctxt "email editor"
+msgid "Navbar links"
+msgstr "ナビゲーションリンク"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:256
+msgctxt "email editor"
+msgid "No matching components"
+msgstr "該当するコンポーネントがありません"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:89
+msgctxt "email editor"
+msgid "No repeat"
+msgstr "繰り返しなし"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:273
+msgctxt "email editor"
+msgid "No selectionRange"
+msgstr "テキストが選択されていません"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:151
+msgctxt "email editor"
+msgid "None"
+msgstr "なし"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:181
+msgctxt "email editor"
+msgid "Normal"
+msgstr "標準"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:274
+msgctxt "email editor"
+msgid "Not commonAncestorContainer"
+msgstr "選択したテキストに適用できません"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:49
+msgctxt "email editor"
+msgid "off"
+msgstr "オフ"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:50
+msgctxt "email editor"
+msgid "on"
+msgstr "オン"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:157
+msgctxt "email editor"
+msgid "Opacity"
+msgstr "不透明度"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:120
+msgctxt "email editor"
+msgid "Operator"
+msgstr "演算子"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:118
+msgctxt "email editor"
+msgid "Or"
+msgstr "または"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:282
+msgctxt "email editor"
+msgid "Orderlist"
+msgstr "番号付きリスト"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:179
+msgctxt "email editor"
+msgid "outset"
+msgstr "外側"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:152
+msgctxt "email editor"
+msgid "Overline"
+msgstr "上線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:83
+msgctxt "email editor"
+msgid "Padding"
+msgstr "内側の余白"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:14
+msgctxt "email editor"
+msgid "Page"
+msgstr "ページ"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:42
+msgctxt "email editor"
+msgid "Picker..."
+msgstr "選択…"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:165
+msgctxt "email editor"
+msgid "Please select"
+msgstr "選択してください"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:53
+msgctxt "email editor"
+msgid "Points to a hosted css file"
+msgstr "フォントの CSS ファイルの URL を入力"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:38
+msgctxt "email editor"
+msgid "Preview"
+msgstr "プレビュー"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:27
+msgctxt "email editor"
+msgid "Raw"
+msgstr "Raw"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:35
+msgctxt "email editor"
+msgid "redo"
+msgstr "やり直す"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:39
+msgctxt "email editor"
+msgid "Remove"
+msgstr "削除"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:285
+msgctxt "email editor"
+msgid "Remove format"
+msgstr "書式をクリア"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:90
+msgctxt "email editor"
+msgid "Repeat"
+msgstr "繰り返し"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:91
+msgctxt "email editor"
+msgid "Repeat X"
+msgstr "横方向に繰り返し"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:92
+msgctxt "email editor"
+msgid "Repeat Y"
+msgstr "縦方向に繰り返し"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:176
+msgctxt "email editor"
+msgid "ridge"
+msgstr "稜線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:137
+msgctxt "email editor"
+msgid "right"
+msgstr "右"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:143
+msgctxt "email editor"
+msgid "Right"
+msgstr "右"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:87
+msgctxt "email editor"
+msgid "Right (px)"
+msgstr "右 (px)"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:221
+msgctxt "email editor"
+msgid "Right icon"
+msgstr "右のアイコン"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:163
+msgctxt "email editor"
+msgid "rtl"
+msgstr "右から左"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:186
+msgctxt "email editor"
+msgid "Save"
+msgstr "保存"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:15
+msgctxt "email editor"
+msgid "Section"
+msgstr "セクション"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:360
+msgctxt "email editor"
+msgid "Sections are intended to be used as rows within your email. They will be used to structure the layout."
+msgstr "セクションはメールの行として、レイアウトを構成します。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:366
+msgctxt "email editor"
+msgid "Sections cannot nest in sections. Columns can nest in sections; all content must be in a column."
+msgstr "セクションの中にセクションは置けません。カラムを置き、内容はすべてカラムの中に入れてください。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:262
+msgctxt "email editor"
+msgid "Select parent block"
+msgstr "親ブロックを選択"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:223
+msgctxt "email editor"
+msgid "Selected Border"
+msgstr "選択時の枠線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:47
+msgctxt "email editor"
+msgid "self"
+msgstr "現在のタブ"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:190
+msgctxt "email editor"
+msgid "Setting"
+msgstr "設定"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:26
+msgctxt "email editor"
+msgid "Social"
+msgstr "ソーシャル"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:251
+msgctxt "email editor"
+msgid "Social item"
+msgstr "ソーシャル項目"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:174
+msgctxt "email editor"
+msgid "Solid"
+msgstr "実線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:392
+msgctxt "email editor"
+msgid "Source code"
+msgstr "ソースコード"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:22
+msgctxt "email editor"
+msgid "Spacer"
+msgstr "余白"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:191
+msgctxt "email editor"
+msgid "src"
+msgstr "画像 URL"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:271
+msgctxt "email editor"
+msgid "Strikethrough"
+msgstr "取り消し線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:180
+msgctxt "email editor"
+msgid "Style"
+msgstr "スタイル"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:62
+msgctxt "email editor"
+msgid "Subject"
+msgstr "件名"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:63
+msgctxt "email editor"
+msgid "SubTitle"
+msgstr "サブタイトル"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:116
+msgctxt "email editor"
+msgid "Symbol"
+msgstr "条件の関係"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:40
+msgctxt "email editor"
+msgid "Tab"
+msgstr "タブ"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:33
+msgctxt "email editor"
+msgid "Table"
+msgstr "表"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:45
+msgctxt "email editor"
+msgid "Target"
+msgstr "リンクの開き方"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:28
+msgctxt "email editor"
+msgid "Template"
+msgstr "テンプレート"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:17
+msgctxt "email editor"
+msgid "Text"
+msgstr "テキスト"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:144
+msgctxt "email editor"
+msgid "Text align"
+msgstr "文字揃え"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:75
+msgctxt "email editor"
+msgid "Text color"
+msgstr "文字色"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:156
+msgctxt "email editor"
+msgid "Text decoration"
+msgstr "文字装飾"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:253
+msgctxt "email editor"
+msgid "Text padding"
+msgstr "テキストの余白"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:161
+msgctxt "email editor"
+msgid "Text transform"
+msgstr "大文字・小文字の変換"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:95
+msgctxt "email editor"
+msgid "The image suffix should be .jpg, jpeg, png, gif, etc. Otherwise, the picture may not be displayed normally."
+msgstr "画像 URL の末尾は .jpg、.jpeg、.png、.gif などにしてください。それ以外の場合、正しく表示されないことがあります。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:72
+msgctxt "email editor"
+msgid "Theme Setting"
+msgstr "テーマ設定"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:296
+msgctxt "email editor"
+msgid "This block allows you to display text in your email"
+msgstr "メールにテキストを表示します。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:342
+msgctxt "email editor"
+msgid "This block displays a gallery of images or 'carousel'. Readers can interact by hovering and clicking on thumbnails depending on the email client they use."
+msgstr "複数の画像を切り替えて表示します。サムネイルで切り替えられます（メールソフトにより異なります）。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:313
+msgctxt "email editor"
+msgid "This block displays a hero image. It behaves like an 'section' with a single 'column'."
+msgstr "メインビジュアル画像を表示し、その上にテキストやボタンを配置できます。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:288
+msgctxt "email editor"
+msgid "Thumbnail"
+msgstr "サムネイル"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:289
+msgctxt "email editor"
+msgid "Thumbnail required!"
+msgstr "サムネイルをアップロードしてください"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:216
+msgctxt "email editor"
+msgid "Thumbnail width"
+msgstr "サムネイルの幅"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:217
+msgctxt "email editor"
+msgid "Thumbnails"
+msgstr "サムネイル"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:197
+msgctxt "email editor"
+msgid "title"
+msgstr "タイトル"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:235
+msgctxt "email editor"
+msgid "Title"
+msgstr "タイトル"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:286
+msgctxt "email editor"
+msgid "Title required!"
+msgstr "タイトルを入力してください"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:131
+msgctxt "email editor"
+msgid "top"
+msgstr "上"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:169
+msgctxt "email editor"
+msgid "Top"
+msgstr "上"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:84
+msgctxt "email editor"
+msgid "Top (px)"
+msgstr "上 (px)"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:122
+msgctxt "email editor"
+msgid "True"
+msgstr "はい"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:189
+msgctxt "email editor"
+msgid "Typography"
+msgstr "文字設定"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:48
+msgctxt "email editor"
+msgid "Underline"
+msgstr "下線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:34
+msgctxt "email editor"
+msgid "undo"
+msgstr "元に戻す"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:270
+msgctxt "email editor"
+msgid "Unlink"
+msgstr "リンクを解除"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:283
+msgctxt "email editor"
+msgid "Unorderlist"
+msgstr "箇条書き"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:210
+msgctxt "email editor"
+msgid "Unwrapped icon"
+msgstr "展開アイコン"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:37
+msgctxt "email editor"
+msgid "Upload failed"
+msgstr "アップロードに失敗しました"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:36
+msgctxt "email editor"
+msgid "Uploading..."
+msgstr "アップロード中…"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:158
+msgctxt "email editor"
+msgid "uppercase"
+msgstr "すべて大文字"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:234
+msgctxt "email editor"
+msgid "Url"
+msgstr "URL"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:82
+msgctxt "email editor"
+msgid "User style"
+msgstr "カスタムスタイル"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:119
+msgctxt "email editor"
+msgid "Variable path"
+msgstr "変数パス"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:249
+msgctxt "email editor"
+msgid "vertical"
+msgstr "縦"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:134
+msgctxt "email editor"
+msgid "Vertical align"
+msgstr "垂直方向の配置"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:215
+msgctxt "email editor"
+msgid "visible"
+msgstr "表示"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:64
+msgctxt "email editor"
+msgid "Width"
+msgstr "幅"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:211
+msgctxt "email editor"
+msgid "Wrapped icon"
+msgstr "折りたたみアイコン"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:13
+msgctxt "email editor"
+msgid "Wrapper"
+msgstr "ラッパー"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:354
+msgctxt "email editor"
+msgid "Wrapper enables to wrap multiple sections together. It\"s especially useful to achieve nested layouts with shared border or background images across sections."
+msgstr "複数のセクションをまとめ、枠線や背景画像を共有できます。"
+
+#: js/src/utils/functions/actionScheduler.tsx:59
+msgctxt "email schedule log"
+msgid "Cancelled"
+msgstr "キャンセル済み"
+
+#: js/src/utils/functions/actionScheduler.tsx:55
+msgctxt "email schedule log"
+msgid "Completed"
+msgstr "実行完了"
+
+#: js/src/utils/functions/actionScheduler.tsx:51
+msgctxt "email schedule log"
+msgid "Created"
+msgstr "作成済み"
+
+#: js/src/utils/functions/actionScheduler.tsx:57
+msgctxt "email schedule log"
+msgid "Failed"
+msgstr "実行失敗"
+
+#: js/src/utils/functions/actionScheduler.tsx:65
+msgctxt "email schedule log"
+msgid "Other"
+msgstr "その他"
+
+#: js/src/utils/functions/actionScheduler.tsx:63
+msgctxt "email schedule log"
+msgid "Reset"
+msgstr "リセット済み"
+
+#: js/src/utils/functions/actionScheduler.tsx:61
+msgctxt "email schedule log"
+msgid "Skipped"
+msgstr "スキップ済み"
+
+#: js/src/utils/functions/actionScheduler.tsx:53
+msgctxt "email schedule log"
+msgid "Started"
+msgstr "実行開始"
+
+#: js/src/utils/functions/actionScheduler.tsx:32
+msgctxt "email schedule status"
+msgid "Cancelled"
+msgstr "キャンセル済み"
+
+#: js/src/utils/functions/actionScheduler.tsx:22
+msgctxt "email schedule status"
+msgid "Completed"
+msgstr "完了"
+
+#: js/src/utils/functions/actionScheduler.tsx:27
+msgctxt "email schedule status"
+msgid "Failed"
+msgstr "失敗"
+
+#: js/src/utils/functions/actionScheduler.tsx:17
+msgctxt "email schedule status"
+msgid "In progress"
+msgstr "実行中"
+
+#: js/src/utils/functions/actionScheduler.tsx:12
+msgctxt "email schedule status"
+msgid "Waiting"
+msgstr "待機中"
 
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:78
 #: js/src/utils/constants.ts:23

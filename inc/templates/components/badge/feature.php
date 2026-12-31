@@ -1,6 +1,6 @@
-<span class="bg-amber-100 [&_svg_path]:fill-amber-500 text-amber-500 text-[0.625rem] sm:text-xs flex items-center px-1 sm:px-2 py-0.5 sm:py-1 rounded sm:rounded-md size-fit text-nowrap">
+<span class="bg-amber-100 [&_svg_path]:fill-amber-500 text-amber-500 text-xs flex items-center px-2 py-1 rounded-md size-fit text-nowrap">
 	<svg
-		class="size-3 sm:size-4 mr-0.5 sm:mr-1"
+		class="size-4 mr-1"
 		viewBox="0 0 24 24"
 		fill="none"
 		xmlns="http://www.w3.org/2000/svg"
