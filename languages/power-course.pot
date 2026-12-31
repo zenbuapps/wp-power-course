@@ -8,7 +8,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"POT-Creation-Date: 2026-12-31T05:37:47.654Z\n"
+"POT-Creation-Date: 2026-12-31T06:25:42.328Z\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: J7 <j7.dev.gg@gmail.com>\n"
 "Language-Team: J7 <j7.dev.gg@gmail.com>\n"
@@ -4196,29 +4196,29 @@ msgstr ""
 msgid "Enroll now"
 msgstr ""
 
-#: inc/classes/Utils/Course.php:698
+#: inc/classes/Utils/Course.php:732
 #. translators: %s: 訂閱編號
 #, php-format
 msgid "Subscription #%s has expired"
 msgstr ""
 
-#: inc/classes/Utils/Course.php:703
+#: inc/classes/Utils/Course.php:737
 #. translators: %s: 訂閱編號
 #, php-format
 msgid "Follows subscription #%s"
 msgstr ""
 
-#: inc/classes/Utils/Course.php:711
+#: inc/classes/Utils/Course.php:745
 #. translators: %s: 到期時間
 #, php-format
 msgid "Your course access expired on %s"
 msgstr ""
 
-#: inc/classes/Utils/Course.php:717
+#: inc/classes/Utils/Course.php:751
 msgid "No expiration"
 msgstr ""
 
-#: inc/classes/Utils/Course.php:722
+#: inc/classes/Utils/Course.php:756
 #: js/src/components/product/ProductBoundCourses/index.tsx:45
 #. translators: %s: 到期時間
 #. %s: 到期時間（YYYY/MM/DD HH:mm）
@@ -4226,16 +4226,16 @@ msgstr ""
 msgid "Until %s"
 msgstr ""
 
-#: inc/classes/Utils/Course.php:745
+#: inc/classes/Utils/Course.php:779
 msgid "Not purchased"
 msgstr ""
 
-#: inc/classes/Utils/Course.php:752
+#: inc/classes/Utils/Course.php:786
 #: inc/templates/pages/my-account/index.php:19
 msgid "Not started"
 msgstr ""
 
-#: inc/classes/Utils/Course.php:759
+#: inc/classes/Utils/Course.php:793
 #: inc/templates/components/card/access-pass.php:48
 #: inc/templates/components/card/access-pass.php:81
 #: js/src/components/general/WatchStatusTag/index.tsx:29
@@ -4244,7 +4244,7 @@ msgstr ""
 msgid "Expired"
 msgstr ""
 
-#: inc/classes/Utils/Course.php:765
+#: inc/classes/Utils/Course.php:799
 msgid "Available"
 msgstr ""
 
@@ -4584,8 +4584,8 @@ msgid "%s sold"
 msgstr ""
 
 #: inc/templates/components/typography/paragraph/expandable.php:27
-#: inc/templates/pages/course-product/announcement.php:120
-#: inc/assets/src/events/announcementToggle.ts:87
+#: inc/templates/pages/course-product/announcement.php:125
+#: inc/assets/src/events/announcementToggle.ts:92
 msgid "Expand content"
 msgstr ""
 
@@ -4676,8 +4676,8 @@ msgid "Confirm purchase"
 msgstr ""
 
 #: inc/templates/course-product-entry.php:101
-#: inc/templates/pages/classroom/body.php:202
-#: inc/templates/pages/classroom/body.php:203
+#: inc/templates/pages/classroom/body.php:211
+#: inc/templates/pages/classroom/body.php:212
 #: inc/assets/src/events/linearViewing.ts:77
 msgid "Close"
 msgstr ""
@@ -4700,7 +4700,7 @@ msgstr ""
 msgid "Admin preview mode"
 msgstr ""
 
-#: inc/templates/pages/classroom/body.php:177
+#: inc/templates/pages/classroom/body.php:186
 #. translators: 1: 最後修改時間
 #, php-format
 msgid "Last modified: %1$s"
@@ -5804,7 +5804,7 @@ msgstr ""
 msgid "Close menu"
 msgstr ""
 
-#: inc/assets/src/events/announcementToggle.ts:86
+#: inc/assets/src/events/announcementToggle.ts:91
 #: inc/assets/src/events/toggleContent.ts:19
 msgid "Collapse"
 msgstr ""

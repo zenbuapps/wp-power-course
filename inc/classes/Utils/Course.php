@@ -673,6 +673,31 @@ abstract class Course {
 	}
 
 	/**
+	 * 單堂課自己的授權（不含通行證）目前是否有效，只供顯示期限用
+	 *
+	 * @param int    $product_id  課程商品 ID
+	 * @param int    $user_id     用戶 ID
+	 * @param string $expire_date 單堂課的到期表達式（空字串 / timestamp / subscription_{id}）
+	 * @return bool
+	 */
+	private static function is_single_access_valid( int $product_id, int $user_id, string $expire_date ): bool {
+		if ( ! in_array( (string) $product_id, self::get_avl_courses_by_user( $user_id, true ), true ) ) {
+			return false;
+		}
+
+		if ( ! str_starts_with( $expire_date, 'subscription_' ) ) {
+			return empty( $expire_date ) || (int) $expire_date >= time();
+		}
+
+		// 沒裝 WooCommerce Subscriptions 時查不到訂閱，視為無效
+		if ( ! \function_exists( 'wcs_get_subscription' ) ) {
+			return false;
+		}
+		$subscription = \wcs_get_subscription( str_replace( 'subscription_', '', $expire_date ) );
+		return $subscription && $subscription->has_status( [ 'active', 'pending-cancel' ] );
+	}
+
+	/**
 	 * 取得課程過期時的提示文字
 	 *
 	 * @param \WC_Product|null $the_product 產品實例，預設為null。
@@ -685,8 +710,17 @@ abstract class Course {
 
 		$the_product = $the_product ?? $product;
 		$user_id     = $user_id ?? \get_current_user_id();
-		$expire_date = AVLCourseMeta::get( $the_product->get_id(), get_current_user_id(), 'expire_date', true );
+		$expire_date = AVLCourseMeta::get( $the_product->get_id(), $user_id, 'expire_date', true );
 		$is_expired  = self::is_expired($the_product, $user_id);
+
+		// 單堂課自己已經不能看、是靠通行證才能看時，期限要顯示通行證的，不然會出現
+		// 「可使用」配上已經過去的到期日（Issue #470）。只改文字，不影響觀看判定。
+		if ( ! $is_expired && ! self::is_single_access_valid( $the_product->get_id(), $user_id, (string) $expire_date ) ) {
+			$pass = Gate::get_longest_valid_pass_for_course( $user_id, $the_product->get_id() );
+			if ( null !== $pass ) {
+				$expire_date = 'unlimited' === $pass['limit_type'] ? '' : $pass['expire_date'];
+			}
+		}
 
 		$follow_subscription = str_starts_with( (string) $expire_date, 'subscription_');
 

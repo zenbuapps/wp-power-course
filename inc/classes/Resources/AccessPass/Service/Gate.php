@@ -101,6 +101,58 @@ final class Gate {
 	}
 
 	/**
+	 * 取得「讓使用者能看這門課」的通行證中，期限最晚的那一張（只供顯示期限用，Issue #470）
+	 *
+	 * 與 user_has_valid_pass_for_course() 共用同一組範圍 / 到期判定，但**不是**觀看判定：
+	 * 能不能看一律以 user_has_valid_pass_for_course() 為準。
+	 *
+	 * 優先順序：沒有期限 → 跟隨訂閱（沒有固定的結束日）→ 到期日最晚。
+	 *
+	 * @param int $user_id   學員 WordPress user ID
+	 * @param int $course_id 課程（商品）post ID
+	 *
+	 * @return array{limit_type: string, expire_date: string}|null 沒有任何有效且涵蓋此課程的通行證時回傳 null
+	 */
+	public static function get_longest_valid_pass_for_course( int $user_id, int $course_id ): ?array {
+		try {
+			if ( $user_id <= 0 || $course_id <= 0 ) {
+				return null;
+			}
+
+			$longest      = null;
+			$longest_rank = -1;
+			foreach ( self::get_held_pass_ids( $user_id ) as $pass_id => $expire_date ) {
+				$pass = self::get_pass_model( (int) $pass_id );
+				if (
+					! $pass instanceof AccessPass
+					|| ! self::scope_covers_course( $pass, $course_id )
+					|| ! self::is_expire_valid( $pass, $expire_date )
+				) {
+					continue;
+				}
+
+				$rank = match ( $pass->limit_type ) {
+					'unlimited'           => \PHP_INT_MAX,
+					'follow_subscription' => \PHP_INT_MAX - 1,
+					default               => (int) $expire_date,
+				};
+				if ( $rank > $longest_rank ) {
+					$longest_rank = $rank;
+					$longest      = [
+						'limit_type'  => $pass->limit_type,
+						'expire_date' => (string) $expire_date,
+					];
+				}
+			}
+
+			return $longest;
+		} catch ( \Throwable $e ) {
+			// 只影響期限文字，任何例外都退回單堂課自己的期限
+			return null;
+		}
+	}
+
+	/**
 	 * 取得使用者持有的 pass_id → expire_date 映射（request 級 memoize）
 	 *
 	 * 同一 pass 若有多列持有（理論上 upsert 已去重），保留任一列的 expire_date。
