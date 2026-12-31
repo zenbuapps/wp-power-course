@@ -20,6 +20,7 @@ let api: ApiClient
 let dispose: () => Promise<void>
 let courseIds: number[] = []
 let passId: number
+let announcementId: number
 
 type TPass = { course_ids: (string | number)[] }
 
@@ -58,11 +59,15 @@ test.describe('Token、公告、通行證列表', () => {
 		for (let index = 0; index < FILLER_COUNT; index++) {
 			courseIds.push(await api.createCourse(`E2E #488 填充 ${index}`))
 		}
-		await api.pcPostForm('announcements', {
-			post_title: `公告 ${STAMP}`,
-			post_status: 'publish',
-			parent_course_id: courseIds[0],
-		})
+		const announcement = await api.pcPostForm<{ data: { id: number } }>(
+			'announcements',
+			{
+				post_title: `公告 ${STAMP}`,
+				post_status: 'publish',
+				parent_course_id: courseIds[0],
+			},
+		)
+		announcementId = Number(announcement.data.data.id)
 		await api.pcPost('mcp/tokens', { name: TOKEN })
 		const { data } = await api.pcPost<{ data: { id: number } }>(
 			'access-passes',
@@ -140,8 +145,37 @@ test.describe('Token、公告、通行證列表', () => {
 		await expect(modal(page)).toHaveCount(0)
 		await (await openMenu(page, row)).getByText('永久刪除').click()
 		await expect(modal(page)).toContainText('永久刪除')
+		await expect(modal(page)).toContainText('刪除後無法復原')
 		await modal(page).getByRole('button', { name: /取\s?消/ }).click()
+		await expect(modal(page)).toHaveCount(0)
 		await expect(row).toBeVisible()
+
+		// 刪除失敗：顯示失敗，公告留在列表
+		const endpoint = /power-course\/announcements\/\d+/
+		await page.route(endpoint, (route) =>
+			route.request().method() === 'DELETE'
+				? route.fulfill({
+						status: 400,
+						json: { code: 'delete_failed', message: '刪除公告失敗' },
+					})
+				: route.fallback(),
+		)
+		await (await openMenu(page, row)).getByText('永久刪除').click()
+		await modal(page).getByRole('button', { name: '確認刪除' }).click()
+		await expect(page.locator('.ant-notification-notice')).toContainText(
+			'刪除公告失敗',
+		)
+		await expect(page.getByText('公告已永久刪除')).toHaveCount(0)
+		await expect(row).toBeVisible()
+		await page.unroute(endpoint)
+		await expect(modal(page)).toHaveCount(0)
+
+		// 確認後真的刪除：列表立即消失，後端也查不到
+		await (await openMenu(page, row)).getByText('永久刪除').click()
+		await modal(page).getByRole('button', { name: '確認刪除' }).click()
+		await expect(page.getByText('公告已永久刪除')).toBeVisible()
+		await expect(row).toHaveCount(0)
+		expect((await api.pcGet(`announcements/${announcementId}`)).status).toBe(404)
 	})
 
 	test('#493 通行證名稱：顏色與課程列表相同，鍵盤可進入編輯頁', async ({

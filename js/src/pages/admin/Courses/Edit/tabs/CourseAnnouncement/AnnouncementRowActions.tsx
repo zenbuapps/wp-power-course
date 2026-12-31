@@ -44,7 +44,19 @@ const AnnouncementRowActionsComponent = ({
 			title: isTrashed
 				? __('Permanently delete this announcement?', 'power-course')
 				: __('Move this announcement to trash?', 'power-course'),
-			content: record.post_title,
+			content: isTrashed ? (
+				<>
+					<div>{record.post_title}</div>
+					<div className="mt-2">
+						{__(
+							'This announcement cannot be recovered after deletion.',
+							'power-course'
+						)}
+					</div>
+				</>
+			) : (
+				record.post_title
+			),
 			okText: __('Confirm delete', 'power-course'),
 			cancelText: __('Cancel', 'power-course'),
 			okButtonProps: { danger: true },

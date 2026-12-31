@@ -2,13 +2,13 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Power Course 1.8.31\n"
+"Project-Id-Version: Power Course 1.8.32\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugins/power-course\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"POT-Creation-Date: 2026-12-31T06:29:28.474Z\n"
+"POT-Creation-Date: 2026-12-31T11:25:52.526Z\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: J7 <j7.dev.gg@gmail.com>\n"
 "Language-Team: J7 <j7.dev.gg@gmail.com>\n"
@@ -395,7 +395,7 @@ msgstr ""
 
 #: inc/classes/Api/Mcp/Tools/Announcement/AnnouncementDeleteTool.php:139
 #: inc/classes/Resources/Announcement/Core/Api.php:185
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:98
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:99
 #: js/src/utils/notificationMessages.ts:71
 msgid "Failed to delete announcement"
 msgstr ""
@@ -2638,29 +2638,29 @@ msgstr ""
 msgid "Migration failed"
 msgstr ""
 
-#: inc/classes/Compatibility/Compatibility.php:114
+#: inc/classes/Compatibility/Compatibility.php:124
 #. translators: %s: 外掛版本號
 #, php-format
 msgid "%s compatibility setup completed"
 msgstr ""
 
-#: inc/classes/Compatibility/Compatibility.php:211
+#: inc/classes/Compatibility/Compatibility.php:229
 #. translators: %s: 資料表名稱
 #, php-format
 msgid "Table %s does not exist, cannot add identifier column"
 msgstr ""
 
-#: inc/classes/Compatibility/Compatibility.php:242
+#: inc/classes/Compatibility/Compatibility.php:260
 msgid "Failed to add identifier column"
 msgstr ""
 
-#: inc/classes/Compatibility/Compatibility.php:256
+#: inc/classes/Compatibility/Compatibility.php:274
 #. translators: %s: 資料表名稱
 #, php-format
 msgid "Identifier column added to table %s successfully"
 msgstr ""
 
-#: inc/classes/Compatibility/Compatibility.php:264
+#: inc/classes/Compatibility/Compatibility.php:282
 msgid "Exception occurred while adding identifier column"
 msgstr ""
 
@@ -3043,17 +3043,17 @@ msgstr ""
 msgid "Announcement deleted"
 msgstr ""
 
-#: inc/classes/Resources/Announcement/Core/Api.php:218
+#: inc/classes/Resources/Announcement/Core/Api.php:219
 msgid "Announcements deleted"
 msgstr ""
 
-#: inc/classes/Resources/Announcement/Core/Api.php:240
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:123
+#: inc/classes/Resources/Announcement/Core/Api.php:241
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:124
 msgid "Failed to restore announcement"
 msgstr ""
 
-#: inc/classes/Resources/Announcement/Core/Api.php:246
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:129
+#: inc/classes/Resources/Announcement/Core/Api.php:247
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:130
 msgid "Announcement restored"
 msgstr ""
 
@@ -3431,7 +3431,7 @@ msgstr ""
 #: inc/classes/Resources/Chapter/Core/CPT.php:30
 #: js/src/components/product/ProductAction/index.tsx:43
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:47
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:67
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:79
 #: js/src/pages/admin/Emails/List/Table/EmailRowActions.tsx:29
 #: js/src/utils/i18nProvider.ts:19
 msgid "Edit"
@@ -4594,7 +4594,7 @@ msgid "Expand content"
 msgstr ""
 
 #: inc/templates/components/typography/title/index.php:8
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:153
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:154
 msgid "Title"
 msgstr ""
 
@@ -4666,7 +4666,7 @@ msgstr ""
 #: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/ConfirmModal.tsx:42
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:218
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:37
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:49
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:61
 #: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:48
 #: js/src/pages/admin/Emails/List/JsonHealth/Item/index.tsx:81
 #: js/src/pages/admin/Settings/Ai/Tokens/CreateTokenModal.tsx:66
@@ -5135,7 +5135,7 @@ msgstr ""
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:274
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:113
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:183
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:184
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:165
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:70
 #: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:124
@@ -5181,7 +5181,7 @@ msgid "Add access pass"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:209
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:224
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:225
 msgid "Add announcement"
 msgstr ""
 
@@ -5355,11 +5355,11 @@ msgstr ""
 msgid "Announcement content"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:107
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:108
 msgid "Announcement moved to trash"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:106
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:107
 msgid "Announcement permanently deleted"
 msgstr ""
 
@@ -5892,7 +5892,7 @@ msgid "Confirm close"
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/components/DeletePassModal/index.tsx:78
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:48
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:60
 msgid "Confirm delete"
 msgstr ""
 
@@ -6231,7 +6231,7 @@ msgstr ""
 #: js/src/components/general/PopconfirmDelete/index.tsx:53
 #: js/src/components/general/PopconfirmDelete/index.tsx:68
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:64
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:77
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:89
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/ListItem/index.tsx:101
 #: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:32
 #: js/src/pages/admin/Emails/List/Table/DeleteButton/index.tsx:64
@@ -6248,7 +6248,7 @@ msgstr ""
 msgid "Delete courses %s"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:76
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:88
 msgid "Delete permanently"
 msgstr ""
 
@@ -6515,7 +6515,7 @@ msgid "End time"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:309
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:163
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:164
 msgid "Enrolled students only"
 msgstr ""
 
@@ -7757,7 +7757,7 @@ msgstr[1] ""
 msgid "No access pass"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:237
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:238
 msgid "No announcements yet. Click \"Add announcement\" to create one."
 msgstr ""
 
@@ -8168,7 +8168,7 @@ msgstr ""
 msgid "Please enter your thoughts"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:203
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:204
 msgid "Please save the course before adding announcements"
 msgstr ""
 
@@ -8345,7 +8345,7 @@ msgid "Progress"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:306
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:164
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:165
 msgid "Public (everyone)"
 msgstr ""
 
@@ -8355,12 +8355,12 @@ msgid "Publish"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:283
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:174
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:175
 msgid "Publish end time"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:267
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:167
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:168
 msgid "Publish start time"
 msgstr ""
 
@@ -8537,7 +8537,7 @@ msgid "Reset"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:36
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:61
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:73
 msgid "Restore"
 msgstr ""
 
@@ -8992,7 +8992,7 @@ msgstr ""
 msgid "Show selected users"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:217
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:218
 msgid "Show timely announcements above the course tabs on the sales page."
 msgstr ""
 
@@ -9128,7 +9128,7 @@ msgstr ""
 #: js/src/pages/admin/AccessPasses/List/index.tsx:102
 #: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:110
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:92
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:138
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:139
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:66
 #: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:84
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:31
@@ -9370,6 +9370,10 @@ msgstr ""
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:304
 msgid "This access pass follows a subscription"
+msgstr ""
+
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:51
+msgid "This announcement cannot be recovered after deletion."
 msgstr ""
 
 #: inc/assets/src/events/linearViewing.ts:23
@@ -9745,7 +9749,7 @@ msgid "Virtual products are intangible and do not require shipping."
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:300
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:158
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:159
 msgid "Visibility"
 msgstr ""
 
