@@ -9,6 +9,7 @@ import { ChapterAssignments } from '@/components/chapters/Assignments'
 import { EditorDrawer } from '@/components/editor/EditorDrawer'
 import { VideoInput, VideoLength, FiSwitch } from '@/components/formItem'
 import { TChapterRecord } from '@/pages/admin/Courses/List/types'
+import { decodeSlug, encodeSlug } from '@/utils'
 
 const { Item } = Form
 const { Text } = Typography
@@ -137,16 +138,23 @@ const ChapterEditComponent = ({ record }: { record: TChapterRecord }) => {
 					<Input allowClear />
 				</Item>
 
-				<Item name={['slug']} label={__('URL slug', 'power-course')}>
+				{/* 只在顯示時還原中文；沒改過的話，表單值與存檔內容維持原本的編碼（#481） */}
+				<Item
+					name={['slug']}
+					label={__('Chapter URL', 'power-course')}
+					getValueProps={(value) => ({ value: decodeSlug(value) })}
+				>
 					<Input
 						className="pc-slug-input"
 						allowClear
 						addonBefore={
 							<Text className="max-w-[25rem] text-left" ellipsis>
-								{chapterUrl}
+								{decodeSlug(chapterUrl)}
 							</Text>
 						}
-						addonAfter={<CopyText text={`${chapterUrl}${watchSlug}`} />}
+						addonAfter={
+							<CopyText text={`${chapterUrl}${encodeSlug(watchSlug)}`} />
+						}
 					/>
 				</Item>
 

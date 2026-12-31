@@ -38,7 +38,7 @@ const CourseQAComponent = ({ formProps }: { formProps: FormProps }) => {
 
 	return (
 		<Form {...formProps}>
-			<div className="gap-6 p-6">
+			<div className="pc-course-qa">
 				<Button
 					onClick={() => {
 						const newList = [
@@ -64,7 +64,9 @@ const CourseQAComponent = ({ formProps }: { formProps: FormProps }) => {
 					onChange={(newList) => {
 						form.setFieldValue(['qa_list'], newList)
 					}}
-					getItemStyles={() => ({ padding: '16px' })}
+					getItemStyles={() => ({
+						padding: 'var(--pc-course-qa-item-padding)',
+					})}
 					renderEmpty={() => (
 						<Empty description={__('No Q&A yet', 'power-course')} />
 					)}
@@ -76,9 +78,15 @@ const CourseQAComponent = ({ formProps }: { formProps: FormProps }) => {
 									name={['qa_list', index, 'question'] as string[]}
 									noStyle
 									initialValue={item.question}
+									// 問題只有一行：可以自動換行顯示，但不能存入換行字元（#477）
+									normalize={(value?: string) =>
+										value?.replace(/\s*[\r\n]+\s*/g, ' ')
+									}
 								>
-									<Input
+									<Input.TextArea
 										placeholder={__('Please enter question', 'power-course')}
+										autoSize
+										onPressEnter={(e) => e.preventDefault()}
 									/>
 								</Item>
 							),
