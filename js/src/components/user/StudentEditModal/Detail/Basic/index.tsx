@@ -80,7 +80,7 @@ const Basic = () => {
 					<tr>
 						<th>{__('Name', 'power-course')}</th>
 						<td className="gap-x-1">
-							{!isEditing && `${last_name} ${first_name}`}
+							{!isEditing && [last_name, first_name].filter(Boolean).join(' ')}
 							{isEditing &&
 								['last_name', 'first_name'].map((field) => (
 									<Space.Compact

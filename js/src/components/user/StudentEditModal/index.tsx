@@ -184,6 +184,8 @@ const StudentEditModalComponent: React.FC = () => {
 							resource: 'users',
 							dataProviderName: 'power-course',
 							invalidates: ['list', 'detail'],
+							// detail 要帶 id 才會重新抓，否則儲存後視窗仍顯示舊資料
+							id: user_id,
 						})
 						invalidate({
 							resource: 'students',
@@ -237,9 +239,9 @@ const StudentEditModalComponent: React.FC = () => {
 				<IsEditingContext.Provider value={isEditing}>
 					<RecordContext.Provider value={detail}>
 						<Spin spinning={isUserFetching}>
-							{/* header row：左側頭像 + 顯示名稱 + #id + email；右側前往傳統用戶編輯介面。不受 view↔edit 切換影響。 */}
-							<div className="flex justify-between items-center py-2 mb-4">
-								<div>
+							{/* header row：左側頭像 + 顯示名稱 + #id + email；右側前往傳統用戶編輯介面，窄螢幕時換到下一行（Issue #468）。不受 view↔edit 切換影響。 */}
+							<div className="flex flex-wrap justify-between items-center gap-x-4 gap-y-2 py-2 mb-4">
+								<div className="min-w-0" style={{ overflowWrap: 'anywhere' }}>
 									{detail && (
 										<UserName
 											record={{

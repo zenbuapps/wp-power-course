@@ -123,7 +123,7 @@ const DetailComponent = () => {
 				</Heading>
 				<Tabs items={visibleItems} />
 			</div>
-			<div className="grid grid-cols-2 gap-12">
+			<div className="grid grid-cols-1 md:grid-cols-2 gap-12">
 				<div>
 					<Heading className="mb-8">
 						{__('Contact notes', 'power-course')}
