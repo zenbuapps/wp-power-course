@@ -92,7 +92,8 @@ export const CourseAnnouncement = () => {
 				resource: 'announcements',
 				id: target.id,
 				dataProviderName: 'power-course',
-				meta: { force },
+				// dataProvider 只送出 values，放在 meta 的 force 不會進到請求裡，公告會留在回收桶
+				...(force ? { values: { force: true } } : {}),
 				successNotification: false,
 				errorNotification: getErrorNotification(
 					__('Failed to delete announcement', 'power-course'),

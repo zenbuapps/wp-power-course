@@ -204,7 +204,8 @@ final class Api extends ApiBase {
 		$body  = $request->get_json_params();
 		$body  = is_array( $body ) ? $body : [];
 		$ids   = isset( $body['ids'] ) ? (array) $body['ids'] : [];
-		$force = ! empty( $body['force'] );
+		// 與單筆刪除同一套判斷：字串 "false" 不算要求永久刪除
+		$force = filter_var( $body['force'] ?? false, FILTER_VALIDATE_BOOLEAN );
 
 		try {
 			$result = Crud::delete_many( $ids, $force );
