@@ -4065,7 +4065,7 @@ msgstr "このコースはすでにレビュー済みのため、再度レビュ
 
 #: inc/classes/Utils/Course.php:53
 #: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:150
-#: js/src/pages/admin/Settings/Appearance/index.tsx:84
+#: js/src/pages/admin/Settings/Appearance/index.tsx:81
 msgid "Enroll now"
 msgstr "今すぐ申し込む"
 
@@ -4600,7 +4600,7 @@ msgid "Go to next chapter"
 msgstr "次のチャプターへ"
 
 #: inc/templates/pages/classroom/header.php:123
-#: js/src/pages/admin/Settings/General/index.tsx:14
+#: js/src/pages/admin/Settings/General/index.tsx:22
 #: js/src/utils/functions/actionScheduler.tsx:12
 #: js/src/utils/functions/order.tsx:33
 msgid "Completed"
@@ -4909,7 +4909,7 @@ msgstr "%s を正常にアップロードしました。処理が完了したら
 msgid "※ A mistyped date (e.g. 2025.1.1) means forever, and imports cannot be undone. Test with 2–3 rows first."
 msgstr "※ 日付の入力ミス（例：2025.1.1）は無期限になり、インポートは元に戻せません。まず 2～3 行で試してください。"
 
-#: js/src/pages/admin/Settings/General/index.tsx:285
+#: js/src/pages/admin/Settings/General/index.tsx:186
 msgid "※ Do this for every library with course videos. Menu names may differ; follow the Bunny dashboard."
 msgstr "※ コース動画のあるライブラリすべてで行ってください。メニュー名は Bunny ダッシュボードに従ってください。"
 
@@ -5159,6 +5159,7 @@ msgstr "エラーが発生しました"
 msgid "An error occurred. Please try again later"
 msgstr "エラーが発生しました。後でもう一度お試しください"
 
+#: js/src/pages/admin/Analytics/index.tsx:59
 #: js/src/pages/admin/Courses/Edit/index.tsx:262
 #: js/src/resources/index.tsx:97
 msgid "Analytics"
@@ -5288,12 +5289,12 @@ msgstr "%s まで利用可能"
 msgid "Available variables"
 msgstr "利用可能な変数"
 
-#: js/src/pages/admin/Settings/General/index.tsx:194
+#: js/src/pages/admin/Settings/General/index.tsx:237
 #. %s: 換行符號 \n
 msgid "Available variables: {display_name} {email} {ip} {username} {post_title}. Also supports %s for line breaks."
 msgstr "利用可能な変数：{display_name} {email} {ip} {username} {post_title}。改行には %s もサポートしています。"
 
-#: js/src/pages/admin/Settings/General/index.tsx:119
+#: js/src/pages/admin/Settings/General/index.tsx:122
 msgid "Available variables: {display_name} {email} {ip} {username} {post_title}. Also supports <br /> for line breaks."
 msgstr "利用可能な変数：{display_name} {email} {ip} {username} {post_title}。改行には <br /> もサポートしています。"
 
@@ -5455,6 +5456,7 @@ msgstr "バンドルはそれ自体が商品です。次の場所へ移動でき
 msgid "Bundles are saved separately. Remember to save after editing"
 msgstr "バンドルは別途保存されます。編集後は保存することを忘れないでください"
 
+#: js/src/pages/admin/BunnyMediaLibraryPage/index.tsx:14
 #: js/src/resources/index.tsx:122
 msgid "Bunny media library"
 msgstr "Bunny メディアライブラリ"
@@ -5475,7 +5477,7 @@ msgstr "四半期別"
 msgid "By week"
 msgstr "週別"
 
-#: js/src/pages/admin/Settings/General/index.tsx:251
+#: js/src/pages/admin/Settings/General/index.tsx:153
 msgid "Can't see the video watermark?"
 msgstr "動画のウォーターマークが表示されませんか？"
 
@@ -5562,7 +5564,11 @@ msgstr "チェックアウトの下書き"
 msgid "Choose the file to start importing in the background. The admin gets an email when done. <a>Check progress</a>"
 msgstr "ファイルを選ぶとバックグラウンドでインポートが始まり、完了すると管理者にメールが届きます。<a>進捗を確認</a>"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:42
+#: js/src/pages/admin/Products/index.tsx:13
+msgid "Choose which courses customers can access after buying each product."
+msgstr "商品ごとに、購入後に受講できるコースを設定します。"
+
+#: js/src/pages/admin/Settings/Appearance/index.tsx:39
 msgid "Choose which elements stick to the top on mobile. Sticking only the tabs leaves more vertical space for the content."
 msgstr "モバイルで画面上部に固定表示する要素を選択します。タブのみを固定すると、コンテンツにより多くの縦のスペースを確保できます。"
 
@@ -5578,11 +5584,11 @@ msgstr "教室"
 msgid "Classroom Settings"
 msgstr "教室設定"
 
-#: js/src/pages/admin/Settings/General/index.tsx:63
+#: js/src/pages/admin/Settings/General/index.tsx:67
 msgid "Classroom video watermark settings"
 msgstr "教室の動画ウォーターマーク設定"
 
-#: js/src/pages/admin/Settings/General/index.tsx:86
+#: js/src/pages/admin/Settings/General/index.tsx:89
 msgid "Classroom videos only, not sales page videos"
 msgstr "教室の動画のみ。販売ページの動画には表示されません"
 
@@ -5600,7 +5606,7 @@ msgstr ""
 msgid "Clear selection"
 msgstr "選択をクリア"
 
-#: js/src/pages/admin/Settings/General/index.tsx:277
+#: js/src/pages/admin/Settings/General/index.tsx:178
 msgid "Click \"Stream\" > your video library > \"Security\" > \"DRM\""
 msgstr "「Stream」> 動画ライブラリ >「Security」>「DRM」をクリック"
 
@@ -5629,7 +5635,7 @@ msgstr "列"
 msgid "Comment hidden"
 msgstr "コメントを非表示にしました"
 
-#: js/src/pages/admin/Settings/General/index.tsx:49
+#: js/src/pages/admin/Settings/General/index.tsx:54
 msgid "Comments and reviews"
 msgstr "コメントとレビュー"
 
@@ -5737,6 +5743,10 @@ msgstr "%s をコピーしました"
 msgid "Copied to clipboard"
 msgstr ""
 
+#: js/src/pages/admin/Shortcodes/index.tsx:30
+msgid "Copy a shortcode to show courses or sales cards on any page."
+msgstr "ショートコードをコピーして、任意のページにコースや販売カードを表示します。"
+
 #: js/src/pages/admin/Settings/Ai/Tokens/PlaintextTokenModal.tsx:106
 #: js/src/pages/admin/Settings/Ai/Tokens/PlaintextTokenModal.tsx:54
 msgid "Copy failed, please select the text manually"
@@ -5762,6 +5772,7 @@ msgstr "クーポン金額"
 msgid "Coupon count"
 msgstr "クーポン数"
 
+#: js/src/pages/admin/Products/index.tsx:12
 #: js/src/resources/index.tsx:63
 msgid "Course access binding"
 msgstr "コースアクセスバインド"
@@ -5770,7 +5781,7 @@ msgstr "コースアクセスバインド"
 msgid "Course Access Binding"
 msgstr "コースアクセスバインド"
 
-#: js/src/pages/admin/Settings/General/index.tsx:37
+#: js/src/pages/admin/Settings/General/index.tsx:43
 msgid "Course access trigger"
 msgstr "コースアクセストリガー"
 
@@ -5818,7 +5829,7 @@ msgstr "コース紹介セクション"
 msgid "Course list"
 msgstr "コース一覧"
 
-#: js/src/pages/admin/Settings/General/index.tsx:151
+#: js/src/pages/admin/Settings/General/index.tsx:194
 msgid "Course material PDF watermark settings"
 msgstr "コース教材PDFウォーターマーク設定"
 
@@ -5842,7 +5853,7 @@ msgstr "コース商品タイプ"
 msgid "Course Publishing"
 msgstr "コース公開"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:23
+#: js/src/pages/admin/Settings/Appearance/index.tsx:21
 msgid "Course sales page"
 msgstr "コース販売ページ"
 
@@ -5972,8 +5983,8 @@ msgstr "日付範囲"
 msgid "day"
 msgstr "日"
 
-#: js/src/pages/admin/Settings/General/index.tsx:140
-#: js/src/pages/admin/Settings/General/index.tsx:222
+#: js/src/pages/admin/Settings/General/index.tsx:143
+#: js/src/pages/admin/Settings/General/index.tsx:265
 msgid "Default"
 msgstr "デフォルト"
 
@@ -6094,7 +6105,7 @@ msgstr "ダウンロード可能"
 msgid "Draft"
 msgstr "下書き"
 
-#: js/src/pages/admin/Settings/General/index.tsx:254
+#: js/src/pages/admin/Settings/General/index.tsx:155
 msgid "DRM on a Bunny video library blocks the watermark. Turn it off:"
 msgstr "Bunny の動画ライブラリで DRM が有効だとウォーターマークが表示されません。無効にしてください："
 
@@ -6131,7 +6142,7 @@ msgstr "再生時間"
 msgid "e.g. Claude Code — my laptop"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:246
+#: js/src/pages/admin/Settings/General/index.tsx:292
 msgid "e.g., courses"
 msgstr "例：courses"
 
@@ -6264,8 +6275,8 @@ msgstr "終了時刻"
 msgid "Enrolled students only"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:181
-#: js/src/pages/admin/Settings/General/index.tsx:99
+#: js/src/pages/admin/Settings/General/index.tsx:102
+#: js/src/pages/admin/Settings/General/index.tsx:224
 msgid "Enter 0 to disable watermark. Recommended count is 3-10, too many will impact viewing experience."
 msgstr "0を入力するとウォーターマークを無効化します。推奨数は3〜10で、多すぎると視聴体験に影響します。"
 
@@ -6380,11 +6391,11 @@ msgstr "受講生をCSVとしてエクスポート"
 msgid "Export students CSV"
 msgstr "受講生CSVをエクスポート"
 
-#: js/src/pages/admin/Settings/General/index.tsx:233
+#: js/src/pages/admin/Settings/General/index.tsx:276
 msgid "Extend course sales page permalink settings"
 msgstr "コース販売ページのパーマリンク設定を拡張"
 
-#: js/src/pages/admin/Settings/General/index.tsx:237
+#: js/src/pages/admin/Settings/General/index.tsx:283
 msgid "Extend the permalink structure of the course sales page"
 msgstr "コース販売ページのパーマリンク構造を拡張"
 
@@ -6706,11 +6717,11 @@ msgstr "サブスクリプション #%s に従う"
 msgid "Follows subscription #123; stops when it ends"
 msgstr "サブスクリプション #123 に連動し、終了すると視聴できなくなります"
 
-#: js/src/pages/admin/Settings/General/index.tsx:241
+#: js/src/pages/admin/Settings/General/index.tsx:287
 msgid "For example, if you enter 'courses', users visiting courses/{slug} can also see the course sales page."
 msgstr "例えば「courses」と入力すると、ユーザーは courses/{slug} にアクセスしてもコース販売ページを閲覧できます。"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:63
+#: js/src/pages/admin/Settings/Appearance/index.tsx:60
 msgid "For example, if your header height is 64px, enter 64. On mobile, the video and tabs will stick to the top with an offset of 64px."
 msgstr "例えばヘッダーの高さが64pxの場合、64と入力します。モバイルでは、動画とタブが64pxのオフセットで上部に固定されます。"
 
@@ -6755,7 +6766,7 @@ msgstr "フロントエンド表示受講生数 = 実際の受講生数 + 水増
 msgid "Fuzzy search"
 msgstr "あいまい検索"
 
-#: js/src/pages/admin/Shortcodes/index.tsx:12
+#: js/src/pages/admin/Shortcodes/index.tsx:15
 msgid "General"
 msgstr "一般"
 
@@ -6851,11 +6862,11 @@ msgstr "非表示"
 msgid "Hide"
 msgstr "非表示"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:115
+#: js/src/pages/admin/Settings/Appearance/index.tsx:112
 msgid "Hide course products in search results"
 msgstr "検索結果でコース商品を非表示にする"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:105
+#: js/src/pages/admin/Settings/Appearance/index.tsx:102
 msgid "Hide course products on shop page"
 msgstr "ショップページでコース商品を非表示にする"
 
@@ -6867,7 +6878,7 @@ msgstr "フィルターを非表示"
 msgid "Hide from catalog"
 msgstr "カタログで非表示"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:92
+#: js/src/pages/admin/Settings/Appearance/index.tsx:89
 msgid "Hide My Courses menu in My Account"
 msgstr "マイアカウントの「マイコース」メニューを非表示にする"
 
@@ -7195,7 +7206,7 @@ msgstr ""
 msgid "Loading..."
 msgstr "読み込み中..."
 
-#: js/src/pages/admin/Settings/General/index.tsx:262
+#: js/src/pages/admin/Settings/General/index.tsx:163
 msgid "Log in to <a>dash.bunny.net</a>"
 msgstr "<a>dash.bunny.net</a> にログイン"
 
@@ -7272,6 +7283,7 @@ msgstr "メディアファイルを削除しました"
 msgid "Media file saved"
 msgstr "メディアファイルを保存しました"
 
+#: js/src/pages/admin/MediaLibraryPage/index.tsx:16
 #: js/src/resources/index.tsx:114
 msgid "Media library"
 msgstr "メディアライブラリ"
@@ -7351,7 +7363,7 @@ msgstr "ゴミ箱に移動"
 msgid "Move up"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:80
+#: js/src/pages/admin/Settings/General/index.tsx:83
 msgid "Moves around regularly, so it is hard to crop out"
 msgstr "定期的に位置が変わるため、切り取りにくくなります"
 
@@ -7379,7 +7391,7 @@ msgstr "複数選択対応、キーワード検索可能"
 msgid "Multiple selection, searchable by keyword"
 msgstr "複数選択、キーワードで検索可能"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:88
+#: js/src/pages/admin/Settings/Appearance/index.tsx:85
 msgid "My Account"
 msgstr "マイアカウント"
 
@@ -7525,7 +7537,7 @@ msgstr "おすすめ商品ではない"
 msgid "Not graded yet"
 msgstr "未採点"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:93
+#: js/src/pages/admin/Settings/Appearance/index.tsx:90
 msgid "Not ready to publish your course site? You can hide the My Courses menu in My Account."
 msgstr "コースサイトを公開する準備ができていませんか？マイアカウントのマイコースメニューを非表示にできます。"
 
@@ -7573,7 +7585,7 @@ msgstr "NTD"
 msgid "Off"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:62
+#: js/src/pages/admin/Settings/Appearance/index.tsx:59
 msgid "Offset distance"
 msgstr "オフセット距離"
 
@@ -7602,7 +7614,7 @@ msgstr "保留中"
 msgid "Only include specific courses"
 msgstr "特定のコースのみを含める"
 
-#: js/src/pages/admin/Settings/General/index.tsx:168
+#: js/src/pages/admin/Settings/General/index.tsx:211
 msgid "Only PDFs uploaded inside the classroom will show the watermark"
 msgstr "教室内でアップロードされたPDFのみウォーターマークが表示されます"
 
@@ -7904,11 +7916,11 @@ msgstr "人気コース"
 msgid "Postcode"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:155
+#: js/src/pages/admin/Settings/General/index.tsx:198
 msgid "Prevent your course materials from being leaked"
 msgstr "コース教材の流出を防ぐ"
 
-#: js/src/pages/admin/Settings/General/index.tsx:67
+#: js/src/pages/admin/Settings/General/index.tsx:70
 msgid "Prevent your hard-recorded videos from being pirated"
 msgstr "録画済み動画の海賊版を防止します"
 
@@ -7931,7 +7943,7 @@ msgstr "価格範囲"
 msgid "Private"
 msgstr "プライベート"
 
-#: js/src/pages/admin/Settings/General/index.tsx:15
+#: js/src/pages/admin/Settings/General/index.tsx:23
 #: js/src/utils/functions/order.tsx:8
 msgid "Processing"
 msgstr "処理中"
@@ -8054,7 +8066,7 @@ msgid "Published date"
 msgstr "公開日"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:140
-#: js/src/pages/admin/Settings/Appearance/index.tsx:74
+#: js/src/pages/admin/Settings/Appearance/index.tsx:71
 msgid "Purchase button text"
 msgstr "購入ボタンのテキスト"
 
@@ -8190,7 +8202,7 @@ msgstr "このチャプターをもう一度見る"
 msgid "Reply"
 msgstr "返信"
 
-#: js/src/pages/admin/Settings/General/index.tsx:54
+#: js/src/pages/admin/Settings/General/index.tsx:58
 msgid "Require comment moderation"
 msgstr "コメントの承認を必須にする"
 
@@ -8280,7 +8292,7 @@ msgstr "セールスケジュール"
 msgid "Sale start date"
 msgstr "セール開始日"
 
-#: js/src/pages/admin/Shortcodes/index.tsx:17
+#: js/src/pages/admin/Shortcodes/index.tsx:20
 msgid "Sales cards"
 msgstr "販売カード"
 
@@ -8520,7 +8532,7 @@ msgstr "個別表示"
 msgid "Set as Cover"
 msgstr "カバーに設定"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:75
+#: js/src/pages/admin/Settings/Appearance/index.tsx:72
 msgid "Set the site-wide default purchase button text shown on course sales pages. Individual courses can override this on their edit page. Leave empty to display the default \"Enroll now\"."
 msgstr "コース販売ページに表示されるサイト全体のデフォルト購入ボタンのテキストを設定します。個別のコースは編集ページでこれを上書きできます。空欄の場合はデフォルトの「今すぐ登録」が表示されます。"
 
@@ -8542,7 +8554,7 @@ msgstr "配送"
 msgid "Shipping info"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:101
+#: js/src/pages/admin/Settings/Appearance/index.tsx:98
 msgid "Shop page"
 msgstr "ショップページ"
 
@@ -8550,6 +8562,7 @@ msgstr "ショップページ"
 msgid "Short Description"
 msgstr "簡易説明"
 
+#: js/src/pages/admin/Shortcodes/index.tsx:29
 #: js/src/resources/index.tsx:81
 msgid "Shortcodes"
 msgstr "ショートコード"
@@ -8662,7 +8675,7 @@ msgstr "視聴時間を表示"
 msgid "Showing %1$s ~ %2$s of %3$s %4$s"
 msgstr "全 %3$s 件中 %1$s ～ %2$s 件を表示"
 
-#: js/src/pages/admin/Settings/General/index.tsx:74
+#: js/src/pages/admin/Settings/General/index.tsx:77
 msgid "Shows the student's name, email, etc. on the video. Set the content in \"Watermark text\" below."
 msgstr "動画に受講生の名前・メールなどを表示します。内容は下の「ウォーターマークテキスト」で設定します。"
 
@@ -8751,7 +8764,7 @@ msgstr "指定時刻"
 msgid "Stacked comparison"
 msgstr "積み上げ比較"
 
-#: js/src/pages/admin/Settings/General/index.tsx:162
+#: js/src/pages/admin/Settings/General/index.tsx:205
 msgid "Stamps the student's name, email, etc. on downloaded PDFs. Set the content in \"Watermark text\" below."
 msgstr "ダウンロードした PDF に受講生の名前・メールなどを刻印します。内容は下の「ウォーターマークテキスト」で設定します。"
 
@@ -8788,11 +8801,11 @@ msgstr "ステータス"
 msgid "Sticky bundles on desktop (>= 810px)"
 msgstr "デスクトップ（>= 810px）でバンドルを固定表示"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:41
+#: js/src/pages/admin/Settings/Appearance/index.tsx:38
 msgid "Sticky elements on mobile"
 msgstr "モバイルで固定表示する要素"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:28
+#: js/src/pages/admin/Settings/Appearance/index.tsx:25
 msgid "Sticky video and tabs on mobile"
 msgstr "モバイルで動画とタブを固定表示"
 
@@ -8921,7 +8934,7 @@ msgstr "サイト内コースに切り替えました"
 msgid "System"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:51
+#: js/src/pages/admin/Settings/Appearance/index.tsx:48
 msgid "Tabs only"
 msgstr "タブのみ"
 
@@ -9127,7 +9140,7 @@ msgstr ""
 msgid "Trigger condition"
 msgstr "トリガー条件"
 
-#: js/src/pages/admin/Settings/General/index.tsx:41
+#: js/src/pages/admin/Settings/General/index.tsx:46
 msgid "Trigger course access when the order reaches this status"
 msgstr "注文がこのステータスに達したときにコースアクセスをトリガーします"
 
@@ -9139,7 +9152,7 @@ msgstr "トリガータイミング"
 msgid "Trigger timing is required"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:282
+#: js/src/pages/admin/Settings/General/index.tsx:183
 msgid "Turn off \"MediaCage Basic DRM\""
 msgstr "「MediaCage Basic DRM」をオフにする"
 
@@ -9175,7 +9188,7 @@ msgstr "未完了"
 msgid "Unit"
 msgstr "単位"
 
-#: js/src/pages/admin/Settings/General/index.tsx:109
+#: js/src/pages/admin/Settings/General/index.tsx:112
 msgid "Unit: seconds. Recommended value is 5-10, too large will impact viewing experience."
 msgstr "単位：秒。推奨値は 5～10 で、大きすぎると視聴体験に影響します。"
 
@@ -9213,6 +9226,14 @@ msgstr "キャンセルされるまで"
 msgid "Update watch time limit"
 msgstr "視聴時間制限を更新"
 
+#: js/src/pages/admin/BunnyMediaLibraryPage/index.tsx:15
+msgid "Upload and manage the course videos stored on Bunny."
+msgstr "Bunny に保存したコース動画をアップロード・管理します。"
+
+#: js/src/pages/admin/MediaLibraryPage/index.tsx:17
+msgid "Upload and manage the images and files used on your site."
+msgstr "サイトで使用する画像やファイルをアップロード・管理します。"
+
 #: js/src/components/chapters/Edit.tsx:162
 msgid "Upload course content"
 msgstr "コースコンテンツをアップロード"
@@ -9229,12 +9250,12 @@ msgstr "CSV ファイルをアップロード（先にデータベースをバ�
 msgid "URL slug"
 msgstr "URL スラッグ"
 
-#: js/src/pages/admin/Settings/General/index.tsx:202
+#: js/src/pages/admin/Settings/General/index.tsx:245
 #. 1: 換行符號 \n，2: HTML 換行標籤 <br />
 msgid "Use %1$s for line breaks, not %2$s"
 msgstr "改行には %2$s ではなく %1$s を使用してください"
 
-#: js/src/pages/admin/Settings/General/index.tsx:123
+#: js/src/pages/admin/Settings/General/index.tsx:126
 msgid "Use <br /> for line breaks"
 msgstr "改行には <br /> を使用してください"
 
@@ -9278,7 +9299,7 @@ msgstr "バリエーション商品"
 msgid "Variable subscription"
 msgstr "バリエーションサブスクリプション"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:50
+#: js/src/pages/admin/Settings/Appearance/index.tsx:47
 msgid "Video and tabs"
 msgstr "動画とタブ"
 
@@ -9286,7 +9307,7 @@ msgstr "動画とタブ"
 msgid "Video deleted"
 msgstr "動画を削除しました"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:52
+#: js/src/pages/admin/Settings/Appearance/index.tsx:49
 msgid "Video only"
 msgstr "動画のみ"
 
@@ -9298,6 +9319,10 @@ msgstr "動画プレーヤー"
 #: js/src/pages/admin/Analytics/Filter/index.tsx:202
 msgid "View bundles"
 msgstr "バンドルを表示"
+
+#: js/src/pages/admin/Analytics/index.tsx:60
+msgid "View course revenue, orders and student trends over time."
+msgstr "コースの売上・注文・受講生数の推移を確認します。"
 
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:151
 #: js/src/pages/admin/Emails/List/JsonHealth/index.tsx:42
@@ -9363,22 +9388,22 @@ msgstr "視聴時間制限"
 msgid "Watch time limit updated successfully"
 msgstr "視聴時間制限を更新しました"
 
-#: js/src/pages/admin/Settings/General/index.tsx:133
-#: js/src/pages/admin/Settings/General/index.tsx:215
+#: js/src/pages/admin/Settings/General/index.tsx:136
+#: js/src/pages/admin/Settings/General/index.tsx:258
 msgid "Watermark color"
 msgstr "ウォーターマーク色"
 
-#: js/src/pages/admin/Settings/General/index.tsx:180
-#: js/src/pages/admin/Settings/General/index.tsx:98
+#: js/src/pages/admin/Settings/General/index.tsx:101
+#: js/src/pages/admin/Settings/General/index.tsx:223
 msgid "Watermark count"
 msgstr "ウォーターマーク数"
 
-#: js/src/pages/admin/Settings/General/index.tsx:118
-#: js/src/pages/admin/Settings/General/index.tsx:191
+#: js/src/pages/admin/Settings/General/index.tsx:121
+#: js/src/pages/admin/Settings/General/index.tsx:234
 msgid "Watermark text"
 msgstr "ウォーターマークテキスト"
 
-#: js/src/pages/admin/Settings/General/index.tsx:108
+#: js/src/pages/admin/Settings/General/index.tsx:111
 msgid "Watermark update interval"
 msgstr "ウォーターマーク更新間隔"
 
@@ -9438,11 +9463,11 @@ msgstr ""
 msgid "When enabled, AI can delete courses, chapters, remove students, and reset learning progress."
 msgstr ""
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:106
+#: js/src/pages/admin/Settings/Appearance/index.tsx:103
 msgid "When enabled, course products will not be displayed on the shop page or archive pages. Use the Power Course shortcode to display course lists."
 msgstr "有効にすると、コース商品はショップページやアーカイブページに表示されません。コース一覧の表示には Power Course のショートコードを使用してください。"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:116
+#: js/src/pages/admin/Settings/Appearance/index.tsx:113
 msgid "When enabled, course products will not be found in search results."
 msgstr "有効にすると、コース商品は検索結果に表示されません。"
 
@@ -9454,7 +9479,7 @@ msgstr "有効にすると、コース紹介が長すぎる場合に、サイド
 msgid "When enabled, students must complete chapters in order. The next chapter will only unlock after the current one is completed."
 msgstr "有効にすると、受講生はチャプターを順番に完了する必要があります。次のチャプターは現在のチャプターを完了した後にのみ解放されます。"
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:29
+#: js/src/pages/admin/Settings/Appearance/index.tsx:26
 msgid "When enabled, the video and tabs will stick to the top on mobile when scrolling down the course sales page. This may cover a fixed header."
 msgstr "有効にすると、コースセールスページをモバイルで下にスクロールしたときに、動画とタブが上部に固定されます。これは固定ヘッダーを覆う場合があります。"
 
@@ -9462,7 +9487,7 @@ msgstr "有効にすると、コースセールスページをモバイルで下
 msgid "When enabled, this course is hidden from the storefront listing but remains accessible via its direct URL. This differs from a draft, which is unpublished and not accessible at all."
 msgstr "有効にすると、このコースはストアフロントの一覧に表示されませんが、直接URLからはアクセスできます。これは未公開でまったくアクセスできない「下書き」とは異なります。"
 
-#: js/src/pages/admin/Settings/General/index.tsx:55
+#: js/src/pages/admin/Settings/General/index.tsx:59
 msgid "When enabled, whether comments and reviews need approval follows WordPress Settings > Discussion (manual approval, previously approved author, link count and moderation keywords). When disabled, comments are published immediately, but comments matching the disallowed keys still go to spam or trash."
 msgstr "有効にすると、コメントとレビューの承認要否は WordPress の「設定 → ディスカッション」（手動承認、承認済みコメントの有無、リンク数、承認待ちキーワード）に従います。無効にすると、コメントはすぐに公開されますが、禁止キーワードに一致するコメントはスパムまたはゴミ箱に入ります。"
 

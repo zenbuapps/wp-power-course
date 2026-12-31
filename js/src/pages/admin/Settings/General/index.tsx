@@ -1,12 +1,20 @@
 import { createInterpolateElement } from '@wordpress/element'
 import { __, sprintf } from '@wordpress/i18n'
-import { Form, Input, InputNumber, ColorPicker, Alert, Select } from 'antd'
+import {
+	Card,
+	Form,
+	Input,
+	InputNumber,
+	ColorPicker,
+	Alert,
+	Select,
+} from 'antd'
 import { useWoocommerce } from 'antd-toolkit/wp'
 import { memo } from 'react'
 
 import cantPlayVideo from '@/assets/images/cant_play.jpg'
 import { FiSwitch } from '@/components/formItem'
-import { Heading, SimpleImage } from '@/components/general'
+import { SimpleImage } from '@/components/general'
 
 const { Item } = Form
 
@@ -31,11 +39,8 @@ const General = () => {
 	)
 
 	return (
-		<div className="flex flex-col md:flex-row gap-8">
-			<div className="w-full max-w-[400px]">
-				<Heading className="mt-8">
-					{__('Course access trigger', 'power-course')}
-				</Heading>
+		<div className="flex flex-col gap-6 max-w-[960px]">
+			<Card title={__('Course access trigger', 'power-course')}>
 				<Item
 					name={['course_access_trigger']}
 					label={__(
@@ -45,9 +50,8 @@ const General = () => {
 				>
 					<Select options={paid_statuses} />
 				</Item>
-				<Heading className="mt-8">
-					{__('Comments and reviews', 'power-course')}
-				</Heading>
+			</Card>
+			<Card title={__('Comments and reviews', 'power-course')}>
 				<FiSwitch
 					formItemProps={{
 						name: ['comment_moderation'],
@@ -59,9 +63,8 @@ const General = () => {
 						initialValue: 'yes',
 					}}
 				/>
-				<Heading className="mt-8">
-					{__('Classroom video watermark settings', 'power-course')}
-				</Heading>
+			</Card>
+			<Card title={__('Classroom video watermark settings', 'power-course')}>
 				<Alert
 					className="mb-4"
 					message={__(
@@ -146,10 +149,50 @@ const General = () => {
 						]}
 					/>
 				</Item>
-
-				<Heading className="mt-8">
-					{__('Course material PDF watermark settings', 'power-course')}
-				</Heading>
+			</Card>
+			<Card title={__("Can't see the video watermark?", 'power-course')}>
+				<p>
+					{__(
+						'DRM on a Bunny video library blocks the watermark. Turn it off:',
+						'power-course'
+					)}
+				</p>
+				<ol className="pl-4 my-2">
+					<li>
+						{createInterpolateElement(
+							__('Log in to <a>dash.bunny.net</a>', 'power-course'),
+							{
+								// 連結文字由 createInterpolateElement 從翻譯字串填入
+								a: (
+									// eslint-disable-next-line jsx-a11y/anchor-has-content
+									<a
+										href="https://dash.bunny.net"
+										target="_blank"
+										rel="noopener noreferrer"
+									/>
+								),
+							}
+						)}
+					</li>
+					<li>
+						{__(
+							'Click "Stream" > your video library > "Security" > "DRM"',
+							'power-course'
+						)}
+					</li>
+					<li>{__('Turn off "MediaCage Basic DRM"', 'power-course')}</li>
+				</ol>
+				<p className="text-gray-500 text-xs">
+					{__(
+						'※ Do this for every library with course videos. Menu names may differ; follow the Bunny dashboard.',
+						'power-course'
+					)}
+				</p>
+				<SimpleImage src={cantPlayVideo} ratio="aspect-[2.1]" />
+			</Card>
+			<Card
+				title={__('Course material PDF watermark settings', 'power-course')}
+			>
 				<Alert
 					className="mb-4"
 					message={__(
@@ -228,10 +271,13 @@ const General = () => {
 						]}
 					/>
 				</Item>
-
-				<Heading className="mt-8">
-					{__('Extend course sales page permalink settings', 'power-course')}
-				</Heading>
+			</Card>
+			<Card
+				title={__(
+					'Extend course sales page permalink settings',
+					'power-course'
+				)}
+			>
 				<Item
 					name={['course_permalink_structure']}
 					label={__(
@@ -245,50 +291,7 @@ const General = () => {
 				>
 					<Input placeholder={__('e.g., courses', 'power-course')} allowClear />
 				</Item>
-			</div>
-			<div className="flex-1 h-auto md:h-[calc(100%-5.375rem)] md:overflow-y-auto">
-				<Heading className="mt-8">
-					{__("Can't see the video watermark?", 'power-course')}
-				</Heading>
-				<p>
-					{__(
-						'DRM on a Bunny video library blocks the watermark. Turn it off:',
-						'power-course'
-					)}
-				</p>
-				<ol className="pl-4 my-2">
-					<li>
-						{createInterpolateElement(
-							__('Log in to <a>dash.bunny.net</a>', 'power-course'),
-							{
-								// 連結文字由 createInterpolateElement 從翻譯字串填入
-								a: (
-									// eslint-disable-next-line jsx-a11y/anchor-has-content
-									<a
-										href="https://dash.bunny.net"
-										target="_blank"
-										rel="noopener noreferrer"
-									/>
-								),
-							}
-						)}
-					</li>
-					<li>
-						{__(
-							'Click "Stream" > your video library > "Security" > "DRM"',
-							'power-course'
-						)}
-					</li>
-					<li>{__('Turn off "MediaCage Basic DRM"', 'power-course')}</li>
-				</ol>
-				<p className="text-gray-500 text-xs">
-					{__(
-						'※ Do this for every library with course videos. Menu names may differ; follow the Bunny dashboard.',
-						'power-course'
-					)}
-				</p>
-				<SimpleImage src={cantPlayVideo} ratio="aspect-[2.1]" />
-			</div>
+			</Card>
 		</div>
 	)
 }

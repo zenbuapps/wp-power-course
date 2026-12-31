@@ -8,7 +8,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"POT-Creation-Date: 2026-12-30T06:30:17.087Z\n"
+"POT-Creation-Date: 2026-12-31T04:26:29.578Z\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: J7 <j7.dev.gg@gmail.com>\n"
 "Language-Team: J7 <j7.dev.gg@gmail.com>\n"
@@ -4190,7 +4190,7 @@ msgstr ""
 
 #: inc/classes/Utils/Course.php:53
 #: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:150
-#: js/src/pages/admin/Settings/Appearance/index.tsx:84
+#: js/src/pages/admin/Settings/Appearance/index.tsx:81
 msgid "Enroll now"
 msgstr ""
 
@@ -4737,7 +4737,7 @@ msgid "Go to next chapter"
 msgstr ""
 
 #: inc/templates/pages/classroom/header.php:123
-#: js/src/pages/admin/Settings/General/index.tsx:14
+#: js/src/pages/admin/Settings/General/index.tsx:22
 #: js/src/utils/functions/actionScheduler.tsx:12
 #: js/src/utils/functions/order.tsx:33
 msgid "Completed"
@@ -5065,7 +5065,7 @@ msgid ""
 "undone. Test with 2–3 rows first."
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:285
+#: js/src/pages/admin/Settings/General/index.tsx:186
 msgid ""
 "※ Do this for every library with course videos. Menu names may differ; "
 "follow the Bunny dashboard."
@@ -5325,6 +5325,7 @@ msgstr ""
 msgid "An error occurred. Please try again later"
 msgstr ""
 
+#: js/src/pages/admin/Analytics/index.tsx:59
 #: js/src/pages/admin/Courses/Edit/index.tsx:262
 #: js/src/resources/index.tsx:97
 msgid "Analytics"
@@ -5454,14 +5455,14 @@ msgstr ""
 msgid "Available variables"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:194
+#: js/src/pages/admin/Settings/General/index.tsx:237
 #. %s: 換行符號 \n
 msgid ""
 "Available variables: {display_name} {email} {ip} {username} {post_title}. "
 "Also supports %s for line breaks."
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:119
+#: js/src/pages/admin/Settings/General/index.tsx:122
 msgid ""
 "Available variables: {display_name} {email} {ip} {username} {post_title}. "
 "Also supports <br /> for line breaks."
@@ -5627,6 +5628,7 @@ msgstr ""
 msgid "Bundles are saved separately. Remember to save after editing"
 msgstr ""
 
+#: js/src/pages/admin/BunnyMediaLibraryPage/index.tsx:14
 #: js/src/resources/index.tsx:122
 msgid "Bunny media library"
 msgstr ""
@@ -5647,7 +5649,7 @@ msgstr ""
 msgid "By week"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:251
+#: js/src/pages/admin/Settings/General/index.tsx:153
 msgid "Can't see the video watermark?"
 msgstr ""
 
@@ -5740,7 +5742,11 @@ msgid ""
 "email when done. <a>Check progress</a>"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:42
+#: js/src/pages/admin/Products/index.tsx:13
+msgid "Choose which courses customers can access after buying each product."
+msgstr ""
+
+#: js/src/pages/admin/Settings/Appearance/index.tsx:39
 msgid ""
 "Choose which elements stick to the top on mobile. Sticking only the tabs "
 "leaves more vertical space for the content."
@@ -5758,11 +5764,11 @@ msgstr ""
 msgid "Classroom Settings"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:63
+#: js/src/pages/admin/Settings/General/index.tsx:67
 msgid "Classroom video watermark settings"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:86
+#: js/src/pages/admin/Settings/General/index.tsx:89
 msgid "Classroom videos only, not sales page videos"
 msgstr ""
 
@@ -5780,7 +5786,7 @@ msgstr ""
 msgid "Clear selection"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:277
+#: js/src/pages/admin/Settings/General/index.tsx:178
 msgid "Click \"Stream\" > your video library > \"Security\" > \"DRM\""
 msgstr ""
 
@@ -5809,7 +5815,7 @@ msgstr ""
 msgid "Comment hidden"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:49
+#: js/src/pages/admin/Settings/General/index.tsx:54
 msgid "Comments and reviews"
 msgstr ""
 
@@ -5919,6 +5925,10 @@ msgstr ""
 msgid "Copied to clipboard"
 msgstr ""
 
+#: js/src/pages/admin/Shortcodes/index.tsx:30
+msgid "Copy a shortcode to show courses or sales cards on any page."
+msgstr ""
+
 #: js/src/pages/admin/Settings/Ai/Tokens/PlaintextTokenModal.tsx:106
 #: js/src/pages/admin/Settings/Ai/Tokens/PlaintextTokenModal.tsx:54
 msgid "Copy failed, please select the text manually"
@@ -5946,6 +5956,7 @@ msgstr ""
 msgid "Coupon count"
 msgstr ""
 
+#: js/src/pages/admin/Products/index.tsx:12
 #: js/src/resources/index.tsx:63
 msgid "Course access binding"
 msgstr ""
@@ -5954,7 +5965,7 @@ msgstr ""
 msgid "Course Access Binding"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:37
+#: js/src/pages/admin/Settings/General/index.tsx:43
 msgid "Course access trigger"
 msgstr ""
 
@@ -6002,7 +6013,7 @@ msgstr ""
 msgid "Course list"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:151
+#: js/src/pages/admin/Settings/General/index.tsx:194
 msgid "Course material PDF watermark settings"
 msgstr ""
 
@@ -6026,7 +6037,7 @@ msgstr ""
 msgid "Course Publishing"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:23
+#: js/src/pages/admin/Settings/Appearance/index.tsx:21
 msgid "Course sales page"
 msgstr ""
 
@@ -6163,8 +6174,8 @@ msgstr ""
 msgid "day"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:140
-#: js/src/pages/admin/Settings/General/index.tsx:222
+#: js/src/pages/admin/Settings/General/index.tsx:143
+#: js/src/pages/admin/Settings/General/index.tsx:265
 msgid "Default"
 msgstr ""
 
@@ -6287,7 +6298,7 @@ msgstr ""
 msgid "Draft"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:254
+#: js/src/pages/admin/Settings/General/index.tsx:155
 msgid "DRM on a Bunny video library blocks the watermark. Turn it off:"
 msgstr ""
 
@@ -6324,7 +6335,7 @@ msgstr ""
 msgid "e.g. Claude Code — my laptop"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:246
+#: js/src/pages/admin/Settings/General/index.tsx:292
 msgid "e.g., courses"
 msgstr ""
 
@@ -6459,8 +6470,8 @@ msgstr ""
 msgid "Enrolled students only"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:181
-#: js/src/pages/admin/Settings/General/index.tsx:99
+#: js/src/pages/admin/Settings/General/index.tsx:102
+#: js/src/pages/admin/Settings/General/index.tsx:224
 msgid ""
 "Enter 0 to disable watermark. Recommended count is 3-10, too many will "
 "impact viewing experience."
@@ -6577,11 +6588,11 @@ msgstr ""
 msgid "Export students CSV"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:233
+#: js/src/pages/admin/Settings/General/index.tsx:276
 msgid "Extend course sales page permalink settings"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:237
+#: js/src/pages/admin/Settings/General/index.tsx:283
 msgid "Extend the permalink structure of the course sales page"
 msgstr ""
 
@@ -6907,13 +6918,13 @@ msgstr ""
 msgid "Follows subscription #123; stops when it ends"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:241
+#: js/src/pages/admin/Settings/General/index.tsx:287
 msgid ""
 "For example, if you enter 'courses', users visiting courses/{slug} can also "
 "see the course sales page."
 msgstr ""
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:63
+#: js/src/pages/admin/Settings/Appearance/index.tsx:60
 msgid ""
 "For example, if your header height is 64px, enter 64. On mobile, the video "
 "and tabs will stick to the top with an offset of 64px."
@@ -6969,7 +6980,7 @@ msgstr ""
 msgid "Fuzzy search"
 msgstr ""
 
-#: js/src/pages/admin/Shortcodes/index.tsx:12
+#: js/src/pages/admin/Shortcodes/index.tsx:15
 msgid "General"
 msgstr ""
 
@@ -7065,11 +7076,11 @@ msgstr ""
 msgid "Hide"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:115
+#: js/src/pages/admin/Settings/Appearance/index.tsx:112
 msgid "Hide course products in search results"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:105
+#: js/src/pages/admin/Settings/Appearance/index.tsx:102
 msgid "Hide course products on shop page"
 msgstr ""
 
@@ -7081,7 +7092,7 @@ msgstr ""
 msgid "Hide from catalog"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:92
+#: js/src/pages/admin/Settings/Appearance/index.tsx:89
 msgid "Hide My Courses menu in My Account"
 msgstr ""
 
@@ -7421,7 +7432,7 @@ msgstr ""
 msgid "Loading..."
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:262
+#: js/src/pages/admin/Settings/General/index.tsx:163
 msgid "Log in to <a>dash.bunny.net</a>"
 msgstr ""
 
@@ -7500,6 +7511,7 @@ msgstr ""
 msgid "Media file saved"
 msgstr ""
 
+#: js/src/pages/admin/MediaLibraryPage/index.tsx:16
 #: js/src/resources/index.tsx:114
 msgid "Media library"
 msgstr ""
@@ -7582,7 +7594,7 @@ msgstr ""
 msgid "Move up"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:80
+#: js/src/pages/admin/Settings/General/index.tsx:83
 msgid "Moves around regularly, so it is hard to crop out"
 msgstr ""
 
@@ -7610,7 +7622,7 @@ msgstr ""
 msgid "Multiple selection, searchable by keyword"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:88
+#: js/src/pages/admin/Settings/Appearance/index.tsx:85
 msgid "My Account"
 msgstr ""
 
@@ -7757,7 +7769,7 @@ msgstr ""
 msgid "Not graded yet"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:93
+#: js/src/pages/admin/Settings/Appearance/index.tsx:90
 msgid ""
 "Not ready to publish your course site? You can hide the My Courses menu in "
 "My Account."
@@ -7807,7 +7819,7 @@ msgstr ""
 msgid "Off"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:62
+#: js/src/pages/admin/Settings/Appearance/index.tsx:59
 msgid "Offset distance"
 msgstr ""
 
@@ -7836,7 +7848,7 @@ msgstr ""
 msgid "Only include specific courses"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:168
+#: js/src/pages/admin/Settings/General/index.tsx:211
 msgid "Only PDFs uploaded inside the classroom will show the watermark"
 msgstr ""
 
@@ -8138,11 +8150,11 @@ msgstr ""
 msgid "Postcode"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:155
+#: js/src/pages/admin/Settings/General/index.tsx:198
 msgid "Prevent your course materials from being leaked"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:67
+#: js/src/pages/admin/Settings/General/index.tsx:70
 msgid "Prevent your hard-recorded videos from being pirated"
 msgstr ""
 
@@ -8165,7 +8177,7 @@ msgstr ""
 msgid "Private"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:15
+#: js/src/pages/admin/Settings/General/index.tsx:23
 #: js/src/utils/functions/order.tsx:8
 msgid "Processing"
 msgstr ""
@@ -8288,7 +8300,7 @@ msgid "Published date"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CoursePrice/index.tsx:140
-#: js/src/pages/admin/Settings/Appearance/index.tsx:74
+#: js/src/pages/admin/Settings/Appearance/index.tsx:71
 msgid "Purchase button text"
 msgstr ""
 
@@ -8426,7 +8438,7 @@ msgstr ""
 msgid "Reply"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:54
+#: js/src/pages/admin/Settings/General/index.tsx:58
 msgid "Require comment moderation"
 msgstr ""
 
@@ -8520,7 +8532,7 @@ msgstr ""
 msgid "Sale start date"
 msgstr ""
 
-#: js/src/pages/admin/Shortcodes/index.tsx:17
+#: js/src/pages/admin/Shortcodes/index.tsx:20
 msgid "Sales cards"
 msgstr ""
 
@@ -8760,7 +8772,7 @@ msgstr ""
 msgid "Set as Cover"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:75
+#: js/src/pages/admin/Settings/Appearance/index.tsx:72
 msgid ""
 "Set the site-wide default purchase button text shown on course sales pages. "
 "Individual courses can override this on their edit page. Leave empty to "
@@ -8785,7 +8797,7 @@ msgstr ""
 msgid "Shipping info"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:101
+#: js/src/pages/admin/Settings/Appearance/index.tsx:98
 msgid "Shop page"
 msgstr ""
 
@@ -8793,6 +8805,7 @@ msgstr ""
 msgid "Short Description"
 msgstr ""
 
+#: js/src/pages/admin/Shortcodes/index.tsx:29
 #: js/src/resources/index.tsx:81
 msgid "Shortcodes"
 msgstr ""
@@ -8905,7 +8918,7 @@ msgstr ""
 msgid "Showing %1$s ~ %2$s of %3$s %4$s"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:74
+#: js/src/pages/admin/Settings/General/index.tsx:77
 msgid ""
 "Shows the student's name, email, etc. on the video. Set the content in "
 "\"Watermark text\" below."
@@ -8996,7 +9009,7 @@ msgstr ""
 msgid "Stacked comparison"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:162
+#: js/src/pages/admin/Settings/General/index.tsx:205
 msgid ""
 "Stamps the student's name, email, etc. on downloaded PDFs. Set the content "
 "in \"Watermark text\" below."
@@ -9035,11 +9048,11 @@ msgstr ""
 msgid "Sticky bundles on desktop (>= 810px)"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:41
+#: js/src/pages/admin/Settings/Appearance/index.tsx:38
 msgid "Sticky elements on mobile"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:28
+#: js/src/pages/admin/Settings/Appearance/index.tsx:25
 msgid "Sticky video and tabs on mobile"
 msgstr ""
 
@@ -9168,7 +9181,7 @@ msgstr ""
 msgid "System"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:51
+#: js/src/pages/admin/Settings/Appearance/index.tsx:48
 msgid "Tabs only"
 msgstr ""
 
@@ -9406,7 +9419,7 @@ msgstr ""
 msgid "Trigger condition"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:41
+#: js/src/pages/admin/Settings/General/index.tsx:46
 msgid "Trigger course access when the order reaches this status"
 msgstr ""
 
@@ -9418,7 +9431,7 @@ msgstr ""
 msgid "Trigger timing is required"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:282
+#: js/src/pages/admin/Settings/General/index.tsx:183
 msgid "Turn off \"MediaCage Basic DRM\""
 msgstr ""
 
@@ -9456,7 +9469,7 @@ msgstr ""
 msgid "Unit"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:109
+#: js/src/pages/admin/Settings/General/index.tsx:112
 msgid ""
 "Unit: seconds. Recommended value is 5-10, too large will impact viewing "
 "experience."
@@ -9496,6 +9509,14 @@ msgstr ""
 msgid "Update watch time limit"
 msgstr ""
 
+#: js/src/pages/admin/BunnyMediaLibraryPage/index.tsx:15
+msgid "Upload and manage the course videos stored on Bunny."
+msgstr ""
+
+#: js/src/pages/admin/MediaLibraryPage/index.tsx:17
+msgid "Upload and manage the images and files used on your site."
+msgstr ""
+
 #: js/src/components/chapters/Edit.tsx:162
 msgid "Upload course content"
 msgstr ""
@@ -9512,12 +9533,12 @@ msgstr ""
 msgid "URL slug"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:202
+#: js/src/pages/admin/Settings/General/index.tsx:245
 #. 1: 換行符號 \n，2: HTML 換行標籤 <br />
 msgid "Use %1$s for line breaks, not %2$s"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:123
+#: js/src/pages/admin/Settings/General/index.tsx:126
 msgid "Use <br /> for line breaks"
 msgstr ""
 
@@ -9563,7 +9584,7 @@ msgstr ""
 msgid "Variable subscription"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:50
+#: js/src/pages/admin/Settings/Appearance/index.tsx:47
 msgid "Video and tabs"
 msgstr ""
 
@@ -9571,7 +9592,7 @@ msgstr ""
 msgid "Video deleted"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:52
+#: js/src/pages/admin/Settings/Appearance/index.tsx:49
 msgid "Video only"
 msgstr ""
 
@@ -9582,6 +9603,10 @@ msgstr ""
 
 #: js/src/pages/admin/Analytics/Filter/index.tsx:202
 msgid "View bundles"
+msgstr ""
+
+#: js/src/pages/admin/Analytics/index.tsx:60
+msgid "View course revenue, orders and student trends over time."
 msgstr ""
 
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:151
@@ -9648,22 +9673,22 @@ msgstr ""
 msgid "Watch time limit updated successfully"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:133
-#: js/src/pages/admin/Settings/General/index.tsx:215
+#: js/src/pages/admin/Settings/General/index.tsx:136
+#: js/src/pages/admin/Settings/General/index.tsx:258
 msgid "Watermark color"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:180
-#: js/src/pages/admin/Settings/General/index.tsx:98
+#: js/src/pages/admin/Settings/General/index.tsx:101
+#: js/src/pages/admin/Settings/General/index.tsx:223
 msgid "Watermark count"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:118
-#: js/src/pages/admin/Settings/General/index.tsx:191
+#: js/src/pages/admin/Settings/General/index.tsx:121
+#: js/src/pages/admin/Settings/General/index.tsx:234
 msgid "Watermark text"
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:108
+#: js/src/pages/admin/Settings/General/index.tsx:111
 msgid "Watermark update interval"
 msgstr ""
 
@@ -9737,13 +9762,13 @@ msgid ""
 "learning progress."
 msgstr ""
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:106
+#: js/src/pages/admin/Settings/Appearance/index.tsx:103
 msgid ""
 "When enabled, course products will not be displayed on the shop page or "
 "archive pages. Use the Power Course shortcode to display course lists."
 msgstr ""
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:116
+#: js/src/pages/admin/Settings/Appearance/index.tsx:113
 msgid "When enabled, course products will not be found in search results."
 msgstr ""
 
@@ -9759,7 +9784,7 @@ msgid ""
 "will only unlock after the current one is completed."
 msgstr ""
 
-#: js/src/pages/admin/Settings/Appearance/index.tsx:29
+#: js/src/pages/admin/Settings/Appearance/index.tsx:26
 msgid ""
 "When enabled, the video and tabs will stick to the top on mobile when "
 "scrolling down the course sales page. This may cover a fixed header."
@@ -9772,7 +9797,7 @@ msgid ""
 "unpublished and not accessible at all."
 msgstr ""
 
-#: js/src/pages/admin/Settings/General/index.tsx:55
+#: js/src/pages/admin/Settings/General/index.tsx:59
 msgid ""
 "When enabled, whether comments and reviews need approval follows WordPress "
 "Settings > Discussion (manual approval, previously approved author, link "

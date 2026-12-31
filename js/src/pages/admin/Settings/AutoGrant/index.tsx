@@ -199,7 +199,7 @@ const AutoGrantRow = ({ field, onRemove }: TAutoGrantRowProps) => {
 
 const AutoGrant = () => {
 	return (
-		<div className="w-full max-w-[400px]">
+		<div className="w-full max-w-[960px]">
 			<Alert
 				className="mb-4"
 				message={__(

@@ -1,6 +1,9 @@
+import { List } from '@refinedev/antd'
+import { __ } from '@wordpress/i18n'
 import { Skeleton } from 'antd'
 import { memo, useState, useEffect } from 'react'
 
+import { PageTitle } from '@/components/general'
 import Filter from '@/pages/admin/Analytics/Filter'
 import { RevenueContext } from '@/pages/admin/Analytics/hooks'
 import useRevenue, {
@@ -10,7 +13,7 @@ import { EViewType } from '@/pages/admin/Analytics/types'
 import AreaView from '@/pages/admin/Analytics/ViewType/AreaView'
 import DefaultView from '@/pages/admin/Analytics/ViewType/DefaultView'
 
-const AnalyticsComponent = (props: TUseRevenueParams) => {
+const AnalyticsContent = (props: TUseRevenueParams) => {
 	const [viewType, setViewType] = useState(EViewType.DEFAULT)
 	const revenueData = useRevenue(props)
 	const [show, setShow] = useState(false)
@@ -42,6 +45,28 @@ const AnalyticsComponent = (props: TUseRevenueParams) => {
 				{'area' === viewType && <AreaView />}
 			</div>
 		</RevenueContext.Provider>
+	)
+}
+
+/** 分析頁有頁首；放在課程編輯頁的「分析」頁籤時（context="detail"）只顯示內容（Issue #489） */
+const AnalyticsComponent = (props: TUseRevenueParams) => {
+	if ('detail' === props.context) return <AnalyticsContent {...props} />
+
+	return (
+		<List
+			title={
+				<PageTitle
+					title={__('Analytics', 'power-course')}
+					description={__(
+						'View course revenue, orders and student trends over time.',
+						'power-course'
+					)}
+				/>
+			}
+			headerButtons={() => null}
+		>
+			<AnalyticsContent {...props} />
+		</List>
 	)
 }
 
