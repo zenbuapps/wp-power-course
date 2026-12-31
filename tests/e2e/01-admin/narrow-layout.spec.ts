@@ -204,8 +204,8 @@ test.describe('後台窄螢幕版面', () => {
 		expect(visibleRight - title.x).toBeGreaterThanOrEqual(120)
 
 		for (const [name, buttons] of [
-			[ANNOUNCEMENT, [/編\s*輯|Edit/, /刪\s*除|Delete/]],
-			[TRASHED, [/還\s*原|Restore/, /永久刪除|Delete permanently/]],
+			[ANNOUNCEMENT, [/編\s*輯|Edit/, /更多操作|More actions/]],
+			[TRASHED, [/還\s*原|Restore/, /更多操作|More actions/]],
 		] as const) {
 			const row = pane.locator('tbody tr', { hasText: name })
 			for (const button of buttons) {

@@ -1,4 +1,4 @@
-import { useNavigation } from '@refinedev/core'
+import { useLink, useNavigation } from '@refinedev/core'
 import { __, sprintf } from '@wordpress/i18n'
 import { TableProps, Tag } from 'antd'
 import { NameId } from 'antd-toolkit'
@@ -23,7 +23,8 @@ type TUseColumnsParams = {
 const useColumns = ({
 	onDelete,
 }: TUseColumnsParams): TableProps<TAccessPassRecord>['columns'] => {
-	const { edit } = useNavigation()
+	const Link = useLink()
+	const { editUrl } = useNavigation()
 	const { getScopeLabel, getLimitLabel, getStatusLabel } = useLabels()
 
 	const columns: TableProps<TAccessPassRecord>['columns'] = [
@@ -31,12 +32,13 @@ const useColumns = ({
 			title: __('Access pass name', 'power-course'),
 			dataIndex: 'name',
 			render: (name: string, record) => (
-				<span
-					className="cursor-pointer"
-					onClick={() => edit('access-passes', record.id)}
+				// 真正的連結：可用鍵盤選取、可在新分頁開啟（#493）
+				<Link
+					to={editUrl('access-passes', record.id)}
+					className="text-primary hover:text-primary/70"
 				>
 					<NameId name={name} id={String(record.id)} />
-				</span>
+				</Link>
 			),
 		},
 		{

@@ -1,4 +1,5 @@
 import { PlusOutlined } from '@ant-design/icons'
+import { useWindowSize } from '@uidotdev/usehooks'
 import { __ } from '@wordpress/i18n'
 import { Button, Empty, Table, Typography } from 'antd'
 import type { ColumnsType } from 'antd/es/table'
@@ -11,10 +12,14 @@ import { useMcpTokens } from '../hooks/useMcpTokens'
 
 import { CreateTokenModal } from './CreateTokenModal'
 import { PlaintextTokenModal } from './PlaintextTokenModal'
-import { RevealTokenButton } from './RevealTokenButton'
-import { RevokeTokenButton } from './RevokeTokenButton'
+import { TokenRowActions } from './TokenRowActions'
 
 const { Text } = Typography
+
+/** 低於此寬度操作欄只顯示圖示（與 RowActions 相同） */
+const ICON_ONLY_BELOW = 1280
+/** 表格最小寬度：名稱 200 加上其餘固定寬度的欄位，容器放不下時只在表格內橫向捲動（#463） */
+const TABLE_MIN_WIDTH = 200 + 160 + 160 + 140 + 160
 
 const formatDateTime = (iso: string | null): string => {
 	if (!iso) {
@@ -40,6 +45,8 @@ const formatDate = (iso: string | null): string => {
  */
 const TokensListComponent = () => {
 	const { tokens, isLoading } = useMcpTokens()
+	const { width } = useWindowSize()
+	const isNarrow = !!width && width < ICON_ONLY_BELOW
 
 	const [createOpen, setCreateOpen] = useState(false)
 	const [plaintextToken, setPlaintextToken] = useState<string | null>(null)
@@ -116,20 +123,16 @@ const TokensListComponent = () => {
 			{
 				title: __('Actions', 'power-course'),
 				key: 'actions',
-				width: 160,
-				align: 'right',
+				// 窄螢幕只有圖示、欄位較窄，固定在右側不會蓋住名稱，不用捲動就點得到（#463）
+				width: isNarrow ? 96 : 160,
+				fixed: isNarrow ? 'right' : undefined,
+				align: 'center',
 				render: (_value, record) => (
-					<div className="flex items-center justify-end gap-1">
-						<RevealTokenButton
-							tokenId={record.id}
-							onRevealed={handleRevealed}
-						/>
-						<RevokeTokenButton tokenId={record.id} tokenName={record.name} />
-					</div>
+					<TokenRowActions record={record} onRevealed={handleRevealed} />
 				),
 			},
 		],
-		[handleRevealed]
+		[handleRevealed, isNarrow]
 	)
 
 	return (
@@ -149,6 +152,7 @@ const TokensListComponent = () => {
 				dataSource={tokens}
 				loading={isLoading}
 				pagination={false}
+				scroll={{ x: TABLE_MIN_WIDTH }}
 				locale={{
 					emptyText: (
 						<Empty

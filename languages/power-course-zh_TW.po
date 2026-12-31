@@ -381,7 +381,7 @@ msgstr "id 為必填，且必須為正整數。"
 
 #: inc/classes/Api/Mcp/Tools/Announcement/AnnouncementDeleteTool.php:139
 #: inc/classes/Resources/Announcement/Core/Api.php:185
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:105
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:98
 #: js/src/utils/notificationMessages.ts:71
 msgid "Failed to delete announcement"
 msgstr "刪除公告失敗"
@@ -2648,7 +2648,7 @@ msgstr "修復信件內容失敗。"
 
 #: inc/classes/PowerEmail/Resources/Email/Replace/AccessPass.php:48
 #: js/src/pages/admin/AccessPasses/components/AccessPassFormFields/index.tsx:26
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:31
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:32
 msgid "Access pass name"
 msgstr "通行證名稱"
 
@@ -2936,12 +2936,12 @@ msgid "Announcements deleted"
 msgstr "公告已刪除"
 
 #: inc/classes/Resources/Announcement/Core/Api.php:240
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:130
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:123
 msgid "Failed to restore announcement"
 msgstr "還原公告失敗"
 
 #: inc/classes/Resources/Announcement/Core/Api.php:246
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:136
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:129
 msgid "Announcement restored"
 msgstr "公告已還原"
 
@@ -3311,7 +3311,7 @@ msgstr "新增項目"
 #: inc/classes/Resources/Chapter/Core/CPT.php:30
 #: js/src/components/product/ProductAction/index.tsx:43
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:47
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:200
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:67
 #: js/src/pages/admin/Emails/Edit/index.tsx:99
 #: js/src/pages/admin/Emails/List/Table/EmailRowActions.tsx:29
 #: js/src/utils/i18nProvider.ts:19
@@ -3324,7 +3324,7 @@ msgstr "新增"
 
 #: inc/classes/Resources/Chapter/Core/CPT.php:32
 #: inc/classes/Resources/Chapter/Core/CPT.php:33
-#: js/src/pages/admin/Settings/Ai/Tokens/RevealTokenButton.tsx:39
+#: js/src/pages/admin/Settings/Ai/Tokens/TokenRowActions.tsx:52
 #: js/src/utils/i18nProvider.ts:20
 msgid "View"
 msgstr "檢視"
@@ -4457,7 +4457,7 @@ msgid "Expand content"
 msgstr "展開內容"
 
 #: inc/templates/components/typography/title/index.php:8
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:160
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:153
 msgid "Title"
 msgstr "標題"
 
@@ -4522,12 +4522,12 @@ msgstr "您仍要購買嗎？"
 #: js/src/pages/admin/Assignments/components/ExportButtons.tsx:61
 #: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/ConfirmModal.tsx:42
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:218
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:219
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:231
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:37
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:49
 #: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:48
 #: js/src/pages/admin/Emails/List/JsonHealth/Item/index.tsx:81
 #: js/src/pages/admin/Settings/Ai/Tokens/CreateTokenModal.tsx:66
-#: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:42
+#: js/src/pages/admin/Settings/Ai/Tokens/TokenRowActions.tsx:41
 #: js/src/pages/admin/Teachers/Edit/index.tsx:116
 msgid "Cancel"
 msgstr "取消"
@@ -4820,7 +4820,7 @@ msgstr "%1$s 時 %2$s 分 %3$s 秒"
 msgid "%1$s total: %2$s %3$s"
 msgstr "%1$s年共 %2$s %3$s"
 
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:69
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:71
 #. %d: 課程數量
 msgid "%d course(s)"
 msgstr "%d 門課程"
@@ -4849,7 +4849,7 @@ msgid "%d selected"
 msgid_plural "%d selected"
 msgstr[0] "已選 %d 筆"
 
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:55
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:57
 #. %d: 分類 / 標籤數量
 msgid "%d term(s)"
 msgstr "%d 個分類 / 標籤"
@@ -4958,18 +4958,18 @@ msgstr "課程通行證已儲存"
 
 #: js/src/pages/admin/AccessPasses/components/AccessPassFormFields/index.tsx:52
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:115
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:80
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:82
 #: js/src/pages/admin/AccessPasses/List/index.tsx:106
 #: js/src/pages/admin/Settings/AutoGrant/index.tsx:104
 msgid "Access period"
 msgstr "存取期間"
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:274
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:111
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:190
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:113
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:183
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:166
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:70
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:117
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:124
 msgid "Actions"
 msgstr "操作"
 
@@ -5004,7 +5004,7 @@ msgid "Add access pass"
 msgstr "新增通行證"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:209
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:270
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:224
 msgid "Add announcement"
 msgstr "新增公告"
 
@@ -5054,7 +5054,7 @@ msgstr "新增評論"
 msgid "Add students to this course"
 msgstr "加入學員到本課程"
 
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:143
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:146
 msgid "Add token"
 msgstr "新增 Token"
 
@@ -5168,11 +5168,11 @@ msgstr "分析"
 msgid "Announcement content"
 msgstr "公告內容"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:114
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:107
 msgid "Announcement moved to trash"
 msgstr "公告已移至垃圾桶"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:113
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:106
 msgid "Announcement permanently deleted"
 msgstr "公告已永久刪除"
 
@@ -5242,7 +5242,7 @@ msgstr "作業已儲存"
 msgid "Assignment submitted"
 msgstr "作業已繳交"
 
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:104
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:106
 msgid "Attached products"
 msgstr "已掛載商品數"
 
@@ -5666,8 +5666,7 @@ msgid "Confirm close"
 msgstr "確認關閉"
 
 #: js/src/pages/admin/AccessPasses/components/DeletePassModal/index.tsx:78
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:218
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:230
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:48
 msgid "Confirm delete"
 msgstr "確認刪除"
 
@@ -5693,7 +5692,7 @@ msgid "Confirm new password"
 msgstr "確認新密碼"
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:284
-#: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:41
+#: js/src/pages/admin/Settings/Ai/Tokens/TokenRowActions.tsx:40
 msgid "Confirm revoke"
 msgstr "確定撤銷"
 
@@ -5901,7 +5900,7 @@ msgstr "建立講師"
 msgid "Create MCP token"
 msgstr "建立 MCP Token"
 
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:86
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:93
 msgid "Created at"
 msgstr "建立時間"
 
@@ -5989,7 +5988,7 @@ msgstr "預設 3"
 #: js/src/components/general/PopconfirmDelete/index.tsx:53
 #: js/src/components/general/PopconfirmDelete/index.tsx:68
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:64
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:235
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:77
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/ListItem/index.tsx:101
 #: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:32
 #: js/src/pages/admin/Emails/List/Table/DeleteButton/index.tsx:64
@@ -6006,7 +6005,7 @@ msgstr "刪除作業"
 msgid "Delete courses %s"
 msgstr "刪除課程 %s"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:223
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:76
 msgid "Delete permanently"
 msgstr "永久刪除"
 
@@ -6260,7 +6259,7 @@ msgid "End time"
 msgstr "結束時間"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:309
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:170
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:163
 msgid "Enrolled students only"
 msgstr "僅限已購學員"
 
@@ -6350,7 +6349,7 @@ msgstr "到期日"
 msgid "Expire date (applied to all selected)"
 msgstr "到期日（套用至所有勾選）"
 
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:105
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:112
 msgid "Expires at"
 msgstr "到期時間"
 
@@ -7100,7 +7099,7 @@ msgstr "最後修改"
 msgid "Last order"
 msgstr "上次下單時間"
 
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:93
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:100
 msgid "Last used at"
 msgstr "最後使用時間"
 
@@ -7339,7 +7338,7 @@ msgstr "更多篩選條件"
 msgid "Move down"
 msgstr "下移"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:229
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:46
 msgid "Move this announcement to trash?"
 msgstr "確定要將這則公告移到垃圾桶嗎？"
 
@@ -7391,7 +7390,7 @@ msgstr "我的課程"
 #: js/src/components/user/StudentEditModal/Detail/Basic/index.tsx:81
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:90
 #: js/src/pages/admin/AccessPasses/List/index.tsx:100
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:80
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:87
 #: js/src/pages/admin/Shortcodes/General/Courses.tsx:150
 #: js/src/pages/admin/Teachers/Edit/Detail/Basic/index.tsx:45
 msgid "Name"
@@ -7414,11 +7413,11 @@ msgid "Net revenue = Total revenue - Shipping"
 msgstr "淨營收 = 總營收 - 運費"
 
 #: js/src/pages/admin/Settings/Ai/Tokens/CreateTokenModal.tsx:108
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:113
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:120
 msgid "Never expires"
 msgstr "永不過期"
 
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:101
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:108
 msgid "Never used"
 msgstr "尚未使用"
 
@@ -7444,7 +7443,7 @@ msgstr[0] "下個章節將在 %d 秒後自動播放"
 msgid "No access pass"
 msgstr "無通行證"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:283
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:237
 msgid "No announcements yet. Click \"Add announcement\" to create one."
 msgstr "尚無公告，點擊「新增公告」發佈第一則課程動態。"
 
@@ -7493,7 +7492,7 @@ msgstr "目前篩選條件下無學員資料"
 msgid "No submissions"
 msgstr "尚無繳交紀錄"
 
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:159
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:163
 msgid "No tokens yet. Click “Add token” to connect an AI client."
 msgstr "尚未建立任何 Token，點擊「新增 Token」開始連接 AI 客戶端。"
 
@@ -7756,7 +7755,7 @@ msgstr "待審核"
 msgid "people"
 msgstr "人"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:214
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:45
 msgid "Permanently delete this announcement?"
 msgstr "確定要永久刪除這則公告嗎？"
 
@@ -7837,7 +7836,7 @@ msgstr "請輸入您的 email"
 msgid "Please enter your thoughts"
 msgstr "請輸入您的想法"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:249
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:203
 msgid "Please save the course before adding announcements"
 msgstr "請先儲存課程後再新增公告"
 
@@ -8017,7 +8016,7 @@ msgid "Progress"
 msgstr "進度"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:306
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:171
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:164
 msgid "Public (everyone)"
 msgstr "公開（所有人）"
 
@@ -8027,12 +8026,12 @@ msgid "Publish"
 msgstr "發布"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:283
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:181
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:174
 msgid "Publish end time"
 msgstr "發佈結束時間"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:267
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:174
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:167
 msgid "Publish start time"
 msgstr "發佈起始時間"
 
@@ -8202,16 +8201,21 @@ msgstr "留言需要審核"
 msgid "Reset"
 msgstr "重設"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:211
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:36
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:61
 msgid "Restore"
 msgstr "還原"
+
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:34
+msgid "Restore this announcement?"
+msgstr "確定要還原此公告？"
 
 #: js/src/pages/admin/Assignments/index.tsx:159
 msgid "Review student submissions across courses, grade them and reply to questions."
 msgstr "跨課程查看學員繳交的作業、批改並回覆學員的提問。"
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:290
-#: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:47
+#: js/src/pages/admin/Settings/Ai/Tokens/TokenRowActions.tsx:62
 msgid "Revoke"
 msgstr "撤銷"
 
@@ -8219,11 +8223,11 @@ msgstr "撤銷"
 msgid "Revoke this access pass?"
 msgstr "確定撤銷這張通行證？"
 
-#: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:28
+#: js/src/pages/admin/Settings/Ai/Tokens/TokenRowActions.tsx:31
 msgid "Revoke this token?"
 msgstr "確定要撤銷此 Token？"
 
-#: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:33
+#: js/src/pages/admin/Settings/Ai/Tokens/TokenRowActions.tsx:34
 #. %s: Token 名稱
 msgid "Revoking “%s” will immediately invalidate any AI client using it. This cannot be undone."
 msgstr "撤銷「%s」後，使用此 Token 的 AI 客戶端將立即失效，且無法復原。"
@@ -8376,7 +8380,7 @@ msgstr "範圍"
 
 #: js/src/pages/admin/AccessPasses/components/ScopeFields/index.tsx:33
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:106
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:43
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:45
 #: js/src/pages/admin/AccessPasses/List/index.tsx:104
 msgid "Scope type"
 msgstr "範圍類型"
@@ -8390,7 +8394,7 @@ msgid "Search by name"
 msgstr "依名稱搜尋"
 
 #: js/src/hooks/useCourseSelect.tsx:61
-#: js/src/pages/admin/AccessPasses/hooks/useCourseSelectOptions.tsx:43
+#: js/src/pages/admin/AccessPasses/hooks/useCourseSelectOptions.tsx:55
 msgid "Search course keyword"
 msgstr "搜尋課程關鍵字"
 
@@ -8645,7 +8649,7 @@ msgstr "顯示評論"
 msgid "Show selected users"
 msgstr "顯示已選用戶"
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:263
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:217
 msgid "Show timely announcements above the course tabs on the sales page."
 msgstr "在銷售頁的課程 Tab 上方顯示時效性公告。"
 
@@ -8773,10 +8777,10 @@ msgid "State"
 msgstr "縣市"
 
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:97
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:94
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:96
 #: js/src/pages/admin/AccessPasses/List/index.tsx:102
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:92
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:145
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:138
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:67
 #: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:32
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:31
@@ -9053,7 +9057,7 @@ msgstr "此範圍為動態，包含日後新增的課程。"
 msgid "This time controls the course order in the list"
 msgstr "此時間影響課程在列表中的排列順序"
 
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:165
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:169
 msgid "This token is designed for Power Course MCP. You do not need a WordPress application password."
 msgstr "此 Token 專為 Power Course MCP 設計，不需使用 WordPress 應用程式密碼。"
 
@@ -9339,7 +9343,7 @@ msgid "Virtual products are intangible and do not require shipping."
 msgstr "虛擬商品為無形商品，不需要設定運送資訊。"
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:300
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:165
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:158
 msgid "Visibility"
 msgstr "可見性"
 

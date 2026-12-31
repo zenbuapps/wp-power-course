@@ -8,7 +8,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"POT-Creation-Date: 2026-12-30T06:30:17.087Z\n"
+"POT-Creation-Date: 2026-12-31T04:17:52.727Z\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: J7 <j7.dev.gg@gmail.com>\n"
 "Language-Team: J7 <j7.dev.gg@gmail.com>\n"
@@ -394,7 +394,7 @@ msgstr ""
 
 #: inc/classes/Api/Mcp/Tools/Announcement/AnnouncementDeleteTool.php:139
 #: inc/classes/Resources/Announcement/Core/Api.php:185
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:105
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:98
 #: js/src/utils/notificationMessages.ts:71
 msgid "Failed to delete announcement"
 msgstr ""
@@ -2760,7 +2760,7 @@ msgstr ""
 
 #: inc/classes/PowerEmail/Resources/Email/Replace/AccessPass.php:48
 #: js/src/pages/admin/AccessPasses/components/AccessPassFormFields/index.tsx:26
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:31
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:32
 msgid "Access pass name"
 msgstr ""
 
@@ -3048,12 +3048,12 @@ msgid "Announcements deleted"
 msgstr ""
 
 #: inc/classes/Resources/Announcement/Core/Api.php:240
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:130
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:123
 msgid "Failed to restore announcement"
 msgstr ""
 
 #: inc/classes/Resources/Announcement/Core/Api.php:246
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:136
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:129
 msgid "Announcement restored"
 msgstr ""
 
@@ -3430,7 +3430,7 @@ msgstr ""
 #: inc/classes/Resources/Chapter/Core/CPT.php:30
 #: js/src/components/product/ProductAction/index.tsx:43
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:47
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:200
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:67
 #: js/src/pages/admin/Emails/Edit/index.tsx:99
 #: js/src/pages/admin/Emails/List/Table/EmailRowActions.tsx:29
 #: js/src/utils/i18nProvider.ts:19
@@ -3443,7 +3443,7 @@ msgstr ""
 
 #: inc/classes/Resources/Chapter/Core/CPT.php:32
 #: inc/classes/Resources/Chapter/Core/CPT.php:33
-#: js/src/pages/admin/Settings/Ai/Tokens/RevealTokenButton.tsx:39
+#: js/src/pages/admin/Settings/Ai/Tokens/TokenRowActions.tsx:52
 #: js/src/utils/i18nProvider.ts:20
 msgid "View"
 msgstr ""
@@ -4588,7 +4588,7 @@ msgid "Expand content"
 msgstr ""
 
 #: inc/templates/components/typography/title/index.php:8
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:160
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:153
 msgid "Title"
 msgstr ""
 
@@ -4659,12 +4659,12 @@ msgstr ""
 #: js/src/pages/admin/Assignments/components/ExportButtons.tsx:61
 #: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/ConfirmModal.tsx:42
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:218
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:219
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:231
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:37
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:49
 #: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:48
 #: js/src/pages/admin/Emails/List/JsonHealth/Item/index.tsx:81
 #: js/src/pages/admin/Settings/Ai/Tokens/CreateTokenModal.tsx:66
-#: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:42
+#: js/src/pages/admin/Settings/Ai/Tokens/TokenRowActions.tsx:41
 #: js/src/pages/admin/Teachers/Edit/index.tsx:116
 msgid "Cancel"
 msgstr ""
@@ -4968,7 +4968,7 @@ msgstr ""
 msgid "%1$s total: %2$s %3$s"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:69
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:71
 #. %d: 課程數量
 msgid "%d course(s)"
 msgstr ""
@@ -5000,7 +5000,7 @@ msgid_plural "%d selected"
 msgstr[0] ""
 msgstr[1] ""
 
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:55
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:57
 #. %d: 分類 / 標籤數量
 msgid "%d term(s)"
 msgstr ""
@@ -5116,18 +5116,18 @@ msgstr ""
 
 #: js/src/pages/admin/AccessPasses/components/AccessPassFormFields/index.tsx:52
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:115
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:80
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:82
 #: js/src/pages/admin/AccessPasses/List/index.tsx:106
 #: js/src/pages/admin/Settings/AutoGrant/index.tsx:104
 msgid "Access period"
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:274
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:111
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:190
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:113
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:183
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:166
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:70
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:117
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:124
 msgid "Actions"
 msgstr ""
 
@@ -5162,7 +5162,7 @@ msgid "Add access pass"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:209
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:270
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:224
 msgid "Add announcement"
 msgstr ""
 
@@ -5212,7 +5212,7 @@ msgstr ""
 msgid "Add students to this course"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:143
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:146
 msgid "Add token"
 msgstr ""
 
@@ -5334,11 +5334,11 @@ msgstr ""
 msgid "Announcement content"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:114
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:107
 msgid "Announcement moved to trash"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:113
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:106
 msgid "Announcement permanently deleted"
 msgstr ""
 
@@ -5408,7 +5408,7 @@ msgstr ""
 msgid "Assignment submitted"
 msgstr ""
 
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:104
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:106
 msgid "Attached products"
 msgstr ""
 
@@ -5846,8 +5846,7 @@ msgid "Confirm close"
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/components/DeletePassModal/index.tsx:78
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:218
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:230
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:48
 msgid "Confirm delete"
 msgstr ""
 
@@ -5873,7 +5872,7 @@ msgid "Confirm new password"
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:284
-#: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:41
+#: js/src/pages/admin/Settings/Ai/Tokens/TokenRowActions.tsx:40
 msgid "Confirm revoke"
 msgstr ""
 
@@ -6089,7 +6088,7 @@ msgstr ""
 msgid "Create MCP token"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:86
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:93
 msgid "Created at"
 msgstr ""
 
@@ -6180,7 +6179,7 @@ msgstr ""
 #: js/src/components/general/PopconfirmDelete/index.tsx:53
 #: js/src/components/general/PopconfirmDelete/index.tsx:68
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:64
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:235
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:77
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/ListItem/index.tsx:101
 #: js/src/pages/admin/Courses/List/Table/DeleteButton/index.tsx:32
 #: js/src/pages/admin/Emails/List/Table/DeleteButton/index.tsx:64
@@ -6197,7 +6196,7 @@ msgstr ""
 msgid "Delete courses %s"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:223
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:76
 msgid "Delete permanently"
 msgstr ""
 
@@ -6455,7 +6454,7 @@ msgid "End time"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:309
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:170
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:163
 msgid "Enrolled students only"
 msgstr ""
 
@@ -6547,7 +6546,7 @@ msgstr ""
 msgid "Expire date (applied to all selected)"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:105
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:112
 msgid "Expires at"
 msgstr ""
 
@@ -7326,7 +7325,7 @@ msgstr ""
 msgid "Last order"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:93
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:100
 msgid "Last used at"
 msgstr ""
 
@@ -7570,7 +7569,7 @@ msgstr ""
 msgid "Move down"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:229
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:46
 msgid "Move this announcement to trash?"
 msgstr ""
 
@@ -7622,7 +7621,7 @@ msgstr ""
 #: js/src/components/user/StudentEditModal/Detail/Basic/index.tsx:81
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:90
 #: js/src/pages/admin/AccessPasses/List/index.tsx:100
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:80
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:87
 #: js/src/pages/admin/Shortcodes/General/Courses.tsx:150
 #: js/src/pages/admin/Teachers/Edit/Detail/Basic/index.tsx:45
 msgid "Name"
@@ -7645,11 +7644,11 @@ msgid "Net revenue = Total revenue - Shipping"
 msgstr ""
 
 #: js/src/pages/admin/Settings/Ai/Tokens/CreateTokenModal.tsx:108
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:113
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:120
 msgid "Never expires"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:101
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:108
 msgid "Never used"
 msgstr ""
 
@@ -7676,7 +7675,7 @@ msgstr[1] ""
 msgid "No access pass"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:283
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:237
 msgid "No announcements yet. Click \"Add announcement\" to create one."
 msgstr ""
 
@@ -7725,7 +7724,7 @@ msgstr ""
 msgid "No submissions"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:159
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:163
 msgid "No tokens yet. Click “Add token” to connect an AI client."
 msgstr ""
 
@@ -7990,7 +7989,7 @@ msgstr ""
 msgid "people"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:214
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:45
 msgid "Permanently delete this announcement?"
 msgstr ""
 
@@ -8071,7 +8070,7 @@ msgstr ""
 msgid "Please enter your thoughts"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:249
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:203
 msgid "Please save the course before adding announcements"
 msgstr ""
 
@@ -8251,7 +8250,7 @@ msgid "Progress"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:306
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:171
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:164
 msgid "Public (everyone)"
 msgstr ""
 
@@ -8261,12 +8260,12 @@ msgid "Publish"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:283
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:181
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:174
 msgid "Publish end time"
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:267
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:174
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:167
 msgid "Publish start time"
 msgstr ""
 
@@ -8438,8 +8437,13 @@ msgstr ""
 msgid "Reset"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:211
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:36
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:61
 msgid "Restore"
+msgstr ""
+
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:34
+msgid "Restore this announcement?"
 msgstr ""
 
 #: js/src/pages/admin/Assignments/index.tsx:159
@@ -8449,7 +8453,7 @@ msgid ""
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:290
-#: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:47
+#: js/src/pages/admin/Settings/Ai/Tokens/TokenRowActions.tsx:62
 msgid "Revoke"
 msgstr ""
 
@@ -8457,11 +8461,11 @@ msgstr ""
 msgid "Revoke this access pass?"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:28
+#: js/src/pages/admin/Settings/Ai/Tokens/TokenRowActions.tsx:31
 msgid "Revoke this token?"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/Tokens/RevokeTokenButton.tsx:33
+#: js/src/pages/admin/Settings/Ai/Tokens/TokenRowActions.tsx:34
 #. %s: Token 名稱
 msgid ""
 "Revoking “%s” will immediately invalidate any AI client using it. This "
@@ -8616,7 +8620,7 @@ msgstr ""
 
 #: js/src/pages/admin/AccessPasses/components/ScopeFields/index.tsx:33
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:106
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:43
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:45
 #: js/src/pages/admin/AccessPasses/List/index.tsx:104
 msgid "Scope type"
 msgstr ""
@@ -8630,7 +8634,7 @@ msgid "Search by name"
 msgstr ""
 
 #: js/src/hooks/useCourseSelect.tsx:61
-#: js/src/pages/admin/AccessPasses/hooks/useCourseSelectOptions.tsx:43
+#: js/src/pages/admin/AccessPasses/hooks/useCourseSelectOptions.tsx:55
 msgid "Search course keyword"
 msgstr ""
 
@@ -8888,7 +8892,7 @@ msgstr ""
 msgid "Show selected users"
 msgstr ""
 
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:263
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:217
 msgid "Show timely announcements above the course tabs on the sales page."
 msgstr ""
 
@@ -9020,10 +9024,10 @@ msgid "State"
 msgstr ""
 
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:97
-#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:94
+#: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:96
 #: js/src/pages/admin/AccessPasses/List/index.tsx:102
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:92
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:145
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:138
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:67
 #: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:32
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:31
@@ -9328,7 +9332,7 @@ msgstr ""
 msgid "This time controls the course order in the list"
 msgstr ""
 
-#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:165
+#: js/src/pages/admin/Settings/Ai/Tokens/index.tsx:169
 msgid ""
 "This token is designed for Power Course MCP. You do not need a WordPress "
 "application password."
@@ -9624,7 +9628,7 @@ msgid "Virtual products are intangible and do not require shipping."
 msgstr ""
 
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:300
-#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:165
+#: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:158
 msgid "Visibility"
 msgstr ""
 
