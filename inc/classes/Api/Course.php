@@ -463,7 +463,7 @@ final class Course extends ApiBase {
 			'downloadable'       => $product->get_downloadable(),
 			'permalink'          => \get_permalink( $product->get_id() ),
 			'edit_url'           => \get_edit_post_link( $product->get_id(), 'raw' ) ?? '',
-			'custom_rating'      => (float) $product->get_meta('custom_rating') ?: 2.5,
+			'custom_rating'      => CourseUtils::get_custom_rating( $product ), // 沒設定過回 null，存成 0 回 0（Issue #452）
 			'extra_review_count' => (int) $product->get_meta('extra_review_count'),
 
 			// Get Product Prices

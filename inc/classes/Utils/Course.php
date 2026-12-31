@@ -54,6 +54,21 @@ abstract class Course {
 	}
 
 	/**
+	 * 取得課程的自訂評分
+	 *
+	 * 「沒設定過」與「存成 0 分」必須分得開（Issue #452）：前者銷售頁不顯示評分，後者照常顯示 0 分，
+	 * 因此不可用 empty() / ?: 判斷。
+	 *
+	 * @param \WC_Product $course 課程商品
+	 *
+	 * @return float|null 沒設定過（meta 不存在、空字串或非數字）時回傳 null
+	 */
+	public static function get_custom_rating( \WC_Product $course ): ?float {
+		$rating = $course->get_meta( 'custom_rating' );
+		return \is_numeric( $rating ) ? (float) $rating : null;
+	}
+
+	/**
 	 * 站長是否隱藏「購買單堂課」（hide_single_course = yes）
 	 *
 	 * @param \WC_Product $course 課程商品
