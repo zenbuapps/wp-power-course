@@ -6,13 +6,20 @@
  *
  * 兩者都是 `Content-Disposition: attachment` 的下載端點，無法走 Refine 的 JSON
  * data provider，沿用 `components/user/UserTable` 的 `window.open` + `_wpnonce` 做法。
+ *
+ * 窄於 1280 時頁首放不下三顆按鈕，兩個匯出收進「匯出」下拉選單（#475）。
  */
+import { DownOutlined } from '@ant-design/icons'
+import { useWindowSize } from '@uidotdev/usehooks'
 import { __ } from '@wordpress/i18n'
-import { Button, Modal, Select, Space } from 'antd'
+import { Button, Dropdown, Modal, Select, Space } from 'antd'
 import { memo, useState } from 'react'
 
 import { useAssignmentDownloadUrl } from '../hooks'
 import { type TExportButtonsProps } from '../types'
+
+/** 低於此寬度把兩個匯出合成一個下拉選單（與 RowActions 只顯示圖示的門檻相同） */
+const MENU_BELOW = 1280
 
 /**
  * 匯出按鈕元件
@@ -27,6 +34,9 @@ const ExportButtonsComponent = ({
 	const [assignmentId, setAssignmentId] = useState<number | undefined>(
 		undefined
 	)
+
+	const { width } = useWindowSize()
+	const isMenu = !!width && width < MENU_BELOW
 
 	/** 匯出批改用（可往返）CSV */
 	const handleGradingExport = () => {
@@ -45,14 +55,38 @@ const ExportButtonsComponent = ({
 
 	return (
 		<>
-			<Space>
-				<Button onClick={handleGradingExport}>
-					{__('Export grading CSV', 'power-course')}
-				</Button>
-				<Button onClick={() => setIsModalOpen(true)}>
-					{__('Export single assignment CSV', 'power-course')}
-				</Button>
-			</Space>
+			{isMenu ? (
+				<Dropdown
+					trigger={['click']}
+					menu={{
+						items: [
+							{
+								key: 'grading',
+								label: __('Export grading CSV', 'power-course'),
+								onClick: handleGradingExport,
+							},
+							{
+								key: 'assignment',
+								label: __('Export single assignment CSV', 'power-course'),
+								onClick: () => setIsModalOpen(true),
+							},
+						],
+					}}
+				>
+					<Button icon={<DownOutlined />} iconPosition="end">
+						{__('Export', 'power-course')}
+					</Button>
+				</Dropdown>
+			) : (
+				<Space>
+					<Button onClick={handleGradingExport}>
+						{__('Export grading CSV', 'power-course')}
+					</Button>
+					<Button onClick={() => setIsModalOpen(true)}>
+						{__('Export single assignment CSV', 'power-course')}
+					</Button>
+				</Space>
+			)}
 
 			<Modal
 				title={__('Select the assignment to export', 'power-course')}

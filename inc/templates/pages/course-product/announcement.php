@@ -66,6 +66,8 @@ printf(
 *
 * - `.pc-announcement-content` 預設套 -webkit-line-clamp，瀏覽器原生跨平台支援。
 * - aria-expanded="true" 時切換為 display:block，line-clamp 解除，整段顯示。
+* - 切換列同時有 flex 與 hidden，flex（Powerhouse 的 utility 帶 #tw 前綴）會蓋過瀏覽器對
+*   [hidden] 的預設樣式，短公告也會出現「展開內容」，所以這裡明確指定隱藏（Issue #471）。
 */
 echo '<style>
 .pc-announcement-content {
@@ -78,6 +80,9 @@ echo '<style>
 	display: block;
 	-webkit-line-clamp: unset;
 	overflow: visible;
+}
+.pc-announcement-toggle[hidden] {
+	display: none !important;
 }
 </style>';
 

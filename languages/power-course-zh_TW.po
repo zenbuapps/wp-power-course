@@ -52,6 +52,7 @@ msgstr "課程管理 | %s"
 #: js/src/hooks/useEditorDrawer.tsx:18
 #: js/src/hooks/useEditorDrawer.tsx:31
 #: js/src/pages/admin/Analytics/Filter/index.tsx:191
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:95
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:63
 #: js/src/pages/admin/Courses/List/Table/index.tsx:107
 #: js/src/pages/admin/Settings/AutoGrant/index.tsx:82
@@ -139,7 +140,7 @@ msgstr "每部試看影片必須包含 type 欄位"
 
 #: inc/classes/Api/Course.php:1209
 #: inc/classes/Api/Product.php:359
-#: inc/classes/PowerEmail/Resources/Email/Api.php:393
+#: inc/classes/PowerEmail/Resources/Email/Api.php:396
 #: inc/classes/Resources/Chapter/Core/Api.php:272
 msgid "Updated successfully"
 msgstr "更新成功"
@@ -151,8 +152,8 @@ msgstr "刪除課程資料失敗"
 #: inc/classes/Api/Course.php:1248
 #: inc/classes/Api/Course.php:1280
 #: inc/classes/Api/Product.php:1035
-#: inc/classes/PowerEmail/Resources/Email/Api.php:569
-#: inc/classes/PowerEmail/Resources/Email/Api.php:592
+#: inc/classes/PowerEmail/Resources/Email/Api.php:572
+#: inc/classes/PowerEmail/Resources/Email/Api.php:595
 #: inc/classes/Resources/Chapter/Core/Api.php:297
 #: inc/classes/Resources/Chapter/Core/Api.php:480
 #: js/src/utils/notificationMessages.ts:86
@@ -1239,19 +1240,19 @@ msgid "Invalid trigger_at \"%1$s\". Allowed values: %2$s"
 msgstr "無效的 trigger_at「%1$s」。允許的值：%2$s"
 
 #: inc/classes/Api/Mcp/Tools/Email/EmailCreateTool.php:146
-#: inc/classes/PowerEmail/Resources/Email/Api.php:280
+#: inc/classes/PowerEmail/Resources/Email/Api.php:283
 msgid "New Email"
 msgstr "新郵件"
 
 #: inc/classes/Api/Mcp/Tools/Email/EmailCreateTool.php:152
 #: inc/classes/Api/Mcp/Tools/Email/EmailUpdateTool.php:167
-#: inc/classes/PowerEmail/Resources/Email/Api.php:341
+#: inc/classes/PowerEmail/Resources/Email/Api.php:344
 msgid "The email HTML could not be processed. Save aborted to prevent data loss."
 msgstr "無法處理信件 HTML，已中止儲存以避免資料遺失。"
 
 #: inc/classes/Api/Mcp/Tools/Email/EmailCreateTool.php:178
 #: inc/classes/Api/Mcp/Tools/Email/EmailUpdateTool.php:180
-#: inc/classes/PowerEmail/Resources/Email/Api.php:326
+#: inc/classes/PowerEmail/Resources/Email/Api.php:329
 #: inc/classes/Utils/JsonString.php:70
 msgid "Content is not valid JSON. Save aborted to prevent data loss."
 msgstr "內容不是合法的 JSON，已中止儲存以避免資料遺失。"
@@ -2582,43 +2583,43 @@ msgstr "「%s」已停止販售，已從您的購物車移除。"
 msgid "\"%s\" is no longer available for purchase. Please remove it from your cart and try again."
 msgstr "「%s」已停止販售，請從購物車移除後再試一次。"
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:297
+#: inc/classes/PowerEmail/Resources/Email/Api.php:300
 msgid "Created successfully"
 msgstr "建立成功"
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:355
+#: inc/classes/PowerEmail/Resources/Email/Api.php:358
 msgid "Trigger timing is required. Saving an empty value would silently prevent this email from ever being sent."
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:368
+#: inc/classes/PowerEmail/Resources/Email/Api.php:371
 #. translators: 1: 傳入的觸發時機點, 2: 允許的觸發時機點清單
 #, php-format
 msgid "Invalid trigger timing \"%1$s\". Allowed values: %2$s"
 msgstr ""
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:432
+#: inc/classes/PowerEmail/Resources/Email/Api.php:435
 #: js/src/pages/admin/Emails/List/JsonHealth/hooks/index.ts:105
 msgid "Email content repaired"
 msgstr "信件內容已修復"
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:460
+#: inc/classes/PowerEmail/Resources/Email/Api.php:463
 msgid "Sent successfully"
 msgstr "寄送成功"
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:492
+#: inc/classes/PowerEmail/Resources/Email/Api.php:495
 msgid "Scheduled successfully"
 msgstr "排程成功"
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:514
+#: inc/classes/PowerEmail/Resources/Email/Api.php:517
 msgid "email_ids and user_ids must both be arrays"
 msgstr "email_ids 與 user_ids 都必須是陣列"
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:530
+#: inc/classes/PowerEmail/Resources/Email/Api.php:533
 #: inc/classes/PowerEmail/Resources/Email/Trigger/SendUsersQueue.php:122
 msgid "Failed to queue the email sending task. No email was sent."
 msgstr "建立寄信任務失敗，未寄出任何信件。"
 
-#: inc/classes/PowerEmail/Resources/Email/Api.php:559
+#: inc/classes/PowerEmail/Resources/Email/Api.php:562
 #. translators: %s: 電子郵件 ID
 #, php-format
 msgid "Failed to delete email data #%s"
@@ -3034,6 +3035,7 @@ msgid "Assignments"
 msgstr "作業"
 
 #: inc/classes/Resources/Assignment/Core/CPT.php:42
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:100
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:80
 msgid "Assignment"
 msgstr "作業"
@@ -3312,7 +3314,7 @@ msgstr "新增項目"
 #: js/src/components/product/ProductAction/index.tsx:43
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:47
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:67
-#: js/src/pages/admin/Emails/Edit/index.tsx:99
+#: js/src/pages/admin/Emails/Edit/index.tsx:106
 #: js/src/pages/admin/Emails/List/Table/EmailRowActions.tsx:29
 #: js/src/utils/i18nProvider.ts:19
 msgid "Edit"
@@ -4069,29 +4071,29 @@ msgstr "您已評價過此課程，無法再次評價"
 msgid "Enroll now"
 msgstr "立即報名"
 
-#: inc/classes/Utils/Course.php:698
+#: inc/classes/Utils/Course.php:732
 #. translators: %s: 訂閱編號
 #, php-format
 msgid "Subscription #%s has expired"
 msgstr "訂閱 #%s 已過期"
 
-#: inc/classes/Utils/Course.php:703
+#: inc/classes/Utils/Course.php:737
 #. translators: %s: 訂閱編號
 #, php-format
 msgid "Follows subscription #%s"
 msgstr "跟隨訂閱 #%s"
 
-#: inc/classes/Utils/Course.php:711
+#: inc/classes/Utils/Course.php:745
 #. translators: %s: 到期時間
 #, php-format
 msgid "Your course access expired on %s"
 msgstr "您的課程存取權已於 %s 過期"
 
-#: inc/classes/Utils/Course.php:717
+#: inc/classes/Utils/Course.php:751
 msgid "No expiration"
 msgstr "永不過期"
 
-#: inc/classes/Utils/Course.php:722
+#: inc/classes/Utils/Course.php:756
 #: js/src/components/product/ProductBoundCourses/index.tsx:45
 #. translators: %s: 到期時間
 #. %s: 到期時間（YYYY/MM/DD HH:mm）
@@ -4099,16 +4101,16 @@ msgstr "永不過期"
 msgid "Until %s"
 msgstr "至 %s"
 
-#: inc/classes/Utils/Course.php:745
+#: inc/classes/Utils/Course.php:779
 msgid "Not purchased"
 msgstr "未購買"
 
-#: inc/classes/Utils/Course.php:752
+#: inc/classes/Utils/Course.php:786
 #: inc/templates/pages/my-account/index.php:19
 msgid "Not started"
 msgstr "尚未開始"
 
-#: inc/classes/Utils/Course.php:759
+#: inc/classes/Utils/Course.php:793
 #: inc/templates/components/card/access-pass.php:48
 #: inc/templates/components/card/access-pass.php:81
 #: js/src/components/general/WatchStatusTag/index.tsx:29
@@ -4117,7 +4119,7 @@ msgstr "尚未開始"
 msgid "Expired"
 msgstr "已過期"
 
-#: inc/classes/Utils/Course.php:765
+#: inc/classes/Utils/Course.php:799
 msgid "Available"
 msgstr "可使用"
 
@@ -4451,8 +4453,8 @@ msgid "%s sold"
 msgstr "已售 %s"
 
 #: inc/templates/components/typography/paragraph/expandable.php:27
-#: inc/templates/pages/course-product/announcement.php:120
-#: inc/assets/src/events/announcementToggle.ts:87
+#: inc/templates/pages/course-product/announcement.php:125
+#: inc/assets/src/events/announcementToggle.ts:92
 msgid "Expand content"
 msgstr "展開內容"
 
@@ -4519,7 +4521,7 @@ msgstr "您仍要購買嗎？"
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:353
 #: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:83
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:37
-#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:61
+#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:95
 #: js/src/pages/admin/Courses/Edit/components/TypeSwitcher/ConfirmModal.tsx:42
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:218
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementRowActions.tsx:37
@@ -4537,8 +4539,8 @@ msgid "Confirm purchase"
 msgstr "確認購買"
 
 #: inc/templates/course-product-entry.php:101
-#: inc/templates/pages/classroom/body.php:202
-#: inc/templates/pages/classroom/body.php:203
+#: inc/templates/pages/classroom/body.php:211
+#: inc/templates/pages/classroom/body.php:212
 #: inc/assets/src/events/linearViewing.ts:77
 msgid "Close"
 msgstr "關閉"
@@ -4561,7 +4563,7 @@ msgstr "選單"
 msgid "Admin preview mode"
 msgstr "管理員預覽模式"
 
-#: inc/templates/pages/classroom/body.php:177
+#: inc/templates/pages/classroom/body.php:186
 #. translators: 1: 最後修改時間
 #, php-format
 msgid "Last modified: %1$s"
@@ -4601,7 +4603,6 @@ msgstr "前往下一個章節"
 
 #: inc/templates/pages/classroom/header.php:123
 #: js/src/pages/admin/Settings/General/index.tsx:14
-#: js/src/utils/functions/actionScheduler.tsx:12
 #: js/src/utils/functions/order.tsx:33
 msgid "Completed"
 msgstr "已完成"
@@ -4774,8 +4775,14 @@ msgstr "（已刪除的課程）"
 
 #: js/src/pages/admin/Assignments/components/StudentOverview.tsx:32
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:47
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:59
 msgid "(Deleted user)"
 msgstr "（已刪除的使用者）"
+
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:33
+#. %s: 已刪除的信件 ID
+msgid "#%s (deleted)"
+msgstr "#%s（已刪除）"
 
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:116
 #. 1: 成功筆數, 2: 失敗筆數
@@ -5164,6 +5171,11 @@ msgstr "發生錯誤，請稍後再試"
 msgid "Analytics"
 msgstr "分析"
 
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:73
+#. 1: 沒有列出的收件人數, 2: 收件人總數
+msgid "and %1$s more, %2$s in total"
+msgstr "另有 %1$s 人，共 %2$s 人"
+
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/AnnouncementForm.tsx:256
 msgid "Announcement content"
 msgstr "公告內容"
@@ -5209,7 +5221,7 @@ msgstr "確定要執行此操作嗎？"
 msgid "Are you sure you want to remove these students?"
 msgstr "確定要移除這些學員嗎？"
 
-#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:43
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:43
 msgid "Arguments"
 msgstr "參數"
 
@@ -5246,7 +5258,7 @@ msgstr "作業已繳交"
 msgid "Attached products"
 msgstr "已掛載商品數"
 
-#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:73
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:130
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:102
 msgid "Attachments"
 msgstr "附件"
@@ -5612,7 +5624,7 @@ msgstr "點擊或拖曳檔案到這裡上傳"
 msgid "Close menu"
 msgstr "關閉選單"
 
-#: inc/assets/src/events/announcementToggle.ts:86
+#: inc/assets/src/events/announcementToggle.ts:91
 #: inc/assets/src/events/toggleContent.ts:19
 msgid "Collapse"
 msgstr "收合"
@@ -5683,7 +5695,7 @@ msgid "Confirm delete?"
 msgstr "確認刪除？"
 
 #: js/src/components/user/UserTable/index.tsx:326
-#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:60
+#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:94
 msgid "Confirm export"
 msgstr "確認匯出"
 
@@ -6040,7 +6052,7 @@ msgstr "偵測到價格為 0，建議改用「這是免費課程」開關。"
 #: js/src/components/emails/SendCondition/Condition.tsx:444
 #: js/src/pages/admin/AccessPasses/List/components/DisableButton/index.tsx:87
 #: js/src/pages/admin/AccessPasses/List/components/RowActions/index.tsx:57
-#: js/src/pages/admin/Emails/Edit/index.tsx:114
+#: js/src/pages/admin/Emails/Edit/index.tsx:121
 msgid "Disable"
 msgstr "停用"
 
@@ -6182,7 +6194,7 @@ msgstr "Email"
 msgid "Email added"
 msgstr "信件已新增"
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:51
+#: js/src/pages/admin/Emails/Edit/index.tsx:58
 msgid "Email content is invalid. Save aborted to prevent overwriting existing content."
 msgstr "Email 內容不合法，已中止儲存以避免覆寫既有內容。"
 
@@ -6190,7 +6202,8 @@ msgstr "Email 內容不合法，已中止儲存以避免覆寫既有內容。"
 msgid "Email is required"
 msgstr "信件為必填"
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:128
+#: js/src/pages/admin/Emails/Edit/index.tsx:135
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:22
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:18
 msgid "Email name"
 msgstr "信件名稱"
@@ -6211,12 +6224,12 @@ msgstr "信件已成功排程"
 msgid "Email sent successfully"
 msgstr "信件已成功寄出"
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:144
+#: js/src/pages/admin/Emails/Edit/index.tsx:151
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:44
 msgid "Email subject"
 msgstr "信件主旨"
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:146
+#: js/src/pages/admin/Emails/Edit/index.tsx:153
 msgid "Email subject, will be sent to users"
 msgstr "信件主旨，會發送給使用者"
 
@@ -6236,7 +6249,7 @@ msgid "Emails %s deleted successfully"
 msgstr "信件 %s 已成功刪除"
 
 #: js/src/components/emails/SendCondition/Condition.tsx:443
-#: js/src/pages/admin/Emails/Edit/index.tsx:113
+#: js/src/pages/admin/Emails/Edit/index.tsx:120
 msgid "Enable"
 msgstr "啟用"
 
@@ -6325,7 +6338,11 @@ msgstr "排除已授權的課程"
 msgid "Exclude specific courses"
 msgstr "排除特定課程"
 
-#: js/src/pages/admin/Emails/Edit/EmailEditor/index.tsx:177
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:104
+msgid "Execution log"
+msgstr "執行紀錄"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/index.tsx:217
 msgid "Existing email content could not be parsed"
 msgstr "既有的 Email 內容無法解析"
 
@@ -6362,11 +6379,17 @@ msgstr "到期時間 %s"
 msgid "Expiry date:"
 msgstr "到期日："
 
-#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:50
+#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:77
+msgid "Export"
+msgstr "匯出"
+
+#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:65
+#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:83
 msgid "Export grading CSV"
 msgstr "匯出批改用 CSV"
 
-#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:53
+#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:70
+#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:86
 msgid "Export single assignment CSV"
 msgstr "匯出單一作業 CSV"
 
@@ -6543,7 +6566,7 @@ msgstr "移除講師身分失敗"
 msgid "Failed to remove students"
 msgstr "移除學員失敗"
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:75
+#: js/src/pages/admin/Emails/Edit/index.tsx:82
 msgid "Failed to render email HTML. Save aborted to prevent data loss."
 msgstr "Email HTML 轉換失敗，已中止儲存以避免資料遺失。"
 
@@ -6713,7 +6736,7 @@ msgstr "例如：若您輸入「courses」，使用者拜訪 courses/{slug} 也�
 msgid "For example, if your header height is 64px, enter 64. On mobile, the video and tabs will stick to the top with an offset of 64px."
 msgstr "例如：若您的頁首高度為 64px，請輸入 64。在行動裝置上，影片與分頁將會以 64px 偏移量黏附於頂端。"
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:130
+#: js/src/pages/admin/Emails/Edit/index.tsx:137
 msgid "For internal management only, will not be sent to users"
 msgstr "僅作為內部管理使用，不會發送給使用者"
 
@@ -6886,7 +6909,7 @@ msgstr "可以按住 ⋮⋮ 符號拖曳變成子母章節"
 msgid "Hold the handle and drag to reorder"
 msgstr "按住把手拖曳可調整順序"
 
-#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:18
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:38
 msgid "Hook name"
 msgstr "Hook 名稱"
 
@@ -7086,7 +7109,7 @@ msgstr "最近 90 天"
 msgid "Last active"
 msgstr "上次登入"
 
-#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:94
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:156
 #. %s: 最後批改時間，未批改時為「尚未批改」
 msgid "Last graded at: %s"
 msgstr "最後批改時間：%s"
@@ -7451,6 +7474,10 @@ msgstr "尚無公告，點擊「新增公告」發佈第一則課程動態。"
 msgid "No assignments yet"
 msgstr "尚未建立作業"
 
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:134
+msgid "No attachments"
+msgstr "沒有附件"
+
 #: js/src/pages/admin/Courses/Edit/tabs/CourseBundles/index.tsx:166
 msgid "No bundles yet"
 msgstr "尚無銷售方案"
@@ -7520,7 +7547,7 @@ msgstr "未到期"
 msgid "Not featured product"
 msgstr "非精選商品"
 
-#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:95
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:157
 msgid "Not graded yet"
 msgstr "尚未批改"
 
@@ -7672,6 +7699,10 @@ msgstr "訂單紀錄"
 msgid "Order total"
 msgstr "訂單總額"
 
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:60
+msgid "Original execution log"
+msgstr "執行紀錄原文"
+
 #: js/src/components/user/StudentEditModal/Detail/index.tsx:31
 msgid "Other fields"
 msgstr "其他欄位"
@@ -7773,6 +7804,10 @@ msgstr "請檢查是否有欄位未填寫完整"
 msgid "Please complete the previous chapters before viewing this content"
 msgstr "請先完成前面的章節後再觀看此內容"
 
+#: js/src/pages/admin/Emails/Edit/EmailEditor/index.tsx:156
+msgid "Please edit the email content on a computer"
+msgstr "請用電腦編輯信件內容"
+
 #: js/src/components/formItem/VideoInput/Iframe.tsx:89
 #. %s: 影片平台名稱，例如 YOUTUBE、VIMEO
 msgid "Please enter %s video URL"
@@ -7799,7 +7834,7 @@ msgstr "請輸入公告標題"
 msgid "Please enter answer"
 msgstr "請輸入答案"
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:137
+#: js/src/pages/admin/Emails/Edit/index.tsx:144
 msgid "Please enter email name"
 msgstr "請輸入信件名稱"
 
@@ -7844,7 +7879,7 @@ msgstr "請先儲存課程後再新增公告"
 msgid "Please select a course"
 msgstr "請選擇課程"
 
-#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:71
+#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:105
 msgid "Please select an assignment"
 msgstr "請選擇作業"
 
@@ -8087,11 +8122,15 @@ msgstr "隨機"
 msgid "Recent orders"
 msgstr "最近訂單"
 
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:45
+msgid "Recipients"
+msgstr "收件人"
+
 #: js/src/components/user/UserAvatarUpload/index.tsx:59
 msgid "Recommended size"
 msgstr "建議尺寸"
 
-#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:56
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:50
 msgid "Recurrence"
 msgstr "週期"
 
@@ -8330,7 +8369,7 @@ msgstr "儲存銷售方案"
 msgid "Save chapter"
 msgstr "儲存章節"
 
-#: js/src/pages/admin/Emails/Edit/index.tsx:105
+#: js/src/pages/admin/Emails/Edit/index.tsx:112
 msgid "Save email"
 msgstr "儲存信件"
 
@@ -8353,20 +8392,20 @@ msgstr "儲存排序中..."
 msgid "Saving..."
 msgstr "儲存中..."
 
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:33
+msgid "Schedule ID"
+msgstr "排程編號"
+
 #: js/src/components/emails/SendCondition/Specific.tsx:141
 msgid "Schedule send"
 msgstr "排程寄送"
 
-#: js/src/utils/functions/actionScheduler.tsx:7
-msgid "Scheduled"
-msgstr "已排程"
-
-#: js/src/pages/admin/Emails/List/AsTable/index.tsx:48
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:101
 #: js/src/pages/admin/Emails/List/index.tsx:58
 msgid "Scheduled actions"
 msgstr "排程作業"
 
-#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:68
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:98
 msgid "Scheduled time"
 msgstr "排程時間"
 
@@ -8467,7 +8506,7 @@ msgstr "選取要加入的學員"
 msgid "Select students to grant"
 msgstr "選擇要發放的學員"
 
-#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:58
+#: js/src/pages/admin/Assignments/components/ExportButtons.tsx:92
 msgid "Select the assignment to export"
 msgstr "選擇要匯出的作業"
 
@@ -8779,10 +8818,11 @@ msgstr "縣市"
 #: js/src/pages/admin/AccessPasses/List/components/Filter/index.tsx:97
 #: js/src/pages/admin/AccessPasses/List/hooks/useColumns.tsx:96
 #: js/src/pages/admin/AccessPasses/List/index.tsx:102
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:110
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:92
 #: js/src/pages/admin/Courses/Edit/tabs/CourseAnnouncement/index.tsx:138
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:67
-#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:32
+#: js/src/pages/admin/Emails/List/hooks/useAsColumns.tsx:84
 #: js/src/pages/admin/Emails/List/hooks/useColumns.tsx:31
 #: js/src/pages/admin/Products/ProductTable/hooks/useColumns.tsx:46
 msgid "Status"
@@ -8832,6 +8872,7 @@ msgstr "全店門檻 (%s)"
 
 #: js/src/components/user/UserTable/hooks/useColumns.tsx:75
 #: js/src/pages/admin/AccessPasses/Edit/tabs/PassHolders/index.tsx:241
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:81
 #: js/src/pages/admin/Assignments/components/SubmissionThread.tsx:61
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:39
 #: js/src/pages/admin/Courses/Edit/tabs/CourseStudents/StudentTable/index.tsx:260
@@ -8866,14 +8907,15 @@ msgstr "學員人數"
 msgid "Students taught"
 msgstr "學員人數"
 
-#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:66
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:123
 msgid "Submission content"
 msgstr "繳交內容"
 
-#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:58
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:66
 msgid "Submission details"
 msgstr "繳交詳情"
 
+#: js/src/pages/admin/Assignments/components/SubmissionDetail.tsx:105
 #: js/src/pages/admin/Assignments/hooks/useColumns.tsx:87
 msgid "Submitted at"
 msgstr "繳交時間"
@@ -8966,9 +9008,13 @@ msgstr "下方是上次成功讀取的權限，可能不是最新狀態。"
 msgid "The red small text above the bundle name"
 msgstr "銷售方案名稱上方的紅色小字"
 
-#: js/src/pages/admin/Emails/Edit/EmailEditor/index.tsx:181
+#: js/src/pages/admin/Emails/Edit/EmailEditor/index.tsx:221
 msgid "The saved content is corrupted and cannot be displayed. Saving now will NOT overwrite the original data unless you edit the content below. Please contact support if you need to recover it."
 msgstr "已儲存的內容已損壞、無法顯示。在您實際編輯下方內容之前，現在儲存「不會」覆寫原始資料。如需復原請聯繫支援。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/index.tsx:160
+msgid "The screen is too narrow to show the editor. You can still change the settings above and save; the email content stays the same."
+msgstr "這個畫面太窄，放不下信件編輯器。上方的設定仍可修改並儲存，信件內容不會改變。"
 
 #: js/src/pages/admin/Products/ProductTable/Table/index.tsx:263
 msgid "The selected products have no bound courses in common"
@@ -9320,7 +9366,7 @@ msgstr "查看特定課程／商品"
 msgid "View students, grant or remove course access, and update expiry dates."
 msgstr "查看學員、開通或移除課程權限，並調整到期日。"
 
-#: js/src/pages/admin/Emails/List/AsTable/index.tsx:39
+#: js/src/pages/admin/Emails/List/AsTable/index.tsx:92
 msgid "View WooCommerce scheduled actions"
 msgstr "查看 WooCommerce 排程動作"
 
@@ -9818,6 +9864,1306 @@ msgstr "老師"
 msgctxt "course start time column"
 msgid "Scheduled publish"
 msgstr "預計上架"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:167
+msgctxt "email editor"
+msgid "_blank"
+msgstr "新分頁"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:166
+msgctxt "email editor"
+msgid "_self"
+msgstr "目前分頁"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:395
+msgctxt "email editor"
+msgid "2 columns"
+msgstr "2 欄"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:396
+msgctxt "email editor"
+msgid "3 columns"
+msgstr "3 欄"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:397
+msgctxt "email editor"
+msgid "4 columns"
+msgstr "4 欄"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:32
+msgctxt "email editor"
+msgid "Accordion"
+msgstr "摺疊面板"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:29
+msgctxt "email editor"
+msgid "Accordion element"
+msgstr "摺疊項目"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:336
+msgctxt "email editor"
+msgid "Accordion is an interactive component to stack content in tabs, so the information is collapsed and only the titles are visible. Readers can interact by clicking on the tabs to reveal the content, providing a great experience on mobile devices where space is scarce."
+msgstr "把內容收在可展開的標題下，讀者點標題才會看到內文，適合手機閱讀。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:31
+msgctxt "email editor"
+msgid "Accordion text"
+msgstr "摺疊內容"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:30
+msgctxt "email editor"
+msgid "Accordion title"
+msgstr "摺疊標題"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:268
+msgctxt "email editor"
+msgid "Add to collection"
+msgstr "加入收藏"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:138
+msgctxt "email editor"
+msgid "Align"
+msgstr "對齊"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:280
+msgctxt "email editor"
+msgid "Align center"
+msgstr "置中對齊"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:279
+msgctxt "email editor"
+msgid "Align left"
+msgstr "靠左對齊"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:281
+msgctxt "email editor"
+msgid "Align right"
+msgstr "靠右對齊"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:67
+msgctxt "email editor"
+msgid "Allows you to control on which breakpoint the layout should go desktop/mobile."
+msgstr "畫面窄於這個寬度時，信件改用手機版排版。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:198
+msgctxt "email editor"
+msgid "alt"
+msgstr "替代文字"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:117
+msgctxt "email editor"
+msgid "And"
+msgstr "且"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:44
+msgctxt "email editor"
+msgid "Apply"
+msgstr "套用"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:110
+msgctxt "email editor"
+msgid "At least one condition"
+msgstr "至少需要一個條件"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:60
+msgctxt "email editor"
+msgid "attributes"
+msgstr "屬性"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:76
+msgctxt "email editor"
+msgid "Background"
+msgstr "背景"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:203
+msgctxt "email editor"
+msgid "Background border radius"
+msgstr "背景圓角"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:88
+msgctxt "email editor"
+msgid "Background color"
+msgstr "背景顏色"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:240
+msgctxt "email editor"
+msgid "Background height"
+msgstr "背景高度"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:93
+msgctxt "email editor"
+msgid "Background image"
+msgstr "背景圖片"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:241
+msgctxt "email editor"
+msgid "Background position"
+msgstr "背景位置"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:100
+msgctxt "email editor"
+msgid "Background repeat"
+msgstr "背景重複"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:101
+msgctxt "email editor"
+msgid "Background size"
+msgstr "背景尺寸"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:239
+msgctxt "email editor"
+msgid "Background width"
+msgstr "背景寬度"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:46
+msgctxt "email editor"
+msgid "blank"
+msgstr "新分頁"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:154
+msgctxt "email editor"
+msgid "Blink"
+msgstr "閃爍"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:393
+msgctxt "email editor"
+msgid "Block"
+msgstr "元件"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:184
+msgctxt "email editor"
+msgid "Bold"
+msgstr "粗體"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:102
+msgctxt "email editor"
+msgid "Border"
+msgstr "框線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:224
+msgctxt "email editor"
+msgid "Border of the thumbnails"
+msgstr "縮圖框線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:103
+msgctxt "email editor"
+msgid "Border radius"
+msgstr "圓角"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:229
+msgctxt "email editor"
+msgid "Border radius of the thumbnails"
+msgstr "縮圖圓角"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:133
+msgctxt "email editor"
+msgid "bottom"
+msgstr "靠下"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:170
+msgctxt "email editor"
+msgid "Bottom"
+msgstr "下"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:86
+msgctxt "email editor"
+msgid "Bottom (px)"
+msgstr "下 (px)"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:65
+msgctxt "email editor"
+msgid "Breakpoint"
+msgstr "手機版切換寬度"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:20
+msgctxt "email editor"
+msgid "Button"
+msgstr "按鈕"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:202
+msgctxt "email editor"
+msgid "Button color"
+msgstr "按鈕顏色"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:160
+msgctxt "email editor"
+msgid "capitalize"
+msgstr "字首大寫"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:23
+msgctxt "email editor"
+msgid "Carousel"
+msgstr "圖片輪播"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:136
+msgctxt "email editor"
+msgid "center"
+msgstr "置中"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:142
+msgctxt "email editor"
+msgid "Center"
+msgstr "置中"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:199
+msgctxt "email editor"
+msgid "class name"
+msgstr "CSS 類別名稱"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:104
+msgctxt "email editor"
+msgid "Class name"
+msgstr "CSS 類別名稱"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:139
+msgctxt "email editor"
+msgid "Color"
+msgstr "顏色"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:16
+msgctxt "email editor"
+msgid "Column"
+msgstr "欄"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:126
+msgctxt "email editor"
+msgid "Column inside a group must have a width in percentage, not in pixel"
+msgstr "群組內的欄寬必須使用百分比，不能使用像素"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:115
+msgctxt "email editor"
+msgid "Condition"
+msgstr "條件"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:391
+msgctxt "email editor"
+msgid "Configuration"
+msgstr "設定"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:145
+msgctxt "email editor"
+msgid "Container background color"
+msgstr "容器背景顏色"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:200
+msgctxt "email editor"
+msgid "Content"
+msgstr "內容"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:77
+msgctxt "email editor"
+msgid "Content background"
+msgstr "內容背景"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:267
+msgctxt "email editor"
+msgid "Copy"
+msgstr "複製"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:172
+msgctxt "email editor"
+msgid "Dashed"
+msgstr "虛線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:106
+msgctxt "email editor"
+msgid "Data source"
+msgstr "資料來源"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:255
+msgctxt "email editor"
+msgid "Decoration"
+msgstr "裝飾"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:384
+msgctxt "email editor"
+msgid "Default value"
+msgstr "預設值"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:269
+msgctxt "email editor"
+msgid "Delete"
+msgstr "刪除"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:287
+msgctxt "email editor"
+msgid "Description"
+msgstr "說明"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:121
+msgctxt "email editor"
+msgid "Dimension"
+msgstr "尺寸"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:164
+msgctxt "email editor"
+msgid "Direction"
+msgstr "排列方向"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:324
+msgctxt "email editor"
+msgid "Displays a blank space."
+msgstr "插入一段空白。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:307
+msgctxt "email editor"
+msgid "Displays a customizable button."
+msgstr "顯示可自訂樣式的按鈕。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:330
+msgctxt "email editor"
+msgid "Displays a horizontal divider that can be customized like a HTML border."
+msgstr "顯示一條可自訂樣式的水平分隔線。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:319
+msgctxt "email editor"
+msgid "Displays a menu for navigation with an optional hamburger mode for mobile devices."
+msgstr "顯示導覽選單，手機上可改為收合的選單按鈕。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:302
+msgctxt "email editor"
+msgid "Displays a responsive image in your email. It is similar to the HTML '&lt;img/&gt;' tag. Note that if no width is provided, the image will use the parent column width."
+msgstr "在信件中顯示圖片，並自動配合螢幕寬度。沒有設定寬度時，圖片會填滿所在的欄。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:348
+msgctxt "email editor"
+msgid "Displays calls-to-action for various social networks with their associated logo."
+msgstr "顯示各社群平台的圖示與連結。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:21
+msgctxt "email editor"
+msgid "Divider"
+msgstr "分隔線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:173
+msgctxt "email editor"
+msgid "Dotted"
+msgstr "點線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:175
+msgctxt "email editor"
+msgid "double"
+msgstr "雙線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:382
+msgctxt "email editor"
+msgid "Drag here"
+msgstr "拖曳到這裡"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:383
+msgctxt "email editor"
+msgid "Drag to"
+msgstr "拖曳到"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:254
+msgctxt "email editor"
+msgid "Edit"
+msgstr "編輯"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:187
+msgctxt "email editor"
+msgid "Editor Loading..."
+msgstr "編輯器載入中…"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:61
+msgctxt "email editor"
+msgid "Email Setting"
+msgstr "信件設定"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:125
+msgctxt "email editor"
+msgid "Extra"
+msgstr "其他"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:123
+msgctxt "email editor"
+msgid "False"
+msgstr "否"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:237
+msgctxt "email editor"
+msgid "Fixed height"
+msgstr "固定高度"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:236
+msgctxt "email editor"
+msgid "Fluid height"
+msgstr "高度隨內容調整"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:51
+msgctxt "email editor"
+msgid "Font family"
+msgstr "字型"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:272
+msgctxt "email editor"
+msgid "Font size"
+msgstr "字級"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:171
+msgctxt "email editor"
+msgid "Font size (px)"
+msgstr "字級 (px)"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:183
+msgctxt "email editor"
+msgid "Font style"
+msgstr "字體樣式"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:74
+msgctxt "email editor"
+msgid "Font weight"
+msgstr "字重"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:124
+msgctxt "email editor"
+msgid "Full Width"
+msgstr "滿版寬度"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:192
+msgctxt "email editor"
+msgid "Full width on mobile"
+msgstr "手機上滿版顯示"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:177
+msgctxt "email editor"
+msgid "groove"
+msgstr "凹槽線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:19
+msgctxt "email editor"
+msgid "Group"
+msgstr "群組"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:372
+msgctxt "email editor"
+msgid "Group allows you to prevent columns from stacking on mobile. To do so, wrap the columns inside a group block, so they\"ll stay side by side on mobile."
+msgstr "手機上各欄預設會上下堆疊；把欄放進群組，就能維持左右並排。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:140
+msgctxt "email editor"
+msgid "Height"
+msgstr "高度"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:24
+msgctxt "email editor"
+msgid "Hero"
+msgstr "主視覺"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:214
+msgctxt "email editor"
+msgid "hidden"
+msgstr "隱藏"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:250
+msgctxt "email editor"
+msgid "horizontal"
+msgstr "水平"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:222
+msgctxt "email editor"
+msgid "Hovered border"
+msgstr "滑鼠移入時的框線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:59
+msgctxt "email editor"
+msgid "Href"
+msgstr "連結網址"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:185
+msgctxt "email editor"
+msgid "Html"
+msgstr "HTML"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:188
+msgctxt "email editor"
+msgid "Html mode"
+msgstr "HTML 模式"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:219
+msgctxt "email editor"
+msgid "Icon"
+msgstr "圖示"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:213
+msgctxt "email editor"
+msgid "Icon align"
+msgstr "圖示對齊"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:209
+msgctxt "email editor"
+msgid "Icon height"
+msgstr "圖示高度"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:252
+msgctxt "email editor"
+msgid "Icon padding"
+msgstr "圖示內距"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:212
+msgctxt "email editor"
+msgid "Icon position"
+msgstr "圖示位置"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:208
+msgctxt "email editor"
+msgid "Icon width"
+msgstr "圖示寬度"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:386
+msgctxt "email editor"
+msgid "If a personalized text value isn\"t available, then a default value is shown."
+msgstr "沒有對應的個人化資料時，會顯示預設值。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:18
+msgctxt "email editor"
+msgid "Image"
+msgstr "圖片"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:218
+msgctxt "email editor"
+msgid "Images"
+msgstr "圖片"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:52
+msgctxt "email editor"
+msgid "Import font"
+msgstr "匯入字型"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:155
+msgctxt "email editor"
+msgid "Inherit"
+msgstr "沿用上層設定"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:201
+msgctxt "email editor"
+msgid "Inner padding"
+msgstr "按鈕內距"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:381
+msgctxt "email editor"
+msgid "Insert after"
+msgstr "插入到後面"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:380
+msgctxt "email editor"
+msgid "Insert before"
+msgstr "插入到前面"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:178
+msgctxt "email editor"
+msgid "inset"
+msgstr "內嵌"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:377
+msgctxt "email editor"
+msgid "Invalid content"
+msgstr "內容格式不正確"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:182
+msgctxt "email editor"
+msgid "Italic"
+msgstr "斜體"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:41
+msgctxt "email editor"
+msgid "Item"
+msgstr "項目"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:107
+msgctxt "email editor"
+msgid "Item name"
+msgstr "項目名稱"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:105
+msgctxt "email editor"
+msgid "Iteration"
+msgstr "重複顯示"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:378
+msgctxt "email editor"
+msgid "Json source"
+msgstr "JSON 原始碼"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:394
+msgctxt "email editor"
+msgid "Layer"
+msgstr "圖層"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:246
+msgctxt "email editor"
+msgid "Layout"
+msgstr "版面"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:135
+msgctxt "email editor"
+msgid "left"
+msgstr "靠左"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:141
+msgctxt "email editor"
+msgid "Left"
+msgstr "左"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:85
+msgctxt "email editor"
+msgid "Left (px)"
+msgstr "左 (px)"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:220
+msgctxt "email editor"
+msgid "Left icon"
+msgstr "左側圖示"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:150
+msgctxt "email editor"
+msgid "Letter spacing"
+msgstr "字距"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:108
+msgctxt "email editor"
+msgid "Limit"
+msgstr "數量上限"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:284
+msgctxt "email editor"
+msgid "Line"
+msgstr "水平線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:73
+msgctxt "email editor"
+msgid "Line height"
+msgstr "行高"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:153
+msgctxt "email editor"
+msgid "Line through"
+msgstr "刪除線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:43
+msgctxt "email editor"
+msgid "Link"
+msgstr "連結"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:248
+msgctxt "email editor"
+msgid "Links"
+msgstr "連結"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:159
+msgctxt "email editor"
+msgid "lowercase"
+msgstr "全部小寫"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:162
+msgctxt "email editor"
+msgid "ltr"
+msgstr "由左至右"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:168
+msgctxt "email editor"
+msgid "Margin"
+msgstr "外距"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:261
+msgctxt "email editor"
+msgid "Merge tag"
+msgstr "可用變數"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:132
+msgctxt "email editor"
+msgid "middle"
+msgstr "置中"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:379
+msgctxt "email editor"
+msgid "MJML source"
+msgstr "MJML 原始碼"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:109
+msgctxt "email editor"
+msgid "Mock quantity"
+msgstr "預覽筆數"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:238
+msgctxt "email editor"
+msgid "Mode"
+msgstr "模式"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:295
+msgctxt "email editor"
+msgid "Move down"
+msgstr "下移"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:294
+msgctxt "email editor"
+msgid "Move up"
+msgstr "上移"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:58
+msgctxt "email editor"
+msgid "Name"
+msgstr "名稱"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:25
+msgctxt "email editor"
+msgid "Navbar"
+msgstr "導覽列"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:247
+msgctxt "email editor"
+msgid "Navbar links"
+msgstr "導覽列連結"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:256
+msgctxt "email editor"
+msgid "No matching components"
+msgstr "沒有符合的元件"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:89
+msgctxt "email editor"
+msgid "No repeat"
+msgstr "不重複"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:273
+msgctxt "email editor"
+msgid "No selectionRange"
+msgstr "尚未選取文字"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:151
+msgctxt "email editor"
+msgid "None"
+msgstr "無"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:181
+msgctxt "email editor"
+msgid "Normal"
+msgstr "一般"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:274
+msgctxt "email editor"
+msgid "Not commonAncestorContainer"
+msgstr "無法套用到選取的文字"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:49
+msgctxt "email editor"
+msgid "off"
+msgstr "關"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:50
+msgctxt "email editor"
+msgid "on"
+msgstr "開"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:157
+msgctxt "email editor"
+msgid "Opacity"
+msgstr "不透明度"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:120
+msgctxt "email editor"
+msgid "Operator"
+msgstr "運算子"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:118
+msgctxt "email editor"
+msgid "Or"
+msgstr "或"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:282
+msgctxt "email editor"
+msgid "Orderlist"
+msgstr "編號清單"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:179
+msgctxt "email editor"
+msgid "outset"
+msgstr "外凸"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:152
+msgctxt "email editor"
+msgid "Overline"
+msgstr "上劃線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:83
+msgctxt "email editor"
+msgid "Padding"
+msgstr "內距"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:14
+msgctxt "email editor"
+msgid "Page"
+msgstr "頁面"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:42
+msgctxt "email editor"
+msgid "Picker..."
+msgstr "選擇…"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:165
+msgctxt "email editor"
+msgid "Please select"
+msgstr "請選擇"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:53
+msgctxt "email editor"
+msgid "Points to a hosted css file"
+msgstr "填入字型 CSS 檔的網址"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:38
+msgctxt "email editor"
+msgid "Preview"
+msgstr "預覽"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:27
+msgctxt "email editor"
+msgid "Raw"
+msgstr "原始碼區塊"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:35
+msgctxt "email editor"
+msgid "redo"
+msgstr "重做"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:39
+msgctxt "email editor"
+msgid "Remove"
+msgstr "移除"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:285
+msgctxt "email editor"
+msgid "Remove format"
+msgstr "清除格式"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:90
+msgctxt "email editor"
+msgid "Repeat"
+msgstr "重複"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:91
+msgctxt "email editor"
+msgid "Repeat X"
+msgstr "水平重複"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:92
+msgctxt "email editor"
+msgid "Repeat Y"
+msgstr "垂直重複"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:176
+msgctxt "email editor"
+msgid "ridge"
+msgstr "凸起線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:137
+msgctxt "email editor"
+msgid "right"
+msgstr "靠右"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:143
+msgctxt "email editor"
+msgid "Right"
+msgstr "右"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:87
+msgctxt "email editor"
+msgid "Right (px)"
+msgstr "右 (px)"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:221
+msgctxt "email editor"
+msgid "Right icon"
+msgstr "右側圖示"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:163
+msgctxt "email editor"
+msgid "rtl"
+msgstr "由右至左"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:186
+msgctxt "email editor"
+msgid "Save"
+msgstr "儲存"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:15
+msgctxt "email editor"
+msgid "Section"
+msgstr "區段"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:360
+msgctxt "email editor"
+msgid "Sections are intended to be used as rows within your email. They will be used to structure the layout."
+msgstr "區段是信件中的一整列，用來安排版面。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:366
+msgctxt "email editor"
+msgid "Sections cannot nest in sections. Columns can nest in sections; all content must be in a column."
+msgstr "區段內不能再放區段；區段內可以放欄，所有內容都必須放在欄裡。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:262
+msgctxt "email editor"
+msgid "Select parent block"
+msgstr "選取上一層區塊"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:223
+msgctxt "email editor"
+msgid "Selected Border"
+msgstr "選取時的框線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:47
+msgctxt "email editor"
+msgid "self"
+msgstr "目前分頁"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:190
+msgctxt "email editor"
+msgid "Setting"
+msgstr "設定"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:26
+msgctxt "email editor"
+msgid "Social"
+msgstr "社群連結"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:251
+msgctxt "email editor"
+msgid "Social item"
+msgstr "社群項目"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:174
+msgctxt "email editor"
+msgid "Solid"
+msgstr "實線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:392
+msgctxt "email editor"
+msgid "Source code"
+msgstr "原始碼"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:22
+msgctxt "email editor"
+msgid "Spacer"
+msgstr "留白"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:191
+msgctxt "email editor"
+msgid "src"
+msgstr "圖片網址"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:271
+msgctxt "email editor"
+msgid "Strikethrough"
+msgstr "刪除線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:180
+msgctxt "email editor"
+msgid "Style"
+msgstr "樣式"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:62
+msgctxt "email editor"
+msgid "Subject"
+msgstr "主旨"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:63
+msgctxt "email editor"
+msgid "SubTitle"
+msgstr "副標題"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:116
+msgctxt "email editor"
+msgid "Symbol"
+msgstr "條件關係"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:40
+msgctxt "email editor"
+msgid "Tab"
+msgstr "分頁"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:33
+msgctxt "email editor"
+msgid "Table"
+msgstr "表格"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:45
+msgctxt "email editor"
+msgid "Target"
+msgstr "開啟方式"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:28
+msgctxt "email editor"
+msgid "Template"
+msgstr "範本"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:17
+msgctxt "email editor"
+msgid "Text"
+msgstr "文字"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:144
+msgctxt "email editor"
+msgid "Text align"
+msgstr "文字對齊"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:75
+msgctxt "email editor"
+msgid "Text color"
+msgstr "文字顏色"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:156
+msgctxt "email editor"
+msgid "Text decoration"
+msgstr "文字裝飾"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:253
+msgctxt "email editor"
+msgid "Text padding"
+msgstr "文字內距"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:161
+msgctxt "email editor"
+msgid "Text transform"
+msgstr "大小寫轉換"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:95
+msgctxt "email editor"
+msgid "The image suffix should be .jpg, jpeg, png, gif, etc. Otherwise, the picture may not be displayed normally."
+msgstr "圖片網址結尾需為 .jpg、.jpeg、.png、.gif 等格式，否則圖片可能無法正常顯示。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:72
+msgctxt "email editor"
+msgid "Theme Setting"
+msgstr "樣式設定"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:296
+msgctxt "email editor"
+msgid "This block allows you to display text in your email"
+msgstr "在信件中顯示文字。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:342
+msgctxt "email editor"
+msgid "This block displays a gallery of images or 'carousel'. Readers can interact by hovering and clicking on thumbnails depending on the email client they use."
+msgstr "顯示多張可切換的圖片，讀者可點縮圖切換（依收信軟體而定）。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:313
+msgctxt "email editor"
+msgid "This block displays a hero image. It behaves like an 'section' with a single 'column'."
+msgstr "顯示一張主視覺圖片，可在上面放文字與按鈕。"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:288
+msgctxt "email editor"
+msgid "Thumbnail"
+msgstr "縮圖"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:289
+msgctxt "email editor"
+msgid "Thumbnail required!"
+msgstr "請上傳縮圖"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:216
+msgctxt "email editor"
+msgid "Thumbnail width"
+msgstr "縮圖寬度"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:217
+msgctxt "email editor"
+msgid "Thumbnails"
+msgstr "縮圖"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:197
+msgctxt "email editor"
+msgid "title"
+msgstr "標題"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:235
+msgctxt "email editor"
+msgid "Title"
+msgstr "標題"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:286
+msgctxt "email editor"
+msgid "Title required!"
+msgstr "請輸入標題"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:131
+msgctxt "email editor"
+msgid "top"
+msgstr "靠上"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:169
+msgctxt "email editor"
+msgid "Top"
+msgstr "上"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:84
+msgctxt "email editor"
+msgid "Top (px)"
+msgstr "上 (px)"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:122
+msgctxt "email editor"
+msgid "True"
+msgstr "是"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:189
+msgctxt "email editor"
+msgid "Typography"
+msgstr "文字排版"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:48
+msgctxt "email editor"
+msgid "Underline"
+msgstr "底線"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:34
+msgctxt "email editor"
+msgid "undo"
+msgstr "復原"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:270
+msgctxt "email editor"
+msgid "Unlink"
+msgstr "移除連結"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:283
+msgctxt "email editor"
+msgid "Unorderlist"
+msgstr "項目符號清單"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:210
+msgctxt "email editor"
+msgid "Unwrapped icon"
+msgstr "展開圖示"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:37
+msgctxt "email editor"
+msgid "Upload failed"
+msgstr "上傳失敗"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:36
+msgctxt "email editor"
+msgid "Uploading..."
+msgstr "上傳中…"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:158
+msgctxt "email editor"
+msgid "uppercase"
+msgstr "全部大寫"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:234
+msgctxt "email editor"
+msgid "Url"
+msgstr "網址"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:82
+msgctxt "email editor"
+msgid "User style"
+msgstr "自訂樣式"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:119
+msgctxt "email editor"
+msgid "Variable path"
+msgstr "變數路徑"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:249
+msgctxt "email editor"
+msgid "vertical"
+msgstr "垂直"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:134
+msgctxt "email editor"
+msgid "Vertical align"
+msgstr "垂直對齊"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:215
+msgctxt "email editor"
+msgid "visible"
+msgstr "顯示"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:64
+msgctxt "email editor"
+msgid "Width"
+msgstr "寬度"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:211
+msgctxt "email editor"
+msgid "Wrapped icon"
+msgstr "收合圖示"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:13
+msgctxt "email editor"
+msgid "Wrapper"
+msgstr "外層容器"
+
+#: js/src/pages/admin/Emails/Edit/EmailEditor/locale.ts:354
+msgctxt "email editor"
+msgid "Wrapper enables to wrap multiple sections together. It\"s especially useful to achieve nested layouts with shared border or background images across sections."
+msgstr "把多個區段包在一起，可共用同一個框線或背景圖片。"
+
+#: js/src/utils/functions/actionScheduler.tsx:59
+msgctxt "email schedule log"
+msgid "Cancelled"
+msgstr "已取消"
+
+#: js/src/utils/functions/actionScheduler.tsx:55
+msgctxt "email schedule log"
+msgid "Completed"
+msgstr "執行完成"
+
+#: js/src/utils/functions/actionScheduler.tsx:51
+msgctxt "email schedule log"
+msgid "Created"
+msgstr "已建立"
+
+#: js/src/utils/functions/actionScheduler.tsx:57
+msgctxt "email schedule log"
+msgid "Failed"
+msgstr "執行失敗"
+
+#: js/src/utils/functions/actionScheduler.tsx:65
+msgctxt "email schedule log"
+msgid "Other"
+msgstr "其他"
+
+#: js/src/utils/functions/actionScheduler.tsx:63
+msgctxt "email schedule log"
+msgid "Reset"
+msgstr "已重設"
+
+#: js/src/utils/functions/actionScheduler.tsx:61
+msgctxt "email schedule log"
+msgid "Skipped"
+msgstr "已略過"
+
+#: js/src/utils/functions/actionScheduler.tsx:53
+msgctxt "email schedule log"
+msgid "Started"
+msgstr "開始執行"
+
+#: js/src/utils/functions/actionScheduler.tsx:32
+msgctxt "email schedule status"
+msgid "Cancelled"
+msgstr "已取消"
+
+#: js/src/utils/functions/actionScheduler.tsx:22
+msgctxt "email schedule status"
+msgid "Completed"
+msgstr "已完成"
+
+#: js/src/utils/functions/actionScheduler.tsx:27
+msgctxt "email schedule status"
+msgid "Failed"
+msgstr "失敗"
+
+#: js/src/utils/functions/actionScheduler.tsx:17
+msgctxt "email schedule status"
+msgid "In progress"
+msgstr "執行中"
+
+#: js/src/utils/functions/actionScheduler.tsx:12
+msgctxt "email schedule status"
+msgid "Waiting"
+msgstr "等待中"
 
 #: js/src/pages/admin/Courses/List/hooks/useColumns.tsx:78
 #: js/src/utils/constants.ts:23
